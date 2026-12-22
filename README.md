@@ -1,74 +1,64 @@
-# Independent Thinking & Writing in Data and AI
+# The Visual Handbook of Data & AI
 
-A practical workspace for developing original ideas, researching technology and industry changes, and writing clear analytical articles in your own voice.
+**From Data To Decisions**  
+*Understand the language. Visualise the concepts. Decode the technology.*
 
-The aim is not to publish more content. It is to build the habit of **noticing important changes, asking better questions, examining evidence, forming independent judgments, and communicating those judgments clearly**.
+> Working title and subtitle are provisional. The product direction is the current source of truth.
 
-## Guiding principles
+## What this project is
 
-- **Think before researching.** Record your initial view before reading what others think.
-- **Questions before conclusions.** Start with something you genuinely want to understand.
-- **Evidence before confidence.** Separate facts, interpretations, assumptions and speculation.
-- **Analysis beyond summaries.** Explain why something is happening, what changes, and what follows.
-- **Your voice, your argument.** AI can help critique and polish; it should not replace your thinking or become the author.
-- **Intellectual honesty.** Include counterarguments, uncertainty and evidence that could change your mind.
-- **Attribute ideas.** Cite sources, especially when using distinctive arguments, data or findings.
+An illustrated, concept-first visual handbook that helps beginners, students, professionals, managers and technology enthusiasts understand the ideas behind Data and AI—and decode the terminology used to discuss them.
+
+The intended product combines:
+
+- The accessibility and browseability of a visual dictionary.
+- The conceptual depth of a textbook.
+- The practical utility of a professional reference handbook.
+
+Readers should be able to open the book at almost any page to understand a term, while also being able to follow connected learning paths to build a holistic understanding.
+
+## Governing principles
+
+1. **Concepts build on concepts.** Knowledge must connect and progress; entries are not isolated definitions.
+2. **Concept before jargon.** Explain the underlying idea before introducing acronyms, technical labels or buzzwords.
+3. **Timeless first, current second.** Prioritise durable principles, then connect them to current technologies and industry language.
+4. **Connect the dots.** Make prerequisites, relationships, applications and next concepts visible.
+5. **Progressive depth.** Welcome beginners without becoming superficial for practitioners.
+6. **Visuals teach.** Every illustration, diagram or chart must explain, compare, organise or aid memory.
+7. **Be intellectually honest.** State assumptions, limitations, trade-offs and uncertainty. Popularity is not proof.
 
 ## Repository map
 
-| File | Purpose |
+| File | Use it for |
 |---|---|
-| `README.md` | Overview and working process |
-| `ARTICLE_FRAMEWORK.md` | Question-led process for developing a complete article |
-| `RESEARCH_PLAYBOOK.md` | Topic discovery, research, evidence and responsible AI use |
-| `CONTEXT_HANDOFF.md` | Transferable context for continuing this project in another conversation |
+| [`PROJECT_BIBLE.md`](PROJECT_BIBLE.md) | Product vision, audience, editorial rules, visual identity, production and QA standards |
+| [`KNOWLEDGE_ARCHITECTURE.md`](KNOWLEDGE_ARCHITECTURE.md) | Domains, concept graph, terminology, entry types and navigation |
+| [`PILOT_PLAN.md`](PILOT_PLAN.md) | Prototype scope, 12 concept spreads, validation and next steps |
+| [`CONTEXT_HANDOFF.md`](CONTEXT_HANDOFF.md) | Restoring project context in a new conversation or handing the project to a collaborator |
 
-## The article-development loop
+## Current status
 
-1. **Notice** a change, contradiction, limitation or unresolved question.
-2. **Choose** a question worth investigating.
-3. **Think independently** and write down your initial position.
-4. **Research** the technical foundations, history, industry landscape and evidence.
-5. **Analyse** what the evidence means; test alternative explanations.
-6. **Form a thesis** that reflects what you now believe and how confident you are.
-7. **Outline and write** the article in your own words.
-8. **Review** the argument, evidence, clarity and counterarguments.
-9. **Edit** for readability without surrendering authorship.
+- [x] Hybrid visual-handbook direction selected.
+- [x] Concept-first, timeless and connected-learning principles established.
+- [x] Nine-domain knowledge map drafted.
+- [x] Entry formats and concept-entry blueprint drafted.
+- [x] Visual and editorial direction established.
+- [x] Pilot topics selected.
+- [ ] Build and validate the Concept Knowledge Graph.
+- [ ] Research and write the pilot concepts.
+- [ ] Produce visual prototypes and test actual-size layouts.
+- [ ] Review with beginner and practitioner readers.
+- [ ] Refine the handbook architecture based on pilot findings.
 
-Use `ARTICLE_FRAMEWORK.md` as the question checklist and `RESEARCH_PLAYBOOK.md` as the operating manual.
+## How to use this repository
 
-## Suggested first article
+Treat these documents as the project's working constitution. When a decision changes, update the relevant file rather than creating another document for every discussion. Keep decisions, assumptions and provisional ideas clearly distinguished.
 
-**Will AI Make Data Engineers Less Valuable, or Change What Makes Them Valuable?**
+**Suggested working rule:** do not begin large-scale illustration or page production until the concept architecture and pilot content have been validated.
 
-Starting question:
+## Author and brand
 
-> If AI became exceptionally good at writing SQL and Python tomorrow, what would still make an experienced Data Engineer valuable to an enterprise?
+**Author:** Ankit Rathi  
+**Brand:** From Data To Decisions
 
-Before researching, write 300–500 words answering this in your own words. Do not worry about grammar or structure. Preserve this as your baseline view, then revisit it after research.
-
-## Suggested article formats
-
-- **Analytical essay:** typically 1,200–2,000 words; the main format for developing a considered argument.
-- **Technical investigation or experiment:** document a test, architecture, implementation or observed result, including limitations.
-- **Short analytical note:** typically 300–600 words; one focused observation or argument, suitable for LinkedIn.
-
-These are useful starting ranges, not rules.
-
-## A simple working routine
-
-For each article, create a folder or document containing:
-
-- The central question and why it matters.
-- Your initial, pre-research thinking.
-- Research notes and source links.
-- An evidence ledger.
-- Counterarguments and uncertainties.
-- The final thesis and article outline.
-- Drafts and a short post-publication reflection.
-
-Keep a record of how your thinking changed. That is part of the value of the exercise.
-
-## Definition of success
-
-A successful article does not need a dramatic prediction or a contrarian conclusion. It should help a reader understand something more clearly, distinguish what is known from what is uncertain, and see an implication they may not have considered.
+The book should have an original visual identity. Educational sketch-note and mind-map publications may be inspiration for accessibility and visual energy, but their layouts, trade dress and artwork must not be copied.
