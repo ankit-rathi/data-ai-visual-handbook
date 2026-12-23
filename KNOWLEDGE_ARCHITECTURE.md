@@ -571,4 +571,34 @@ The concept graph determines **what** is taught and how ideas connect; the visua
 - Keep exact technical labels, formulas, table values and arrows editable; generated images may provide illustration but are not authoritative diagrams.
 - For a two-page spread, use two coordinated landscape pages. No essential label, equation or comparison may disappear into the binding gutter.
 
-The working production canvas is A-series landscape proportion (approximately 1.414:1). This is a layout hypothesis, not a constraint on the concept graph; final trim, binding and print method are decided through the pilot's physical print test.
+The physical book is expected to use a landscape format, with A-series landscape (~1.414:1) as an initial print-layout hypothesis. Separately, the current digital sketch-note pilot uses one 16:9 PNG per page because that is the agreed image-generation canvas. Do not conflate the digital artwork ratio with the eventual physical page trim; adapt artwork after the print test. Final trim, binding and print method remain open.
+
+
+## 17. From concept graph to page blueprint
+
+The knowledge graph and the page blueprint solve different problems:
+
+- The **knowledge graph** defines what concepts exist, what they mean, what they depend on and how they relate.
+- The **research dossier/manuscript** establishes the technically supported explanation.
+- The **textual page blueprint** specifies exactly what a particular page must teach and show.
+- The **visual artwork** renders that approved page specification; it does not define or validate the concept.
+
+A single spread may teach more than one canonical concept, and one canonical concept may require multiple pages. Never merge concept IDs merely because two terms share a comparison board.
+
+### Page-to-concept mapping rules
+
+1. Every page must reference one or more canonical concept IDs.
+2. Each page has one primary learning objective and one core message.
+3. Comparison pages must preserve the distinct definitions and boundaries of each concept.
+4. Supporting concepts may appear as context, but should not be taught in depth unless their own entry is in scope.
+5. Cross-references must point to existing concept IDs or be marked as proposed nodes; never invent an ID.
+6. The page blueprint must not imply a stronger relationship than the graph supports. In particular, prerequisite, building-block, contrast, implementation and application relationships must remain distinct.
+7. The page order is an editorial learning sequence, not necessarily a claim that every concept is a strict prerequisite of the next.
+
+### Visual production status is not concept status
+
+Track separately whether a concept is researched, manuscript-drafted, blueprint-approved, artwork-generated, visual-QA-approved and reader-tested. A concept is not “complete” merely because an image exists. The README roadmap tracks the production stage; this architecture tracks conceptual identity and relationships.
+
+### Current pilot canvas decision
+
+For the first digital sketch-note pilot, each page is a separate 16:9 landscape PNG. This reflects the agreed image-generation workflow and should not be confused with the physical book trim. The physical landscape page proportion, resolution, gutter, binding and printer route remain open until a printed dummy is evaluated.
