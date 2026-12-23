@@ -45,9 +45,9 @@ The conceptual backbone is:
 
 ## Current project status
 
-**Overall status: PILOT GRAPH VALIDATED — FIRST CONCEPT RESEARCHED AND DRAFTED.**
+**Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT DRAFTED; AWAITING HUMAN APPROVAL.**
 
-The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. The first spread, Data vs Information, has a source-backed research dossier, manuscript draft v0.1 and an initial visual brief. A review of Meiosis Publications as the visual-learning reference has shifted the working page orientation from portrait to landscape. The page proportion and final hardcover trim remain subject to a printed dummy and printer feasibility check.
+The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a research dossier, manuscript draft v0.1, visual teaching brief and a two-page textual blueprint v0.1. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. No new visual generation is authorised until the blueprint passes its human approval gate. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
 ### Status key
 
@@ -61,7 +61,7 @@ The product direction, editorial constitution, nine-domain coverage map and pilo
 
 **Landscape is the preferred direction.** Meiosis Publications' official product pages describe chapterwise mind maps on one A3/poster-style page; current examples show landscape visual boards. The listed product dimensions vary (including 36 × 27 cm and 45 × 32 cm), so use the A-series landscape proportion as a design reference rather than assuming every product has one identical trim. A3/A4 landscape is about 1.414:1; this is notably less panoramic than a 16:9 slide. See the [Meiosis NEET mind-map sample](https://meiosispublications.com/products/neet-ug-mind-maps-biology-class-11) and [CBSE Class 10 mind-map format](https://meiosispublications.com/products/cbse-class-10-mathematics-mind-maps).
 
-The final physical trim is **not yet locked**. The preferred hardcover plus large landscape page may require custom/short-run printing. KDP's published hardcover sizes are portrait-oriented, and IngramSpark's listed hardcover range is a production constraint; verify a specific printer and binding before investing in final layouts. See [KDP trim-size guidance](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6) and [IngramSpark trim sizes](https://www.ingramspark.com/plan-your-book/print/trim-sizes).
+For the current digital pilot, each visual page is a separate 16:9 PNG image. This is an image-generation/master-artwork canvas choice, not a claim that the final physical book page should be 16:9. The final physical trim is **not yet locked**. The preferred hardcover plus large landscape page may require custom/short-run printing. KDP's published hardcover sizes are portrait-oriented, and IngramSpark's listed hardcover range is a production constraint; verify a specific printer and binding before investing in final layouts. See [KDP trim-size guidance](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6) and [IngramSpark trim sizes](https://www.ingramspark.com/plan-your-book/print/trim-sizes).
 
 ## End-to-end project roadmap
 
@@ -69,28 +69,28 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 | # | Phase and key work | Current status | Exit condition / deliverable |
 |---:|---|---|---|
-| 0 | **Project setup:** establish the five-file repository and working conventions | [DONE] | Files are present, navigable and internally consistent |
-| 1 | **Product direction:** define audience, promise, format and positioning | [DONE — WORKING] | One agreed product proposition; title and page count remain provisional |
-| 2 | **Editorial and visual constitution:** define concept-first rules, writing voice, visual grammar and QA | [DONE — WORKING] | `PROJECT_BIBLE.md` is the reference for writing, design and quality |
-| 3 | **Knowledge architecture:** define the nine domains, concept types, relationship language and navigation | [DONE — V1.0 BASELINE] | `KNOWLEDGE_ARCHITECTURE.md` provides a usable coverage map and graph rules |
-| 4 | **Pilot graph validation:** review all 16 pilot concept nodes, supporting nodes, aliases and dependencies | [DONE — V1.1] | 50 prerequisite links classified (17 essential, 33 helpful); topological sort passed with no cycles; four missing support concepts added |
-| 5 | **Pilot research:** build evidence-backed research dossiers for the 12 pilot spreads | [IN PROGRESS — 1/12] | Data vs Information dossier and source register complete for first draft; 11 spreads remain |
-| 6 | **Pilot manuscript:** write, edit and cross-link the 12 concept spreads | [IN PROGRESS — 1/12 DRAFT] | Data vs Information manuscript v0.1 drafted; editorial approval and reader testing pending |
-| 7 | **Visual planning:** create a teaching brief for each spread and select the right diagram or illustration | [IN PROGRESS — 1/12 BRIEF DRAFTED] | Every visual has a learning objective, visual hierarchy, reading path, labels and misconception check |
-| 8 | **Landscape format feasibility:** test page proportion, trim, paper, colour, binding and printer options | [NOT STARTED] | A physical dummy and viable print route confirm the landscape specification before layout is locked |
-| 9 | **Visual system and page templates:** test Quick Decode, Visual Concept Board, Concept Spread and Deep Dive | [NOT STARTED] | Reusable landscape templates work at actual print size, including gutter and legibility checks |
-| 10 | **Pilot production:** assemble the prototype pages and prepare print/digital review exports | [NOT STARTED] | Complete prototype with consistent text, diagrams, cross-references and page navigation |
-| 11 | **Reader testing:** test with a beginner and a practitioner; observe comprehension and findability | [NOT STARTED] | Feedback captured; key comprehension failures and layout issues resolved |
-| 12 | **Pilot decision:** score, revise and approve the approach for scale | [NOT STARTED] | Scorecard target met (85/100 or higher) with no serious unresolved technical error; revised scope and estimate approved |
-| 13 | **Full knowledge inventory:** expand and prioritise the graph across all nine domains | [NOT STARTED] | A prioritised concept inventory, coverage gaps and learning/reference routes are approved |
-| 14 | **Full manuscript and visuals:** research, write, illustrate and cross-review the complete handbook | [NOT STARTED] | All selected entries pass research, editorial, graph and visual QA |
-| 15 | **Book production:** copyedit, proofread, check rights, preflight files and produce print proofs | [NOT STARTED] | Print-ready files and physical proof approved |
-| 16 | **Publishing and launch:** finalise metadata, distribution, pricing, launch and reader support | [NOT STARTED] | Book is published and launch materials are ready |
-| 17 | **Maintenance and extensions:** review fast-moving entries and consider companion products | [HOLD — POST-LAUNCH] | Review cadence established; extensions only proceed after handbook validation |
+| 0 | **Project setup:** establish the five-file repository and working conventions | [DONE] | Five core files are present, navigable and internally consistent |
+| 1 | **Product direction:** define audience, promise, format and positioning | [DONE — WORKING] | One agreed product proposition; title, trim and page count remain provisional |
+| 2 | **Editorial and visual constitution:** define concept-first rules, writing voice, visual identity and QA | [DONE — WORKING] | `PROJECT_BIBLE.md` contains the model-agnostic production protocol and quality gates |
+| 3 | **Knowledge architecture:** define nine domains, concept types, relationship language and navigation | [DONE — V1.0 BASELINE] | `KNOWLEDGE_ARCHITECTURE.md` provides the coverage map and graph rules |
+| 4 | **Pilot graph validation:** review pilot nodes, supporting nodes, aliases and dependencies | [DONE — V1.1] | 50 prerequisite links classified (17 essential, 33 helpful); topological sort passed with no cycles |
+| 5 | **Pilot research:** build evidence-backed dossiers for the 12 pilot spreads | [IN PROGRESS — 1/12] | Concept 01 dossier drafted with source register; editorial source/claim review remains |
+| 6 | **Pilot manuscript:** write and edit the 12 concept spreads | [IN PROGRESS — 1/12 DRAFT] | Concept 01 manuscript v0.1 exists; final editorial approval and reader test pending |
+| 7 | **Textual page blueprints:** specify each page before visual generation | [IN PROGRESS — CONCEPT 01 BLUEPRINT v0.1] | Two page blueprints reviewed together, scored ≥85/100, no critical error, and explicitly approved |
+| 8 | **Visual sketch-note generation and QA:** generate one approved page image at a time | [HOLD — AWAITING BLUEPRINT APPROVAL] | Each PNG matches approved text, passes page-level QA and is accepted; rejected pages are revised before PDF assembly |
+| 9 | **Spread assembly and reader testing:** combine approved images and test comprehension | [NOT STARTED] | Two-page PDF, beginner/practitioner feedback and documented revisions |
+| 10 | **Landscape print feasibility:** test trim, resolution, paper, colour, binding and printer options | [NOT STARTED] | Actual-size physical dummy and viable print route; 16:9 digital canvas is not assumed to be print trim |
+| 11 | **Reusable page system:** validate Quick Decode, Visual Concept Board, Concept Spread and Deep Dive | [NOT STARTED] | Reusable templates and model-agnostic instructions pass print-size and editorial tests |
+| 12 | **Pilot decision:** score, revise and approve the approach for scale | [NOT STARTED] | Scorecard ≥85/100, no serious unresolved technical error, reader test passed |
+| 13 | **Full knowledge inventory:** expand and prioritise concepts across all nine domains | [NOT STARTED] | Prioritised concept inventory, coverage gaps and learning/reference routes approved |
+| 14 | **Full manuscript and visuals:** research, blueprint, approve, illustrate and cross-review entries | [NOT STARTED] | Selected entries pass research, blueprint, image and cross-reference gates |
+| 15 | **Book production:** copyedit, proofread, rights check, preflight and print proofs | [NOT STARTED] | Print-ready files and physical proof approved |
+| 16 | **Publishing and launch:** metadata, distribution, pricing and launch | [NOT STARTED] | Book published and launch materials ready |
+| 17 | **Maintenance and extensions:** review fast-moving entries and consider companion products | [HOLD — POST-LAUNCH] | Review cadence established; extensions proceed only after handbook validation |
 
-### Current working focus — Phases 7 and 8
+### Current working focus — Concept 01 blueprint approval
 
-**The concept-first knowledge architecture remains unchanged; the physical page direction is now landscape.** Meiosis Publications' reference is most useful for its A3/poster-like, one-topic-per-page visual learning approach—not as a reason to copy its layouts or compress every topic into an exam-revision sheet. Start with an A-series landscape page proportion (~1.414:1), not 16:9. Use A4 landscape for the first physical book dummy; A3 is a poster/master-artboard reference, not an automatic book trim. Refine the Data vs Information visual board, then test a printed page and a two-page landscape spread. Check binding, paper, colour, printer support and actual reading comfort before locking trim size or hardcover production. The first concept's research and manuscript remain draft v0.1 and need editorial review. The current pilot does not directly test every domain: Computing is represented mainly through supporting concepts, and Trust/Risk needs fuller sampling during the later full knowledge inventory.
+The active deliverable is `Data vs Information — Textual Page Blueprint v0.1` in `PILOT_PLAN.md`. Review both page specifications together. Check the exact wording, factual claims, example logic, visual reading order, page density, cross-links and sources. Record approval or requested changes in the blueprint status. **Do not generate either page image before explicit blueprint approval.** After approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -106,14 +106,17 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 
 ## Immediate next actions
 
-- [x] Review the 16 pilot nodes and supporting nodes in `KNOWLEDGE_ARCHITECTURE.md`.
-- [x] Classify essential vs helpful prerequisites and add four missing support concepts.
-- [x] Check the prerequisite graph for cycles; no cycle found.
-- [x] Complete the Data vs Information research dossier and first manuscript draft.
-- [ ] Review and refine the Data vs Information manuscript; refine its landscape visual concept board.
-- [ ] Prototype one A4-landscape page (~1.414:1) and one two-page spread; test actual-size readability and binding gutter.
-- [ ] Check at least two viable print routes for landscape full-colour hardcover; do not lock trim size before a physical dummy.
-- [ ] Research and draft Metadata as Concept 02 after the first page format is sufficiently validated.
+- [x] Establish the five-file repository and project constitution.
+- [x] Validate the 16 pilot concept nodes, 34 supporting nodes and 50 prerequisite links; no prerequisite cycle found.
+- [x] Complete the initial Concept 01 research dossier, manuscript v0.1 and visual teaching brief.
+- [x] Agree the blueprint-first, image-second production workflow and model-agnostic handoff requirements.
+- [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.1` in `PILOT_PLAN.md`.
+- [ ] Review and approve (or request revisions to) both textual page blueprints together.
+- [ ] Generate Page 01 as one separate 16:9 PNG only after blueprint approval; review and approve it.
+- [ ] Generate Page 02 as one separate 16:9 PNG only after blueprint approval; review and approve it.
+- [ ] Assemble the two approved PNGs into a two-page PDF and run a final spread review.
+- [ ] Test actual-size printing and reader comprehension; resolve print ratio, trim and binding feasibility.
+- [ ] Only after Concept 01 is approved, proceed to Concept 02: Metadata using the same workflow.
 
 ## Author and brand
 
