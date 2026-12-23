@@ -356,7 +356,7 @@ Use primary sources when possible. A vendor document may establish what that ven
 
 ## 11. Pilot graph: 12 spreads, 16 canonical concepts
 
-The initial pilot uses 12 editorial spreads to test all nine domains. Some spreads compare two concepts; those concepts remain separate nodes.
+The initial pilot uses 12 editorial spreads to test the concept-first method across several core domains. It does not represent all nine domains equally. Some spreads compare two concepts; those concepts remain separate nodes.
 
 | Spread | Editorial topic | Canonical node(s) |
 |---:|---|---|
@@ -377,59 +377,103 @@ The initial pilot uses 12 editorial spreads to test all nine domains. Some sprea
 
 ### Supporting foundation nodes
 
-These initial support nodes are included to make pilot dependencies visible. They are a seed inventory, not a claim that the complete graph is finished.
+These nodes support the pilot but do not all need their own pilot spreads. Four additions close gaps found during dependency review; they are supporting concepts, not a change to the pilot scope.
 
-| ID | Supporting concept | Primary home |
+| ID | Supporting concept | Primary home | Why it is needed in the pilot |
+|---|---|---|---|
+| `FND-01` | Reality and Events | Foundations | Gives observations something to represent |
+| `FND-02` | Observation and Measurement | Foundations | Explains one important source of data; not the only source |
+| `FND-03` | Entity | Foundations | Helps explain what records and attributes describe |
+| `FND-07` | Representation and Encoding | Foundations | Explains how values are represented and stored |
+| `FND-08` | Schema | Foundations | Describes structure, fields and constraints |
+| `FND-09` | Context and Meaning | Foundations | Makes interpretation, relevance and intended use explicit |
+| `CMP-01` | Algorithm | Computing | Supports model-training and computational explanations |
+| `CMP-02` | Query | Computing | Helps distinguish a query from the language used to express it |
+| `DE-01` | Database and Database Management System (DBMS) | Data Engineering | Provides the system context for SQL; keep database and DBMS distinct in the entry |
+| `DE-02` | Data Transformation | Data Engineering | Shared transformation idea behind ETL and ELT |
+| `DE-03` | Data Store and Analytical Warehouse | Data Engineering | Gives SQL and data movement practical destinations |
+| `DE-04` | Data Pipeline | Data Engineering | Explains movement and sequencing in ETL/ELT |
+| `DE-08` | Relational Model and Tables | Data Engineering | Essential structure for the pilot's SQL explanation |
+| `DA-01` | Data Domain | Architecture and Management | One of the organising ideas in Data Mesh |
+| `DA-02` | Domain Ownership | Architecture and Management | Explains distributed accountability |
+| `DA-03` | Data Product | Architecture and Management | Explains data as a product for consumers |
+| `DA-04` | Self-Service Data Platform | Architecture and Management | Explains shared platform capabilities |
+| `DA-05` | Federated Computational Governance | Architecture and Management | Explains common rules with distributed execution |
+| `DQ-02` | Data Quality Dimensions | Architecture and Management | Names the attributes through which quality is assessed |
+| `DQ-03` | Data Validation | Architecture and Management | Shows one practice used to test quality requirements |
+| `STAT-01` | Statistical Relationship and Association | Analytics and Statistics | Foundation for correlation and its comparison with causation |
+| `STAT-04` | Causal Inference and Study Design | Analytics and Statistics | Explains how causal claims are investigated and what assumptions matter |
+| `ML-01` | Model | Machine Learning | What is fitted or learned |
+| `ML-02` | Model Training | Machine Learning | How a model is fitted to data |
+| `ML-03` | Generalisation | Machine Learning | How performance on unseen cases matters |
+| `ML-05` | Vector | Machine Learning | Mathematical foundation for embeddings and attention representations |
+| `GEN-01` | Neural Network | Generative AI foundations | Background for neural attention and Transformer architecture |
+| `GEN-04` | Language Model | Generative AI | Model family commonly used in RAG and modern AI agents |
+| `GEN-05` | Information Retrieval | Generative AI / retrieval | Core retrieval component in RAG |
+| `GEN-06` | Similarity Search | Generative AI / retrieval | One possible retrieval technique; not required by every RAG design |
+| `AG-02` | Tool Use | Agentic AI | A common agent capability, not a universal requirement |
+| `AG-03` | Planning | Agentic AI | A possible capability for multi-step tasks, not universal |
+| `AG-04` | Feedback Loop | Agentic AI | Helps distinguish iterative agent behaviour from one-shot response |
+| `AG-05` | Agent Environment, Goals and State | Agentic AI | Provides the operating context for an agent's goal-directed behaviour |
+
+### Validated prerequisite map
+
+The arrow direction is **prerequisite → concept being learned**. `E` means essential for the explanation at the intended pilot depth; `H` means helpful background that may be introduced briefly in the entry. These are teaching dependencies, not claims that the concept cannot exist without the other concept.
+
+| Target concept | Essential prerequisites (E) | Helpful prerequisites (H) |
 |---|---|---|
-| `FND-01` | Reality and Events | Foundations |
-| `FND-02` | Observation and Measurement | Foundations |
-| `FND-03` | Entity | Foundations |
-| `FND-07` | Representation and Encoding | Foundations |
-| `FND-08` | Schema | Foundations |
-| `CMP-01` | Algorithm | Computing |
-| `CMP-02` | Query | Computing |
-| `DE-01` | Database | Data Engineering |
-| `DE-02` | Data Transformation | Data Engineering |
-| `DE-03` | Data Store and Analytical Warehouse | Data Engineering |
-| `DE-04` | Data Pipeline | Data Engineering |
-| `DA-01` | Data Domain | Architecture and Management |
-| `DA-02` | Domain Ownership | Architecture and Management |
-| `DA-03` | Data Product | Architecture and Management |
-| `DA-04` | Self-Service Data Platform | Architecture and Management |
-| `DA-05` | Federated Computational Governance | Architecture and Management |
-| `DQ-02` | Data Quality Dimensions | Architecture and Management |
-| `DQ-03` | Data Validation | Architecture and Management |
-| `STAT-01` | Statistical Relationship | Analytics and Statistics |
-| `ML-01` | Model | Machine Learning |
-| `ML-02` | Model Training | Machine Learning |
-| `ML-03` | Generalisation | Machine Learning |
-| `ML-05` | Vector | Machine Learning |
-| `GEN-01` | Neural Network | Generative AI foundations |
-| `GEN-04` | Language Model | Generative AI |
-| `GEN-05` | Information Retrieval | Generative AI / retrieval |
-| `GEN-06` | Similarity Search | Generative AI / retrieval |
-| `AG-02` | Tool Use | Agentic AI |
-| `AG-03` | Planning | Agentic AI |
-| `AG-04` | Feedback Loop | Agentic AI |
+| `FND-02` Observation and Measurement | — | `FND-01` |
+| `FND-04` Data | — | `FND-02`, `FND-03`, `FND-07` |
+| `FND-05` Information | `FND-04`, `FND-09` | — |
+| `FND-06` Metadata | `FND-04` | `FND-08`, `FND-09` |
+| `DE-08` Relational Model and Tables | — | `DE-01`, `FND-08` |
+| `DE-05` SQL | `DE-08` | `CMP-02`, `DE-01` |
+| `DE-06` ETL | `DE-02` | `DE-04` |
+| `DE-07` ELT | `DE-02` | `DE-04` |
+| `DA-06` Data Mesh | — | `FND-04`, `DA-01`, `DA-02`, `DA-03`, `DA-04`, `DA-05` |
+| `DQ-01` Data Quality | `FND-04`, `FND-09` | — |
+| `STAT-02` Correlation | `STAT-01` | — |
+| `STAT-03` Causation | — | `STAT-01` |
+| `STAT-04` Causal Inference and Study Design | — | `STAT-01` |
+| `ML-02` Model Training | `ML-01` | — |
+| `ML-03` Generalisation | `ML-02` | — |
+| `ML-04` Overfitting | `ML-03` | `ML-01`, `ML-02` |
+| `ML-06` Embedding | `ML-05` | `FND-07` |
+| `GEN-02` Attention | — | `GEN-01`, `ML-05` |
+| `GEN-03` Transformer | `GEN-02` | `GEN-01` |
+| `GEN-05` Information Retrieval | — | `FND-05` |
+| `GEN-07` Retrieval-Augmented Generation | `GEN-04`, `GEN-05` | `GEN-06`, `ML-06` |
+| `AG-01` AI Agent | `AG-05` | `AG-02`, `AG-03`, `AG-04`, `GEN-04` |
 
-### Pilot dependency hypotheses to validate
+**Validation result:** 50 directed prerequisite links were checked: 17 essential and 33 helpful. A topological sort of the prerequisite subgraph completed successfully; no prerequisite cycle was found. The review covered 50 concept nodes in total: 16 pilot concepts and 34 supporting concepts. Four support concepts are connected through semantic relationships rather than prerequisite edges, because they are components, practices or application contexts—not knowledge that must be mastered first.
 
-These are starting hypotheses for editorial review, not yet a formally validated graph:
+### Important non-prerequisite relationships
 
-- `FND-01` → `FND-02` → `FND-04`; `FND-04` and context support `FND-05`.
-- `FND-04` supports `FND-06`; `FND-07` and `FND-08` help explain how data is represented and structured.
-- `DE-01` is helpful background for `DE-05`; SQL is a language used to define, query and manipulate data in relevant systems.
-- `DE-02` is a prerequisite for understanding the shared transformation idea in `DE-06` and `DE-07`; ETL contrasts with ELT.
-- `DA-01`, `DA-02`, `DA-03`, `DA-04` and `DA-05` provide the building blocks for `DA-06` Data Mesh.
-- `DQ-02` and `DQ-03` support the explanation and practice of `DQ-01`; quality is fitness for a stated use, not an absolute score.
-- `STAT-01` supports `STAT-02`; `STAT-03` requires a separate explanation of causal questions, study design and assumptions.
-- `ML-01`, `ML-02` and especially `ML-03` support `ML-04`; add train/validation/test data, model complexity, loss and leakage where required.
-- `ML-05` supports `ML-06`; an embedding is a vector representation, not simply any vector.
-- `GEN-01` is background for modern deep-learning models; `GEN-02` is a mechanism used by `GEN-03`, not a synonym for it.
-- `GEN-05` and `GEN-06` help explain retrieval used by `GEN-07`; embeddings are one way to support retrieval, not a universal requirement for RAG.
-- `AG-02`, `AG-03` and `AG-04` help explain agentic behaviour in `AG-01`; not every workflow or tool call is an agent.
+Do not force every useful connection into the prerequisite graph. Record these as typed relationships:
 
-Before approving these links, label each prerequisite essential or helpful, identify missing support concepts and check the prerequisite graph for cycles.
+| From | Relationship | To | Meaning |
+|---|---|---|---|
+| `DQ-02` Data Quality Dimensions | `part_of` | `DQ-01` Data Quality | Dimensions describe aspects of quality; they are not separate prerequisites |
+| `DQ-03` Data Validation | `applied_in` | `DQ-01` Data Quality | Validation tests selected requirements; it is not the whole of quality management |
+| `CMP-01` Algorithm | `applied_in` | `ML-02` Model Training | Training uses algorithms to fit model parameters |
+| `DE-05` SQL | `applied_in` | `DE-03` Data Store and Analytical Warehouse | SQL is commonly used with relational data stores and analytical systems |
+| `DE-06` ETL | `contrasts_with` | `DE-07` ELT | They differ in the relative placement and timing of transformation |
+| `STAT-02` Correlation | `contrasts_with` | `STAT-03` Causation | Association does not by itself establish a causal effect |
+| `GEN-02` Attention | `part_of` | `GEN-03` Transformer | Attention is a mechanism used by Transformer architectures, not a synonym for one |
+| `GEN-06` Similarity Search | `applied_in` | `GEN-05` Information Retrieval | Similarity search is one retrieval approach among several |
+| `ML-06` Embedding | `enables` | `GEN-07` Retrieval-Augmented Generation | Embeddings can support semantic retrieval in RAG; they are not mandatory in every design |
+| `AG-02` Tool Use | `enables` | `AG-01` AI Agent | Tools extend what an agent can do, but tool use alone does not make a system an agent |
+
+### What the dependency review changed
+
+1. Added `FND-09 Context and Meaning`. The earlier graph relied on “context” without giving it a stable place. It is essential to the working data-management explanation of information and to fitness-for-use quality.
+2. Added `DE-08 Relational Model and Tables`. “Database” alone was too broad to support a precise beginner explanation of SQL.
+3. Added `STAT-04 Causal Inference and Study Design`. The Correlation vs Causation spread needs to show how causal conclusions are supported by design and assumptions, not just state that correlation is not causation.
+4. Added `AG-05 Agent Environment, Goals and State`. The AI Agent spread needs a clear account of what an agent acts on and what it is trying to achieve. Tool use, planning and feedback are common capabilities, not universal defining requirements.
+5. Reclassified data quality dimensions and validation as components/practices rather than prerequisites. They belong in the entry's explanation, but a reader need not master them before learning what data quality means.
+6. Kept similarity search and embeddings as helpful RAG foundations only. RAG can use sparse, dense or hybrid retrieval; vector search is not a definitional requirement.
+
+The pilot is not a representative test of every domain. It directly samples Foundations, Data Engineering, Architecture and Management, Analytics, Machine Learning, Generative AI and Agentic AI. Computing is represented mainly through supporting concepts, while Trust and Risk is touched through Data Quality rather than a dedicated spread. Both domains need deliberate coverage in the later full knowledge inventory; this is a scope note, not a reason to expand the current pilot.
 
 ## 12. Common distinctions that the architecture must protect
 
@@ -507,10 +551,10 @@ A term may be indexed without receiving its own full entry. A vendor product nor
 - Add a new domain only if a sustained body of knowledge cannot be placed sensibly in the existing map.
 - Do not add entries merely to reach a page or word-count target.
 
-## 15. What is complete—and what is not
+## 15. What is complete—and what remains open
 
-**Established in this version:** the nine-domain coverage map, the conceptual backbone, concept and relationship rules, dual navigation paths, maturity and buzzword policy, source expectations, the 12-spread pilot mapping and the initial supporting-node inventory.
+**Completed for the pilot baseline:** the nine-domain coverage map, conceptual backbone, concept and relationship rules, dual navigation paths, maturity and buzzword policy, source expectations, 12-spread/16-concept mapping, supporting-node inventory, essential/helpful prerequisite labels and a successful acyclic check of the 50 prerequisite links.
 
-**Still to validate:** the completeness of the pilot dependencies, essential versus helpful prerequisites, missing support concepts, duplicate/ambiguous labels, and the acyclic structure of the prerequisite graph. The initial graph is an editorial proposal; it has not yet passed a formal cycle or completeness check.
+**Still open:** later pilot entries may reveal additional support concepts or require edge changes. The current graph is structurally acyclic, but its conceptual completeness must continue to be tested as manuscripts are researched. Full coverage of all nine domains will be assessed during the full knowledge inventory, not inferred from this pilot.
 
-**Next architecture action:** validate the pilot graph and dependency edges, then use the approved graph to research and draft the pilot concepts in `PILOT_PLAN.md`.
+**Current architecture status:** pilot dependency validation complete; use this map as the working baseline. Amend it when evidence from a concept dossier reveals a real missing dependency, duplicate or incorrect relationship. Record the reason for every structural change.

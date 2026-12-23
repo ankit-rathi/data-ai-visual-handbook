@@ -45,9 +45,9 @@ The conceptual backbone is:
 
 ## Current project status
 
-**Overall status: FOUNDATION ESTABLISHED — PILOT GRAPH VALIDATION IN PROGRESS.**
+**Overall status: PILOT GRAPH VALIDATED — FIRST CONCEPT RESEARCHED AND DRAFTED.**
 
-The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The knowledge architecture has now been consolidated into a working baseline. The pilot graph is seeded, but its dependencies and prerequisite structure have not yet been fully validated. No pilot concepts have yet been researched, drafted, illustrated or reader-tested.
+The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph now contains 16 canonical pilot concepts and 34 supporting concepts. Its 50 directed prerequisite links have been classified as essential or helpful and passed an acyclic check. The first spread, Data vs Information, has a source-backed research dossier and manuscript draft v0.1. It still needs editorial review and reader testing; the other 11 spreads have not yet been researched or drafted.
 
 ### Status key
 
@@ -67,9 +67,9 @@ Update the status in this table as work progresses. A phase is not complete beca
 | 1 | **Product direction:** define audience, promise, format and positioning | [DONE — WORKING] | One agreed product proposition; title and page count remain provisional |
 | 2 | **Editorial and visual constitution:** define concept-first rules, writing voice, visual grammar and QA | [DONE — WORKING] | `PROJECT_BIBLE.md` is the reference for writing, design and quality |
 | 3 | **Knowledge architecture:** define the nine domains, concept types, relationship language and navigation | [DONE — V1.0 BASELINE] | `KNOWLEDGE_ARCHITECTURE.md` provides a usable coverage map and graph rules |
-| 4 | **Pilot graph validation:** review all 16 pilot concept nodes, supporting nodes, aliases and dependencies | [IN PROGRESS] | No unexplained duplicates; essential/helpful prerequisites labelled; prerequisite graph checked for cycles; missing foundations recorded |
-| 5 | **Pilot research:** build evidence-backed research dossiers for the 12 pilot spreads | [NEXT] | Each spread has a claim/source record, clear definitions, mechanism, examples, limitations and review notes |
-| 6 | **Pilot manuscript:** write, edit and cross-link the 12 concept spreads | [NOT STARTED] | Beginner clarity and practitioner-level mechanism both pass editorial review |
+| 4 | **Pilot graph validation:** review all 16 pilot concept nodes, supporting nodes, aliases and dependencies | [DONE — V1.1] | 50 prerequisite links classified (17 essential, 33 helpful); topological sort passed with no cycles; four missing support concepts added |
+| 5 | **Pilot research:** build evidence-backed research dossiers for the 12 pilot spreads | [IN PROGRESS — 1/12] | Data vs Information dossier and source register complete for first draft; 11 spreads remain |
+| 6 | **Pilot manuscript:** write, edit and cross-link the 12 concept spreads | [IN PROGRESS — 1/12 DRAFT] | Data vs Information manuscript v0.1 drafted; editorial approval and reader testing pending |
 | 7 | **Visual planning:** create a teaching brief for each spread and select the right diagram or illustration | [NOT STARTED] | Every visual has a learning objective, visual hierarchy, labels and misconception check |
 | 8 | **Visual system and page templates:** test Quick Decode, Concept Spread and Deep Dive layouts | [NOT STARTED] | Reusable templates, type sizes, colours and diagram rules work at actual print size |
 | 9 | **Pilot production:** assemble the prototype pages and prepare print/digital review exports | [NOT STARTED] | Complete prototype with consistent text, diagrams, cross-references and page navigation |
@@ -81,11 +81,9 @@ Update the status in this table as work progresses. A phase is not complete beca
 | 15 | **Publishing and launch:** finalise metadata, distribution, pricing, launch and reader support | [NOT STARTED] | Book is published and launch materials are ready |
 | 16 | **Maintenance and extensions:** review fast-moving entries and consider companion products | [HOLD — POST-LAUNCH] | Review cadence established; extensions only proceed after handbook validation |
 
-### Current working focus — Phase 4
+### Current working focus — Phases 5 and 6
 
-**Validate the pilot concept graph before drafting all 12 spreads.** The node list and likely dependencies are in `KNOWLEDGE_ARCHITECTURE.md`. For each edge, decide whether the prerequisite is essential or helpful, check that it points in the right direction, add genuinely missing foundations, and check the prerequisite graph for cycles.
-
-Once the graph is accepted, move directly to Phase 5. Start the research sequence with **Data vs Information**, then **Metadata**. Do not restart the product-definition or visual-identity discussions unless pilot evidence exposes a real problem.
+**The graph is validated. Continue with the first concept, not with another round of book redesign.** Data vs Information now has a research dossier and manuscript draft v0.1 in `PILOT_PLAN.md`. Review the definition, example and caveats; then refine the two-page manuscript and prepare its visual brief. Once this spread is stable enough to learn from, proceed to Metadata. Keep the graph and README updated only when a real dependency or status changes. The current pilot does not directly test every domain: Computing is represented mainly through supporting concepts, and Trust/Risk needs fuller sampling during the later full knowledge inventory.
 
 ## Suggested working rhythm
 
@@ -101,10 +99,12 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 
 ## Immediate next actions
 
-- [ ] Review the 16 pilot nodes and supporting nodes in `KNOWLEDGE_ARCHITECTURE.md`.
-- [ ] Confirm essential vs helpful prerequisites and add missing foundations only where needed.
-- [ ] Check the prerequisite graph for cycles and resolve ambiguous or duplicate concepts.
-- [ ] Mark Phase 4 complete here and begin the Data vs Information research dossier in `PILOT_PLAN.md`.
+- [x] Review the 16 pilot nodes and supporting nodes in `KNOWLEDGE_ARCHITECTURE.md`.
+- [x] Classify essential vs helpful prerequisites and add four missing support concepts.
+- [x] Check the prerequisite graph for cycles; no cycle found.
+- [x] Complete the Data vs Information research dossier and first manuscript draft.
+- [ ] Review and refine the Data vs Information manuscript; agree the visual teaching brief.
+- [ ] Research and draft Metadata as Concept 02.
 
 ## Author and brand
 

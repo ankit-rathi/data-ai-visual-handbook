@@ -1,6 +1,6 @@
 # Pilot Plan — The Visual Handbook of Data & AI
 
-**Status:** Pilot scope defined; concept graph validation in progress.  
+**Status:** Pilot graph validation complete; Concept 01 research and manuscript in progress (1 of 12 spreads).  
 **Purpose:** Test the knowledge architecture, teaching method, visual identity and page formats before scaling to the full handbook.
 
 ## 1. What the pilot must prove
@@ -103,7 +103,7 @@ Do not begin the full manuscript run until the pilot graph has been reviewed. It
 
 | Phase | Work | Status | Completion test |
 |---|---|---|---|
-| 1. Graph validation | Confirm 16 nodes, aliases, support concepts, dependencies and no prerequisite cycles | [IN PROGRESS] | Dependency map reviewed and approved in `KNOWLEDGE_ARCHITECTURE.md` |
+| 1. Graph validation | Confirm 16 nodes, supporting concepts, aliases, dependencies and prerequisite cycles | [DONE] | 50 prerequisite links classified; acyclic check passed; four missing support concepts added in `KNOWLEDGE_ARCHITECTURE.md` |
 | 2. Research | Complete source-backed dossiers for all 12 spreads | [NOT STARTED] | Definitions, mechanisms, examples, limits and claims have adequate sources |
 | 3. Writing | Draft and edit the 12 spreads; add cross-references | [NOT STARTED] | Beginner and practitioner editorial checks pass |
 | 4. Visual briefs | Define learning objective, diagram type, visual order, labels and misconception checks | [NOT STARTED] | Each visual has a clear teaching purpose and accurate content |
@@ -187,3 +187,149 @@ Proceed to handbook-scale production only when:
 - The scorecard target is met and no serious technical issue remains.
 
 **Next action:** complete Phase 1 graph validation. Then create the first research dossier for **Data vs Information** and update the README as each phase changes status.
+
+
+## 11. Concept 01 — Data vs Information
+
+**Concept nodes:** `FND-04` Data and `FND-05` Information  
+**Entry type:** Concept Spread (two pages)  
+**Research status:** Complete for first draft  
+**Manuscript status:** Draft v0.1; editorial and reader review pending  
+**Research checked:** 23 December 2026  
+**Stability:** Evergreen  
+**Evidence status:** Mixed across disciplines; practical data-management distinction is well established in that context
+
+### A. Scope and working definition
+
+This spread teaches the distinction used in data management and information systems. It does not attempt to settle every philosophical, legal or mathematical definition of information.
+
+- **Data:** recorded representations of values, observations, events or states, organised in a form that can be stored, communicated or processed.
+- **Information:** what those data communicate when interpreted in a particular context and in relation to a question or purpose.
+
+A useful mental model is **data + context + question/purpose → information**. This is an explanatory model, not a universal equation or a claim that information must always be produced by software processing.
+
+### B. Research findings and editorial decisions
+
+1. **The distinction is context-dependent.** DAMA-DMBOK uses the practical data-management formulation “information is data in context” and identifies business meaning, format, timeframe and relevance to intended use as important context. The US government Data.gov glossary similarly describes data as values representing concepts and explains that meaning varies with context.
+2. **Do not define data as meaningless or necessarily raw.** A labelled, structured dataset can already be meaningful. Processed and aggregated outputs can still be data in another system. Data can be collected, observed, measured, generated, simulated or derived.
+3. **Do not define information only as processed data.** Processing can produce a result that is irrelevant or misleading. Meaning depends on interpretation, context, definitions and purpose. Some formal/legal definitions use “information” more broadly to include facts, data and opinions in any medium.
+4. **The distinction is often functional, not physical.** Ackoff described the difference as functional rather than structural. Buckland's information-science analysis includes data, documents, objects and events among things that can be informative. The same recorded item can be data for one task and information for a person or process asking a question of it.
+5. **DIKW is a model, not a law of nature.** Ackoff's influential data–information–knowledge–understanding–wisdom hierarchy is useful as a discussion aid, but the definitions and transformation sequence have been debated. Do not present a rigid pyramid as universal consensus.
+6. **Information theory is a different technical use.** Shannon's mathematical theory treats information in terms of message possibilities and uncertainty for communication engineering; it explicitly abstracts away from semantic meaning. Do not conflate that measure with business information or human understanding.
+
+### C. Source register
+
+| Source | What it supports | Caveat / editorial use |
+|---|---|---|
+| [DAMA-DMBOK, 1st edition, Chapter 1.2 — Data, Information, Knowledge](https://media.techtarget.com/searchDataManagement/downloads/A_taste_of_DAMA_DMBOK.pdf#page=2) | Data as representations of facts; information as data in context; relevant context includes meaning, format, timeframe and usage | Strong professional data-management framing; do not claim it is the only definition across all disciplines |
+| [Data.gov — Glossary: Data vs. Information](https://resources.data.gov/glossary/data-vs.-information/) | Data as values representing concepts; context affects meaning; information emerges through analysis/combination in this practical framing | Government glossary, useful for applied interpretation rather than a universal theory |
+| [ISO/IEC 2382:2015 — Information technology vocabulary](https://www.iso.org/standard/63598.html) | Authoritative IT vocabulary reference; official ISO catalogue says the standard was last reviewed and confirmed in 2025 and remains current | Use as a terminology anchor; avoid implying that one standard resolves every disciplinary meaning |
+| [NIST CSRC — Information glossary](https://csrc.nist.gov/glossary/term/information) | Shows that information has multiple formal definitions, including broad communication/representation definitions and context-sensitive semantic definitions | Demonstrates why the book must name the context in which a definition is being used |
+| [Ackoff (1989), “From Data to Wisdom”](https://faculty.ung.edu/kmelton/documents/datawisdom.pdf) | Classic articulation of the DIKW hierarchy; data as symbols representing properties of objects/events; functional distinction between data and information | Historical conceptual model, not a universally accepted law or mandatory transformation pipeline |
+| [Buckland (1991), “Information as Thing”](https://people.ischool.berkeley.edu/~buckland/thing.html) | Distinguishes information-as-process, information-as-knowledge and information-as-thing; includes data and records among things regarded as informative | Information-science perspective; use to explain why categories can overlap |
+| [Shannon (1948), “A Mathematical Theory of Communication”](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf) | Separates communication-engineering information measures from semantic meaning; information relates to the set/probability of possible messages | Technical information theory, not a definition of semantic or business information |
+| [Zins (2007), “Conceptual Approaches for Defining Data, Information, and Knowledge”](https://doi.org/10.1002/asi.20508) | Review of 130 definitions from 45 scholars, demonstrating conceptual diversity | Useful evidence of definitional plurality, not a settled replacement definition |
+| [Rowley (2007), “The Wisdom Hierarchy”](https://doi.org/10.1177/0165551506070706) and [Frické (2009), “The Knowledge Pyramid: A Critique”](https://doi.org/10.1177/0165551508094050) | Reviews and critiques the DIKW model and the lack of clarity/consensus around transformation claims | Present DIKW as an influential model with limitations, not a fixed universal ladder |
+| [Tredinnick (2025), “Theory and Metatheory in the Nature of Information”](https://doi.org/10.3390/info16090791) | Recent review documents continuing conceptual ambiguity and lack of a single foundational theory of information | Current scholarly review; supports careful qualification rather than pretending the debate is closed |
+
+### D. Manuscript draft v0.1
+
+# Data vs Information
+
+## The difference is context
+
+A system can store millions of values and still fail to answer a simple question: **What do these values actually tell us?**
+
+That question points to the difference between data and information.
+
+**Data are recorded representations of values, observations, events or states. Information is what those data communicate when we interpret them in a particular context and for a particular purpose.**
+
+The two are closely connected, but they are not interchangeable in every situation.
+
+### Start with a transaction
+
+Imagine a row from a bank's transaction system:
+
+| Transaction ID | Amount | Currency | City | Time | Status |
+|---|---:|---|---|---|---|
+| TXN-1042 | 25,000 | INR | Delhi | 10:35 AM | Completed |
+
+These recorded values are **data**. They describe a transaction, but interpreting them requires us to know what each field means. Is the amount in rupees? Is the time the transaction time or the time it was processed? What does “Completed” mean in this system?
+
+Those definitions, units, time references and business rules provide **context**.
+
+Now ask a question: *Did this completed transaction exceed the bank's configured ₹20,000 review threshold?*
+
+With the field definitions and threshold understood, the same row communicates something more specific: **TXN-1042 is a completed ₹25,000 transaction in Delhi at 10:35 AM, and its amount is above the configured review threshold.**
+
+That interpretation is **information** for the question being asked. It does not mean the transaction is fraudulent. The threshold is a review rule, not proof of wrongdoing.
+
+### Context changes what data can tell us
+
+The same transaction can answer different questions:
+
+- **What was the amount?** ₹25,000.
+- **Was it completed?** Yes.
+- **Did it exceed the review threshold?** Yes, assuming the configured threshold is ₹20,000.
+
+The recorded values did not change. The question and relevant context changed, so the information we drew from them changed too.
+
+Context can include:
+
+- The meaning of each field and the definitions people agree to use.
+- Units, formats, time zones, dates and the period being described.
+- The entity, population or business process the data refers to.
+- Where the data came from and how it was produced.
+- The question being asked and the decision or task the result is meant to support.
+
+This is why a number without a label can be difficult to interpret, while the same number in a well-defined table may be immediately useful. Metadata and schemas help make some of this context explicit; they do not replace the need to understand the question.
+
+### The distinction is about use, not file format
+
+It is tempting to say that data are raw and information is processed. That can be a useful first approximation, but it is too rigid.
+
+Data do not have to be raw. A cleaned table, a calculated total or a machine-generated prediction can still be data for the next system that receives it. And information does not have to be a polished report: a single labelled value can be informative when its meaning and context are understood.
+
+The same item can play both roles. A daily transaction summary may be information for an operations manager. When that summary is stored in a reporting table and passed to another application, it becomes data for that application to process.
+
+So data and information are not necessarily two different substances. The distinction is often **functional**: are we looking at recorded representations, or at what they mean for a particular question and use?
+
+### A useful way to remember it
+
+**Data tell us what has been recorded. Information tells us what those records mean in this situation.**
+
+Keep the context attached. Without definitions, units, timeframes and purpose, a perfectly accurate value can still lead to the wrong interpretation. And adding context does not guarantee truth: the source data may be incomplete, outdated or wrong.
+
+> **Go deeper — two cautions**  
+> The familiar Data → Information → Knowledge → Wisdom (DIKW) pyramid is an influential way to discuss how people use recorded observations, but it is not a universal law. The definitions and the idea of a fixed upward transformation have been debated.  
+> In information theory, “information” has a more technical meaning related to uncertainty across possible messages. Shannon's theory deliberately separates that engineering measure from the semantic meaning of a message.
+
+**Connect the dots:** Next, explore **Metadata**—the descriptions that help people and systems interpret data consistently. Later, connect this idea to **Data Quality**, because whether data are “good” depends on what they are meant to support.
+
+### E. Visual teaching brief
+
+**Learning objective:** The reader should understand that data are recorded representations and information is their interpreted meaning in context—not simply raw values versus processed output.
+
+**Main visual:** A three-stage horizontal visual: **Recorded data → Context → Answer to a question**. Keep the data row constant. Place context cards around it (field definitions, INR currency, time meaning, completion status, review threshold and intended question). Show two different questions producing two different information statements from the same row.
+
+**Secondary visual:** A loop or role-switch illustration: “A report is information to a person; stored as a table, it is data to the next system.” This prevents a rigid one-way pipeline interpretation.
+
+**Misconceptions to prevent:**
+
+- Do not depict data as meaningless, context-free or always raw.
+- Do not imply that processing alone guarantees useful information.
+- Do not imply that exceeding a review threshold means fraud.
+- Do not draw DIKW as a compulsory natural law.
+- Do not confuse semantic meaning with Shannon's mathematical measure of information.
+
+**Cross-links:** `FND-06` Metadata; `FND-08` Schema; `FND-09` Context and Meaning; `DQ-01` Data Quality; later entry on Knowledge/DIKW if selected for the full handbook.
+
+### F. Editorial questions before approval
+
+- Check whether the main title/subtitle should say “data and information” or retain “Data vs Information” for discoverability.
+- Decide how much DIKW critique fits on the spread without overwhelming beginners; keep the core explanation primary.
+- Verify that the visual distinguishes field-level metadata from wider business context.
+- Test with a reader unfamiliar with databases: can they explain why the same row can yield different information for different questions?
+- Keep the ₹20,000 threshold clearly identified as an illustrative configured rule, not a statement about a real bank's policy.
+
+**Current decision:** the working definition above is approved for the manuscript draft, subject to normal editorial and reader testing. The philosophical and disciplinary caveat remains visible.

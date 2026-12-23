@@ -70,17 +70,17 @@ The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spre
 
 ## 7. Current status — 23 December 2026
 
-**Foundation established; pilot graph validation is in progress.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The pilot graph is seeded, but its dependency edges, missing support concepts and prerequisite cycles have not yet been fully checked. No pilot research dossiers or manuscripts have been completed yet.
+**Pilot graph validated; first concept researched and drafted.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The 16 pilot nodes and 34 supporting concepts have been reviewed; 50 prerequisite links are labelled essential/helpful and the prerequisite subgraph is acyclic. `PILOT_PLAN.md` now contains the Data vs Information research dossier, source register, manuscript draft v0.1 and visual teaching brief. The draft still needs editorial and reader review; the other 11 spreads remain unresearched.
 
 The README is the authoritative roadmap. Do not infer progress beyond the statuses recorded there.
 
 ## 8. Next actions
 
-1. Validate the 16 pilot nodes and supporting foundations in `KNOWLEDGE_ARCHITECTURE.md`.
-2. Label each prerequisite as essential or helpful, confirm edge direction and resolve missing or duplicate concepts.
-3. Check the prerequisite subgraph for cycles.
-4. Mark graph validation complete in `README.md`.
-5. Start the Data vs Information research dossier using the template in `PILOT_PLAN.md`, then proceed in dependency-aware order.
+1. Review the Data vs Information research dossier and manuscript v0.1 in `PILOT_PLAN.md`.
+2. Refine the example, wording and caveats; do not remove the context-dependent nature of the distinction.
+3. Finalise the visual teaching brief and test the spread with a beginner reader.
+4. Proceed to Concept 02: Metadata, using the same research and manuscript template.
+5. Update `README.md` status and the graph only when actual progress or a justified dependency change occurs.
 
 ## 9. Editorial guardrails to preserve
 
