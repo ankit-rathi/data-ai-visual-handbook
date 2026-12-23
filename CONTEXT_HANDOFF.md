@@ -122,7 +122,7 @@ The agent must not rely on prior chat history. Read `README.md` first, then cons
 
 - The five Markdown files are the core repository. Keep that count unchanged unless the owner authorises otherwise.
 - `PROJECT_BIBLE.md` Section 15 is the production contract: source-of-truth hierarchy, blueprint fields, approval gates, image prompt template, page QA and spread QA. Follow it exactly.
-- `PILOT_PLAN.md` Section 14 is the current Concept 01 textual blueprint. Its status is draft/awaiting approval; image generation is on hold.
+- `PILOT_PLAN.md` Section 14.7 is the current Concept 01 textual blueprint v0.2; Section 14 retains v0.1 as the review baseline. Version 0.2 has a provisional 91/100 review score but awaits explicit human approval. Image generation remains on hold.
 - Never silently modify approved wording or invent facts while generating images.
 - Generate one 16:9 PNG per page only after explicit human approval. 16:9 is the pilot image canvas, not the physical print trim.
 - Do not assemble a PDF until every page image is individually approved. Preserve the PNGs as source assets.
