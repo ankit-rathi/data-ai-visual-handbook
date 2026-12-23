@@ -32,15 +32,16 @@ The conceptual backbone is:
 
 **Reality → Representation → Evidence → Intelligence → Decision → Action → Outcome → Learning**
 
-## 4. Repository structure — keep five Markdown files
+## 4. Repository structure — five root files plus topic-based pilot records
 
 - `README.md` — end-to-end roadmap, current status and next action.
 - `PROJECT_BIBLE.md` — product, audience, editorial standards, visual identity and quality rules.
 - `KNOWLEDGE_ARCHITECTURE.md` — nine domains, concept types, graph relationships, navigation and pilot nodes.
-- `PILOT_PLAN.md` — 12-spread pilot, research dossier, writing and validation workflow.
+- `PILOT_PLAN.md` — pilot-wide scope, topic register, writing/validation workflow and milestones.
+- `pilot/<spread-id>-<topic>.md` — one source-of-truth file per editorial spread, holding research, sources, manuscript, page blueprints, reviews and approval history.
 - `CONTEXT_HANDOFF.md` — this portable summary.
 
-Do not add a new Markdown file for each conversation or concept by default. Update these five core files. Add separate working assets only when the pilot needs them.
+Keep exactly five governance/architecture Markdown files at the repository root. Create one topic Markdown file under `pilot/` per editorial spread when work begins. Do not create separate files for conversations, revisions or individual concept nodes; retain version history in the topic file.
 
 ## 5. Knowledge architecture
 
@@ -71,7 +72,7 @@ The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spre
 
 ## 7. Current status — 23 December 2026
 
-**Pilot graph validated; Concept 01 researched and manuscript-drafted; textual page blueprint v0.1 created and awaiting human approval.** The pilot has 16 canonical concept nodes, 34 supporting concepts and 50 essential/helpful prerequisite links; the prerequisite graph passed an acyclic check. `PILOT_PLAN.md` contains the Concept 01 research dossier, source register, manuscript draft v0.1, visual teaching brief and complete two-page textual blueprint v0.1. No image generation is currently authorised.
+**Pilot graph validated; Concept 01 researched and manuscript-drafted; textual page blueprint v0.1 created and awaiting human approval.** The pilot has 16 canonical concept nodes, 34 supporting concepts and 50 essential/helpful prerequisite links; the prerequisite graph passed an acyclic check. `pilot/FND-SP-01-data-vs-information.md` contains the migrated Concept 01 research dossier, source register, manuscript draft v0.1, visual teaching brief and complete two-page textual blueprints v0.1 and v0.2. `PILOT_PLAN.md` is now the pilot-wide register and workflow document. No image generation is currently authorised.
 
 **Agreed workflow:** research → manuscript → textual page blueprint → explicit human approval → one separate image per page → page-level visual QA → two-page PDF → final spread QA → reader/print test. The pilot images use separate 16:9 landscape PNG canvases. This is not the final physical book trim; print ratio, resolution, binding and printer feasibility remain open.
 
@@ -79,7 +80,7 @@ The README is the authoritative roadmap. Do not infer progress beyond its status
 
 ## 8. Next actions
 
-1. Review both Concept 01 page blueprints together in Section 14 of `PILOT_PLAN.md`.
+1. Review both Concept 01 page blueprints together in `pilot/FND-SP-01-data-vs-information.md`.
 2. Request revisions or explicitly approve blueprint v0.1; do not generate images before approval.
 3. After approval, generate Page 01 and Page 02 separately using the reusable instructions in `PROJECT_BIBLE.md`.
 4. Review each PNG line-by-line against its approved blueprint; fix text, diagram, legibility and consistency defects.
@@ -112,7 +113,7 @@ The README is the authoritative roadmap. Do not infer progress beyond its status
 3. Preserve the concept-first, connected and timeless teaching principles.
 4. Distinguish established decisions from working hypotheses and open questions.
 5. Do not re-open settled decisions without evidence from the pilot.
-6. Keep the repository to five core Markdown files; update existing files.
+6. Keep five root-level governance/architecture Markdown files and one topic file per editorial spread under `pilot/`; avoid unnecessary files and directories.
 7. Do not claim a graph, source dossier or pilot is validated until its stated exit criteria are met.
 
 
@@ -122,7 +123,7 @@ The agent must not rely on prior chat history. Read `README.md` first, then cons
 
 - The five Markdown files are the core repository. Keep that count unchanged unless the owner authorises otherwise.
 - `PROJECT_BIBLE.md` Section 15 is the production contract: source-of-truth hierarchy, blueprint fields, approval gates, image prompt template, page QA and spread QA. Follow it exactly.
-- `PILOT_PLAN.md` Section 14.7 is the current Concept 01 textual blueprint v0.2; Section 14 retains v0.1 as the review baseline. Version 0.2 has a provisional 91/100 review score but awaits explicit human approval. Image generation remains on hold.
+- `pilot/FND-SP-01-data-vs-information.md` is the source of truth for Concept 01; it retains the complete research/manuscript history and both blueprint versions. Blueprint v0.2 is current and awaits explicit human approval; v0.1 remains the review baseline. Version 0.2 has a provisional 91/100 review score but awaits explicit human approval. Image generation remains on hold.
 - Never silently modify approved wording or invent facts while generating images.
 - Generate one 16:9 PNG per page only after explicit human approval. 16:9 is the pilot image canvas, not the physical print trim.
 - Do not assemble a PDF until every page image is individually approved. Preserve the PNGs as source assets.
