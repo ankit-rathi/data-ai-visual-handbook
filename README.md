@@ -48,7 +48,7 @@ The conceptual backbone is:
 
 **Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT DRAFTED; AWAITING HUMAN APPROVAL.**
 
-The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a research dossier, manuscript draft v0.1, visual teaching brief and a two-page textual blueprint v0.1. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. No new visual generation is authorised until the blueprint passes its human approval gate. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
+The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. No new visual generation is authorised until the blueprint passes its human approval gate. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
 ### Status key
 
@@ -70,14 +70,14 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 | # | Phase and key work | Current status | Exit condition / deliverable |
 |---:|---|---|---|
-| 0 | **Project setup:** establish the five-file repository and working conventions | [DONE] | Five core files are present, navigable and internally consistent |
+| 0 | **Project setup:** establish the five root governance files and topic-based pilot structure | [DONE] | Five root core files plus the `pilot/` topic-file pattern are present and navigable |
 | 1 | **Product direction:** define audience, promise, format and positioning | [DONE — WORKING] | One agreed product proposition; title, trim and page count remain provisional |
 | 2 | **Editorial and visual constitution:** define concept-first rules, writing voice, visual identity and QA | [DONE — WORKING] | `PROJECT_BIBLE.md` contains the model-agnostic production protocol and quality gates |
 | 3 | **Knowledge architecture:** define nine domains, concept types, relationship language and navigation | [DONE — V1.0 BASELINE] | `KNOWLEDGE_ARCHITECTURE.md` provides the coverage map and graph rules |
 | 4 | **Pilot graph validation:** review pilot nodes, supporting nodes, aliases and dependencies | [DONE — V1.1] | 50 prerequisite links classified (17 essential, 33 helpful); topological sort passed with no cycles |
 | 5 | **Pilot research:** build evidence-backed dossiers for the 12 pilot spreads | [IN PROGRESS — 1/12] | Concept 01 dossier drafted with source register; editorial source/claim review remains |
 | 6 | **Pilot manuscript:** write and edit the 12 concept spreads | [IN PROGRESS — 1/12 DRAFT] | Concept 01 manuscript v0.1 exists; final editorial approval and reader test pending |
-| 7 | **Textual page blueprints:** specify each page before visual generation | [IN PROGRESS — CONCEPT 01 BLUEPRINT v0.1] | Two page blueprints reviewed together, scored ≥85/100, no critical error, and explicitly approved |
+| 7 | **Textual page blueprints:** specify each page before visual generation | [IN PROGRESS — CONCEPT 01 BLUEPRINT v0.2; AWAITING APPROVAL] | Two page blueprints reviewed together, scored ≥85/100, no critical error, and explicitly approved |
 | 8 | **Visual sketch-note generation and QA:** generate one approved page image at a time | [HOLD — AWAITING BLUEPRINT APPROVAL] | Each PNG matches approved text, passes page-level QA and is accepted; rejected pages are revised before PDF assembly |
 | 9 | **Spread assembly and reader testing:** combine approved images and test comprehension | [NOT STARTED] | Two-page PDF, beginner/practitioner feedback and documented revisions |
 | 10 | **Landscape print feasibility:** test trim, resolution, paper, colour, binding and printer options | [NOT STARTED] | Actual-size physical dummy and viable print route; 16:9 digital canvas is not assumed to be print trim |
@@ -107,7 +107,7 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 
 ## Immediate next actions
 
-- [x] Establish the five-file repository and project constitution.
+- [x] Establish the five root governance files and topic-based pilot structure.
 - [x] Validate the 16 pilot concept nodes, 34 supporting nodes and 50 prerequisite links; no prerequisite cycle found.
 - [x] Complete the initial Concept 01 research dossier, manuscript v0.1 and visual teaching brief.
 - [x] Agree the blueprint-first, image-second production workflow and model-agnostic handoff requirements.
