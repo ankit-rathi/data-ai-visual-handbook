@@ -431,3 +431,108 @@ Prioritise the master handbook first. Potential extensions later:
 - Searchable digital extension.
 
 Do not launch all products simultaneously. Validate the core knowledge system and visual language first.
+
+
+## 15. Model-agnostic, blueprint-first production protocol
+
+This section is an operational contract for any human, AI model, agent or production tool. It must be sufficient for a new collaborator to continue the work without relying on previous chat history. `README.md` is the status authority; `PILOT_PLAN.md` contains the current concept blueprint and pilot procedure.
+
+### 15.1 Source-of-truth hierarchy
+
+When project materials conflict, use this order and resolve the conflict explicitly rather than guessing:
+
+1. Latest approved decision recorded in the relevant repository file.
+2. `PROJECT_BIBLE.md` for global product, editorial, visual and production rules.
+3. `KNOWLEDGE_ARCHITECTURE.md` for concept identity, scope and relationships.
+4. `PILOT_PLAN.md` for concept research, manuscript, page blueprint and current production state.
+5. `README.md` for current status and next action (status only; it does not override detailed technical content).
+6. `CONTEXT_HANDOFF.md` for portable orientation; if stale, update it from the other four files.
+7. Chat history, model recollection or assumptions are not authoritative when the repository contains a decision.
+
+### 15.2 Mandatory production sequence
+
+**Research → Manuscript → Textual page blueprint → Human blueprint approval → Page image generation → Page-level visual QA → Spread assembly → Final spread QA → Reader/print testing.**
+
+Never skip a gate to save time. Do not generate images while a blueprint is draft, under review or awaiting approval. Do not treat an attractive image as evidence that the concept is correct.
+
+### 15.3 Textual page blueprint contract
+
+Every page must have a written specification before visual generation. A two-page concept is specified and reviewed as a pair so the pages complement rather than repeat each other. Each page blueprint must contain:
+
+- Concept ID, spread ID, page number, version and status.
+- Page role and one-sentence learning objective.
+- One core message the reader should remember.
+- Exact approved title, subtitle, definitions, labels, captions, example values and takeaway wording. Mark any text that is optional.
+- Visual composition zones and their intended purpose.
+- Reading order and relationships between zones.
+- Illustration/diagram requirements, including what must be shown and what must not be implied.
+- Cross-references to prerequisites, related concepts and the next concept.
+- Source/claim notes for non-obvious technical claims.
+- Page-specific misconception and quality checks.
+- Explicit open questions and approval state.
+
+A blueprint is not a loose prompt or mood board. It is the editorial specification and content source of truth for the artwork. Image generation may interpret visual styling, but it may not invent, rewrite, omit or silently simplify approved technical content.
+
+### 15.4 Human approval gate
+
+A page blueprint is approved only when a human reviewer explicitly records `APPROVED` with a version/date or an equivalent unambiguous decision. A score alone does not constitute approval. If changes are requested, increment the blueprint version and re-review affected claims and page relationships.
+
+### 15.5 Visual sketch-note generation contract
+
+- Generate one page per image request. Do not generate a two-page spread as one image.
+- For this pilot, use separate 16:9 PNG image assets. This is the current digital/master-artwork canvas decision, not a locked physical print trim.
+- Use the approved blueprint's exact wording. Prefer a layered workflow: hand-drawn illustration and visual metaphors as artwork; exact technical text, formulas, labels and data as accurately typeset or vector overlays where the tools permit.
+- If the image model cannot reliably render text, generate the illustration/composition without critical text and add the exact text in an editable layout tool. Never accept misspellings, pseudo-text, distorted numbers or invented labels.
+- Match the established original visual identity: warm paper, adult-oriented hand-drawn sketch-note feel, pastel domain colours, dark slate outlines, clear hierarchy, deliberate whitespace and legible annotations. Do not imitate Meiosis Publications' specific layouts, trade dress or artwork.
+- Reuse characters and examples only where they aid understanding; concepts remain the protagonists.
+- Do not force every topic into a radial mind map. Select a visual form suited to the concept (comparison, sequence, labelled scene, system diagram, map, chart or worked example).
+
+### 15.6 Page-level visual quality gate
+
+Compare the rendered image line-by-line and relationship-by-relationship with its approved blueprint. Check:
+
+1. Content fidelity: every required statement, label, number and caveat is correct; no unapproved claim is added.
+2. Technical fidelity: arrows, grouping, causal direction, hierarchy, units and diagram semantics are accurate.
+3. Legibility: title, labels and body copy are readable at intended display/print size; no pseudo-text or crowded microcopy.
+4. Reading order: the eye can follow the intended sequence without ambiguity.
+5. Visual teaching: the illustration clarifies the concept rather than decorating it.
+6. Composition: no overlaps, clipping, awkward empty areas, obstructed speech bubbles or important content near edges.
+7. Consistency: palette, character design, paper texture, line style, lettering and icon language match the companion page and visual system.
+8. Accessibility: colour is not the only carrier of meaning; contrast is adequate.
+9. Cross-page consistency: examples, names, values, terminology and visual symbols match across the spread.
+10. Technical file checks: correct dimensions/aspect ratio, PNG integrity and no unintended compression artifacts.
+
+Any critical content, technical or text-rendering error fails the page regardless of the numeric score. Fix only the failed page/region where possible; regenerate the whole page only when composition or integrity requires it.
+
+### 15.7 Final spread and release gate
+
+Only approved page images may be assembled into a PDF. Confirm page order, equal dimensions, consistent margins, no unexpected crop, readable text, and that the PDF contains exactly the approved pages. Review the two pages together for repetition, continuity, complementary roles and cross-page consistency. Keep original PNGs as source assets.
+
+The pilot's 16:9 image pages are digital visual prototypes. Do not claim they are print-ready A4 pages. A separate physical-format gate must test final trim, aspect-ratio adaptation, resolution (target 300 DPI at final print size unless the printer specifies otherwise), bleed, safe area, gutter, paper, colour and binding.
+
+### 15.8 Model-agnostic agent instructions
+
+A new AI agent must:
+
+1. Read `README.md` first, then the relevant sections of all other core files.
+2. Identify the current active phase and the latest approved version; do not rely on chat memory.
+3. Preserve the five-file repository structure unless the owner explicitly authorises a structural change.
+4. Separate established decisions, working hypotheses, open questions and unverified claims.
+5. Research current or disputed technical claims using reliable sources; record sources and what each supports. Never fabricate citations.
+6. Draft or revise text before requesting image generation. Use concise, exact wording.
+7. Stop at human approval gates. Do not assume approval from silence, positive feedback about a prior page, or a high score.
+8. Generate one page at a time and compare the result to the approved blueprint.
+9. Update the relevant Markdown file, version/status and README roadmap after every accepted milestone.
+10. Report what was changed, what was validated, what remains unverified and the exact next action. Never claim a remote GitHub push unless a GitHub integration actually completed it.
+
+### 15.9 Reusable image-generation instruction template
+
+Use this only after the page blueprint is approved. Substitute the page-specific details; do not alter the approved wording.
+
+> Create ONE standalone 16:9 landscape visual-sketch-note page for the project *The Visual Handbook of Data & AI*. Follow the approved page blueprint supplied below as the sole authority for educational content. Preserve every required technical statement, number, label, relationship and caveat exactly. Do not invent or paraphrase technical text. Visual style: original adult-oriented hand-drawn educational sketch notes on warm off-white paper; confident dark-slate hand-drawn outlines; restrained pastel accents; a clear dominant visual; compact, well-spaced information clusters; purposeful arrows and annotations; readable handwritten-style headings with highly legible body text; consistent illustration language. Use a clear reading path and generous whitespace. Avoid childish clip-art, excessive decoration, crowded mind-map branches, fake handwriting, misspellings, pseudo-text, distorted numbers, fabricated logos, and imitation of any publisher's specific page layout or trade dress. If exact text cannot be rendered reliably, leave clean labelled spaces or generate the illustration with minimal text so approved wording can be typeset separately. Return one page image only, not a collage, mockup, book cover or two-page spread.
+
+**Page blueprint:** [insert the complete approved page-specific blueprint]
+
+### 15.10 Reusable visual review record
+
+For each generated page, record: page ID; blueprint version; image filename; generation tool/model and date if known; image dimensions; review score; critical errors; requested corrections; reviewer; status (`GENERATED`, `IN REVIEW`, `REVISION REQUIRED`, `APPROVED`); and approved image filename. This can be recorded in the relevant pilot section rather than a new file.
