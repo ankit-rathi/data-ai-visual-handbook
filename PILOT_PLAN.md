@@ -355,3 +355,254 @@ Keep the context attached. Without definitions, units, timeframes and purpose, a
 - Keep the ₹20,000 threshold clearly identified as an illustrative configured rule, not a statement about a real bank's policy.
 
 **Current decision:** the working definition above is approved for the manuscript draft, subject to normal editorial and reader testing. The philosophical and disciplinary caveat remains visible.
+
+
+## 13. Blueprint-first production workflow (mandatory)
+
+The pilot uses a gated, model-agnostic workflow to minimise unnecessary image generation and make production reproducible by another AI agent or human collaborator. The approved textual blueprint is the source of truth; artwork is its rendering.
+
+**Sequence:** research dossier → manuscript → page blueprints → human approval → one image per page → page-level QA → two-page PDF → final spread QA → reader and print test.
+
+Do not generate visual artwork while the blueprint is draft or awaiting approval. A two-page concept must be reviewed as a pair before either page is generated. Generate one separate PNG per page. The pilot image canvas is 16:9; it is not a final print trim decision.
+
+### Blueprint approval gate
+
+Approve only when: (a) definitions and claims are source-backed and qualified; (b) each page has one clear learning objective and core message; (c) page roles complement rather than repeat; (d) examples and numbers are consistent; (e) visual composition and reading order are explicit; (f) cross-links are valid; (g) misconceptions and limitations are addressed; (h) no essential content is delegated to the image model to invent. Target ≥85/100 on the project scorecard and no critical technical error. A human must explicitly approve the version.
+
+### Page image gate
+
+Compare the image to the approved blueprint. Check exact text, labels, numbers, arrows, diagram semantics, reading order, legibility, whitespace, overlap/clipping, consistency, accessibility, file dimensions and PNG integrity. Any critical content or technical error fails the page. Do not assemble a PDF containing unapproved images.
+
+### Final spread gate
+
+Check the two pages together for continuity, complementary teaching roles, repetition, consistent example values and cross-references. Confirm the PDF has exactly the approved pages in the right order. Retain the separate original PNGs. Print readiness requires a separate physical-format test.
+
+For the full agent instructions, source-of-truth hierarchy, image prompt template and review-record fields, follow Section 15 of `PROJECT_BIBLE.md`.
+
+## 14. Concept 01 — Data vs Information: textual page blueprint v0.1
+
+**Status: DRAFT — AWAITING HUMAN REVIEW. No image generation is authorised until both page blueprints are approved together.**
+
+**Spread ID:** `FND-SP-01`  
+**Concept IDs:** `FND-04` Data; `FND-05` Information  
+**Domain:** Foundations of Data and Information  
+**Canvas:** two separate 16:9 landscape PNG images for the digital pilot; physical trim remains open.  
+**Page roles:** Page 01 = Visual Concept Board; Page 02 = Companion Explanation.  
+**Central idea:** Data are recorded representations of values, observations, events or states. Information is data interpreted in context to address a question or purpose. This is a practical data-management framing, not a universal definition across all disciplines.
+
+### 14.1 Spread-level learning objectives
+
+By the end of the spread, the reader should be able to:
+
+1. Explain the practical distinction between data and information.
+2. Understand why the same data can support different information for different questions.
+3. Identify the role of definitions, units, time, comparison, entity and purpose.
+4. Distinguish a recorded observation, an interpretation, an alert and a confirmed fact.
+5. Explain why information is not necessarily certain, complete or correct.
+6. Recognise how metadata helps establish meaning and context.
+
+**Core memory statement:** “Data is what we record. Information is what we understand from it in a particular context.”
+
+---
+
+### 14.2 Page 01 — Visual Concept Board
+
+**Page ID:** `FND-SP-01-P01`  
+**Page title:** *Same data. Different questions. Different information.*  
+**Supporting line:** Context helps us understand what recorded data tells us.
+
+**Learning objective:** Show visually that a fixed record can support different interpretations depending on the question and relevant context.
+
+**Core message:** The same record can support different answers, but an answer must never claim more than the available evidence supports.
+
+#### Exact content
+
+**Opening sequence:** `DATA → CONTEXT → QUESTION → INFORMATION`
+
+**Example record — A transaction is recorded:**
+
+| Field | Value |
+|---|---|
+| Transaction ID | TXN-1042 |
+| Amount | ₹25,000 |
+| Currency | INR |
+| City | Delhi |
+| Time | 10:35 AM |
+| Status | Completed |
+
+**Question 1 — Is this a large transaction?**  
+Context: The illustrative review threshold is ₹20,000.  
+Interpretation: **It exceeds the review threshold.**
+
+**Question 2 — Is this unusual for the customer?**  
+Context required: The customer's historical transaction pattern.  
+Interpretation: **Cannot determine from this record alone.**
+
+**Question 3 — Is this fraud?**  
+Context required: Additional evidence, risk indicators and investigation.  
+Interpretation: **This record alone cannot establish fraud.**
+
+**Closing takeaway:** *The same record can support different answers. But an answer must never claim more than the available evidence supports.*
+
+#### Visual composition and reading order
+
+Use a clear left-to-right path:
+
+1. Left: a hand-drawn transaction slip containing the six fields above.
+2. Middle: contextual clues around it—field meaning, illustrative threshold, customer history and evidence.
+3. Right: three separate question branches, each leading to its exact interpretation above.
+4. Bottom: the closing takeaway as the strongest memory anchor.
+
+Use three coordinated but distinguishable branch colours. Make “cannot determine” visibly different from a confirmed result. Use a magnifying glass as a symbol of investigation, not certainty. A character such as Sara (analyst) may guide the reader, but should not obscure the record or branches.
+
+#### Must show / must not imply
+
+- Must show that the transaction record remains unchanged across all three questions.
+- Must show that different context is needed for different questions.
+- Must label ₹20,000 as an illustrative configured review threshold, not a real bank policy.
+- Must not imply that crossing the threshold proves fraud or that the customer is suspicious.
+- Must not invent customer history or investigation results.
+- Must not use a one-way “raw data becomes truth” pipeline.
+
+#### Page 01 quality checks
+
+- Can the central idea be understood at a glance?
+- Are the three questions meaningfully different?
+- Is the illustrative threshold clearly labelled?
+- Is an alert/review condition distinguished from a confirmed finding?
+- Does the visual show where more evidence is required?
+- Are all transaction values identical to the companion page?
+
+---
+
+### 14.3 Page 02 — Companion Explanation
+
+**Page ID:** `FND-SP-01-P02`  
+**Page title:** *What changes when we add context?*  
+**Supporting line:** Data and information are closely related, but they emphasise different things.
+
+**Learning objective:** Explain the terms, the role of context, the limits of the distinction and the connection to metadata.
+
+**Core message:** Meaning depends on context, purpose and the evidence available; information is not automatically truth or certainty.
+
+#### Zone A — Understand the terms
+
+**DATA**  
+Recorded representations of values, observations, events or states.  
+Examples: `25000`, `Delhi`, `10:35 AM`, `Completed`.
+
+**INFORMATION**  
+Data interpreted in context to address a particular question or purpose.  
+Example: “A completed transaction of ₹25,000 in Delhi.”
+
+Editorial qualification: This is a practical data-management distinction. Disciplines such as information science and information theory use broader or different definitions.
+
+#### Zone B — What does context contribute?
+
+Show five contextual elements around the same transaction:
+
+| Context element | What it tells us |
+|---|---|
+| Meaning | What does the amount represent? |
+| Definition | What does Completed mean? |
+| Time | When did the event happen? |
+| Comparison | Is ₹25,000 large relative to a baseline? |
+| Purpose | What question are we trying to answer? |
+
+Exact explanatory sentence: “A number by itself may be difficult to interpret. Its meaning becomes clearer when we know what it measures, when it was recorded, what it relates to and why we are examining it.”
+
+#### Zone C — Three important distinctions
+
+1. **Data is not always raw or meaningless.** Data can already be structured, labelled, validated or transformed.
+2. **Information is not simply processed data.** Processing can change data without necessarily producing a useful answer.
+3. **Information is not the same as certainty.** A warning, prediction or interpretation can be useful information without proving that the underlying claim is true.
+
+#### Zone D — Go deeper: two meanings of information
+
+“Information” has different meanings in different disciplines. In everyday data management, we often describe information as data interpreted in context. In information theory, information is treated mathematically in relation to uncertainty across possible messages; Shannon's theory deliberately abstracts away from semantic meaning. Keep this as a small note, not a second technical lesson.
+
+#### Zone E — Connect the dots: Metadata
+
+Use this conceptual illustration, not a mandatory processing pipeline:
+
+- **DATA:** `25000`
+- **METADATA:** Amount · INR · Transaction value · Field definition
+- **INFORMATION:** A completed transaction of ₹25,000.
+
+Caption: “Metadata helps establish the meaning and context of data.”
+
+Bridge to next concept: **“How does a system know what a field means? That is where Metadata comes in.”**
+
+#### Zone F — Remember it this way
+
+**Data is what we record.**  
+**Information is what we understand from it.**
+
+Qualification: “Understanding depends on context, purpose and the evidence available.”
+
+#### Visual composition and reading order
+
+Use four principal visual zones, not six equally weighted panels:
+
+1. Top: side-by-side definitions of Data and Information.
+2. Centre: five contextual clues arranged around the recurring transaction slip.
+3. Lower left: three misconceptions and their corrections.
+4. Lower right: Metadata connection and a compact “Go Deeper” note.
+5. Bottom edge: memorable closing statement and next-concept bridge.
+
+Retain the same transaction slip, character, palette, paper texture, line quality and visual symbols from Page 01. Use blue for Data, green for Information and purple for Context/Metadata, but ensure labels and shape also carry meaning so colour is not the only signal.
+
+#### Must show / must not imply
+
+- Must show that data may already be structured or meaningful.
+- Must show that information depends on question/purpose and relevant context.
+- Must show that metadata helps explain data but is not identical to all context.
+- Must show that information may be incomplete, misleading or uncertain.
+- Must not depict Data and Information as permanently separate substances or a compulsory one-way pipeline.
+- Must not present DIKW as a universal hierarchy; the DIKW pyramid is deliberately omitted from this spread.
+- Must not conflate semantic information with Shannon's mathematical treatment.
+- Must not call a transaction fraudulent based only on its amount or threshold.
+
+#### Page 02 quality checks
+
+- Does this page explain rather than repeat Page 01?
+- Are both definitions concise and properly qualified?
+- Are the five context elements understandable to a beginner?
+- Are the three misconceptions corrected accurately?
+- Is the information-theory note small and non-distracting?
+- Is Metadata introduced without attempting to teach its full entry?
+- Does the closing sentence accurately capture the central idea?
+
+---
+
+### 14.4 Cross-page consistency rules
+
+- Use the same `TXN-1042` record and exact values on both pages.
+- The ₹20,000 threshold appears only as an illustrative review rule; it is not a fraud rule.
+- Page 01 demonstrates the central idea; Page 02 explains and qualifies it. Avoid repeating the three question branches in full on Page 02.
+- Page 01 should be visually dominant and immediately understandable. Page 02 should be intellectually deeper, not merely another summary infographic.
+- Use consistent terms: recorded data, context, question/purpose, interpretation, evidence, metadata.
+- Distinguish field-level metadata from wider business context.
+- The next concept is Metadata (`FND-06`).
+
+### 14.5 Research and editorial guardrails
+
+The source register and manuscript in Section 12 remain the research basis. Preserve these qualifications:
+
+- Data are not necessarily raw, meaningless or context-free.
+- Information is not merely “processed data”; processing alone does not guarantee usefulness.
+- The data/information distinction is functional and context-dependent, not an absolute separation.
+- Information does not guarantee truth, completeness or certainty.
+- DIKW is an influential model, not a universal law; omit the pyramid from these two pages.
+- Shannon's mathematical information theory is not the same as semantic/business meaning.
+- A report can be information to a person and data to a downstream system.
+- A review threshold does not prove fraud.
+
+### 14.6 Blueprint review record
+
+- Blueprint version: `v0.1`
+- Status: `DRAFT — AWAITING HUMAN REVIEW`
+- Blueprint score: not yet assessed
+- Human approval: not yet granted
+- Image generation: **HOLD**
+- Required next action: review both page specifications together; record requested changes or explicit approval.
