@@ -31,17 +31,18 @@ The conceptual backbone is:
 
 **Reality → Representation → Evidence → Intelligence → Decision → Action → Outcome → Learning**
 
-## Repository map — five files, one source of truth
+## Repository map — five core files plus topic-based pilot records
 
 | File | Purpose | Update it when… |
 |---|---|---|
 | [`README.md`](README.md) | Master roadmap, status, next action and repository navigation | Any milestone changes status or the working focus moves |
 | [`PROJECT_BIBLE.md`](PROJECT_BIBLE.md) | Product vision, audience, editorial rules, visual identity, production and QA standards | A product, design or editorial decision changes |
 | [`KNOWLEDGE_ARCHITECTURE.md`](KNOWLEDGE_ARCHITECTURE.md) | Nine domains, concept model, relationships, terminology, learning paths and graph rules | A concept is added, merged, split, moved or redefined |
-| [`PILOT_PLAN.md`](PILOT_PLAN.md) | Pilot topics, research/writing template, prototype workflow and acceptance criteria | Pilot work progresses or a test changes |
+| [`PILOT_PLAN.md`](PILOT_PLAN.md) | Pilot-wide scope, topic register, workflow, milestones and acceptance criteria | Pilot-wide progress or a test changes |
+| `pilot/*.md` | One source-of-truth file per editorial spread: research, manuscript, page blueprints, review and approval history | Work on an individual topic progresses |
 | [`CONTEXT_HANDOFF.md`](CONTEXT_HANDOFF.md) | Portable project context for a new conversation or collaborator | The project state or key decisions change materially |
 
-**Repository rule:** keep these five Markdown files as the core project set. Update the relevant file rather than creating a new document for every discussion. Add supporting assets later only when the pilot genuinely requires them.
+**Repository rule:** keep exactly five governance/architecture Markdown files at the root. Store one Markdown source-of-truth file per editorial spread in `pilot/`. Do not create a file for every discussion or version; preserve topic version history in its topic file. Add asset directories only when production requires them.
 
 ## Current project status
 
@@ -90,7 +91,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 blueprint approval
 
-The active deliverable is `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md` Section 14.7. Version 0.1 is retained as the review baseline. Version 0.2 incorporates the quality review and has a provisional 91/100 blueprint score, but it is still awaiting explicit human approval. Review both pages together as one teaching experience and record approval or requested changes. **Image generation remains on hold.** After explicit approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information — Textual Page Blueprint v0.2` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Version 0.1 is retained there as the review baseline. Version 0.2 incorporates the quality review and has a provisional 91/100 blueprint score, but it is still awaiting explicit human approval. Review both pages together as one teaching experience and record approval or requested changes. **Image generation remains on hold.** After explicit approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -110,7 +111,7 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Validate the 16 pilot concept nodes, 34 supporting nodes and 50 prerequisite links; no prerequisite cycle found.
 - [x] Complete the initial Concept 01 research dossier, manuscript v0.1 and visual teaching brief.
 - [x] Agree the blueprint-first, image-second production workflow and model-agnostic handoff requirements.
-- [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md`.
+- [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.2` and migrate the complete topic dossier/history to `pilot/FND-SP-01-data-vs-information.md`.
 - [ ] Review and explicitly approve (or request revisions to) both v0.2 page blueprints together.
 - [ ] Generate Page 01 as one separate 16:9 PNG only after blueprint approval; review and approve it.
 - [ ] Generate Page 02 as one separate 16:9 PNG only after blueprint approval; review and approve it.
