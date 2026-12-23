@@ -90,7 +90,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 blueprint approval
 
-The active deliverable is `Data vs Information — Textual Page Blueprint v0.1` in `PILOT_PLAN.md`. Review both page specifications together. Check the exact wording, factual claims, example logic, visual reading order, page density, cross-links and sources. Record approval or requested changes in the blueprint status. **Do not generate either page image before explicit blueprint approval.** After approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md`. Review both page specifications together. Check the exact wording, factual claims, example logic, visual reading order, page density, cross-links and sources. Record approval or requested changes in the blueprint status. **Do not generate either page image before explicit blueprint approval.** After approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -110,8 +110,8 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Validate the 16 pilot concept nodes, 34 supporting nodes and 50 prerequisite links; no prerequisite cycle found.
 - [x] Complete the initial Concept 01 research dossier, manuscript v0.1 and visual teaching brief.
 - [x] Agree the blueprint-first, image-second production workflow and model-agnostic handoff requirements.
-- [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.1` in `PILOT_PLAN.md`.
-- [ ] Review and approve (or request revisions to) both textual page blueprints together.
+- [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md`.
+- [ ] Review and explicitly approve (or request revisions to) both v0.2 page blueprints together.
 - [ ] Generate Page 01 as one separate 16:9 PNG only after blueprint approval; review and approve it.
 - [ ] Generate Page 02 as one separate 16:9 PNG only after blueprint approval; review and approve it.
 - [ ] Assemble the two approved PNGs into a two-page PDF and run a final spread review.
