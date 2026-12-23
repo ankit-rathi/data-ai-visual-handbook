@@ -72,7 +72,7 @@ The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spre
 
 ## 7. Current status — 23 December 2026
 
-**Pilot graph validated; Concept 01 researched and manuscript-drafted; textual page blueprint v0.1 created and awaiting human approval.** The pilot has 16 canonical concept nodes, 34 supporting concepts and 50 essential/helpful prerequisite links; the prerequisite graph passed an acyclic check. `pilot/FND-SP-01-data-vs-information.md` contains the migrated Concept 01 research dossier, source register, manuscript draft v0.1, visual teaching brief and complete two-page textual blueprints v0.1 and v0.2. `PILOT_PLAN.md` is now the pilot-wide register and workflow document. No image generation is currently authorised.
+**Pilot graph validated; Concept 01 researched and manuscript-drafted; textual page blueprint v0.2 created and awaiting human approval (provisional score 91/100).** The pilot has 16 canonical concept nodes, 34 supporting concepts and 50 essential/helpful prerequisite links; the prerequisite graph passed an acyclic check. `pilot/FND-SP-01-data-vs-information.md` contains the migrated Concept 01 research dossier, source register, manuscript draft v0.1, visual teaching brief and complete two-page textual blueprints v0.1 and v0.2. `PILOT_PLAN.md` is now the pilot-wide register and workflow document. No image generation is currently authorised.
 
 **Agreed workflow:** research → manuscript → textual page blueprint → explicit human approval → one separate image per page → page-level visual QA → two-page PDF → final spread QA → reader/print test. The pilot images use separate 16:9 landscape PNG canvases. This is not the final physical book trim; print ratio, resolution, binding and printer feasibility remain open.
 
@@ -81,7 +81,7 @@ The README is the authoritative roadmap. Do not infer progress beyond its status
 ## 8. Next actions
 
 1. Review both Concept 01 page blueprints together in `pilot/FND-SP-01-data-vs-information.md`.
-2. Request revisions or explicitly approve blueprint v0.1; do not generate images before approval.
+2. Request revisions or explicitly approve blueprint v0.2; do not generate images before approval.
 3. After approval, generate Page 01 and Page 02 separately using the reusable instructions in `PROJECT_BIBLE.md`.
 4. Review each PNG line-by-line against its approved blueprint; fix text, diagram, legibility and consistency defects.
 5. Assemble only approved PNGs into a two-page PDF and run final spread QA.
@@ -121,7 +121,7 @@ The README is the authoritative roadmap. Do not infer progress beyond its status
 
 The agent must not rely on prior chat history. Read `README.md` first, then consult `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `PILOT_PLAN.md`. The project files contain the governing decisions, the knowledge graph and the current page blueprint.
 
-- The five Markdown files are the core repository. Keep that count unchanged unless the owner authorises otherwise.
+- Keep five governance/architecture Markdown files at the root and one topic file per editorial spread under `pilot/`; retain version history inside each topic file.
 - `PROJECT_BIBLE.md` Section 15 is the production contract: source-of-truth hierarchy, blueprint fields, approval gates, image prompt template, page QA and spread QA. Follow it exactly.
 - `pilot/FND-SP-01-data-vs-information.md` is the source of truth for Concept 01; it retains the complete research/manuscript history and both blueprint versions. Blueprint v0.2 is current and awaits explicit human approval; v0.1 remains the review baseline. Version 0.2 has a provisional 91/100 review score but awaits explicit human approval. Image generation remains on hold.
 - Never silently modify approved wording or invent facts while generating images.
