@@ -34,7 +34,7 @@ The current pilot contains 12 editorial spreads. Four spreads compare two distin
 | 11 | Retrieval-Augmented Generation (RAG) | `GEN-07` | Generative AI |
 | 12 | AI Agent | `AG-01` | Agentic AI |
 
-In addition, test at least one **Quick Decode** (one page) and one **Deep Dive** (approximately four pages). The pilot page count may change to accommodate these tests; do not force a 24-page target if it harms the experiment.
+In addition, test at least one **Quick Decode** (one landscape page), one **Visual Concept Board** (one landscape page), and one **Deep Dive** (approximately four landscape pages). The pilot page count may change to accommodate these tests; do not force a 24-page target if it harms the experiment. The standard two-page Concept Spread should use a Visual Concept Board as its anchor page and a companion page for mechanism, example, limits and connections.
 
 ## 3. Research and manuscript template
 
@@ -104,15 +104,32 @@ Do not begin the full manuscript run until the pilot graph has been reviewed. It
 | Phase | Work | Status | Completion test |
 |---|---|---|---|
 | 1. Graph validation | Confirm 16 nodes, supporting concepts, aliases, dependencies and prerequisite cycles | [DONE] | 50 prerequisite links classified; acyclic check passed; four missing support concepts added in `KNOWLEDGE_ARCHITECTURE.md` |
-| 2. Research | Complete source-backed dossiers for all 12 spreads | [NOT STARTED] | Definitions, mechanisms, examples, limits and claims have adequate sources |
-| 3. Writing | Draft and edit the 12 spreads; add cross-references | [NOT STARTED] | Beginner and practitioner editorial checks pass |
-| 4. Visual briefs | Define learning objective, diagram type, visual order, labels and misconception checks | [NOT STARTED] | Each visual has a clear teaching purpose and accurate content |
-| 5. Templates | Prototype Quick Decode, Concept Spread and Deep Dive | [NOT STARTED] | Typography, density and hierarchy work at actual print size |
-| 6. Assembly | Produce complete pilot pages and exports | [NOT STARTED] | All spreads are coherent, navigable and technically consistent |
-| 7. Reader testing | Test with beginner and practitioner readers | [NOT STARTED] | Feedback and comprehension observations are documented |
-| 8. Revision and decision | Score the pilot, revise and decide whether to scale | [NOT STARTED] | Score target reached and major issues resolved |
+| 2. Research | Complete source-backed dossiers for all 12 spreads | [IN PROGRESS — 1/12] | Definitions, mechanisms, examples, limits and claims have adequate sources |
+| 3. Writing | Draft and edit the 12 spreads; add cross-references | [IN PROGRESS — 1/12 DRAFT] | Beginner and practitioner editorial checks pass |
+| 4. Visual briefs | Define learning objective, visual board, reading path, labels and misconception checks | [IN PROGRESS — 1/12 BRIEF DRAFTED] | Each visual has a clear teaching purpose and accurate content |
+| 5. Format feasibility | Test A4-landscape trim, paper, colour, binding and a physical dummy; compare printer routes | [NOT STARTED] | A printer-supported specification and physical reading experience are approved |
+| 6. Templates | Prototype Quick Decode, Visual Concept Board, Concept Spread and Deep Dive in landscape | [NOT STARTED] | Typography, density, hierarchy and gutter behaviour work at actual print size |
+| 7. Assembly | Produce complete pilot pages and print/digital review exports | [NOT STARTED] | All spreads are coherent, navigable and technically consistent |
+| 8. Reader testing | Test with beginner and practitioner readers using printed pages | [NOT STARTED] | Feedback and comprehension observations are documented |
+| 9. Revision and decision | Score, revise and decide whether to scale | [NOT STARTED] | Score target reached and major issues resolved |
 
-## 6. Visual brief template
+## 6. Landscape visual-note approach
+
+Meiosis Publications is the reference for the **poster-like, one-topic-per-page learning format**: concise theory, strong visual flow, colour-coded groups, annotated diagrams, formulas, arrows and quick recall. Its product pages describe A3/poster-style mind maps and one chapter per page. The handbook should adapt this method for adult Data and AI learning, not copy any layout, lettering, artwork or trade dress.
+
+Working direction for the pilot:
+
+- **Orientation:** landscape.
+- **Initial page proportion:** A-series landscape, approximately 1.414:1 (A4 = 297 × 210 mm; A3 = 420 × 297 mm). Use A4 landscape for the first physical book dummy; A3 is a poster/master-artboard reference, not an assumed book trim. Do not use 16:9 for the whole printed page by default.
+- **Visual anchor:** one main concept map, process, comparison or technical illustration.
+- **Reading path:** clear numbered/labelled progression; no random cloud of disconnected facts.
+- **Density:** concise and rich, but less compressed than exam-revision sheets. Preserve enough explanation for mechanisms, assumptions and limitations. Use two or three clear zones rather than long paragraphs across the full page; set type size for the final print dimensions.
+- **Two-page spread:** page 1 carries the primary visual board; page 2 expands the mechanism, worked example, common confusion, limitations and cross-links. Avoid critical content across the gutter.
+- **Layered production:** sketch/illustration first; exact technical shapes and all labels added as editable vector/text elements. Never publish AI-generated gibberish as labels.
+
+The format is provisional until the pilot includes a printed dummy. A landscape large-format hardcover may require custom printing; mainstream print-on-demand specifications must be checked before the page template is finalised.
+
+## 7. Visual brief template
 
 For each spread, answer:
 
@@ -122,10 +139,12 @@ For each spread, answer:
 - **Exact elements:** Which labels, arrows, values, components or relationships must be technically precise?
 - **Misconception to prevent:** What might a reader infer incorrectly from the visual?
 - **Cross-links:** Which earlier/later concepts should be signposted?
-- **Production method:** Editable vector/diagram for exact technical content; generated art only where creative illustration is appropriate.
+- **Page orientation and proportion:** landscape; begin with A-series proportion (~1.414:1), then validate physical trim.
+- **Production method:** Editable vector/diagram and live text for exact technical content; generated art only for suitable creative illustration.
+- **Gutter behaviour:** Does each page work alone? Are essential labels clear of the binding gutter?
 - **Print check:** Can the labels, contrast and reading hierarchy be understood at final size and in grayscale?
 
-## 7. Examples and consistency
+## 8. Examples and consistency
 
 Use the fictional Everyday Bank where banking makes an idea tangible. Reusable transaction:
 
@@ -138,7 +157,7 @@ Use the fictional Everyday Bank where banking makes an idea tangible. Reusable t
 
 Do not imply that an unusual transaction is confirmed fraud. Keep prediction, decision, action and outcome separate. Use healthcare, agriculture, transport, education, retail and other settings when more suitable.
 
-## 8. Evaluation scorecard
+## 9. Evaluation scorecard
 
 | Criterion | Weight |
 |---|---:|
@@ -164,17 +183,19 @@ Minimum acceptance questions:
 - Are the sources appropriate to the claims?
 - Does the page work at actual print size?
 
-## 9. What not to do during the pilot
+## 10. What not to do during the pilot
 
 - Do not write hundreds of entries before the pilot validates the teaching method.
 - Do not treat every jargon term as an equally important concept.
 - Do not merge distinct concepts merely because they share a spread.
 - Do not produce final artwork before the manuscript and visual brief are stable.
+- Do not lock a 16:9 slide canvas as the physical page ratio; prototype A-series landscape first.
+- Do not lock trim size or hardcover binding until a printer has confirmed the specification and a physical dummy has been reviewed.
 - Do not let trending terminology set the architecture.
 - Do not claim graph validation until dependencies, duplicates and prerequisite cycles have been checked.
 - Do not treat the provisional page count as a target that content must be forced to meet.
 
-## 10. Pilot completion and scale-up decision
+## 11. Pilot completion and scale-up decision
 
 Proceed to handbook-scale production only when:
 
@@ -183,13 +204,14 @@ Proceed to handbook-scale production only when:
 - Quick Decode, Concept Spread and Deep Dive have distinct useful roles.
 - Readers understand the explanations and visuals.
 - The visual system is repeatable without becoming monotonous.
+- Landscape trim, binding, paper and full-colour print quality have been proven with a physical dummy and a viable printer route.
 - Sources and technical review are manageable at scale.
 - The scorecard target is met and no serious technical issue remains.
 
-**Next action:** complete Phase 1 graph validation. Then create the first research dossier for **Data vs Information** and update the README as each phase changes status.
+**Next action:** refine the landscape visual brief for **Data vs Information**, then test one A4-landscape physical page and a two-page spread. Before scaling the layout, compare a small set of printer/binding options and approve the actual trim only after seeing a physical dummy.
 
 
-## 11. Concept 01 — Data vs Information
+## 12. Concept 01 — Data vs Information
 
 **Concept nodes:** `FND-04` Data and `FND-05` Information  
 **Entry type:** Concept Spread (two pages)  

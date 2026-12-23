@@ -558,3 +558,17 @@ A term may be indexed without receiving its own full entry. A vendor product nor
 **Still open:** later pilot entries may reveal additional support concepts or require edge changes. The current graph is structurally acyclic, but its conceptual completeness must continue to be tested as manuscripts are researched. Full coverage of all nine domains will be assessed during the full knowledge inventory, not inferred from this pilot.
 
 **Current architecture status:** pilot dependency validation complete; use this map as the working baseline. Amend it when evidence from a concept dossier reveals a real missing dependency, duplicate or incorrect relationship. Record the reason for every structural change.
+
+## 16. Visual concept-board publishing format
+
+The concept graph determines **what** is taught and how ideas connect; the visual board determines **how one concept is made understandable at a glance**. Do not confuse the graph with the page layout.
+
+- Give each substantial canonical concept one primary visual anchor: a one-page landscape board where feasible.
+- Keep concept identities separate even when two concepts share one comparison board (for example, Data and Information; ETL and ELT; Correlation and Causation; Attention and Transformer).
+- Choose the visual form from the concept: map, labelled illustration, comparison, sequence, layered architecture, table, chart or worked example. Do not force every topic into a radial mind map.
+- Build a visible reading path: start point → main idea → components/relationships → example → caveat or memory cue. Avoid crossing arrows and unlabelled branches.
+- Use concise labels and explain non-obvious relationships. Colour groups information but never carries meaning alone.
+- Keep exact technical labels, formulas, table values and arrows editable; generated images may provide illustration but are not authoritative diagrams.
+- For a two-page spread, use two coordinated landscape pages. No essential label, equation or comparison may disappear into the binding gutter.
+
+The working production canvas is A-series landscape proportion (approximately 1.414:1). This is a layout hypothesis, not a constraint on the concept graph; final trim, binding and print method are decided through the pilot's physical print test.

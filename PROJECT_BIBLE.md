@@ -36,11 +36,13 @@ Beginners, students, data and software professionals, managers, technology enthu
 
 ### Format
 
-- English-language, large-format, full-colour illustrated hardcover.
-- Provisional trim size: 10 × 12 inches, portrait.
-- Approximate planning target: 400 pages; not a hard constraint.
+- English-language, large-format, full-colour illustrated book; hardcover remains the preferred product direction, subject to print feasibility.
+- **Working orientation: landscape.** This better supports visual concept boards, systems diagrams, mind maps, comparison layouts and handwritten-sketch-note compositions.
+- **Working page proportion: A-series landscape, approximately 1.414:1** (A4 landscape = 297 × 210 mm; A3 landscape = 420 × 297 mm). Use A4 landscape as the first physical book dummy; A3 may be used as a larger poster/master-artboard reference, not as an assumed book trim. Set typography for the final printed size rather than scaling tiny A3 text down.
+- Do not default to 16:9 merely because the artwork is created like a slide. A 16:9 page is unusually shallow for a printed reference page; use it only for a specific visual component, not the whole book page.
+- Approximate planning target: 400 pages; not a hard constraint. Recalculate after the landscape prototypes and printer quotes.
 - Non-linear browsing supported by a connected conceptual structure.
-- Variable-length entries rather than identical chapter templates.
+- Variable-length entries and visual boards rather than identical text-heavy chapters.
 
 ## 3. Intellectual constitution
 
@@ -96,10 +98,13 @@ This is a conceptual backbone, not a requirement that every reader must read the
 
 | Format | Typical length | Use |
 |---|---:|---|
-| Quick Decode | 1 page | A compact, clear explanation of a simpler term or idea |
-| Concept Spread | 2 pages | Standard concept with intuition, mechanism and example |
-| Deep Dive | 4 pages | Complex mechanism, architecture, mathematics or trade-offs |
-| Concept Cluster | 4–8 pages | A group of tightly related concepts best understood together |
+| Quick Decode | 1 landscape page | A concise explanation of a term, acronym or simple idea; usually an index-linked visual note |
+| Visual Concept Board | 1 landscape page | The core visual summary of a canonical concept: meaning, components, flow, example and key distinction at a glance |
+| Concept Spread | 2 landscape pages | Page 1 is the visual concept board; page 2 expands the mechanism, worked example, limitations and connections |
+| Deep Dive | 4 landscape pages | Complex mechanism, architecture, mathematics or trade-offs; normally two connected spreads |
+| Concept Cluster | 4–8 landscape pages | Several tightly related concepts best understood together |
+
+A concept should have one clear visual anchor page whenever its complexity allows. The board is not required to contain every detail: use the companion page or a Deep Dive rather than shrinking text or overcrowding the map.
 
 Lengths are flexible. Not every term deserves equal space. The depth should follow conceptual importance, difficulty and reader value.
 
@@ -218,9 +223,13 @@ Use other settings—healthcare, agriculture, transport, education and retail—
 
 ### Direction
 
-Original hand-drawn pastel sketch-note aesthetic: approachable but sophisticated, clear, technically credible and visually memorable. Warm white paper, soft pastel fills, subtle imperfections, restrained shading, dark slate outlines and generous whitespace. It should not look childish.
+Use Meiosis Publications as a **reference for the learning format and visual energy**, not as a template to copy. Their current mind-map products describe A3/poster-style, chapterwise visual revision, including one chapter per page; the sample layouts use a landscape canvas with a central illustration, colour-coded branches, compact notes, arrows, labels and diagrams. The handbook should adapt those strengths to a broader adult Data and AI audience: concept-first, technically rigorous, calmer, more spacious and more explanatory than exam-revision sheets.
 
-Use concept maps, mind maps, comparison boards, technical diagrams, visual vocabulary, process illustrations, charts and mathematical visualisations.
+Create an original hand-drawn visual-notes identity: approachable but sophisticated, clear, technically credible and memorable. Use warm white paper, colour-coded topic clusters, hand-drawn arrows and connectors, small explanatory illustrations, concise handwritten-style callouts, diagrams, comparison blocks and generous whitespace. Avoid a childish look or a wall of decorative icons.
+
+**Page orientation:** landscape. Design each page as a self-contained visual board with a clear reading path. A two-page Concept Spread should feel like two coordinated landscape boards—not one giant poster with critical labels or text crossing the centre gutter. The pages may share a visual flow, but all essential information must remain understandable on each side of the gutter.
+
+Use concept maps, mind maps, comparison boards, technical diagrams, visual vocabulary, process illustrations, charts and mathematical visualisations. A mind map is one possible structure, not the answer to every topic; choose the visual form that best explains the concept. For wide landscape pages, organise information into two or three clear zones or clusters rather than running long paragraphs across the full width. Establish a strong start point and a predictable reading order.
 
 ### Palette
 
@@ -238,26 +247,18 @@ Use concept maps, mind maps, comparison boards, technical diagrams, visual vocab
 | Paper | Warm white | `#FAF8F2` |
 | Ink | Dark slate | `#344253` |
 
-Colour is a navigation aid, never the only means of differentiating meaning.
+Colour is a navigation aid, never the only means of differentiating meaning. Keep the domain palette as the book’s base identity, but allow stronger high-contrast accents for key terms, arrows and highlighted relationships. Test the colour balance against printed paper; do not assume screen colours reproduce accurately.
 
-### Typography
+### Typography and hand-lettering
 
-Initial candidates:
+Use a hybrid of clean typography and hand-drawn annotation:
 
-- Nunito Sans ExtraBold — major headings.
-- Source Sans 3 — body.
-- IBM Plex Mono — code and technical labels.
+- A bold, friendly display face for page titles and major labels.
+- A highly legible sans serif for explanatory body text.
+- A monospaced face for code, identifiers and technical notation.
+- Handwritten-style lettering only for selected notes, emphasis and labels—not for dense body copy.
 
-Initial print-size targets (test at actual size):
-
-- Major headings: 30–38 pt.
-- Spread headlines: 22–28 pt.
-- Section headings: 16–20 pt.
-- Body: 11–12 pt.
-- Captions: 9–10 pt.
-- Technical labels: 9–11 pt.
-
-Verify font licensing and legibility in print.
+Nunito Sans ExtraBold, Source Sans 3 and IBM Plex Mono remain candidate families, not locked choices. Test font licensing and legibility at the final print size. The sample pages should determine the final type scale; do not shrink text to force more content onto a page.
 
 ### Visual grammar
 
@@ -278,23 +279,22 @@ Verify font licensing and legibility in print.
 
 ### Visual area guidance
 
-These are starting targets, not rigid rules:
+Prioritise the main visual and its explanatory labels. As an initial test, a Visual Concept Board may devote roughly 60–75% of the usable page to its main diagram, map or illustration; the remaining area holds title, concise explanations, legends and cross-links. On Deep Dive pages, use a more balanced mix of diagrams, worked examples and explanatory text.
 
-- Quick Decode: 65–75%.
-- Concept Spread: 60–65%.
-- Deep Dive: 50–65%.
-- Comparison pages: 60–70%.
-- Mathematical explanations: 50–60%.
+These are only prototype hypotheses. Legibility, sufficient explanation and whitespace win over filling a percentage. Do not reproduce the extreme density of some exam-revision notes when the concept needs reasoning or caveats.
 
-Legibility and explanatory value always win over filling a percentage.
+### Production of visual sketch notes
 
-### Production of visuals
+Build pages in layers rather than asking an image model to create a finished page full of text:
 
-- Use image generation for conceptual illustrations, scenes and characters.
-- Use editable vector tools (e.g. Figma/SVG) for technical diagrams, architecture, charts, processes, mathematics and exact labels.
-- Do not rely on generated art for essential technical text or exact diagram labels.
-- Test print size, contrast and grayscale legibility.
-- Keep visual elements consistent across the book.
+1. **Concept design:** decide the teaching point, reading path, hierarchy and components before drawing.
+2. **Visual rough:** use hand sketching or image generation for the central illustration, visual metaphors and supporting objects. A landscape A-series canvas is the default composition reference.
+3. **Precise construction:** create arrows, process flows, tables, charts, formulas, system architecture and labels as editable vector shapes and live text (e.g. Figma/SVG or equivalent).
+4. **Handwritten character:** add controlled hand-drawn marks, annotations and callouts without sacrificing readability.
+5. **Assembly:** compose the board in the page-layout tool, keeping a clear grid and consistent visual grammar.
+6. **Print proof:** check actual-size legibility, contrast, line weights, colour reproduction, margins, bleed and binding/gutter effects.
+
+AI-generated text and technical labels must never be trusted as final copy. Generated artwork is a component, not the finished educational page. Maintain editable source files for every technical visual.
 
 ## 9. Buzzword and technology policy
 
@@ -365,7 +365,7 @@ Provide:
 | Glossary, references and index | 18 |
 | **Total planning target** | **400** |
 
-This is an estimate, not a quota. Let the validated concept inventory and prototypes determine the final page count.
+This is an estimate, not a quota. Landscape pages provide more width for connected visual structures but do not automatically reduce page count. Let the validated concept inventory, A4-landscape prototypes, binding tests and printer quotes determine the final page count and format.
 
 ## 12. Production workflow
 
@@ -373,13 +373,16 @@ Concept-led, not illustration-led:
 
 1. Knowledge inventory and graph.
 2. Research and validation.
-3. Concept writing.
-4. Visual planning.
-5. Illustration and diagram production.
-6. Page layout.
-7. Editorial and technical QA.
-8. Reader testing.
-9. Print and publishing.
+3. Concept writing and editorial approval.
+4. Visual teaching brief and rough board.
+5. Landscape trim-size, printer and binding feasibility check.
+6. Editable diagram, illustration and visual-board production.
+7. Page layout and cross-reference assembly.
+8. Editorial, technical and print QA.
+9. Beginner/practitioner testing and revision.
+10. Print proof, publishing and launch.
+
+The printer/binding feasibility check must happen before the layout system is locked. Landscape, full-colour, large-format hardcover may require a custom printer or short-run route; do not assume that every print-on-demand service supports it.
 
 Possible tool roles:
 

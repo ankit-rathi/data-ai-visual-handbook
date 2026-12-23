@@ -14,9 +14,9 @@ The title and subtitle are provisional. The selected product direction is a hybr
 
 ## 2. Product promise and audience
 
-Create a large-format, full-colour illustrated hardcover for beginners, students, professionals, managers and technology enthusiasts. A reader should be able to open almost any page to decode a term, while also following connected concepts to build holistic understanding.
+Create a large-format, full-colour illustrated book for beginners, students, professionals, managers and technology enthusiasts. Hardcover remains preferred, subject to print feasibility. A reader should be able to open almost any page to decode a term, while also following connected concepts to build holistic understanding.
 
-The working format is English, portrait, approximately 10 × 12 inches. Around 400 pages is a planning estimate, not a fixed target. The visual direction is original hand-drawn pastel sketch-note: approachable but sophisticated, technically credible and not childish.
+**Working orientation: landscape.** Use A-series landscape proportions (~1.414:1) as the first design baseline (A4 297 × 210 mm; A3 420 × 297 mm). Prototype a physical A4-landscape page and binding dummy before locking the actual trim. Do not use 16:9 as the default physical page ratio. Around 400 pages is a planning estimate, not a fixed target. The visual direction is an original, adult-oriented hand-drawn visual-note system inspired by the one-topic-per-page, A3/poster-style approach of Meiosis Publications, but with more explanatory depth, technical precision and whitespace; do not copy their trade dress or layouts.
 
 ## 3. Governing principles
 
@@ -62,15 +62,16 @@ The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spre
 
 ## 6. Product and production choices
 
-- Formats: Quick Decode (~1 page), Concept Spread (~2 pages), Deep Dive (~4 pages), Concept Cluster (~4–8 pages); lengths are flexible.
+- Formats: Quick Decode (~1 landscape page), Visual Concept Board (~1 landscape page), Concept Spread (~2 landscape pages), Deep Dive (~4 landscape pages), Concept Cluster (~4–8 landscape pages); lengths are flexible.
 - Example environment: Everyday Bank, with Maya (customer), Arjun (operations), Sara (analyst), Ravi (data engineer) and Alex (AI engineer). Use other industries when appropriate.
 - Reusable transaction: `TXN-1042`, Customer `C-208`, ₹25,000 INR, Delhi, 10:35 AM, Completed.
-- Visuals: use vector tools for exact labels, charts, architecture and technical diagrams; generated artwork only where appropriate for creative illustrations.
-- No final artwork before the concept and visual brief are stable.
+- Visuals: use editable vector tools/live text for exact labels, charts, architecture and technical diagrams; generated artwork only for suitable creative illustrations. Build sketch-note pages in layers rather than relying on generated text.
+- Page design: landscape A-series proportion as working canvas; each page should have a clear reading path. A two-page spread must not put critical information in the gutter.
+- No final artwork before the concept and visual brief are stable. Printer, binding and trim feasibility must be checked before templates are locked.
 
 ## 7. Current status — 23 December 2026
 
-**Pilot graph validated; first concept researched and drafted.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The 16 pilot nodes and 34 supporting concepts have been reviewed; 50 prerequisite links are labelled essential/helpful and the prerequisite subgraph is acyclic. `PILOT_PLAN.md` now contains the Data vs Information research dossier, source register, manuscript draft v0.1 and visual teaching brief. The draft still needs editorial and reader review; the other 11 spreads remain unresearched.
+**Pilot graph validated; first concept researched and drafted; landscape visual direction adopted as the working baseline.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The 16 pilot nodes and 34 supporting concepts have been reviewed; 50 prerequisite links are labelled essential/helpful and the prerequisite subgraph is acyclic. `PILOT_PLAN.md` now contains the Data vs Information research dossier, source register, manuscript draft v0.1 and visual teaching brief. The draft still needs editorial and reader review; the other 11 spreads remain unresearched.
 
 The README is the authoritative roadmap. Do not infer progress beyond the statuses recorded there.
 
@@ -79,7 +80,9 @@ The README is the authoritative roadmap. Do not infer progress beyond the status
 1. Review the Data vs Information research dossier and manuscript v0.1 in `PILOT_PLAN.md`.
 2. Refine the example, wording and caveats; do not remove the context-dependent nature of the distinction.
 3. Finalise the visual teaching brief and test the spread with a beginner reader.
-4. Proceed to Concept 02: Metadata, using the same research and manuscript template.
+4. Prototype Data vs Information as an A-series landscape visual board and two-page spread; check legibility, gutter, page density and physical handling.
+5. Confirm a feasible printer/binding route before locking the trim size; then refine the page template.
+6. Proceed to Concept 02: Metadata, using the same research and manuscript template.
 5. Update `README.md` status and the graph only when actual progress or a justified dependency change occurs.
 
 ## 9. Editorial guardrails to preserve
