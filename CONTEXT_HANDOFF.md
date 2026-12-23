@@ -1,160 +1,110 @@
 # Context Handoff — The Visual Handbook of Data & AI
 
-Use this document to restore the project's context in a new ChatGPT conversation, with a collaborator, or after a long break.
+Use this file to restore the project's current context in a new conversation or with a collaborator. `README.md` is the master status tracker and should always be checked first.
 
 ## 1. Project identity
 
-I am Ankit Rathi, authoring this project under my **From Data To Decisions** brand.
+- **Author:** Ankit Rathi
+- **Brand:** From Data To Decisions
+- **Working title:** The Visual Handbook of Data & AI
+- **Provisional subtitle:** Concepts, Jargons, Technologies, Frameworks and Buzzwords Explained
+- **Tagline:** Understand the language. Visualise the concepts. Decode the technology.
 
-The current working title is:
+The title and subtitle are provisional. The selected product direction is a hybrid visual handbook: the accessibility of a visual dictionary, the depth of a conceptual textbook and the utility of a professional reference handbook.
 
-**The Visual Handbook of Data & AI**  
-*Concepts, Jargons, Technologies, Frameworks and Buzzwords Explained*
+## 2. Product promise and audience
 
-The title and subtitle are provisional. The product direction is a hybrid visual handbook.
+Create a large-format, full-colour illustrated hardcover for beginners, students, professionals, managers and technology enthusiasts. A reader should be able to open almost any page to decode a term, while also following connected concepts to build holistic understanding.
 
-## 2. What I am trying to build
+The working format is English, portrait, approximately 10 × 12 inches. Around 400 pages is a planning estimate, not a fixed target. The visual direction is original hand-drawn pastel sketch-note: approachable but sophisticated, technically credible and not childish.
 
-I want to create a large-format, full-colour, illustrated hardcover that helps beginners, students, professionals, managers and technology enthusiasts understand Data and AI.
+## 3. Governing principles
 
-It should combine:
-
-- The accessibility of a visual dictionary.
-- The depth of a conceptual textbook.
-- The usability of a professional reference handbook.
-
-A reader should be able to open any page and understand a concept, look up a jargon term, or follow connected concepts to build holistic understanding.
-
-## 3. The two most important principles
-
-1. **Concepts must build on one another.** The book should not be a collection of isolated definitions. It must develop a coherent understanding through prerequisites, relationships and applications.
-2. **The book must be timeless and concept-first.** Explain enduring ideas, then connect them to current Data and AI terminology, technologies, frameworks and buzzwords. Readers should understand the concept beneath the language.
-
-The default teaching sequence is:
-
-**Problem → Concept → Mechanism → Application → Terminology → Connections**
-
-The book needs two reader journeys:
-
-- A progressive learning path through prerequisites.
-- A reference path from a jargon term or acronym to its underlying concept.
-
-## 4. Product and visual direction
-
-- English.
-- Large-format portrait hardcover, provisionally 10 × 12 inches.
-- Full colour.
-- Hand-drawn pastel sketch-note aesthetic.
-- Approachable but sophisticated; not childish.
-- Concept maps, mind maps, comparisons, technical diagrams, visual vocabulary, process illustrations, charts and mathematical visualisations.
-- Original visual identity. Do not copy another publisher's layouts, trade dress or artwork.
-- Visuals must teach, not merely decorate.
-- Use vector tools for precise technical diagrams and exact labels; generated artwork for suitable creative illustrations.
-
-The product bible contains the detailed palette, typography, diagram grammar, writing rules, QA scorecard and production workflow.
-
-## 5. Knowledge architecture
-
-The proposed nine domains are:
-
-1. Foundations of Data.
-2. Computing and Technology.
-3. Data Engineering.
-4. Data Architecture and Management.
-5. Analytics and Statistics.
-6. Machine Learning.
-7. Generative AI.
-8. Agentic AI.
-9. Trust and the Future.
-
-Approximately 380 entries and 400 pages are planning estimates only. Do not treat them as quotas.
+1. Concepts build on concepts; entries must not become isolated definitions.
+2. Explain the problem and idea before jargon, acronyms and buzzwords.
+3. Prioritise durable principles, then connect them to current technologies and industry language.
+4. Explain mechanisms, examples, assumptions, limitations and trade-offs.
+5. Support progressive depth for beginners and practitioners.
+6. Use visuals to teach, not decorate.
+7. Treat AI as a production aid, not the source of truth; human technical and editorial review is required.
 
 The conceptual backbone is:
 
 **Reality → Representation → Evidence → Intelligence → Decision → Action → Outcome → Learning**
 
-The next major intellectual task is to build a **Concept Knowledge Graph** before drafting the complete book. Each concept should have a canonical name, aliases, domain, plain-English explanation, problem, prerequisites, related concepts, mechanism, applications, associated terminology, examples, depth, timelessness, confidence and sources.
+## 4. Repository structure — keep five Markdown files
 
-Use explicit relationship types such as prerequisite, builds on, part of, enables, applied in, alternative to, contrasts with, implemented by, also called and evaluated by.
+- `README.md` — end-to-end roadmap, current status and next action.
+- `PROJECT_BIBLE.md` — product, audience, editorial standards, visual identity and quality rules.
+- `KNOWLEDGE_ARCHITECTURE.md` — nine domains, concept types, graph relationships, navigation and pilot nodes.
+- `PILOT_PLAN.md` — 12-spread pilot, research dossier, writing and validation workflow.
+- `CONTEXT_HANDOFF.md` — this portable summary.
 
-## 6. Entry formats
+Do not add a new Markdown file for each conversation or concept by default. Update these five core files. Add separate working assets only when the pilot needs them.
 
-- Quick Decode: approximately 1 page.
-- Concept Spread: approximately 2 pages.
-- Deep Dive: approximately 4 pages.
-- Concept Cluster: approximately 4–8 pages.
+## 5. Knowledge architecture
 
-Variable length is intentional. Do not give every term equal depth.
+There are nine navigation domains:
 
-## 7. Pilot
+1. Foundations of Data and Information.
+2. Computing and Software Foundations.
+3. Data Engineering and Platforms.
+4. Data Architecture, Governance and Management.
+5. Analytics, Statistics and Decision Science.
+6. Machine Learning.
+7. Generative AI and Foundation Models.
+8. Agentic Systems and AI Applications.
+9. Trust, Risk and Responsible Use.
 
-The current proposal is a 24-page prototype with 12 two-page concept spreads:
+Domains are homes, not silos. Each concept should have one primary domain and meaningful cross-links. The graph uses a lightweight concept record and typed relationships. Prerequisite links are directed and should form an acyclic graph; semantic links may be bidirectional or cyclic.
 
-1. Data vs Information.
-2. Metadata.
-3. SQL.
-4. ETL vs ELT.
-5. Data Mesh.
-6. Data Quality.
-7. Correlation vs Causation.
-8. Overfitting.
-9. Embeddings.
-10. Transformer and Attention.
-11. RAG.
-12. AI Agent.
+The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spreads compare two distinct concepts, so do not count a spread as a single concept. The architecture file contains the node list and dependency hypotheses.
 
-Also test a one-page Quick Decode and a four-page Deep Dive format. Adjust total page count if necessary.
+## 6. Product and production choices
 
-The pilot should validate conceptual structure, writing, visual identity, page formats, cross-references, print legibility and reader comprehension.
+- Formats: Quick Decode (~1 page), Concept Spread (~2 pages), Deep Dive (~4 pages), Concept Cluster (~4–8 pages); lengths are flexible.
+- Example environment: Everyday Bank, with Maya (customer), Arjun (operations), Sara (analyst), Ravi (data engineer) and Alex (AI engineer). Use other industries when appropriate.
+- Reusable transaction: `TXN-1042`, Customer `C-208`, ₹25,000 INR, Delhi, 10:35 AM, Completed.
+- Visuals: use vector tools for exact labels, charts, architecture and technical diagrams; generated artwork only where appropriate for creative illustrations.
+- No final artwork before the concept and visual brief are stable.
 
-## 8. Examples and characters
+## 7. Current status — 23 December 2026
 
-A fictional Everyday Bank can provide reusable examples:
+**Foundation established; pilot graph validation is in progress.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The pilot graph is seeded, but its dependency edges, missing support concepts and prerequisite cycles have not yet been fully checked. No pilot research dossiers or manuscripts have been completed yet.
 
-- Maya — customer.
-- Arjun — bank operations.
-- Sara — data analyst.
-- Ravi — data engineer.
-- Alex — AI engineer.
+The README is the authoritative roadmap. Do not infer progress beyond the statuses recorded there.
 
-Example transaction: `TXN-1042`, customer `C-208`, ₹25,000 INR, Delhi, 10:35 AM, Completed.
+## 8. Next actions
 
-Use other industries when they provide a better example. Do not force banking into every concept. Distinguish unusual activity from confirmed fraud, and prediction from decision and outcome.
+1. Validate the 16 pilot nodes and supporting foundations in `KNOWLEDGE_ARCHITECTURE.md`.
+2. Label each prerequisite as essential or helpful, confirm edge direction and resolve missing or duplicate concepts.
+3. Check the prerequisite subgraph for cycles.
+4. Mark graph validation complete in `README.md`.
+5. Start the Data vs Information research dossier using the template in `PILOT_PLAN.md`, then proceed in dependency-aware order.
 
-## 9. Editorial and research standards
+## 9. Editorial guardrails to preserve
 
-Central principle:
+- Data is not necessarily meaningless; context and interpretation matter.
+- Metadata is broader than schema; schema describes structure and constraints.
+- SQL is a language, not a database.
+- ETL and ELT differ in transformation placement/timing; real systems may combine both.
+- Data Mesh is a sociotechnical approach, not a product or database.
+- Data quality is fitness for a stated use, not an absolute score.
+- Correlation does not by itself establish causation.
+- Overfitting, data leakage and distribution shift are distinct problems.
+- A vector is not automatically an embedding; geometric similarity is not guaranteed human semantic equivalence.
+- Attention is a mechanism; Transformer is an architecture.
+- RAG uses retrieval and generation; vector search is one possible retrieval method, not a requirement in every design.
+- Agent definitions vary; distinguish agentic behaviour from fixed workflows and simple tool calls.
+- MCP is a protocol/interface topic, not another name for agents or tool use.
+- Keep prediction, decision, action and outcome distinct.
 
-**Make complex ideas feel simple without making the underlying ideas simplistic.**
+## 10. How a collaborator or assistant should proceed
 
-Use first-principles explanations, simple precise English, active voice, meaningful examples and technically accurate diagrams. Explain acronyms on first use. Explain where analogies break. Include assumptions, limitations and trade-offs.
-
-Treat buzzwords critically: distinguish genuine new ideas from renamed old concepts, marketing language, ambiguous terminology and emerging ideas. Date-check evolving claims.
-
-Prioritise original research, foundational textbooks, standards, official specifications and documentation. Record definition and foundational sources, current source, publication date, last checked date, confidence and review requirement.
-
-AI can accelerate research and production labour, but is not the source of truth. Human technical and editorial approval is required.
-
-## 10. What to read in the repository
-
-- `README.md`: overview and repository map.
-- `PROJECT_BIBLE.md`: full product and editorial constitution.
-- `KNOWLEDGE_ARCHITECTURE.md`: concept graph, domains and terminology system.
-- `PILOT_PLAN.md`: prototype scope and validation workflow.
-- This file: concise context restoration.
-
-## 11. How a new collaborator or assistant should proceed
-
-1. Read this file and `README.md`.
-2. Read `PROJECT_BIBLE.md` for the full product rules.
-3. Read `KNOWLEDGE_ARCHITECTURE.md` before adding or writing concepts.
-4. Read `PILOT_PLAN.md` before proposing prototype work.
-5. Preserve the two governing principles: connected conceptual progression and timeless concept-first teaching.
-6. Do not silently change established decisions. If proposing a change, state the reason and impact.
-7. Keep the repository lean. Update these core files rather than creating many small documents.
-8. Separate confirmed decisions from provisional assumptions.
-9. Do not start with artwork. Start with the concept and what the reader must understand.
-
-## 12. Suggested opening prompt for a new conversation
-
-> I am continuing work on The Visual Handbook of Data & AI. Please read the attached repository Markdown files as the source of truth. Preserve the product direction and the two governing principles: concepts must build on one another for holistic understanding, and the book must be timeless and concept-first while connecting foundational ideas to current Data and AI jargon. Do not re-open settled decisions unless there is a strong reason. Help me continue from the current project status, starting with the Concept Knowledge Graph and pilot when appropriate. Clearly distinguish established decisions from proposals.
+1. Read `README.md` first and continue from its current active phase.
+2. Read the relevant sections of `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `PILOT_PLAN.md` before making changes.
+3. Preserve the concept-first, connected and timeless teaching principles.
+4. Distinguish established decisions from working hypotheses and open questions.
+5. Do not re-open settled decisions without evidence from the pilot.
+6. Keep the repository to five core Markdown files; update existing files.
+7. Do not claim a graph, source dossier or pilot is validated until its stated exit criteria are met.

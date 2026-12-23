@@ -1,775 +1,516 @@
-# Knowledge Architecture
-## The Visual Handbook of Data & AI
+# Knowledge Architecture — The Visual Handbook of Data & AI
 
-**Version:** 0.2  
-**Status:** Pilot knowledge graph — initial architecture  
-**Project:** The Visual Handbook of Data & AI  
-**Brand:** From Data To Decisions  
-**Author:** Ankit Rathi
+**Version:** 1.0 working baseline  
+**Purpose:** Define what the handbook covers, how concepts connect, and how readers move between learning and reference.  
+**Companion:** `PROJECT_BIBLE.md` defines the book and editorial rules; `PILOT_PLAN.md` defines the first test of this architecture.
 
----
+## 1. The architecture in brief
 
-# 1. Purpose
+Build one connected map of Data and AI. Give every important idea a clear home, explain it from first principles, connect it to related ideas, and make it findable by either its concept or its industry name.
 
-This document defines the knowledge architecture of *The Visual Handbook of Data & AI*.
+The architecture must be **comprehensive in coverage, selective in depth, and simple to maintain**. It is an editorial tool, not an attempt to model all of computer science as a formal ontology.
 
-It establishes:
+### The governing rules
 
-- The conceptual domains covered by the handbook.
-- The foundational concepts that support advanced topics.
-- The relationships and dependencies between concepts.
-- The terminology, acronyms and buzzwords associated with concepts.
-- The learning pathways through the knowledge universe.
-- The structure for researching and writing individual concepts.
+1. **Concept before label.** Explain the problem and underlying idea before the jargon, acronym, product or buzzword.
+2. **Prerequisites before complexity.** Advanced concepts must connect to the knowledge they depend on.
+3. **One idea, one canonical home.** Give a concept one primary entry and use aliases and cross-references rather than duplicate definitions.
+4. **Distinguish concepts that are often bundled.** A shared page or spread does not make two ideas the same concept.
+5. **Principles before products.** Explain durable mechanisms before tools and implementations.
+6. **Depth follows value.** A term may receive a short decode, a concept spread or a deeper treatment; coverage does not mean equal page space.
+7. **Show meaningful connections.** Links should explain a prerequisite, composition, application, contrast or implementation—not merely say “related”.
+8. **Make uncertainty visible.** Separate established knowledge from evolving practice, disputed terminology and marketing claims.
+9. **Keep the model lightweight.** Maintain a small set of fields and relationship types. Add complexity only when it solves a recurring editorial problem.
 
-The objective is to build a connected knowledge system rather than a collection of isolated definitions.
+## 2. The conceptual backbone
 
-A reader should be able to open any page and understand a concept, but should also be able to follow a coherent learning journey from foundational ideas to advanced applications.
+Use this chain as the book's organising lens:
 
-## The central principle
+**Reality → Representation → Evidence → Intelligence → Decision → Action → Outcome → Learning**
 
-**Teach the concept. Explain the mechanism. Connect the terminology. Demonstrate the application.**
-
-The book should remain useful even when today's technologies, products and buzzwords become outdated.
-
----
-
-# 2. Governing Principles
-
-Every concept and entry must follow these principles.
-
-## 2.1 Conceptual progression
-
-Concepts must build upon one another.
-
-An advanced concept should connect to the foundational ideas that make it understandable.
-
-For example:
-
-Reality → Observation → Data → Information → Representation → Embedding → Similarity Search → RAG
-
-The reader should understand why each idea exists before encountering the next one.
-
-## 2.2 Concept-first teaching
-
-Explain the underlying problem and idea before introducing its technical terminology.
-
-For example, before explaining embeddings:
-
-1. Computers need numerical representations to work with different kinds of information.
-2. A vector is an ordered collection of numbers.
-3. A model can learn to represent items as vectors.
-4. These learned representations are called embeddings.
-5. Embeddings can support similarity search, recommendations and retrieval-augmented generation.
-
-The terminology should become meaningful because the reader understands the concept.
-
-## 2.3 Timeless knowledge
-
-Prioritise enduring principles over transient tools and products.
-
-Distinguish between:
-
-- Foundational concepts.
-- Established technical mechanisms.
-- Evolving technologies and architectures.
-- Emerging terminology.
-- Marketing language and industry buzzwords.
-
-A technology may become obsolete while the underlying concept remains relevant.
-
-## 2.4 Modern industry relevance
-
-The book must help readers understand the language used in contemporary Data and AI discussions.
-
-Connect foundational concepts to:
-
-- Industry terminology.
-- Technical acronyms.
-- Popular frameworks.
-- Architecture patterns.
-- Emerging technologies.
-- Commonly used buzzwords.
-
-## 2.5 Connected understanding
-
-Every concept should identify its:
-
-- Prerequisites.
-- Related concepts.
-- Building blocks.
-- Applications.
-- Contrasting concepts.
-- Associated terminology.
-
-## 2.6 Progressive depth
-
-Explanations should be accessible to beginners while providing enough technical depth for practitioners.
-
-## 2.7 Visual explanation
-
-Visuals must explain mechanisms, relationships, processes or comparisons. They should not merely decorate the page.
-
-## 2.8 Intellectual honesty
-
-Explain assumptions, limitations, trade-offs and uncertainty.
-
-A popular term is not necessarily a precise scientific concept. A technology is not automatically a solution simply because it is widely adopted.
-
----
-
-# 3. The Handbook's Knowledge Universe
-
-The handbook is organised into nine thematic domains.
-
-These domains provide navigational structure, not isolated silos. Concepts can connect across multiple domains.
-
-| ID | Domain | Indicative entries | Primary focus |
-|---|---|---:|---|
-| D01 | Foundations of Data | 35 | Reality, data, information, metadata, entities and representation |
-| D02 | Computing and Technology | 35 | Computing, algorithms, programming, systems, APIs and networks |
-| D03 | Data Engineering | 55 | Databases, SQL, pipelines, processing, storage and cloud |
-| D04 | Data Architecture and Management | 45 | Architecture, governance, Data Mesh, quality, lineage and contracts |
-| D05 | Analytics and Statistics | 45 | Probability, inference, experimentation, visualisation and forecasting |
-| D06 | Machine Learning | 50 | Models, learning, features, neural networks and optimisation |
-| D07 | Generative AI | 50 | Language models, Transformers, embeddings, RAG and generation |
-| D08 | Agentic AI | 35 | Agents, tools, planning, memory, orchestration and multi-agent systems |
-| D09 | Trust and the Future | 30 | Explainability, privacy, fairness, evaluation and governance |
-| | **Total** | **380** | Indicative, not a fixed quota |
-
-The final number of entries should emerge from the knowledge inventory and editorial review.
-
-## 3.1 Three knowledge categories
-
-Every concept should also be classified by its expected longevity.
-
-**Evergreen foundations**
-
-Examples: data, information, algorithms, probability, vectors, databases.
-
-These should receive durable explanations and rarely need substantive revision.
-
-**Evolving technologies**
-
-Examples: Spark, Kafka, Data Mesh, Transformers, vector databases, RAG.
-
-Explain the underlying principles separately from current implementations.
-
-**Emerging terminology**
-
-Examples: Agentic AI, autonomous enterprise, AI-powered workflows.
-
-Explain what the term means, whether it has an accepted definition, how it is used and what limitations or ambiguities exist.
-
----
-
-# 4. Concept Knowledge Graph
-
-## 4.1 What is the graph?
-
-The Concept Knowledge Graph represents the relationships between ideas in Data and AI.
-
-It is the intellectual backbone of the handbook.
-
-It should support two complementary reader journeys.
-
-### Learning Path
-
-A progressive journey from foundational ideas to advanced concepts.
-
-For example:
-
-Data → Information → Representation → Vectors → Embeddings → Similarity Search → RAG
-
-### Reference Path
-
-A reader can search for an unfamiliar term and find its underlying concept.
-
-For example:
-
-RAG → Retrieval-Augmented Generation → Retrieval + Language Models + Context → Embeddings and Similarity Search
-
-The graph must support both directions.
-
-## 4.2 What counts as a concept?
-
-A concept is an independently meaningful idea, mechanism, principle, architecture or technical abstraction that deserves an explanation.
-
-Not every acronym or popular term deserves its own concept node.
-
-For example:
-
-- ETL and ELT represent distinct pipeline patterns and deserve explanations.
-- SQL is a language and deserves its own entry.
-- A vector and an embedding are related but distinct concepts.
-- Attention is a mechanism.
-- Transformer is an architecture.
-- Agentic AI is an evolving umbrella term; AI agents are the more concrete systems to explain.
-
-## 4.3 Relationship types
-
-Use the following relationship types.
-
-| Relationship | Meaning | Example |
+| Stage | What it asks | Typical concepts |
 |---|---|---|
-| Prerequisite | One concept helps establish another | Vector → Embedding |
-| Builds upon | A concept extends a foundational idea | Embedding → Similarity Search |
-| Part of | One concept is a component of another | Attention → Transformer |
-| Contrasts with | Concepts must be distinguished | ETL ↔ ELT |
-| Implements | A technology implements a concept | SQL engine → Query processing |
-| Applies to | A concept is used in an application | Embedding → Recommendations |
-| Enables | One concept makes another possible or practical | Retrieval → RAG |
-| Related to | Meaningful association without strict dependency | Data Quality ↔ Data Governance |
+| Reality | What exists or happens? | Events, entities, people, processes, observations |
+| Representation | How do we describe it in a form we can store or process? | Data, information, metadata, schemas, models, vectors |
+| Evidence | How do we know the representation is useful and trustworthy? | Measurement, quality, provenance, statistics, uncertainty |
+| Intelligence | What can we infer, predict, classify, generate or understand? | Analytics, machine learning, language models, retrieval |
+| Decision | What should be done, given objectives and constraints? | Metrics, policies, optimisation, judgement, risk |
+| Action | How is a decision carried out? | Applications, APIs, workflows, automation, agents |
+| Outcome | What changed and how do we assess the result? | Performance, impact, cost, risk, user outcome |
+| Learning | What should be corrected or improved next? | Feedback, evaluation, monitoring, adaptation, governance |
 
-**Important:** Prerequisite relationships must be distinguished from general associations. A concept may be related to another without requiring it as prior knowledge.
+This is a map, not a mandatory linear chapter order. Many topics span multiple stages. Use it to reveal connections and help readers understand why a technology or practice exists.
 
----
+## 3. Knowledge domains and coverage map
 
-# 5. Concept Knowledge Graph — Pilot v0.1
+The nine domains are **navigation homes**, not isolated silos. Assign each concept one primary domain, then cross-link it to the others it meaningfully supports. The coverage below is intentionally broad; it is a scope guide, not a quota or a final table of contents.
 
-The initial graph covers the 12 proposed pilot entries and the supporting concepts required to explain them.
+### 1. Foundations of Data and Information
 
-Node identifiers are stable working identifiers. They should be retained when updating concept names or descriptions.
+**Central question:** How do we describe the world so that people and systems can reason about it?
 
-## 5.1 Foundational concepts
+- Reality, events, observation and measurement.
+- Entities, attributes, relationships, identifiers and reference values.
+- Data, information, knowledge and context.
+- Data types, values, units, formats, encoding and representation.
+- Metadata, schemas, semantics, definitions, taxonomies and ontologies.
+- Time, timestamps, granularity, missing values and uncertainty.
+- Structured, semi-structured and unstructured data.
 
-| ID | Concept | Primary domain | Description |
-|---|---|---|---|
-| FND-01 | Reality and Events | Foundations | Events, entities and states in the world that can be observed. |
-| FND-02 | Observation and Measurement | Foundations | Noticing, recording or assigning values to aspects of reality. |
-| FND-03 | Entity | Foundations | A distinguishable thing about which information can be represented. |
-| FND-04 | Data | Foundations | Recorded representations of observations, entities or events. |
-| FND-05 | Information | Foundations | Data interpreted in context to convey meaning relevant to a purpose. |
-| FND-06 | Metadata | Foundations | Data describing other data, including its structure, meaning, origin and ownership. |
-| FND-07 | Representation and Encoding | Computing | Ways information is expressed for storage, transmission and processing. |
-| FND-08 | Schema | Foundations | A declared structure and set of rules for organising and interpreting data. |
-| CMP-01 | Algorithm | Computing | A defined procedure for solving a problem or performing a computation. |
-| CMP-02 | Query | Computing | A request to retrieve, filter, combine or otherwise ask questions of data. |
-| DE-01 | Database | Data Engineering | An organised system for storing and managing data. |
-| DE-02 | Data Transformation | Data Engineering | Changing data structure, format, granularity or values for a purpose. |
-| DE-03 | Data Store and Analytical Warehouse | Data Engineering | Environments in which data is retained and made available for use. |
-| DE-04 | Data Pipeline | Data Engineering | A repeatable flow that moves and/or transforms data between systems. |
-| DA-01 | Data Domain | Architecture | An area of business or operational responsibility grouping related concepts and data. |
-| DA-02 | Domain Ownership | Architecture | Responsibility for the meaning, quality, lifecycle and use of domain data. |
-| DA-03 | Data Product | Architecture | A managed data asset with defined consumers, interfaces, quality expectations and ownership. |
-| DA-04 | Self-Service Data Platform | Architecture | Shared capabilities enabling teams to build and use data products. |
-| DA-05 | Federated Computational Governance | Architecture | Shared policies and standards combined with distributed responsibility and automation. |
-| DQ-02 | Data Quality Dimensions | Architecture | Lenses for assessing quality, such as accuracy, completeness, validity, consistency, uniqueness and timeliness. |
-| DQ-03 | Data Validation | Data Engineering | Checks comparing data against defined rules or expectations. |
-| STAT-01 | Statistical Relationship | Analytics | A pattern of association or dependence observed between variables. |
-| ML-01 | Model | Machine Learning | A simplified representation or learned function used to describe, explain, predict or generate outcomes. |
-| ML-02 | Model Training | Machine Learning | Adjusting model parameters using data or experience according to an objective. |
-| ML-03 | Generalisation | Machine Learning | A model's ability to perform usefully on relevant data beyond its training examples. |
-| ML-05 | Vector | Machine Learning | An ordered collection of numbers representing a point or direction in a mathematical space. |
-| GEN-01 | Neural Network | Machine Learning | A model architecture made of connected computational units with learned parameters. |
-| GEN-04 | Language Model | Generative AI | A model that learns patterns in language and assigns probabilities to or generates sequences of tokens. |
-| GEN-05 | Information Retrieval | Generative AI | Finding and ranking information relevant to an information need. |
-| GEN-06 | Similarity Search | Generative AI | Finding items whose representations are close under a chosen similarity or distance measure. |
-| AG-02 | Tool Use | Agentic AI | Invoking external functions, services or interfaces to perform actions or obtain information. |
-| AG-03 | Planning | Agentic AI | Selecting and ordering actions to move from a current state towards a goal. |
-| AG-04 | Feedback Loop | Agentic AI | Using observed outcomes to influence subsequent actions or adjustments. |
+### 2. Computing and Software Foundations
 
-## 5.2 Pilot concept nodes
+**Central question:** What does a computer do with information, and how do software systems work together?
 
-| ID | Concept | Primary domain | Description |
-|---|---|---|---|
-| FND-06 | Metadata | Foundations | Data that describes other data. |
-| DE-05 | SQL | Data Engineering | A declarative language used to define, query and manipulate data in relational systems. |
-| DE-06 | ETL | Data Engineering | Extract, Transform, Load: transform data before loading it into the target store. |
-| DE-07 | ELT | Data Engineering | Extract, Load, Transform: load data into the target environment before transforming it there. |
-| DA-06 | Data Mesh | Architecture | A sociotechnical approach based on domain ownership, data as a product, self-service platform and federated computational governance. |
-| DQ-01 | Data Quality | Architecture | The fitness of data for a defined use, assessed against explicit expectations. |
-| STAT-02 | Correlation | Analytics | A statistical measure of the direction and strength of association under a specified definition. |
-| STAT-03 | Causation | Analytics | A cause-and-effect relationship in which changes to one factor produce changes in another under stated conditions. |
-| ML-04 | Overfitting | Machine Learning | When a model fits idiosyncrasies or noise in training data and performs less well on new data. |
-| ML-06 | Embedding | Machine Learning | A learned numerical representation mapping an item into a vector space. |
-| GEN-02 | Attention | Generative AI | A mechanism computing context-dependent weights so a model can prioritise parts of an input. |
-| GEN-03 | Transformer | Generative AI | A neural-network architecture built around attention and related components. |
-| GEN-07 | Retrieval-Augmented Generation (RAG) | Generative AI | A system pattern retrieving relevant external information and supplying it to a generative model. |
-| AG-01 | AI Agent | Agentic AI | A system using a model or policy to pursue a goal by selecting actions, often using tools and environmental feedback. |
+- Digital systems, bits, bytes, binary and number representation.
+- Hardware, memory, storage, operating systems and processes.
+- Programming languages, algorithms, data structures and complexity.
+- Software, applications, services, components and interfaces.
+- Networks, the internet, protocols, requests and responses.
+- APIs, messaging, integration and event-driven communication.
+- Distributed systems, concurrency, availability and failure.
+- Cloud computing, containers, virtualisation and serverless patterns.
+- Foundational security concepts: identity, authentication, authorisation and encryption.
 
-**Note:** Data vs Information is one pilot entry covering two foundational concepts. Transformer and Attention is another combined entry covering two distinct nodes.
+### 3. Data Engineering and Platforms
 
----
+**Central question:** How is data collected, stored, transformed, moved and made usable at scale?
 
-# 6. Pilot Entry Mapping
+- Files, object storage, databases and database management systems.
+- Relational and non-relational data stores; operational and analytical workloads.
+- Data modelling, tables, keys, constraints, indexes and transactions.
+- Query languages and SQL.
+- Ingestion, extraction, transformation, loading and ELT patterns.
+- Batch, streaming, events and change data capture.
+- Pipelines, orchestration, scheduling, dependencies and retries.
+- Warehouses, lakes, lakehouses and analytical platforms.
+- Data formats, partitioning, compression and table formats.
+- Distributed processing, query engines and scalable computation.
+- Messaging and streaming platforms; caching and performance basics.
+- Reliability, testing, deployment and operational monitoring of data systems.
 
-| Pilot entry | Canonical concept nodes | Teaching spine |
-|---|---|---|
-| Data vs Information | FND-04, FND-05 | Observation → Data → Interpretation in context |
-| Metadata | FND-06 | Data → Description of data → Metadata |
-| SQL | DE-05 | Query → Database → Schema → SQL |
-| ETL vs ELT | DE-06, DE-07 | Transformation → Pipeline → Placement of transformation |
-| Data Mesh | DA-06 | Domain → Ownership → Data Product → Platform → Governance |
-| Data Quality | DQ-01 | Fitness for use → Dimensions → Validation |
-| Correlation vs Causation | STAT-02, STAT-03 | Statistical association → Causal reasoning |
-| Overfitting | ML-04 | Model → Training → Generalisation → Overfitting |
-| Embeddings | ML-06 | Representation → Vector → Learned embedding |
-| Transformer and Attention | GEN-02, GEN-03 | Neural Networks → Attention → Transformer |
-| RAG | GEN-07 | Language Model + Retrieval + Context → RAG |
-| AI Agent | AG-01 | Model + Tools + Planning + Feedback → Agent |
+### 4. Data Architecture, Governance and Management
 
----
+**Central question:** How should data capabilities be organised, owned, described, shared and controlled?
 
-# 7. Prerequisite Relationships
+- Data architecture, system boundaries and architecture patterns.
+- Domains, domain ownership and accountability.
+- Data products, product interfaces and consumer expectations.
+- Data Mesh principles and implementation realities.
+- Data Fabric and related integration/metadata approaches.
+- Self-service platforms and federated computational governance.
+- Data contracts, interoperability and shared standards.
+- Data catalogues, business glossaries, lineage and provenance.
+- Data quality, validation, profiling, observability and issue management.
+- Master data, reference data, lifecycle, retention and archival.
+- Access control, stewardship, privacy and policy enforcement.
 
-An arrow A → B means that A is useful or necessary foundational knowledge before B.
+### 5. Analytics, Statistics and Decision Science
 
-It does not imply that B is impossible to understand without every prerequisite in every context.
+**Central question:** How do we turn observations into evidence, insight and better decisions?
 
-| Prerequisite | Concept |
-|---|---|
-| FND-01 | FND-02 |
-| FND-01 | FND-03 |
-| FND-02 | FND-04 |
-| FND-03 | FND-04 |
-| FND-07 | FND-04 |
-| FND-04 | FND-05 |
-| FND-04 | FND-06 |
-| FND-07 | FND-08 |
-| FND-04 | FND-08 |
-| FND-04 | DE-01 |
-| FND-08 | DE-01 |
-| CMP-02 | DE-05 |
-| DE-01 | DE-05 |
-| FND-08 | DE-05 |
-| FND-04 | DE-02 |
-| CMP-01 | DE-02 |
-| DE-02 | DE-04 |
-| DE-03 | DE-04 |
-| DE-02 | DE-06 |
-| DE-04 | DE-06 |
-| DE-02 | DE-07 |
-| DE-04 | DE-07 |
-| DA-01 | DA-02 |
-| DA-01 | DA-03 |
-| DA-02 | DA-03 |
-| FND-04 | DA-03 |
-| FND-06 | DA-03 |
-| DQ-01 | DA-03 |
-| DE-03 | DA-04 |
-| DE-04 | DA-04 |
-| DA-01 | DA-05 |
-| DA-02 | DA-05 |
-| DA-01 | DA-06 |
-| DA-02 | DA-06 |
-| DA-03 | DA-06 |
-| DA-04 | DA-06 |
-| DA-05 | DA-06 |
-| FND-04 | DQ-01 |
-| DQ-01 | DQ-02 |
-| DQ-01 | DQ-03 |
-| DQ-02 | DQ-03 |
-| FND-08 | DQ-03 |
-| FND-02 | STAT-01 |
-| FND-04 | STAT-01 |
-| STAT-01 | STAT-02 |
-| STAT-01 | STAT-03 |
-| FND-04 | ML-01 |
-| CMP-01 | ML-01 |
-| ML-01 | ML-02 |
-| FND-04 | ML-02 |
-| ML-02 | ML-03 |
-| ML-01 | ML-03 |
-| ML-02 | ML-04 |
-| ML-03 | ML-04 |
-| FND-07 | ML-05 |
-| ML-05 | ML-06 |
-| ML-01 | ML-06 |
-| ML-01 | GEN-01 |
-| CMP-01 | GEN-01 |
-| GEN-01 | GEN-02 |
-| GEN-01 | GEN-03 |
-| GEN-02 | GEN-03 |
-| ML-01 | GEN-04 |
-| FND-04 | GEN-04 |
-| FND-04 | GEN-05 |
-| CMP-02 | GEN-05 |
-| ML-05 | GEN-06 |
-| GEN-04 | GEN-07 |
-| GEN-05 | GEN-07 |
-| ML-06 | GEN-07 |
-| GEN-06 | GEN-07 |
-| CMP-01 | AG-02 |
-| CMP-01 | AG-03 |
-| ML-01 | AG-03 |
-| FND-02 | AG-04 |
-| ML-01 | AG-01 |
-| AG-02 | AG-01 |
-| AG-03 | AG-01 |
-| AG-04 | AG-01 |
+- Descriptive, diagnostic, predictive and prescriptive analytics.
+- Measurement, metrics, indicators and data visualisation.
+- Probability, distributions, sampling and descriptive statistics.
+- Statistical inference, estimation, confidence intervals and hypothesis tests.
+- Correlation, regression, causation and causal inference.
+- Experiments, A/B tests, observational studies and bias.
+- Forecasting, time series and uncertainty.
+- Segmentation, optimisation and decision analysis.
+- Communication of evidence, uncertainty and analytical results.
 
-The graph should be refined as the manuscript reveals missing or unnecessary dependencies.
+### 6. Machine Learning
 
----
+**Central question:** How can systems learn patterns from data and use them to make predictions or decisions?
 
-# 8. Important Semantic Relationships
+- AI, machine learning, deep learning and learning paradigms.
+- Problem framing, labels, features and training examples.
+- Supervised, unsupervised, semi-supervised and reinforcement learning.
+- Training, validation, test data and cross-validation.
+- Models, parameters, objectives, loss functions and optimisation.
+- Generalisation, overfitting, underfitting and regularisation.
+- Bias–variance, leakage, distribution shift and model drift.
+- Classification, regression, clustering and dimensionality reduction.
+- Trees, ensembles, neural networks and representation learning.
+- Embeddings and vector representations (with links to Generative AI).
+- Evaluation metrics, calibration, monitoring and deployment basics.
 
-These relationships enrich understanding but do not necessarily define learning prerequisites.
+### 7. Generative AI and Foundation Models
 
-| Relationship | From | To | Explanation |
-|---|---|---|---|
-| Contrasts with | ETL | ELT | The sequence and location of transformation differ. |
-| Contrasts with | Correlation | Causation | Association and causal effect are different claims. |
-| Part of | Attention | Transformer | Attention is central to Transformer architectures, but a Transformer contains more than attention. |
-| Commonly implemented by | Transformer | Language Model | Many modern language models use Transformer architectures; the terms are not synonymous. |
-| Applied in | Embedding | Similarity Search | Embeddings can provide vectors for similarity calculations. |
-| Enables | Embedding | RAG | Embeddings often support semantic retrieval in RAG systems. |
-| Uses | RAG | Language Model | Retrieved information is supplied as context to a generative model. |
-| Uses | AI Agent | Tool Use | Tool invocation is common but not mandatory for every definition of an agent. |
-| Uses | AI Agent | Planning | Planning may be explicit or implicit. |
-| Uses | AI Agent | Feedback Loop | Observations can inform subsequent actions. |
+**Central question:** How do models learn broad patterns and generate or transform content?
 
----
+- Artificial neural networks and sequence modelling foundations.
+- Tokens, tokenisation, language modelling and next-token prediction.
+- Attention, self-attention and Transformer architecture.
+- Pre-training, fine-tuning, instruction tuning and alignment approaches.
+- Large language models, foundation models and multimodal models.
+- Context windows, positional information, prompting and decoding.
+- Sampling, temperature and generation controls.
+- Embeddings, semantic search, information retrieval and vector search.
+- Retrieval-Augmented Generation (RAG) and grounding approaches.
+- Model limitations, hallucinations, evaluation and factuality.
+- Applications, model adaptation, inference cost and system design.
 
-# 9. Terminology and Alias Map
+### 8. Agentic Systems and AI Applications
 
-Terminology should lead readers to canonical concepts rather than remain isolated in a glossary.
+**Central question:** How can AI systems use tools, state and feedback to carry out multi-step tasks?
 
-| Term | Canonical destination | Editorial note |
-|---|---|---|
-| ETL | DE-06 | Extract, Transform, Load |
-| ELT | DE-07 | Extract, Load, Transform |
-| SQL | DE-05 | SQL is a language, not a database. |
-| Data Mesh | DA-06 | Sociotechnical architecture, not a product or storage technology. |
-| Data Product | DA-03 | Core Data Mesh concept, but relevant beyond Data Mesh. |
-| Data Quality Dimensions | DQ-02 | Examples include accuracy, completeness and timeliness. |
-| Correlation Coefficient | STAT-02 | A measure of a specified form of association. |
-| Overtraining | ML-04 | Avoid using as a loose synonym for overfitting. |
-| Vector Embedding | ML-06 | Explain vector and learned representation first. |
-| Attention Mechanism | GEN-02 | Mechanism, not a synonym for Transformer. |
-| Transformer Model | GEN-03 | Architecture, not synonymous with LLM. |
-| LLM | GEN-04 | Large Language Model; explain size and usage ambiguities. |
-| Retrieval-Augmented Generation | GEN-07 | Expand acronym at first use. |
-| Agentic AI | AG-01 and related agent concepts | Evolving umbrella phrase; distinguish actual agent capabilities from marketing claims. |
-| MCP | Future protocol/interface node | A protocol topic; do not equate MCP with an AI agent or tool use itself. |
-| Function Calling | AG-02 | A model/system interface pattern for invoking tools; distinguish model output from actual tool execution. |
+- Agents, agentic systems and degrees of autonomy.
+- Tool use, function/tool calling and execution environments.
+- Planning, task decomposition and action selection.
+- State, context, memory and persistence.
+- Observe–reason–act loops, feedback and stopping conditions.
+- Workflows, orchestration and the distinction between automation and agency.
+- Single-agent and multi-agent patterns; coordination and delegation.
+- Interfaces and protocols for connecting models, tools and context (including MCP as an evolving protocol topic).
+- Permissions, sandboxing, human approval and operational controls.
+- Tracing, evaluation, reliability, failure recovery and cost management.
 
----
+### 9. Trust, Risk and Responsible Use
 
-# 10. Suggested Learning Path
+**Central question:** How do we make data and AI systems safe, fair, secure, accountable and worth relying on?
 
-The following is a reader-friendly progression through the pilot graph.
+- Data and model security, threat modelling and access control.
+- Privacy, consent, minimisation and sensitive-data handling.
+- Data governance, model governance and accountability.
+- Fairness, bias, inclusion and disparate impact.
+- Transparency, interpretability and explainability.
+- Provenance, traceability, reproducibility and auditability.
+- Quality, robustness, reliability and resilience.
+- AI safety, misuse, human oversight and escalation.
+- Risk assessment, controls, standards and regulation.
+- Emerging practices and claims that require date-specific review.
 
-1. Reality, events and observation.
-2. Entities and measurement.
-3. Data and information.
-4. Representation and encoding.
-5. Metadata and schemas.
-6. Databases and queries.
-7. SQL.
-8. Data transformation and pipelines.
-9. ETL and ELT.
-10. Data quality and its dimensions.
-11. Domains and ownership.
-12. Data products and platforms.
-13. Federated governance and Data Mesh.
-14. Statistical relationships.
-15. Correlation and causation.
-16. Models and training.
-17. Generalisation and overfitting.
-18. Vectors and embeddings.
-19. Neural networks.
-20. Attention and Transformers.
-21. Language models and information retrieval.
-22. Similarity search and RAG.
-23. Algorithms, tools and planning.
-24. Feedback loops and AI agents.
+## 4. How concepts are represented
 
-This sequence may differ from the final printed order.
+A concept is the smallest unit that deserves a stable explanation and its own place in the knowledge map. It is not automatically a page, a glossary entry or a vendor feature.
 
-The final handbook should preserve non-linear navigation while offering recommended learning pathways.
+### Concept types
 
----
+Use a simple type label when it helps clarify what a reader is looking at:
 
-# 11. Concept Entry Blueprint
+- **Foundation:** an idea needed to understand many others (e.g. data, probability, algorithms).
+- **Principle:** a durable rule or organising idea (e.g. data minimisation).
+- **Mechanism:** how something works (e.g. attention, gradient descent).
+- **Method:** a repeatable way to solve a problem (e.g. clustering, A/B testing).
+- **Architecture or pattern:** an arrangement of components or responsibilities (e.g. Data Mesh, lakehouse).
+- **Technology or platform:** an implementation or technology family (e.g. a distributed processing engine).
+- **Practice or control:** an operational activity or safeguard (e.g. data profiling, human approval).
+- **Metric or evaluation method:** a way to assess something (e.g. precision, recall).
+- **Term or claim:** a widely used label whose meaning needs explanation or qualification.
+- **Product or vendor example:** normally an example inside an entry, not a canonical concept of its own.
 
-Every concept should follow a consistent intellectual structure, but the layout and depth should vary with complexity.
+A single topic can have more than one useful aspect, but give it one primary type for navigation. Do not force every entry into a rigid taxonomy.
 
-## Standard entry components
+### When does a term deserve its own concept?
 
-1. **Concept name** — name and acronym expansion.
-2. **One-line meaning** — concise definition.
-3. **Why does it exist?** — the problem it solves.
-4. **Conceptual foundation** — prerequisites and intuition.
-5. **Visual explanation** — diagram, comparison or illustration.
-6. **How it works** — underlying mechanism.
-7. **Real-world example** — practical application.
-8. **Associated terminology** — acronyms, jargon and industry language.
-9. **Related concepts** — cross-references and connections.
-10. **Don't confuse it with** — commonly misunderstood concepts.
-11. **Limitations and trade-offs** — assumptions and boundaries.
-12. **Remember it this way** — concise mental model.
-
-Not every entry needs every component.
-
-## Entry depth
-
-| Entry type | Typical length | Purpose |
-|---|---:|---|
-| Quick Decode | 1 page | Explain a simple term or idea quickly. |
-| Concept Spread | 2 pages | Explain a standard concept with a visual and example. |
-| Deep Dive | 4 pages | Explain complex mechanisms, architecture or mathematics. |
-| Concept Cluster | 4–8 pages | Explain a group of tightly connected concepts. |
-
-The complexity of the idea, not its popularity, determines its depth.
-
----
-
-# 12. Buzzword and Terminology Policy
-
-Every emerging or popular term must be examined using five questions.
-
-1. Is this a genuinely new technical concept?
-2. Is it an existing concept with a new name?
-3. Is it marketing language or a precise technical term?
-4. Does it have multiple interpretations?
-5. Is it sufficiently established to deserve inclusion?
+Create a distinct concept node when it has a meaning, mechanism, problem or mental model that the reader should understand separately. Prefer an alias or cross-reference when the difference is only naming. Use a combined spread when two distinct concepts are best taught together, but keep their node identities separate.
 
 Examples:
 
-**Data Mesh**
+- SQL is a query language, not a database.
+- ETL and ELT are distinct process patterns and deserve separate identities, even when compared on one spread.
+- Attention is a mechanism; a Transformer is an architecture that uses attention mechanisms.
+- A vector is a mathematical object; an embedding is a representation produced or learned for an item.
+- RAG is a system pattern combining retrieval with generation; it is not synonymous with vector search.
+- MCP is a protocol/interface topic; it is not another name for an agent or tool use.
+- “AI-powered” is usually a claim or marketing label, not a precise technical concept without further context.
 
-Explain the principles, organisational implications, implementation realities and limitations.
+## 5. Lightweight concept record
 
-**Data Fabric**
+Keep the graph maintainable. A concept does not need a long form. The following fields are sufficient for the working architecture:
 
-Explain the architectural idea and its overlap with Data Mesh. Avoid treating them as interchangeable.
-
-**Agentic AI**
-
-Distinguish actual capabilities involving goals, tools, planning and feedback from ordinary prompt-response systems.
-
-**AI-powered**
-
-Challenge vague claims. Explain what the AI component actually does.
-
-**Self-healing systems**
-
-Explain automated detection and remediation, including boundaries and failure cases.
-
-**Autonomous enterprise**
-
-Treat as an aspiration or vision, not an established universal technical capability.
-
-Never present a popular term as a scientific definition when no accepted definition exists.
-
----
-
-# 13. Research and Source Register
-
-Every concept must be supported by reliable research before manuscript approval.
-
-For each concept, record:
-
-| Field | Purpose |
+| Field | Required content |
 |---|---|
-| Concept ID | Stable reference |
-| Concept name | Canonical name |
-| Definition source | Source supporting the definition |
-| Foundational source | Original paper, textbook or standard |
-| Current source | Current technical documentation where relevant |
-| Publication date | Source publication date |
-| Last checked | Research review date |
-| Confidence | Established, evolving or disputed |
-| Review requirement | Periodic review or no regular review |
+| ID | Stable short identifier (e.g. `DE-05`) |
+| Canonical name | The name used as the main entry |
+| Type | One primary concept type from Section 4 |
+| Primary domain | One of the nine domains |
+| Plain-English core | One or two sentences explaining the idea |
+| Problem or purpose | Why it exists / what it helps solve |
+| Aliases | Acronyms, alternate names and common search terms |
+| Prerequisites | Essential and helpful concepts, distinguished |
+| Key relationships | A small number of meaningful typed links |
+| Applications | Where it is used or what it enables |
+| Entry depth | Quick Decode / Concept Spread / Deep Dive / Concept Cluster |
+| Stability | Evergreen / evolving / emerging |
+| Evidence status | Established / mixed / disputed / market-defined |
+| Sources and review | Source register, last checked and review trigger |
 
-## Source hierarchy
+For early inventory work, the first eight fields are enough. Complete the remaining fields during research and writing. Do not delay adding a useful concept because every field is not yet known.
 
-1. Original research papers and foundational textbooks.
-2. Standards and official specifications.
-3. Official vendor and framework documentation.
-4. Reputable educational publications.
-5. Industry articles and community discussions for emerging terminology, independently verified.
+## 6. Relationship rules
 
-For evolving technologies, distinguish the enduring concept from current implementation.
+Use a small vocabulary and define direction consistently. Write relationships so a future editor can read them without guessing.
 
----
+| Relationship | Direction and meaning | Example |
+|---|---|---|
+| `prerequisite_for` | A must be understood before B; mark as **essential** or **helpful** | Generalisation → Overfitting |
+| `builds_on` | B extends or combines A | RAG builds on retrieval and generation |
+| `part_of` | A is a component of B | A quality dimension is part of data quality |
+| `enables` | A makes B possible or more practical | Reliable ingestion enables analytics |
+| `applied_in` | A is used in B | Statistical inference is applied in experimentation |
+| `implemented_by` | A concept is implemented by B | A processing pattern may be implemented by different platforms |
+| `alternative_to` | A and B are different ways to address a similar need | Batch processing and stream processing for different latency needs |
+| `contrasts_with` | A and B are often confused or usefully compared | Correlation contrasts with causation |
+| `evaluated_by` | A is assessed using B | A classifier is evaluated by suitable metrics |
+| `alias_of` | A is another name for the same canonical concept | Acronym → canonical name |
 
-# 14. Graph Validation Rules
+### Graph discipline
 
-A graph is not validated simply because it contains many connected nodes.
+- Use `prerequisite_for` only when there is a genuine teaching dependency. Mark essential versus helpful.
+- Treat the prerequisite subgraph as a directed acyclic graph (DAG). If a cycle appears, review the edge or split a concept; do not hide the cycle.
+- Other relationship types may be bidirectional or cyclic where the relationship genuinely is.
+- Do not infer that A causes B merely because A is a prerequisite or correlated with it.
+- Avoid the generic “related to” edge unless no more precise relationship is defensible. If it is used temporarily, add a note and resolve it during review.
+- Keep the graph as an editorial map. A spreadsheet or small table is sufficient initially; a graph database or custom application is not required.
 
-It must pass four tests.
+## 7. Reader navigation
 
-## 14.1 Structural validation
+The book must support two ways into the same knowledge system.
 
-- No missing prerequisite references.
-- No duplicate canonical concept IDs.
-- No circular prerequisite dependencies.
-- Clear separation between prerequisites and semantic relationships.
-- Every pilot entry maps to canonical concepts.
+### Learning path
 
-## 14.2 Conceptual validation
+A reader follows prerequisites from simple ideas to more demanding ones. The graph can support several optional routes rather than one compulsory sequence:
 
-- Every advanced concept has sufficient foundations.
-- Each concept has a distinct meaning.
-- Similar concepts are clearly distinguished.
-- No unnecessary duplication.
+1. **Data foundations:** reality → observation → data and information → representation → metadata and schema.
+2. **Data practitioner:** computing basics → databases and SQL → transformation → pipelines → platforms → architecture, quality and governance.
+3. **Analyst:** data foundations → measurement → probability and statistics → visualisation → inference and experiments → forecasting and decisions.
+4. **Machine learning:** statistics → problem framing → features and models → training and evaluation → generalisation → model families.
+5. **Generative AI:** neural networks → language modelling → tokens → attention and Transformers → foundation models → prompting, retrieval and RAG.
+6. **Agentic systems:** models and inference → tools → state and feedback → planning → orchestration and agent patterns → evaluation and oversight.
+7. **Trust and governance:** data quality and provenance → security and privacy → model evaluation → fairness, explainability, risk and controls.
 
-## 14.3 Terminology validation
+These are routes, not fixed chapter orders. Readers can move between routes through cross-references.
 
-- Important acronyms resolve to canonical concepts.
-- Buzzwords are contextualised.
-- Aliases do not create false conceptual distinctions.
-- Ambiguous terms are explicitly qualified.
+### Reference path
 
-## 14.4 Pedagogical validation
+A reader enters through a term heard in a meeting, course, job description or article. The index should take them through:
 
-- A beginner can follow the learning path.
-- A practitioner can enter through the reference path.
-- Every concept can be understood independently with appropriate context.
-- Cross-references provide meaningful next steps.
+**Term or acronym → canonical concept → plain-English meaning → underlying mechanism → related concepts → deeper entry or learning path.**
 
----
+Include alphabetical, thematic and acronym/alias navigation. Keep vendor and product names searchable where useful, but route them to the underlying concept rather than multiplying duplicate entries.
 
-# 15. Initial Validation Findings
-
-The pilot graph covers all 12 proposed pilot topics.
-
-The following editorial distinctions must be protected during research and writing.
-
-1. **Data vs Information:** Data is not necessarily meaningless; information depends on context and interpretation.
-2. **Metadata vs Schema:** Schema is one structural description of data. Metadata also includes ownership, lineage, definitions, sensitivity and freshness.
-3. **SQL:** SQL is a language, not a database. Relational theory, database engines and SQL syntax are distinct.
-4. **ETL vs ELT:** Real systems can mix both patterns. Neither is universally superior.
-5. **Data Mesh:** Explain its commonly stated four principles and organisational implications. It is not simply a tool or database.
-6. **Data Quality:** Quality is fitness for a defined use, not an absolute score.
-7. **Correlation vs Causation:** Correlation can provide evidence, but causal inference requires assumptions and appropriate research design.
-8. **Overfitting:** Distinguish it from underfitting, data leakage and distribution shift.
-9. **Embeddings:** Geometric closeness does not automatically imply human-understood semantic equivalence.
-10. **Attention and Transformer:** Attention is a mechanism; Transformer is an architecture.
-11. **RAG:** Retrieval does not guarantee factual correctness or completeness.
-12. **AI Agents:** Agent capabilities vary. Autonomy is a spectrum constrained by system design, permissions and oversight.
-
-These are editorial guardrails, not substitutes for source verification.
-
----
-
-# 16. Open Architecture Decisions
-
-The following issues should be resolved while researching the pilot.
-
-## Data Engineering
-
-- Should database, data warehouse, data lake and lakehouse become separate nodes?
-- Should data orchestration be a separate concept from data pipelines?
-- Which foundational concepts are needed to explain data contracts, lineage and observability?
-
-## Data Architecture
-
-- Should interoperability, domain boundaries and data product interfaces become separate concepts?
-- How should Data Mesh and Data Fabric be compared without oversimplifying either?
-
-## Analytics and Statistics
-
-- Should observation and measurement be separate concepts?
-- Which concepts are required to explain confounding, experimental design and causal inference?
-
-## Machine Learning
-
-Add supporting concepts where needed:
-
-- Training, validation and test sets.
-- Loss functions and optimisation.
-- Regularisation.
-- Bias-variance trade-off.
-- Data leakage.
-- Distribution shift.
-
-## Generative AI
-
-Add supporting concepts where needed:
-
-- Tokens.
-- Probability.
-- Sequence modelling.
-- Next-token prediction.
-- Context windows.
-- Positional information.
-
-## Agentic AI
-
-Add supporting concepts where needed:
-
-- Tool execution.
-- State and memory.
-- Orchestration.
-- Permissions.
-- Evaluation.
-- Human oversight.
-- Protocols and interoperability, including MCP.
-
-These concepts should be added when they have a clear teaching purpose, not merely to increase the graph size.
-
----
-
-# 17. Next Phase: Research and Write the Pilot Concepts
-
-The knowledge graph now provides the initial architecture for the pilot.
-
-The next phase should produce 12 researched concept entries.
-
-For each entry:
-
-1. Confirm the concept definition.
-2. Identify the real-world problem it addresses.
-3. Explain its foundational ideas.
-4. Describe its mechanism accurately.
-5. Connect it to related concepts.
-6. Identify associated jargon and acronyms.
-7. Provide a relatable example.
-8. Explain limitations and trade-offs.
-9. Plan the visual explanation.
-10. Review the entry against the editorial QA scorecard.
-
-## Recommended writing sequence
-
-Write concepts in dependency order rather than simply following the final book order.
-
-**Phase A — Foundations**
-
-1. Data vs Information
-2. Metadata
-
-**Phase B — Data Engineering**
-
-3. SQL
-4. ETL vs ELT
-
-**Phase C — Architecture and Quality**
-
-5. Data Quality
-6. Data Mesh
-
-**Phase D — Analytics and Machine Learning**
-
-7. Correlation vs Causation
-8. Overfitting
-9. Embeddings
-
-**Phase E — Generative and Agentic AI**
-
-10. Transformer and Attention
-11. RAG
-12. AI Agent
-
-This order gives the writing process a logical progression while allowing the final handbook to retain non-linear navigation.
-
----
-
-# 18. Definition of Done
-
-The Concept Knowledge Graph is ready to support pilot writing when:
-
-- Every pilot topic maps to a canonical concept.
-- Prerequisite relationships are reviewed.
-- Important supporting concepts are identified.
-- Terminology maps to the correct concepts.
-- Major conceptual overlaps are resolved.
-- Open questions are recorded rather than silently assumed.
-- The graph supports both learning and reference journeys.
-
-The graph is a living document. Changes should be made when research reveals better conceptual boundaries, missing foundations or more accurate relationships.
-
-**The goal is not to create the largest glossary of Data and AI. It is to create the clearest connected explanation of the ideas that make Data and AI understandable.**
+## 8. Timelessness, maturity and evidence
+
+Keep two judgements separate:
+
+**Stability** describes how likely the underlying idea is to remain useful:
+
+- **Evergreen:** durable foundations and principles.
+- **Evolving:** established ideas whose implementations or common practices change.
+- **Emerging:** new or unsettled approaches that may change substantially.
+
+**Evidence status** describes how confidently the explanation can be stated:
+
+- **Established:** strong agreement or authoritative specification.
+- **Mixed:** legitimate variation, active research or context-dependent practice.
+- **Disputed / market-defined:** competing meanings, weak consensus or claims driven mainly by marketing.
+
+Do not confuse popularity with maturity, or maturity with correctness. Date-check changing technical details, standards, vendor claims and regulation. Explain the enduring idea separately from current examples.
+
+## 9. Buzzword and technology policy
+
+For every candidate term, ask:
+
+1. Is it a new concept, an established concept with a new name, a framework, a product category or marketing language?
+2. Is there a recognised definition? Whose definition is it?
+3. Does the term have multiple meanings across organisations or vendors?
+4. What should the reader understand before encountering it?
+5. What is established, what is an implementation choice, and what is aspirational?
+6. Is it important and durable enough to include?
+
+Editorial examples:
+
+- **Data Mesh:** explain its sociotechnical principles, organisational implications and implementation trade-offs; do not describe it as a database or single product.
+- **Data Fabric:** show common architecture interpretations and overlap with other integration and metadata approaches; avoid implying one universal definition.
+- **Agentic AI:** distinguish an agentic system's actual goal-directed loop, tool access, state and oversight from simple prompting or marketing claims.
+- **RAG:** explain the retrieval and generation pipeline and why retrieval does not guarantee correct answers.
+- **Autonomous enterprise:** label as an aspiration or strategic vision unless a specific, testable capability is being discussed.
+- **Self-healing:** explain the detection, diagnosis and remediation mechanism, including boundaries and failure modes.
+- **AI-powered:** identify which component uses AI and what work it actually performs; otherwise treat the phrase as an unsubstantiated claim.
+
+## 10. Research and source register
+
+Research the concept, not just the phrase. For each entry, record enough evidence to support its central definition, mechanism, example and limitations.
+
+### Source priority
+
+1. Original research and foundational textbooks.
+2. Standards bodies, formal specifications and consensus documentation.
+3. Official technical or framework documentation (especially for implementation details).
+4. Reputable educational and reference material.
+5. Industry writing and community discussion for emerging terminology, independently checked against stronger sources.
+
+### Minimum source record
+
+- Concept ID and claim supported.
+- Source title, author/organisation and URL or bibliographic details.
+- Source type and authority.
+- Publication or version date, where available.
+- Date checked.
+- What the source supports—and what it does not establish.
+- Evidence status and any unresolved disagreement.
+- Next review trigger (e.g. new standard, major version, fast-moving practice).
+
+Use primary sources when possible. A vendor document may establish what that vendor's product does; it does not automatically establish a universal definition. Avoid citing a source merely because it repeats a popular claim.
+
+## 11. Pilot graph: 12 spreads, 16 canonical concepts
+
+The initial pilot uses 12 editorial spreads to test all nine domains. Some spreads compare two concepts; those concepts remain separate nodes.
+
+| Spread | Editorial topic | Canonical node(s) |
+|---:|---|---|
+| 1 | Data vs Information | `FND-04` Data; `FND-05` Information |
+| 2 | Metadata | `FND-06` Metadata |
+| 3 | SQL | `DE-05` SQL |
+| 4 | ETL vs ELT | `DE-06` ETL; `DE-07` ELT |
+| 5 | Data Mesh | `DA-06` Data Mesh |
+| 6 | Data Quality | `DQ-01` Data Quality |
+| 7 | Correlation vs Causation | `STAT-02` Correlation; `STAT-03` Causation |
+| 8 | Overfitting | `ML-04` Overfitting |
+| 9 | Embeddings | `ML-06` Embedding |
+| 10 | Transformer and Attention | `GEN-03` Transformer; `GEN-02` Attention |
+| 11 | RAG | `GEN-07` Retrieval-Augmented Generation |
+| 12 | AI Agent | `AG-01` AI Agent |
+
+**Count check:** 12 spreads; 16 distinct concept nodes. A spread is an editorial unit, not necessarily a single graph node.
+
+### Supporting foundation nodes
+
+These initial support nodes are included to make pilot dependencies visible. They are a seed inventory, not a claim that the complete graph is finished.
+
+| ID | Supporting concept | Primary home |
+|---|---|---|
+| `FND-01` | Reality and Events | Foundations |
+| `FND-02` | Observation and Measurement | Foundations |
+| `FND-03` | Entity | Foundations |
+| `FND-07` | Representation and Encoding | Foundations |
+| `FND-08` | Schema | Foundations |
+| `CMP-01` | Algorithm | Computing |
+| `CMP-02` | Query | Computing |
+| `DE-01` | Database | Data Engineering |
+| `DE-02` | Data Transformation | Data Engineering |
+| `DE-03` | Data Store and Analytical Warehouse | Data Engineering |
+| `DE-04` | Data Pipeline | Data Engineering |
+| `DA-01` | Data Domain | Architecture and Management |
+| `DA-02` | Domain Ownership | Architecture and Management |
+| `DA-03` | Data Product | Architecture and Management |
+| `DA-04` | Self-Service Data Platform | Architecture and Management |
+| `DA-05` | Federated Computational Governance | Architecture and Management |
+| `DQ-02` | Data Quality Dimensions | Architecture and Management |
+| `DQ-03` | Data Validation | Architecture and Management |
+| `STAT-01` | Statistical Relationship | Analytics and Statistics |
+| `ML-01` | Model | Machine Learning |
+| `ML-02` | Model Training | Machine Learning |
+| `ML-03` | Generalisation | Machine Learning |
+| `ML-05` | Vector | Machine Learning |
+| `GEN-01` | Neural Network | Generative AI foundations |
+| `GEN-04` | Language Model | Generative AI |
+| `GEN-05` | Information Retrieval | Generative AI / retrieval |
+| `GEN-06` | Similarity Search | Generative AI / retrieval |
+| `AG-02` | Tool Use | Agentic AI |
+| `AG-03` | Planning | Agentic AI |
+| `AG-04` | Feedback Loop | Agentic AI |
+
+### Pilot dependency hypotheses to validate
+
+These are starting hypotheses for editorial review, not yet a formally validated graph:
+
+- `FND-01` → `FND-02` → `FND-04`; `FND-04` and context support `FND-05`.
+- `FND-04` supports `FND-06`; `FND-07` and `FND-08` help explain how data is represented and structured.
+- `DE-01` is helpful background for `DE-05`; SQL is a language used to define, query and manipulate data in relevant systems.
+- `DE-02` is a prerequisite for understanding the shared transformation idea in `DE-06` and `DE-07`; ETL contrasts with ELT.
+- `DA-01`, `DA-02`, `DA-03`, `DA-04` and `DA-05` provide the building blocks for `DA-06` Data Mesh.
+- `DQ-02` and `DQ-03` support the explanation and practice of `DQ-01`; quality is fitness for a stated use, not an absolute score.
+- `STAT-01` supports `STAT-02`; `STAT-03` requires a separate explanation of causal questions, study design and assumptions.
+- `ML-01`, `ML-02` and especially `ML-03` support `ML-04`; add train/validation/test data, model complexity, loss and leakage where required.
+- `ML-05` supports `ML-06`; an embedding is a vector representation, not simply any vector.
+- `GEN-01` is background for modern deep-learning models; `GEN-02` is a mechanism used by `GEN-03`, not a synonym for it.
+- `GEN-05` and `GEN-06` help explain retrieval used by `GEN-07`; embeddings are one way to support retrieval, not a universal requirement for RAG.
+- `AG-02`, `AG-03` and `AG-04` help explain agentic behaviour in `AG-01`; not every workflow or tool call is an agent.
+
+Before approving these links, label each prerequisite essential or helpful, identify missing support concepts and check the prerequisite graph for cycles.
+
+## 12. Common distinctions that the architecture must protect
+
+These distinctions are editorial guardrails. They are not all separate spreads, but the entries must not blur them.
+
+- **Data / information:** data can be meaningful in context; information is not simply “data with meaning” in every discipline. Explain the chosen working distinction and its limits.
+- **Metadata / schema:** a schema describes structure and constraints; metadata is broader and may include ownership, definitions, lineage, sensitivity and freshness.
+- **SQL / database:** SQL is a language; a database is an organised collection or system for managing data.
+- **ETL / ELT:** distinguish where and when transformation occurs; real architectures can mix both patterns.
+- **Data Mesh / Data Fabric:** explain their different emphases and the variation in how organisations use the terms.
+- **Data quality / validation:** quality is fitness for use across dimensions; validation is one way to test specified rules.
+- **Correlation / causation:** association alone does not establish a causal effect; causal conclusions depend on design and assumptions.
+- **Overfitting / data leakage / distribution shift:** related risks, but different failure mechanisms.
+- **Vector / embedding:** a vector is a mathematical representation; an embedding is a learned or constructed representation of an item in a vector space.
+- **Attention / Transformer:** attention is a mechanism; Transformer is an architecture that uses attention as a central component.
+- **RAG / vector search:** RAG combines retrieval and generation; vector search is one possible retrieval technique.
+- **Workflow / agent:** workflows can be predefined; agentic systems select or adapt actions based on model output, state and feedback within configured boundaries.
+- **Prediction / decision / action / outcome:** a prediction estimates; a decision selects; an action executes; an outcome is what happens.
+
+## 13. Selection, depth and page treatment
+
+Select concepts using these questions:
+
+- Does it unlock understanding of other concepts?
+- Is it common in real Data and AI work or conversation?
+- Does it resolve a meaningful beginner misconception?
+- Is it technically distinct from concepts already covered?
+- Does it have a useful mechanism or mental model to teach?
+- Is it durable, or can it be clearly labelled as evolving?
+- Can a visual make it substantially easier to understand?
+
+Choose the entry format according to learning need:
+
+| Format | Typical use |
+|---|---|
+| Quick Decode | A concise term or idea that can be explained accurately in one page |
+| Concept Spread | A core concept with intuition, mechanism, example and connections |
+| Deep Dive | A difficult mechanism, architecture, mathematical idea or important set of trade-offs |
+| Concept Cluster | Several tightly connected concepts that are clearer when taught together |
+
+A term may be indexed without receiving its own full entry. A vendor product normally appears as an implementation example unless understanding it independently has clear reader value.
+
+## 14. Architecture quality checks
+
+### For every concept
+
+- Is the canonical name unambiguous and discoverable through aliases?
+- Is it a real distinct concept, or should it be an alias or cross-reference?
+- Is its type and primary domain clear?
+- Can it be explained without unexplained jargon?
+- Are the problem, mechanism and scope stated accurately?
+- Are essential and helpful prerequisites distinguished?
+- Are relationships typed and correctly directed?
+- Are common confusions and limits recorded?
+- Is its stability and evidence status honest?
+- Are sources appropriate to the claims?
+- Is the entry depth proportionate to its value?
+
+### For the graph
+
+- No duplicate canonical concepts without a documented reason.
+- Every alias resolves to one canonical concept or is explicitly ambiguous.
+- Every pilot node has a primary domain and stable ID.
+- The prerequisite subgraph has no cycles.
+- Every advanced pilot concept connects to its foundations.
+- Cross-domain links are meaningful rather than decorative.
+- Combined spreads preserve distinct concept identities.
+- A beginner can follow at least one coherent route through the pilot.
+- A reference reader can find a concept from common terminology.
+
+### For the knowledge universe
+
+- All nine domains have a clear purpose and no major unowned topic.
+- Avoid double-counting shared concepts; choose a primary home and cross-link.
+- Add a new domain only if a sustained body of knowledge cannot be placed sensibly in the existing map.
+- Do not add entries merely to reach a page or word-count target.
+
+## 15. What is complete—and what is not
+
+**Established in this version:** the nine-domain coverage map, the conceptual backbone, concept and relationship rules, dual navigation paths, maturity and buzzword policy, source expectations, the 12-spread pilot mapping and the initial supporting-node inventory.
+
+**Still to validate:** the completeness of the pilot dependencies, essential versus helpful prerequisites, missing support concepts, duplicate/ambiguous labels, and the acyclic structure of the prerequisite graph. The initial graph is an editorial proposal; it has not yet passed a formal cycle or completeness check.
+
+**Next architecture action:** validate the pilot graph and dependency edges, then use the approved graph to research and draft the pilot concepts in `PILOT_PLAN.md`.
