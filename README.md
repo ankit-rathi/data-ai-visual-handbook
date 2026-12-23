@@ -90,7 +90,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 blueprint approval
 
-The active deliverable is `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md`. Review both page specifications together. Check the exact wording, factual claims, example logic, visual reading order, page density, cross-links and sources. Record approval or requested changes in the blueprint status. **Do not generate either page image before explicit blueprint approval.** After approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information — Textual Page Blueprint v0.2` in `PILOT_PLAN.md` Section 14.7. Version 0.1 is retained as the review baseline. Version 0.2 incorporates the quality review and has a provisional 91/100 blueprint score, but it is still awaiting explicit human approval. Review both pages together as one teaching experience and record approval or requested changes. **Image generation remains on hold.** After explicit approval, generate Page 01 and Page 02 as separate 16:9 PNG sketch-note assets, review each against its page-specific checklist, correct any visual/text errors, and only then assemble a two-page PDF. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
