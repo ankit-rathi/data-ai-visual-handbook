@@ -71,19 +71,22 @@ The pilot has **12 editorial spreads and 16 canonical concept nodes**. Some spre
 
 ## 7. Current status — 23 December 2026
 
-**Pilot graph validated; first concept researched and drafted; landscape visual direction adopted as the working baseline.** Product direction, editorial/visual constitution, nine-domain coverage map, graph rules and pilot scope are documented. The 16 pilot nodes and 34 supporting concepts have been reviewed; 50 prerequisite links are labelled essential/helpful and the prerequisite subgraph is acyclic. `PILOT_PLAN.md` now contains the Data vs Information research dossier, source register, manuscript draft v0.1 and visual teaching brief. The draft still needs editorial and reader review; the other 11 spreads remain unresearched.
+**Pilot graph validated; Concept 01 researched and manuscript-drafted; textual page blueprint v0.1 created and awaiting human approval.** The pilot has 16 canonical concept nodes, 34 supporting concepts and 50 essential/helpful prerequisite links; the prerequisite graph passed an acyclic check. `PILOT_PLAN.md` contains the Concept 01 research dossier, source register, manuscript draft v0.1, visual teaching brief and complete two-page textual blueprint v0.1. No image generation is currently authorised.
 
-The README is the authoritative roadmap. Do not infer progress beyond the statuses recorded there.
+**Agreed workflow:** research → manuscript → textual page blueprint → explicit human approval → one separate image per page → page-level visual QA → two-page PDF → final spread QA → reader/print test. The pilot images use separate 16:9 landscape PNG canvases. This is not the final physical book trim; print ratio, resolution, binding and printer feasibility remain open.
+
+The README is the authoritative roadmap. Do not infer progress beyond its statuses.
 
 ## 8. Next actions
 
-1. Review the Data vs Information research dossier and manuscript v0.1 in `PILOT_PLAN.md`.
-2. Refine the example, wording and caveats; do not remove the context-dependent nature of the distinction.
-3. Finalise the visual teaching brief and test the spread with a beginner reader.
-4. Prototype Data vs Information as an A-series landscape visual board and two-page spread; check legibility, gutter, page density and physical handling.
-5. Confirm a feasible printer/binding route before locking the trim size; then refine the page template.
-6. Proceed to Concept 02: Metadata, using the same research and manuscript template.
-5. Update `README.md` status and the graph only when actual progress or a justified dependency change occurs.
+1. Review both Concept 01 page blueprints together in Section 14 of `PILOT_PLAN.md`.
+2. Request revisions or explicitly approve blueprint v0.1; do not generate images before approval.
+3. After approval, generate Page 01 and Page 02 separately using the reusable instructions in `PROJECT_BIBLE.md`.
+4. Review each PNG line-by-line against its approved blueprint; fix text, diagram, legibility and consistency defects.
+5. Assemble only approved PNGs into a two-page PDF and run final spread QA.
+6. Test reader comprehension and actual-size print feasibility before treating the format as a reusable template.
+7. Only after Concept 01 passes, proceed to Concept 02: Metadata.
+8. Update `README.md` status and relevant project files after each accepted milestone.
 
 ## 9. Editorial guardrails to preserve
 
@@ -111,3 +114,18 @@ The README is the authoritative roadmap. Do not infer progress beyond the status
 5. Do not re-open settled decisions without evidence from the pilot.
 6. Keep the repository to five core Markdown files; update existing files.
 7. Do not claim a graph, source dossier or pilot is validated until its stated exit criteria are met.
+
+
+## 11. Portable instructions for a different AI agent
+
+The agent must not rely on prior chat history. Read `README.md` first, then consult `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `PILOT_PLAN.md`. The project files contain the governing decisions, the knowledge graph and the current page blueprint.
+
+- The five Markdown files are the core repository. Keep that count unchanged unless the owner authorises otherwise.
+- `PROJECT_BIBLE.md` Section 15 is the production contract: source-of-truth hierarchy, blueprint fields, approval gates, image prompt template, page QA and spread QA. Follow it exactly.
+- `PILOT_PLAN.md` Section 14 is the current Concept 01 textual blueprint. Its status is draft/awaiting approval; image generation is on hold.
+- Never silently modify approved wording or invent facts while generating images.
+- Generate one 16:9 PNG per page only after explicit human approval. 16:9 is the pilot image canvas, not the physical print trim.
+- Do not assemble a PDF until every page image is individually approved. Preserve the PNGs as source assets.
+- Keep research claims source-backed and flag disagreements or uncertainty. Never fabricate references.
+- Update README status only when the relevant exit criteria are actually met.
+- State clearly whether changes were made to local files, the ChatGPT Library or remote GitHub. Never claim a GitHub push without a successful authenticated Git operation.
