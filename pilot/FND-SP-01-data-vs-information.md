@@ -4,22 +4,22 @@ topic: "Data vs Information"
 canonical_concept_ids:
   - "FND-04"
   - "FND-05"
-status: "BLUEPRINT_REVIEW"
+status: "VISUAL_PRODUCTION"
 active_blueprint: "v0.3"
 blueprint_score: null
-human_approval: "NOT_GRANTED"
-image_generation: "HOLD"
+human_approval: "APPROVED"
+image_generation: "AUTHORISED"
 last_reviewed: "2026-12-24"
 ---
 
 # FND-SP-01 — Data vs Information
 
-**Topic status:** Blueprint v0.2 drafted; awaiting explicit human approval.  
-**Image generation:** HOLD — not authorised.  
+**Topic status:** Blueprint v0.3 approved by the author on 24 December 2026; visual production authorised.  
+**Image generation:** AUTHORISED for the two specified 16:9 pilot pages; page-level QA and author acceptance remain mandatory.  
 **Canonical concepts:** `FND-04` Data; `FND-05` Information.  
 **Spread:** `FND-SP-01` (two pages).  
-**Current active blueprint:** v0.2.  
-**History:** v0.1 retained as the original review baseline; v0.2 supersedes it for production planning.  
+**Current active blueprint:** v0.3 (author-approved 24 December 2026).  
+**History:** v0.1 and v0.2 are retained as historical versions; v0.3 is the approved production specification.  
 **Migration note:** This file consolidates the complete Concept 01 research dossier, manuscript, visual teaching brief, production blueprint v0.1 and v0.2 from the former Sections 12 and 14 of `PILOT_PLAN.md`. Content and approval status are preserved.
 
 ---
@@ -1430,6 +1430,8 @@ The source register and manuscript in Section 12 remain the research basis. Any 
 - Changes from v0.2: more precise Page 01 title; explicit introduction/cross-reference to `FND-09 Context and Meaning`; one concise context-versus-evidence distinction; removal of redundant currency wording.
 - Shannon note remains optional and may be omitted if it harms legibility or whitespace.
 - Blueprint score: **NOT YET ASSESSED**. The v0.2 score of 91/100 is not carried forward.
-- Human approval: **NOT YET GRANTED**.
-- Image generation: **HOLD**.
-- Required next action: human review of both v0.3 pages as one teaching experience; record approval or requested changes.
+- Human approval: **APPROVED by the author on 24 December 2026** for the exact v0.3 two-page teaching experience.
+- Approval scope: Page 01 (`FND-SP-01-P01`) and Page 02 (`FND-SP-01-P02`) textual blueprints, including their cross-page consistency rules and stated optional Shannon note.
+- Image generation: **AUTHORISED** for two separate 16:9 landscape PNG prototypes.
+- Blueprint score: remains **NOT YET ASSESSED**; visual quality will be evaluated against rendered-page and spread-level gates.
+- Next action: generate each page separately, then assess fidelity, legibility, hierarchy, conceptual accuracy and cross-page coherence before accepting either image.
