@@ -44,6 +44,13 @@ The conceptual backbone is:
 
 **Repository rule:** keep exactly five governance/architecture Markdown files at the root. Store one Markdown source-of-truth file per editorial spread in `pilot/`. Do not create a file for every discussion or version; preserve topic version history in its topic file. Add asset directories only when production requires them.
 
+
+## AI-assisted operating system
+
+The repository is designed to keep author effort focused on intellectual work and approval while AI handles repeatable preparation and quality checks. The model-agnostic operating contract is in [PROJECT_BIBLE.md, Section 16](PROJECT_BIBLE.md); dependency and graph rules are in [KNOWLEDGE_ARCHITECTURE.md, Section 18](KNOWLEDGE_ARCHITECTURE.md). Start each new spread from [templates/TOPIC_TEMPLATE.md](templates/TOPIC_TEMPLATE.md).
+
+**Working rule:** one spread at a time; one canonical topic record; explicit prerequisite review; first-principles explanation before jargon; human blueprint approval before image generation; one separate 16:9 landscape visual image per page. The 16:9 canvas is for digital artwork, not a locked physical trim. Meiosis Publications informs the visual-learning ambition, not the book's original layouts or artwork.
+
 ## Current project status
 
 **Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT DRAFTED; AWAITING HUMAN APPROVAL.**
