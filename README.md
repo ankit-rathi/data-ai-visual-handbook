@@ -40,6 +40,7 @@ The conceptual backbone is:
 | [`KNOWLEDGE_ARCHITECTURE.md`](KNOWLEDGE_ARCHITECTURE.md) | Nine domains, concept model, relationships, terminology, learning paths and graph rules | A concept is added, merged, split, moved or redefined |
 | [`PILOT_PLAN.md`](PILOT_PLAN.md) | Pilot-wide scope, topic register, workflow, milestones and acceptance criteria | Pilot-wide progress or a test changes |
 | `pilot/*.md` | One source-of-truth file per editorial spread: research, manuscript, page blueprints, review and approval history | Work on an individual topic progresses |
+| [`templates/TOPIC_TEMPLATE.md`](templates/TOPIC_TEMPLATE.md) | Reusable starting structure for a new spread; copy only when topic work begins | The topic workflow or required fields change |
 | [`CONTEXT_HANDOFF.md`](CONTEXT_HANDOFF.md) | Portable project context for a new conversation or collaborator | The project state or key decisions change materially |
 
 **Repository rule:** keep exactly five governance/architecture Markdown files at the root. Store one Markdown source-of-truth file per editorial spread in `pilot/`. Do not create a file for every discussion or version; preserve topic version history in its topic file. Add asset directories only when production requires them.
