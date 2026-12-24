@@ -536,3 +536,116 @@ Use this only after the page blueprint is approved. Substitute the page-specific
 ### 15.10 Reusable visual review record
 
 For each generated page, record: page ID; blueprint version; image filename; generation tool/model and date if known; image dimensions; review score; critical errors; requested corrections; reviewer; status (`GENERATED`, `IN REVIEW`, `REVISION REQUIRED`, `APPROVED`); and approved image filename. This can be recorded in the relevant pilot section rather than a new file.
+
+## 16. AI-assisted operating model — high leverage, human-owned
+
+The production system should minimise repetitive human effort without outsourcing the book's intellectual identity. The target is not "AI writes the book". The target is that AI performs most repeatable preparation and checking while the author concentrates on understanding, judgement, teaching choices and approval.
+
+### 16.1 Ownership boundary
+
+**Human-owned decisions:** what matters; the conceptual framing; first-principles explanations; the reader's mental model; the choice of examples and analogies; trade-offs and editorial priorities; acceptance of claims; approval of blueprints and final pages.
+
+**AI-assisted or AI-led work:** repository orientation; candidate-topic research; source discovery and comparison; extraction and claim matrices; draft explanations; terminology and misconception lists; dependency proposals; alternative teaching structures; page-blueprint drafting; consistency checks; visual-production briefs; image QA against an approved specification; status and handoff updates.
+
+AI output is always a proposal until it passes the relevant evidence and approval gate. A model's confidence, a numeric score or a visually attractive page is not approval.
+
+### 16.2 Six reusable AI roles
+
+These are task modes, not six separate products, subscriptions or autonomous agents. One capable model may perform several roles; use a second model or fresh context only when independent review materially improves quality.
+
+| Role | Main responsibility | Required output |
+|---|---|---|
+| Research analyst | Find authoritative sources, compare definitions, extract claims and uncertainty | Dossier, source register and claim-evidence matrix |
+| First-principles tutor | Explain why the concept exists, the problem it solves and how its mechanism works | Plain-language explanation, worked example and boundary cases |
+| Learning designer | Sequence ideas, identify prerequisites and design the reader's learning journey | Learning objectives, misconceptions and page teaching strategy |
+| Visual information designer | Translate the approved teaching strategy into a visual composition | Page blueprint and visual grammar |
+| Independent reviewer | Challenge correctness, clarity, dependency logic and visual semantics | Defect list with severity and evidence |
+| Production orchestrator | Keep records, versions, gates, references and next actions consistent | Updated topic file, status register and concise handoff |
+
+### 16.3 Repeatable topic production loop
+
+For every spread, follow this sequence. AI should prepare the next artefact; the author should review the decision that changes the intellectual or visual direction.
+
+1. **Select and orient:** read the repository, locate the canonical concept IDs, inspect prerequisites and confirm why this topic belongs in the book.
+2. **Map dependencies:** identify essential and helpful prerequisites, downstream concepts, likely misconceptions and any missing foundation. Do not draft in isolation.
+3. **Research:** gather primary and authoritative sources; compare definitions and implementations; record what is established, context-dependent, evolving or contested.
+4. **Think from first principles:** state the real-world problem, the limitation that creates the need, the core idea, its mechanism, assumptions, failure modes and alternatives. Explain it without relying on jargon.
+5. **Draft and challenge:** AI prepares a manuscript; the author tests whether the explanation is genuinely understood. A useful discipline is to write or speak a short explanation from memory before reviewing the AI draft.
+6. **Design the teaching experience:** define what the reader should understand, what they should see, and what they should not infer. Choose a visual form suited to the concept rather than forcing a mind map.
+7. **Blueprint:** create exact page-by-page content, reading order, diagram semantics, visual zones, references and QA checks.
+8. **Independent review:** challenge technical accuracy, evidence, dependency order, beginner clarity, practitioner depth, density and cross-page consistency.
+9. **Human approval:** explicitly approve a blueprint version before any image generation.
+10. **Visual production and QA:** create one separate landscape slide-ratio image per page; protect exact text, labels, values, formulas and technical relationships with editable/vector layout where needed. Compare every image with the approved blueprint.
+11. **Release and connect:** approve the spread, update concept and pilot status, add cross-references and identify the next ready concept.
+
+### 16.4 Model-agnostic task contract
+
+Any model or agent should receive a compact task brief containing:
+
+- Repository and branch; files to read first.
+- Task objective and the decision it is intended to support.
+- Relevant concept IDs and prerequisite/dependent concept IDs.
+- Applicable status and approval gates.
+- Source requirements and evidence classification.
+- Exact expected output and destination file.
+- What may be changed, what must not be changed, and whether a write is authorised.
+- Validation checklist and a concise completion report.
+
+The agent must fetch current repository content before editing, preserve existing history, make the smallest coherent change, validate links/IDs/status consistency and report exact files changed, commit references and unresolved issues. Never assume chat history overrides the repository. Never silently rewrite an approved claim or blueprint.
+
+### 16.5 First-principles teaching test
+
+Every substantial concept should answer, in this order:
+
+1. **Reality/problem:** What happens in the world, and what difficulty are we trying to solve?
+2. **Need:** Why are existing ways of thinking or working insufficient?
+3. **Core idea:** What is the simplest useful mental model?
+4. **Mechanism:** What are the parts, relationships, sequence or mathematics that make it work?
+5. **Example:** What concrete situation makes the idea observable?
+6. **Boundary:** When does the explanation stop applying? What can it not establish?
+7. **Alternatives and trade-offs:** What other approaches exist, and why choose one?
+8. **Language:** What are the formal terms, acronyms and current industry labels for the ideas already explained?
+9. **Connections:** Which prior concepts does it depend on, and what later concepts does it enable?
+
+Do not mechanically force all nine headings onto every page. Use them as an editorial reasoning checklist; expose only the parts that help the reader.
+
+### 16.6 Visual output contract
+
+The digital visual master for the pilot is **one separate 16:9 landscape image per page**, like a slide canvas. This is an artwork-production ratio, not a locked physical print trim. Preserve the existing physical-print feasibility gate; test whether and how the 16:9 artwork adapts to the eventual landscape book format before fixing print dimensions.
+
+The visual direction takes inspiration from the accessibility, visual energy and browseability of Meiosis Publications, while remaining original in composition, illustration, typography, visual identity and trade dress. Do not reproduce their page layouts or artwork.
+
+Use a layered production method:
+- AI-generated illustration for scenes, characters, visual metaphors and atmospheric artwork.
+- Editable vector/layout tools for exact technical text, formulas, tables, labels, arrows, axes, numbers and architecture diagrams.
+- Human review for meaning, legibility, originality and fidelity to the approved blueprint.
+
+A page may be a comparison, labelled scene, sequence, system map, worked example, chart or mind map. Choose the visual grammar that best teaches the concept. Avoid dense radial diagrams, tiny handwriting, decorative icons without meaning and text-heavy image generation.
+
+### 16.7 Minimum useful automation
+
+Automate checks before automating creative judgement. Initially, keep automation lightweight and model-agnostic:
+
+- Check that every topic has a valid spread ID, concept IDs, status, active blueprint version, human approval state and image-generation state.
+- Check that every referenced concept ID exists and every prerequisite edge points to a known concept.
+- Check that the prerequisite graph remains acyclic and that essential prerequisites are not silently skipped.
+- Check that no image-generation state is marked ready while blueprint approval is absent.
+- Check that every source-backed non-obvious claim has a source reference and evidence status.
+- Check that all page IDs, versions, filenames and cross-references are consistent.
+- Check that generated assets have the required page count, image dimensions, aspect ratio and file integrity.
+
+Do not build a graph database, multi-agent orchestration platform or elaborate CI pipeline until manual use reveals a recurring bottleneck. A compact concept register, topic template and repeatable AI task brief are the first control system.
+
+### 16.8 Human-effort allocation and success measures
+
+Spend human time on concept understanding, hard editorial decisions, visual review and explicit approvals. Batch routine review and use AI to prepare concise decision packets rather than asking the author to reread everything.
+
+Track only a few useful measures:
+- Human hours per approved spread.
+- Time from topic selection to approved blueprint.
+- First-pass blueprint acceptance and visual rework rate.
+- Critical technical/evidence defects found after review.
+- Dependency and cross-reference defects.
+- Reader ability to explain the concept after viewing the spread.
+
+The primary productivity measure is **human hours per accepted, reader-tested spread**, not pages generated or tokens consumed. The system is successful when it reduces repetitive work while preserving the author's understanding and the book's quality.
