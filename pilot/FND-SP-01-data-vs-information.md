@@ -1,3 +1,17 @@
+---
+spread_id: "FND-SP-01"
+topic: "Data vs Information"
+canonical_concept_ids:
+  - "FND-04"
+  - "FND-05"
+status: "BLUEPRINT_REVIEW"
+active_blueprint: "v0.2"
+blueprint_score: 91
+human_approval: "NOT_GRANTED"
+image_generation: "HOLD"
+last_reviewed: "2026-12-24"
+---
+
 # FND-SP-01 — Data vs Information
 
 **Topic status:** Blueprint v0.2 drafted; awaiting explicit human approval.  
@@ -702,3 +716,75 @@ The source register and manuscript in Section 12 remain the research basis. Any 
 - Required next action: human review of both pages as one teaching experience; request changes or explicitly approve v0.2.
 
 **Why the score is provisional:** The specification is materially clearer and more visually disciplined than v0.1, but the score cannot validate actual handwriting legibility, page density, visual hierarchy or reader comprehension. Those require a rendered prototype and reader test after approval. A score is not an approval.
+
+
+---
+
+## 14.8. Operating-system application review — 24 December 2026
+
+**Review scope:** Apply the model-agnostic operating model, concept dependency rules, first-principles teaching test, visual-production contract and human approval gates to the existing v0.2 spread. This is an editorial audit, not a blueprint approval.
+
+### A. Dependency and knowledge-architecture review
+
+The canonical graph defines the arrow direction as prerequisite → concept being learned.
+
+| Concept | Graph dependency | How this spread handles it | Review |
+|---|---|---|---|
+| `FND-04` Data | No essential prerequisite; `FND-02`, `FND-03`, `FND-07` are helpful | Introduces data through one transaction record and its fields | Appropriate entry point; do not expand into measurement, entity modelling or encoding lessons |
+| `FND-05` Information | Essential: `FND-04` and `FND-09` Context and Meaning | Teaches Data and Information together; Page 02's five contextual clues introduce the context-and-meaning foundation | Conceptually covered, but the `FND-09` link should be made explicit in the topic's cross-reference/annotation |
+| `FND-06` Metadata | Essential: `FND-04`; helpful: `FND-08` Schema and `FND-09` Context and Meaning | Page 02 gives a short metadata connection and bridge to the next spread | Correct scope; do not teach metadata fully here |
+| `DQ-01` Data Quality | Essential: `FND-04` and `FND-09` | The spread establishes the language and context needed by the later Data Quality entry | Valid downstream connection; do not add a Data Quality mini-lesson |
+
+**Dependency decision:** No graph-edge change is required. Treat `FND-09` as a foundation introduced within this spread, not as a prerequisite the reader is assumed to know already. Add an explicit cross-reference to `FND-09 Context and Meaning` in the topic record and the Page 02 context treatment. The spread remains a two-concept editorial unit (`FND-04` and `FND-05`); `FND-06` is only previewed.
+
+### B. First-principles teaching audit
+
+| Test | Where it appears in v0.2 | Assessment |
+|---|---|---|
+| Reality / problem | One transaction record contains values that cannot answer every business question by themselves | Clear and concrete |
+| Need | Different questions require different definitions, baselines or evidence | Clear on Page 01; can be stated more explicitly in the Page 02 context explanation |
+| Core mental model | Same record + relevant context + question/purpose → interpretation | Strong; keep it as an orientation cue, not a literal universal pipeline |
+| Mechanism | Five context prompts: meaning, definition, time, comparison and purpose | Good beginner mechanism; make the `FND-09` connection explicit |
+| Worked example | TXN-1042, used consistently across both pages | Strong, memorable and bounded |
+| Boundary / uncertainty | Threshold crossing is not fraud; unusual behaviour cannot be determined without history; information is not guaranteed truth | Strong and unusually careful |
+| Alternatives / competing lenses | Functional rather than absolute distinction; small Shannon note; DIKW deliberately omitted | Well scoped; keep Shannon note optional and secondary |
+| Language / terminology | Data, Information, Context, Metadata and field definitions | Appropriate progression from concept to jargon |
+| Connections | Metadata bridge; context/schema and later quality relationships | Add explicit `FND-09` link; keep other links compact |
+
+### C. Independent review findings
+
+These are proposed refinements for a v0.3 draft. They do not change v0.2 or its approval status.
+
+| Priority | Finding | Proposed treatment |
+|---|---|---|
+| P1 — precision | Page 01 title says “Different information”, while two branches intentionally communicate that the available record cannot determine or establish the requested conclusion | Consider “Same data. Different questions. Different answers.” This describes all three outcomes more precisely; retain the supporting line about different evidence needs |
+| P1 — dependency visibility | `FND-09 Context and Meaning` is essential to `FND-05` in the graph but is not named by ID in the page cross-reference | Explicitly label the Page 02 context treatment as the introduction to Context and Meaning (`FND-09`); do not add a separate panel |
+| P1 — evidence distinction | Page 01 distinguishes context needed from investigative evidence, but Page 02's five clues could leave context and evidence sounding interchangeable | Add one concise distinction: “Context helps us interpret a record; evidence supports or weakens a claim.” Keep the five context clues intact |
+| P2 — wording | “A transaction of ₹25,000 INR…” repeats the currency because the rupee symbol already denotes INR | Use “A transaction of ₹25,000 was recorded as completed in Delhi.” |
+| P2 — density | The Shannon note is useful but non-essential to the central learning objective | Keep it explicitly optional; omit it from the rendered page if it compromises legibility or whitespace |
+| P2 — memory statement | “Data is what we record” is a mnemonic, not the full definition of data | Retain only if the fuller definition remains prominent nearby; do not let the mnemonic replace the definition |
+
+**No critical technical defect was identified in the core transaction logic.** The illustrative threshold arithmetic is correct; the three outcomes remain appropriately qualified; the metadata relationship is descriptive rather than transformational. The main improvement opportunity is to make the dependency and context-versus-evidence distinction more explicit without increasing page density.
+
+### D. Readiness and approval gates
+
+| Stage | Current state | Exit condition / blocker |
+|---|---|---|
+| Research dossier | First-draft dossier present; source register recorded | Recheck any claims changed during revision; this audit did not re-run external source verification |
+| First-principles explanation | Present in the manuscript and v0.2 page pair | Author confirms the teaching framing and boundary conditions |
+| Textual blueprint | v0.2 drafted; provisional 91/100 | Incorporate or reject the proposed refinements, then review the resulting version as a pair |
+| Human blueprint approval | **NOT GRANTED** | Explicit approval of the exact active version |
+| Image generation | **HOLD** | Remains blocked until human approval |
+| Page visual QA / spread release | Not started | Separate page images, page-level review and paired review |
+
+### E. Compact decision packet for the author
+
+The spread is structurally sound and can proceed to final blueprint review after a small precision pass. The decisions to make are limited to:
+
+1. Whether to adopt the more precise Page 01 title “Same data. Different questions. Different answers.”
+2. Whether to add the explicit `FND-09 Context and Meaning` reference and the one-sentence context/evidence distinction.
+3. Whether to retain the redundant-currency correction and keep the Shannon note optional.
+
+**Recommended next production action:** prepare blueprint v0.3 with these limited refinements, preserve v0.1 and v0.2 unchanged as history, then review the two pages together for human approval. Do not generate images before that approval.
+
+**Audit outcome:** `v0.2 REVIEWED — MINOR REFINEMENTS RECOMMENDED — HUMAN APPROVAL STILL PENDING`. Provisional score 91/100 remains attached to v0.2 only; it is not transferred to a future version and is not an approval.
