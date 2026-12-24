@@ -602,3 +602,88 @@ Track separately whether a concept is researched, manuscript-drafted, blueprint-
 ### Current pilot canvas decision
 
 For the first digital sketch-note pilot, each page is a separate 16:9 landscape PNG. This reflects the agreed image-generation workflow and should not be confused with the physical book trim. The physical landscape page proportion, resolution, gutter, binding and printer route remain open until a printed dummy is evaluated.
+
+## 18. Operational dependency management and concept progression
+
+The concept graph is the book's learning architecture and the control mechanism for production order. A topic may be visually independent, but it must never be intellectually disconnected from its prerequisites.
+
+### 18.1 Canonical concept identity
+
+Every concept receives one stable ID and one canonical name. IDs are never recycled when concepts are renamed, moved between domains or combined into a spread. A spread may teach multiple concepts; the concept nodes remain distinct. Alternate labels belong in aliases, not duplicate nodes.
+
+A topic file must list:
+- Concepts taught directly (primary and secondary).
+- Essential prerequisites: understanding is required before this concept can be taught responsibly.
+- Helpful prerequisites: useful context, but the topic can introduce a short recap.
+- Downstream concepts enabled by this topic.
+- Important contrasts, alternatives and non-prerequisite relationships.
+
+### 18.2 Dependency semantics and readiness
+
+Use only the relationship vocabulary in Section 6. For production sequencing, interpret prerequisite edges as follows:
+
+- **Essential:** a learner needs the prerequisite concept first. If it is not yet taught, either move the topic later or add a clearly scoped foundation explanation and link it to the canonical concept.
+- **Helpful:** the topic may proceed with a concise recap, glossary cue or cross-reference.
+- **Builds on:** the new concept extends or combines earlier concepts; document the specific idea it reuses.
+- **Contrasts with:** teach the distinction explicitly where confusion is likely; this is not a prerequisite edge.
+
+A concept is **ready for authoring** when its essential prerequisites are taught or explicitly covered as foundations in the same learning unit, its scope is stable enough to research, and its intended reader outcome is clear. A concept is **ready for blueprinting** only after research and the first-principles explanation have passed review. A concept is **ready for image production** only after its current blueprint version is explicitly human-approved.
+
+### 18.3 Dependency review before drafting
+
+For every new topic, ask:
+
+1. What must the reader already understand?
+2. Which prerequisite is essential versus merely helpful, and why?
+3. Does the current book sequence respect those dependencies?
+4. Is a prerequisite missing from the knowledge inventory?
+5. Can the topic teach a minimal foundation without duplicating another entry?
+6. Which later concepts will reuse this idea?
+7. Would changing this edge create a cycle or make an existing learning path incoherent?
+
+When a dependency changes, update the canonical graph and affected topic records. Review downstream topics whose readiness or explanation may have changed. Do not silently change graph edges inside an individual topic file only.
+
+### 18.4 Graph validation rules
+
+The prerequisite subgraph must remain a directed acyclic graph. Before accepting a graph change:
+- Verify that both endpoint concept IDs exist.
+- Verify the edge direction and essential/helpful classification.
+- Check for cycles.
+- Check that every pilot spread's taught concepts map to canonical nodes.
+- Check that the proposed production order respects essential prerequisites.
+- Record the reason for adding, removing or reclassifying an edge.
+
+A small script or spreadsheet check is sufficient. The graph database is not a prerequisite for good dependency management.
+
+### 18.5 First-principles and evidence linkage
+
+A concept record should connect the knowledge graph to its teaching argument:
+- The real-world problem or question.
+- The core mental model and mechanism.
+- Assumptions, boundary conditions and failure modes.
+- The most useful example and common misconception.
+- The claims requiring evidence and their source references.
+- Prerequisite and downstream concept links.
+
+This prevents a glossary from becoming a list of definitions and helps each visual page explain why an idea exists, not merely what it is called.
+
+### 18.6 Production sequence versus reader navigation
+
+Keep three orders distinct:
+- **Concept dependency order:** the logical prerequisites in the graph.
+- **Production order:** the order in which the author and AI create entries, chosen to validate the system and maximise reuse.
+- **Reader navigation order:** the flexible learning paths and reference routes through the finished handbook.
+
+They may differ. A pilot may produce a high-value concept early, but its topic must still acknowledge and teach any essential foundation needed by the reader.
+
+### 18.7 Lightweight graph operations
+
+For each proposed concept or edge change, produce a small change note:
+- IDs and names affected.
+- Old and proposed relationships.
+- Reason and evidence.
+- Downstream topics potentially affected.
+- Cycle-check result.
+- Human decision: accept, reject or defer.
+
+Do not regenerate the whole architecture for a local change. Make the smallest correct edit and preserve the graph's history in the repository commit.
