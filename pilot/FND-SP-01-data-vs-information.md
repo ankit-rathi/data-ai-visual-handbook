@@ -1296,7 +1296,7 @@ Show these as related descriptions of one record, not as a compulsory processing
 - **RECORDED VALUE:** `25000`
 - **FIELD METADATA:** Field = Amount; Currency = INR; Meaning = Transaction value.
 - **OTHER RECORD CONTEXT:** Status = Completed; City = Delhi; Time = 10:35 AM.
-- **INFORMATION STATEMENT:** “A transaction of ₹25,000 INR was recorded as completed in Delhi.”
+- **INFORMATION STATEMENT:** “A transaction of ₹25,000 was recorded as completed in Delhi.”
 
 **Caption:** “Metadata helps explain what a field means. Wider context and a question help us interpret the record.”
 
