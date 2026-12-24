@@ -435,7 +435,7 @@ Do not launch all products simultaneously. Validate the core knowledge system an
 
 ## 15. Model-agnostic, blueprint-first production protocol
 
-This section is an operational contract for any human, AI model, agent or production tool. It must be sufficient for a new collaborator to continue the work without relying on previous chat history. `README.md` is the status authority; `PILOT_PLAN.md` contains the current concept blueprint and pilot procedure.
+This section is an operational contract for any human, AI model, agent or production tool. It must be sufficient for a new collaborator to continue the work without relying on previous chat history. `README.md` is the status authority; each file under `pilot/` is the source of truth for its spread; `PILOT_PLAN.md` contains the pilot-wide register, workflow and milestones.
 
 ### 15.1 Source-of-truth hierarchy
 
@@ -444,10 +444,11 @@ When project materials conflict, use this order and resolve the conflict explici
 1. Latest approved decision recorded in the relevant repository file.
 2. `PROJECT_BIBLE.md` for global product, editorial, visual and production rules.
 3. `KNOWLEDGE_ARCHITECTURE.md` for concept identity, scope and relationships.
-4. `PILOT_PLAN.md` for concept research, manuscript, page blueprint and current production state.
-5. `README.md` for current status and next action (status only; it does not override detailed technical content).
-6. `CONTEXT_HANDOFF.md` for portable orientation; if stale, update it from the other four files.
-7. Chat history, model recollection or assumptions are not authoritative when the repository contains a decision.
+4. The relevant `pilot/<SPREAD-ID>-<topic>.md` file for that spread's research, manuscript, blueprints, review history, approvals and asset status.
+5. `PILOT_PLAN.md` for pilot-wide scope, topic register, workflow, milestones and acceptance criteria; it does not duplicate topic content.
+6. `README.md` for current project status and next action (status only; it does not override detailed technical content).
+7. `CONTEXT_HANDOFF.md` for portable orientation; if stale, update it from the governing files above.
+8. Chat history, model recollection or assumptions are not authoritative when the repository contains a decision.
 
 ### 15.2 Mandatory production sequence
 
