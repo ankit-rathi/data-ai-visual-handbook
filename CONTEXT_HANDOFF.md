@@ -130,3 +130,18 @@ The agent must not rely on prior chat history. Read `README.md` first, then cons
 - Keep research claims source-backed and flag disagreements or uncertainty. Never fabricate references.
 - Update README status only when the relevant exit criteria are actually met.
 - State clearly whether changes were made to local files, the ChatGPT Library or remote GitHub. Never claim a GitHub push without a successful authenticated Git operation.
+
+## 12. AI-assisted operating system and working rules
+
+The repository is intended to be a lightweight, model-agnostic publishing system. The author owns conceptual direction, first-principles understanding, teaching choices and approvals. AI performs repeatable research preparation, drafting, dependency analysis, blueprint preparation, independent critique, visual-production support, QA and repository housekeeping.
+
+- Read PROJECT_BIBLE.md Section 16 for AI roles, task contracts, first-principles teaching test, 16:9 visual output contract and minimum useful automation.
+- Read KNOWLEDGE_ARCHITECTURE.md Section 18 before changing concept IDs, prerequisites, relationships or production readiness.
+- Start each new spread from templates/TOPIC_TEMPLATE.md. Create a topic file only when work begins; never create empty placeholders.
+- Keep one canonical concept ID per concept; a spread may teach multiple concept nodes.
+- Distinguish essential from helpful prerequisites. Validate the prerequisite graph as a DAG and review downstream impacts after any edge change.
+- The author must explicitly approve the current blueprint version before image generation. Scores and AI recommendations do not replace approval.
+- Produce one separate 16:9 landscape image per page for the digital visual master. This is not a locked print trim. Meiosis Publications is a visual-learning reference only; create original layouts and artwork.
+- Prefer editable/vector layout for exact labels, text, formulas, numbers, arrows and technical diagrams. AI artwork must not be treated as the technical source of truth.
+- Keep the workflow lean: one spread at a time, one concise decision packet per human review, and automate recurring checks before introducing agent orchestration.
+
