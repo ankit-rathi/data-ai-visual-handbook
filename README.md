@@ -54,7 +54,7 @@ The repository is designed to keep author effort focused on intellectual work an
 
 ## Current project status
 
-**Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT DRAFTED; AWAITING HUMAN APPROVAL.**
+**Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT v0.3 APPROVED; VISUAL PROTOTYPING IN PROGRESS.**
 
 The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. No new visual generation is authorised until the blueprint passes its human approval gate. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
@@ -97,9 +97,9 @@ Update the status in this table as work progresses. A phase is not complete beca
 | 16 | **Publishing and launch:** metadata, distribution, pricing and launch | [NOT STARTED] | Book published and launch materials ready |
 | 17 | **Maintenance and extensions:** review fast-moving entries and consider companion products | [HOLD — POST-LAUNCH] | Review cadence established; extensions proceed only after handbook validation |
 
-### Current working focus — Concept 01 blueprint refinement and approval
+### Current working focus — Concept 01 visual prototype and QA
 
-The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.2 has been audited against the AI operating model, first-principles teaching test and dependency graph; no critical technical defect was found. Blueprint v0.3 is now drafted with a more precise Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **v0.3 is a draft, not approved. Image generation remains on hold until the author explicitly approves this exact version.** The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved by the author on 24 December 2026. It includes the refined Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **Two separate 16:9 landscape visual prototypes are now authorised.** Each page must pass page-level QA and the two-page teaching experience must pass spread-level review before acceptance. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -122,9 +122,9 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.2` and migrate the complete topic dossier/history to `pilot/FND-SP-01-data-vs-information.md`.
 - [x] Apply the new operating model to Concept 01: audit dependencies, first-principles teaching, evidence boundaries and production gates; record findings in the topic file.
 - [x] Prepare blueprint v0.3 with the limited refinements identified in the operating-system audit; preserve v0.1 and v0.2.
-- [ ] Review and explicitly approve (or request further revisions to) both v0.3 page blueprints together.
-- [ ] Generate Page 01 as one separate 16:9 PNG only after blueprint approval; review and approve it.
-- [ ] Generate Page 02 as one separate 16:9 PNG only after blueprint approval; review and approve it.
+- [x] Review and explicitly approve both v0.3 page blueprints together (author approval recorded 24 December 2026).
+- [ ] Generate Page 01 as one separate 16:9 PNG; review against page-level quality gates.
+- [ ] Generate Page 02 as one separate 16:9 PNG; review against page-level quality gates.
 - [ ] Assemble the two approved PNGs into a two-page PDF and run a final spread review.
 - [ ] Test actual-size printing and reader comprehension; resolve print ratio, trim and binding feasibility.
 - [ ] Only after Concept 01 is approved, proceed to Concept 02: Metadata using the same workflow.
