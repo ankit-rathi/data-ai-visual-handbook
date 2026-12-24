@@ -99,7 +99,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 blueprint refinement and approval
 
-The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.2 has now been audited against the AI operating model, first-principles teaching test and dependency graph. The audit found no critical technical defect and recommends a small precision pass: explicitly surface the essential `FND-09 Context and Meaning` foundation, distinguish context from evidence, remove redundant currency wording, and keep the Shannon note optional. A more precise Page 01 title is also proposed. Version v0.2 and its provisional 91/100 score remain unchanged and are not approved. The next action is to prepare v0.3 with the limited refinements and review both pages together. **Image generation remains on hold until the author explicitly approves the exact blueprint version.** The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.2 has been audited against the AI operating model, first-principles teaching test and dependency graph; no critical technical defect was found. Blueprint v0.3 is now drafted with a more precise Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **v0.3 is a draft, not approved. Image generation remains on hold until the author explicitly approves this exact version.** The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -121,8 +121,8 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Agree the blueprint-first, image-second production workflow and model-agnostic handoff requirements.
 - [x] Draft both pages of `Data vs Information — Textual Page Blueprint v0.2` and migrate the complete topic dossier/history to `pilot/FND-SP-01-data-vs-information.md`.
 - [x] Apply the new operating model to Concept 01: audit dependencies, first-principles teaching, evidence boundaries and production gates; record findings in the topic file.
-- [ ] Prepare and review blueprint v0.3 with the limited refinements identified in the operating-system audit.
-- [ ] Explicitly approve (or request further revisions to) both v0.3 page blueprints together.
+- [x] Prepare blueprint v0.3 with the limited refinements identified in the operating-system audit; preserve v0.1 and v0.2.
+- [ ] Review and explicitly approve (or request further revisions to) both v0.3 page blueprints together.
 - [ ] Generate Page 01 as one separate 16:9 PNG only after blueprint approval; review and approve it.
 - [ ] Generate Page 02 as one separate 16:9 PNG only after blueprint approval; review and approve it.
 - [ ] Assemble the two approved PNGs into a two-page PDF and run a final spread review.
