@@ -254,3 +254,53 @@ Each editorial spread has one topic file under `pilot/`. That file is the single
 **File naming:** `<SPREAD-ID>-<short-topic-name>.md`. One file per editorial spread, even when a spread teaches multiple canonical concept nodes. Add a topic file when work on that spread begins; do not create empty placeholder files for all future topics.
 
 **Topic-file template:** identity and status; research dossier and source register; editorial intent; manuscript; page-by-page textual blueprint; spread-level teaching review; quality score and findings; human approval record; production and asset references. Keep version history in the same topic file unless a later production need justifies a separate asset directory.
+
+
+## 14. Low-effort AI-assisted execution protocol
+
+This protocol turns the pilot workflow into a repeatable production loop. The detailed global rules live in Section 16 of PROJECT_BIBLE.md; the concept graph and dependency rules live in Section 18 of KNOWLEDGE_ARCHITECTURE.md.
+
+### 14.1 One topic, one working record
+
+When a topic begins, create its file from templates/TOPIC_TEMPLATE.md. Do not create empty files for future topics. The topic file holds the research, claim evidence, first-principles explanation, manuscript, page blueprints, reviews, approvals and asset references. Keep the pilot register here concise: IDs, links and status only.
+
+### 14.2 Smallest useful batch
+
+Work one spread at a time. Do not research all twelve topics deeply before validating the production method. For each spread, prepare a compact decision packet for human review:
+- What the concept is and why it matters.
+- Essential/helpful prerequisites and downstream concepts.
+- Three to seven key claims with source evidence and uncertainty.
+- The first-principles explanation and one worked example.
+- The proposed teaching journey and page roles.
+- Open questions, risks and decisions needed from the author.
+
+AI should do the preparation and comparison. The author should decide the conceptual framing, examples, trade-offs and approval.
+
+### 14.3 Definition of ready by stage
+
+| Stage | Entry condition | Exit condition |
+|---|---|---|
+| Research | Canonical IDs and scope identified | Source register and claim matrix complete enough to support the explanation |
+| Explanation | Research reviewed | Problem, need, mental model, mechanism, example and limits are coherent |
+| Manuscript | Explanation accepted | Reader-facing text is clear, technically sound and connected to prerequisites |
+| Blueprint | Manuscript stable | Every page has exact content, visual semantics, reading order and QA checks |
+| Image generation | Blueprint explicitly approved by human | One 16:9 landscape image per page generated from approved specification |
+| Page QA | Page image exists | Content, technical relationships, text, legibility and file checks pass |
+| Spread release | All page images pass | Pair reviewed together; assets, references and status updated |
+
+A high score, model-generated approval or prior approval of another version cannot satisfy a human approval gate.
+
+### 14.4 AI completion report
+
+After any repository task, the assistant/agent reports only:
+1. Files created or changed, with links.
+2. The key decisions or records updated.
+3. Validation performed and its result.
+4. Remaining human decisions or blockers.
+5. The single next recommended action.
+
+The report must distinguish proposed content from accepted decisions and draft status from approval.
+
+### 14.5 Keep the operating system small
+
+Do not add agents, plugins, databases, dashboards or scripts merely because they are available. First use the topic template, the concept graph and the repeatable task contract. Add automation only when the same manual check repeatedly causes delay or defects. The success metric is human hours per accepted, reader-tested spread, not number of generated assets.
