@@ -5,21 +5,21 @@ canonical_concept_ids:
   - "FND-04"
   - "FND-05"
 status: "VISUAL_PRODUCTION"
-active_blueprint: "v0.3"
+active_blueprint: "v0.4"
 blueprint_score: null
-human_approval: "APPROVED"
-image_generation: "AUTHORISED"
+human_approval: "NOT_GRANTED"
+image_generation: "HOLD"
 last_reviewed: "2026-12-24"
 ---
 
 # FND-SP-01 — Data vs Information
 
-**Topic status:** Blueprint v0.3 approved by the author on 24 December 2026; visual production authorised.  
-**Image generation:** AUTHORISED for the two specified 16:9 pilot pages; page-level QA and author acceptance remain mandatory.  
+**Topic status:** Blueprint v0.3 was approved on 24 December 2026; v0.4 applies Production System v2.0 and awaits author approval.  
+**Image generation:** HOLD for v0.4 pending explicit author approval; v0.3 authorisation remains historical.  
 **Canonical concepts:** `FND-04` Data; `FND-05` Information.  
 **Spread:** `FND-SP-01` (two pages).  
-**Current active blueprint:** v0.3 (author-approved 24 December 2026).  
-**History:** v0.1 and v0.2 are retained as historical versions; v0.3 is the approved production specification.  
+**Current active blueprint:** v0.4 (DRAFT — awaiting author approval).  
+**History:** v0.1 and v0.2 remain historical; v0.3 remains an earlier author-approved specification; v0.4 is the current restructuring draft.  
 **Migration note:** This file consolidates the complete Concept 01 research dossier, manuscript, visual teaching brief, production blueprint v0.1 and v0.2 from the former Sections 12 and 14 of `PILOT_PLAN.md`. Content and approval status are preserved.
 
 ---
@@ -1435,3 +1435,105 @@ The source register and manuscript in Section 12 remain the research basis. Any 
 - Image generation: **AUTHORISED** for two separate 16:9 landscape PNG prototypes.
 - Blueprint score: remains **NOT YET ASSESSED**; visual quality will be evaluated against rendered-page and spread-level gates.
 - Next action: generate each page separately, then assess fidelity, legibility, hierarchy, conceptual accuracy and cross-page coherence before accepting either image.
+
+
+---
+
+## 14.10. Concept-first page blueprint v0.4 — Production System v2.0
+
+**Status:** DRAFT — AWAITING AUTHOR REVIEW.  
+**Blueprint version:** v0.4  
+**Reason for revision:** Apply one canonical concept per page and mandatory hand-drawn visual identity. This changes teaching allocation, not the knowledge graph. v0.4 supersedes v0.3 only if approved. The v0.3 approval remains historical.
+
+### 14.10.1. Concept and page allocation
+
+| Canonical concept | Concept ID | Page ID | Page title |
+|---|---|---|---|
+| Data | FND-04 | FND-SP-01-P01 | What do we mean by Data? |
+| Information | FND-05 | FND-SP-01-P02 | When does Data become Information? |
+
+Each page has one primary concept and one learning outcome. FND-09 Context and Meaning remains an essential foundation for Information and is introduced only as supporting context. FND-06 Metadata is a forward reference only. Do not add a Data Quality mini-lesson. TXN-1042 / C-208 remains an illustrative example, but the former three-question threshold/fraud composition is no longer the dominant design.
+
+### 14.10.2. Page 01 — Data (FND-04)
+
+**Page ID:** FND-SP-01-P01  
+**Title:** What do we mean by Data?  
+**Supporting line:** Data are recorded representations of things we observe, measure or describe.  
+**Learning outcome:** The reader can explain what data are and recognise values, observations, events and states as kinds of recorded representation.  
+**Core memory statement:** Data are recorded representations of values, observations, events or states.
+
+**Teaching content**
+- Definition: Data are recorded representations of values, observations, events or states.
+- Show four forms with concrete examples: a measured value (₹25,000); an observation (a recorded temperature or location); an event (a transaction occurred); a state (Status = Completed).
+- Use the transaction slip as one example, not the whole concept.
+- Make clear that data need not be meaningless, unstructured, raw or context-free. Data may already be labelled, organised, validated or transformed.
+- A small everyday-life illustration may show a measurement, written observation, event record and status.
+- Do not explain Information as a second lesson. A small footer bridge may say: “A recorded value can help answer a question when we interpret it in context. Next: Information.”
+
+**Visual composition**
+- One dominant hand-drawn visual: an illustrated field notebook / observation desk / collection of recorded representations, with the transaction slip as one supporting example.
+- Show real-world things being observed and recorded, without implying that all data originate from sensors or that recording is always linear.
+- Use hand-drawn objects and examples, not a stack of uniform cards.
+- Organic but intentional composition, hand-drawn arrows, circles, labels and marginal sketches. Concise callouts; do not turn the page into a catalogue of every data type.
+
+**Must show / must not imply**
+- Show values, observations, events and states as forms of recorded representation.
+- Show that recorded data can already be structured or meaningful.
+- Do not define data as inherently raw, meaningless or unprocessed.
+- Do not make Information the page's second focal lesson.
+- Do not invent transaction fields or alter the agreed illustrative values.
+
+**Page QA**
+Can a beginner define Data in their own words? Can they identify at least three forms of recorded representation? Is there one clear visual anchor? Does it look hand-drawn rather than like a slide or corporate infographic? Are examples clearly distinguished from the canonical definition?
+
+### 14.10.3. Page 02 — Information (FND-05)
+
+**Page ID:** FND-SP-01-P02  
+**Title:** When does Data become Information?  
+**Supporting line:** Context and purpose help us interpret what recorded data tells us.  
+**Learning outcome:** The reader can explain Information as data interpreted in context to address a particular question or purpose, and recognise the limits of an interpretation.  
+**Core memory statement:** Information is data interpreted in context to address a question or purpose.
+
+**Teaching content**
+- Use this practical data-management framing; note that disciplines use broader or different definitions.
+- Recorded values: ₹25,000, Delhi, 10:35 AM, Completed. Question: “What transaction was recorded as completed in Delhi?” Interpretation: “A transaction of ₹25,000 was recorded as completed in Delhi.”
+- Introduce only the contextual prompts needed: what does the field mean; when was it recorded; what comparison or definition matters; what question are we trying to answer?
+- Distinguish context from evidence: “Context helps us interpret a record; evidence supports or weakens a claim.”
+- Information is not automatically complete, useful for every purpose or guaranteed to be true.
+- A compact misconception note may say: processing alone does not guarantee useful information.
+- Metadata is a small forward reference only. Do not teach Metadata here.
+- Omit the Shannon information-theory note from this first prototype; reconsider only if it earns space in a later technical treatment.
+
+**Visual composition**
+- One dominant hand-drawn visual: the same transaction slip being examined through a question lens / magnifying glass / contextual annotations.
+- Connect the question to the interpretation. Context is an interpretive aid, not a mechanical transformation pipeline.
+- Use no more than three or four concise contextual annotations.
+- It must feel like a hand-drawn educator's notebook page, not a three-branch fraud decision infographic.
+- Keep threshold/fraud claims out of the main composition.
+
+**Must show / must not imply**
+- Show that recorded values can be interpreted to address a question or purpose.
+- Show context and field meaning.
+- Distinguish interpretation from proof or certainty.
+- Do not imply Metadata alone transforms data into information.
+- Do not equate an interpretation, alert or prediction with truth.
+- Do not make the page a second Data definition page.
+
+**Page QA**
+Can a beginner explain how context and purpose help interpret data? Does the example connect recorded values, a question and an interpretation? Is context distinguished from evidence? Is the page focused on Information alone? Is the hand-drawn identity unmistakable and text readable?
+
+### 14.10.4. Cross-page sequence review
+Page 01 answers “What is Data?” Page 02 answers “How can Data be interpreted as Information?” Page 02 builds on Page 01 through FND-09 Context and Meaning. Share visual motifs and the recurring example where useful, but do not duplicate the main teaching content. Each page must work independently and the sequence must reward reading both. No graph nodes or edges change.
+
+### 14.10.5. External visual collaborator prompt contract
+Read PROJECT_BIBLE.md Section 16 and this blueprint before generating. Required direction: “Create an original, adult-oriented, genuinely hand-drawn educational sketch-note page on warm off-white paper, like a knowledgeable educator's illustrated field notebook. Use visible organic pencil/fineliner/marker linework, hand-drawn explanatory illustrations, hand-lettered headings and short annotations, restrained pastel accents, dark ink outlines and generous breathing room. Use one dominant visual metaphor or illustration and an organic, intentional reading path. It must look drawn and annotated by a human educator—not like a corporate infographic, dashboard, PowerPoint slide, UI, worksheet template or grid of rounded cards. Do not use repeated rectangular panels as the dominant structure. Do not add unrelated concepts or invent content. Preserve the approved concept focus and exact technical facts. If exact text cannot be rendered reliably, leave clean editable space for typesetting rather than generating pseudo-text.”
+
+Use the page-specific title, learning outcome, teaching content, visual anchor and must-not-imply rules above. Generate only one page per request.
+
+### 14.10.6. Review and approval
+- v0.4 status: DRAFT — AWAITING AUTHOR REVIEW.
+- Score: NOT YET ASSESSED.
+- Human approval: NOT_GRANTED.
+- Image generation: HOLD.
+- Earlier v0.3 approval dated 24 December 2026 remains an approved historical decision; it does not approve v0.4.
+- Next action: author reviews and approves the concept separation and page specifications. If approved, authorise one candidate image for FND-SP-01-P01 (Data) from the second ChatGPT account. Submit image, prompt and editable source for review before generating Page 02.
