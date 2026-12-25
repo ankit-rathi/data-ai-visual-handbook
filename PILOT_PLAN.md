@@ -19,9 +19,9 @@ Use the same simple transaction example across both pages where useful. Page 2 m
 
 ## Current status
 - The two page plans are approved in the pilot topic file.
-- A Data image candidate exists in the primary conversation; it is not yet approved or committed.
+- The Data visual note has been reviewed and approved by the author. Upload the final PNG as `assets/pages/data-v01.png`.
 - The Information page has a completed text-first review and prompt. Image generation was attempted but blocked by the account's current usage limit. No Information image exists yet.
-- No image is an accepted book page until the author approves it.
+- Only author-approved PNGs belong in `assets/pages/`.
 
 ## Next
-Review the Data candidate when available. Generate the Information page when image generation is available, using its approved text-first prompt. Then review both pages together.
+Upload the approved Data PNG to `assets/pages/data-v01.png`. Generate the Information page using its approved text-first prompt, then review both pages together.
