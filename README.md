@@ -168,6 +168,9 @@ These Markdown pages define the teaching content and boundaries for visual-note 
 3. [FND-03 — Entities, attributes and relationships](topics/FND-03-entities-attributes-and-relationships.md)
 4. [FND-04 — Data](topics/FND-04-data.md)
 5. [FND-05 — Information](topics/FND-05-information.md)
+6. [FND-06 — Context and meaning](topics/FND-06-context-and-meaning.md)
+7. [FND-07 — Knowledge](topics/FND-07-knowledge.md)
+8. [FND-08 — Data types, values and units](topics/FND-08-data-types-values-and-units.md)
 
 ## Style and format
 
@@ -184,7 +187,7 @@ Only author-reviewed pages belong in `assets/pages/`. Keep drafts elsewhere.
 
 ## Next concept blueprint
 
-The next concept is **Reality, events and observations**. Its text blueprint is [FND-01](topics/FND-01-reality-events-and-observations.md). Review and approve the blueprint before asking an image agent to generate the page.
+The next concept in the learning journey is **Representation, formats and encoding (FND-09)**. Its topic blueprint has not yet been created. Follow the handoff rule: author and review its text blueprint before any image generation.
 
 ## Repository guide
 
