@@ -56,7 +56,7 @@ The repository is designed to keep author effort focused on intellectual work an
 
 **Overall status: PILOT GRAPH VALIDATED — PRODUCTION SYSTEM v2.0 DRAFTED; CONCEPT 01 BLUEPRINT v0.4 AWAITING AUTHOR APPROVAL.**
 
-The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. The v0.3 approval remains historical; v0.4 is a new draft and image generation is on hold pending author approval. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
+The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The production method is concept-first: research and write each canonical concept, specify one learning outcome per page, obtain approval, create a genuinely hand-drawn visual page, and review it against the approved content. The v0.3 approval remains historical; v0.4 is a new draft and image generation is on hold pending author approval. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
 ### Status key
 
@@ -85,9 +85,9 @@ Update the status in this table as work progresses. A phase is not complete beca
 | 4 | **Pilot graph validation:** review pilot nodes, supporting nodes, aliases and dependencies | [DONE — V1.1] | 50 prerequisite links classified (17 essential, 33 helpful); topological sort passed with no cycles |
 | 5 | **Pilot research:** build evidence-backed dossiers for the 12 pilot spreads | [IN PROGRESS — 1/12] | Concept 01 dossier drafted with source register; editorial source/claim review remains |
 | 6 | **Pilot manuscript:** write and edit the 12 concept spreads | [IN PROGRESS — 1/12 DRAFT] | Concept 01 manuscript v0.1 exists; final editorial approval and reader test pending |
-| 7 | **Textual page blueprints:** specify each page before visual generation | [IN PROGRESS — CONCEPT 01 BLUEPRINT v0.2; AWAITING APPROVAL] | Two page blueprints reviewed together, scored ≥85/100, no critical error, and explicitly approved |
+| 7 | **Textual page blueprints:** specify each page before visual generation | [IN PROGRESS — CONCEPT 01 BLUEPRINT v0.4; AWAITING AUTHOR APPROVAL] | Each canonical concept has its own page blueprint; one concept per page and explicit approval |
 | 8 | **Visual sketch-note generation and QA:** generate one approved page image at a time | [HOLD — AWAITING BLUEPRINT APPROVAL] | Each PNG matches approved text, passes page-level QA and is accepted; rejected pages are revised before PDF assembly |
-| 9 | **Spread assembly and reader testing:** combine approved images and test comprehension | [NOT STARTED] | Two-page PDF, beginner/practitioner feedback and documented revisions |
+| 9 | **Spread assembly and reader testing:** review concept-page sequence and test comprehension | [NOT STARTED] | Two-page PDF, beginner/practitioner feedback and documented revisions |
 | 10 | **Landscape print feasibility:** test trim, resolution, paper, colour, binding and printer options | [NOT STARTED] | Actual-size physical dummy and viable print route; 16:9 digital canvas is not assumed to be print trim |
 | 11 | **Reusable page system:** validate Quick Decode, Visual Concept Board, Concept Spread and Deep Dive | [NOT STARTED] | Reusable templates and model-agnostic instructions pass print-size and editorial tests |
 | 12 | **Pilot decision:** score, revise and approve the approach for scale | [NOT STARTED] | Scorecard ≥85/100, no serious unresolved technical error, reader test passed |
@@ -99,7 +99,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 visual prototype and QA
 
-The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved by the author on 24 December 2026. It includes the refined Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **No v0.4 visual prototypes are authorised yet.** Each page must pass page-level QA and the two-page teaching experience must pass spread-level review before acceptance. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved on 24 December 2026 and remains preserved as a historical approval. Production System v2.0 separates the two canonical concepts: FND-04 Data receives Page 01 and FND-05 Information receives Page 02. Blueprint v0.4 is a new draft awaiting author approval; its score is not yet assessed and image generation is on hold. After approval, generate only Page 01 (Data) from the second account and submit it for review before producing Page 02.
 
 ## Suggested working rhythm
 
@@ -123,9 +123,9 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Apply the new operating model to Concept 01: audit dependencies, first-principles teaching, evidence boundaries and production gates; record findings in the topic file.
 - [x] Prepare blueprint v0.3 with the limited refinements identified in the operating-system audit; preserve v0.1 and v0.2.
 - [x] Review and explicitly approve both v0.3 page blueprints together (author approval recorded 24 December 2026).
-- [ ] Generate Page 01 as one separate 16:9 PNG; review against page-level quality gates.
-- [ ] Generate Page 02 as one separate 16:9 PNG; review against page-level quality gates.
-- [ ] Assemble the two approved PNGs into a two-page PDF and run a final spread review.
+- [ ] Review and approve or revise the concept-separated v0.4 page blueprints.
+- [ ] Generate one candidate hand-drawn Page 01 (Data) from the second ChatGPT account; submit the image, prompt and editable source for review.
+- [ ] After Page 01 visual direction is accepted, produce Page 02 (Information), then review the two-page concept sequence.
 - [ ] Test actual-size printing and reader comprehension; resolve print ratio, trim and binding feasibility.
 - [ ] Only after Concept 01 is approved, proceed to Concept 02: Metadata using the same workflow.
 
