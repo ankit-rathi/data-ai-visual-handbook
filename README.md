@@ -75,9 +75,9 @@ Accepted page images live in `assets/pages/`, one PNG per page, named `{CONCEPT-
 ## Current status and next action
 The nine-domain knowledge architecture and existing concept/dependency inventory are retained. The prerequisite graph was previously checked for cycles; a complete coverage/dependency audit remains part of book-wide architecture review.
 
-The Data and Information page blueprints (v0.4) are approved. No visual page has yet been accepted.
+The Data and Information page blueprints (v0.4) are approved. The first Data visual candidate has now been generated and recorded in the pilot topic file; it is awaiting author review and is not yet stored as a repository asset.
 
-**Next:** use the second ChatGPT account to generate only Page 01 — Data. Submit the PNG and exact prompt here for review before generating Page 02.
+**Next:** review the first Data candidate. Once accepted, place it at `assets/pages/FND-04-data-v01.png` and link the Data entry in the knowledge-architecture contents directly to that image. Generate Page 02 only after the visual direction is accepted.
 
 ## Author
 Ankit Rathi · From Data To Decisions
