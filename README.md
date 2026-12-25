@@ -171,6 +171,10 @@ These Markdown pages define the teaching content and boundaries for visual-note 
 6. [FND-06 — Context and meaning](topics/FND-06-context-and-meaning.md)
 7. [FND-07 — Knowledge](topics/FND-07-knowledge.md)
 8. [FND-08 — Data types, values and units](topics/FND-08-data-types-values-and-units.md)
+9. [FND-09 — Representation, formats and encoding](topics/FND-09-representation-formats-and-encoding.md)
+10. [FND-10 — Structured, semi-structured and unstructured data](topics/FND-10-structured-semi-structured-and-unstructured-data.md)
+11. [FND-11 — Metadata](topics/FND-11-metadata.md)
+12. [FND-12 — Schemas, semantics and vocabularies](topics/FND-12-schemas-semantics-and-vocabularies.md)
 
 ## Style and format
 
@@ -187,7 +191,7 @@ Only author-reviewed pages belong in `assets/pages/`. Keep drafts elsewhere.
 
 ## Next concept blueprint
 
-The next concept in the learning journey is **Representation, formats and encoding (FND-09)**. Its topic blueprint has not yet been created. Follow the handoff rule: author and review its text blueprint before any image generation.
+The next concept in the learning journey is **Bits, Bytes and Binary (FND-13)**. Its topic blueprint has not yet been created. The FND-09 to FND-12 topic blueprints are now available for author review; review their teaching sequence before any image generation.
 
 ## Repository guide
 
