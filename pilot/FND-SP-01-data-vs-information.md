@@ -38,9 +38,9 @@ Each page should help a beginner explain its concept in their own words. Use the
 ## Current production status
 
 - Page plans: v0.4 approved.
-- P01 image: not yet generated or accepted.
-- P02 image: wait until P01 establishes the visual style.
-- Next action: generate P01 only in the second ChatGPT account; return the PNG and exact prompt for review here.
+- P01 image: one candidate exists in the primary conversation; author review pending; binary not committed.
+- P02 image: textual review completed; one candidate authorised as a text-first workflow/interoperability test.
+- Next action: review both candidates together; do not generate variants for exploration.
 - No image is an accepted book asset until the author approves it.
 
 ---
@@ -49,7 +49,7 @@ Each page should help a beginner explain its concept in their own words. Use the
 # FND-SP-01 — Data vs Information
 
 **Topic status:** Blueprint v0.4 approved by the author on 25 December 2026; Page 01 visual prototyping authorised.  
-**Image generation:** AUTHORISED for FND-SP-01-P01 (Data) only; Page 02 remains on hold until Page 01 visual direction is reviewed.  
+**Image generation:** Current author instruction authorises one candidate for FND-SP-01-P02 (Information) as a text-first workflow test. The earlier Page 01-only hold is superseded for this test; both candidates remain unapproved.  
 **Canonical concepts:** `FND-04` Data; `FND-05` Information.  
 **Spread:** `FND-SP-01` (two pages).  
 **Current active blueprint:** v0.4 (author-approved 25 December 2026).  
@@ -1585,3 +1585,89 @@ Use the page-specific title, learning outcome, teaching content, visual anchor a
 - **Exact prompt brief:** “Create one 16:9 landscape, high-resolution, full-colour, genuinely hand-drawn handwritten visual-note page titled ‘What do we mean by Data?’ on warm off-white paper. Use organic coloured-pencil and fineliner strokes, hand-lettered headings, explanatory doodles, natural arrows and generous whitespace. Explain the definition ‘Data are recorded representations of values, observations, events or states’; illustrate value (32°C), observation (sky is cloudy), event (purchase made) and state (Status: Completed), noting that these are common illustrative forms and may overlap. Include the exact illustrative transaction record TXN-1042, customer C-208, amount ₹25,000, currency INR, city Delhi, time 10:35 AM, status Completed. Explain why data are recorded and correct the misconception that data must be raw, meaningless or unstructured. End with ‘Data are what we record about the world’ and a small bridge to Information. Teach Data only; do not teach Information or Metadata. Avoid corporate infographic, PowerPoint, dashboard and card-grid styling. Keep all wording accurate and legible.”
 - **Initial review note:** The candidate has a clear hand-drawn notebook feel, a readable definition, distinct illustrative examples, a concrete transaction record and a useful clarification that the four forms may overlap. It is a promising prototype, not yet approved. Check the transaction slip labels and all text at normal viewing size, and judge whether the page gives sufficient holistic understanding without overcrowding.
 - **Next action:** author reviews the generated image. If accepted, commit it at the proposed path and add a direct image link to the FND-04 entry in the visual contents. If revisions are needed, generate v02; do not overwrite v01.
+
+
+---
+
+## Text-first production review — Page 02 Information (FND-05)
+
+**Review method:** Text-only concept, teaching, cross-page, storyboard and prompt review completed before image generation. No exploratory image variants.  
+**Basis:** Author-approved v0.4 blueprint, existing research dossier and Page 01 content specification. This review does not change the canonical concept graph or redefine the approved concept.
+
+### 1. Concept and dependency review — PASS
+
+- **Canonical scope:** Information (FND-05), practical data-management framing.
+- **Essential foundations:** Data (FND-04), taught on Page 01; Context and Meaning (FND-09), introduced here only to the extent needed.
+- **Forward connection:** Metadata (FND-06), one brief pointer only; no Metadata lesson.
+- **No new concept IDs or graph edges.**
+- **No second Data lesson:** Page 02 uses the transaction record as an input to interpretation, not as a fresh explanation of what Data are.
+
+### 2. Teaching/content review — PASS
+
+**Definition:** Information is data interpreted in context to address a question or purpose.
+
+**Teaching sequence:**
+1. Reuse a few recorded values from the existing illustrative transaction: ₹25,000; Delhi; 10:35 AM; Completed.
+2. Ask one bounded question: “What transaction was recorded as completed in Delhi?”
+3. Give the interpretation: “A transaction of ₹25,000 was recorded as completed in Delhi.”
+4. Make the contextual prompts visible: What does each field mean? When was it recorded? What definition or comparison matters? What question are we answering?
+5. State the boundary: “Context helps us interpret a record; evidence supports or weakens a claim.”
+6. Correct the misconception: processing alone does not guarantee useful information; an interpretation is not automatically complete or certain.
+7. Briefly point to Metadata as one way systems describe fields and their meaning.
+
+**Accuracy guardrails:**
+- This is a practical data-management distinction, not a universal definition across every discipline.
+- Do not imply that context is a mechanical transformation step or that all data must be processed.
+- Do not imply that the interpretation proves anything about fraud, unusual behaviour or customer intent.
+- Do not imply that Metadata alone creates Information.
+- Do not repeat Page 01's four forms of Data or its full transaction record.
+
+### 3. Cross-page review — PASS
+
+- Page 01 answers: “What do we mean by Data?”
+- Page 02 answers: “When does Data become Information?”
+- The shared transaction example provides continuity, but Page 02 adds the question, interpretation and limits.
+- Page 02 does not reteach the Data definition, data forms or the misconception that data must be raw.
+- Context and Meaning is introduced before it is relied upon.
+- Evidence is distinguished from context rather than treated as a synonym.
+
+### 4. Textual storyboard — READY
+
+**Canvas:** one 16:9 landscape page.  
+**Title:** “When does Data become Information?”  
+**Supporting line:** “Context and purpose help us interpret what recorded data tells us.”  
+**Dominant visual:** the same hand-drawn transaction slip from Page 01, now being examined through a question lens / magnifying glass. The record stays unchanged; the question and contextual annotations make the interpretation understandable.
+
+**Natural reading path:**
+1. Top: title and a compact definition.
+2. Centre-left: recurring transaction slip with only the relevant recorded values: ₹25,000, Delhi, 10:35 AM, Completed.
+3. Centre: a hand-drawn question lens: “What transaction was recorded as completed in Delhi?”
+4. Centre-right: the interpretation, clearly labelled as an interpretation rather than proof.
+5. Around the lens: no more than four short contextual prompts — field meaning; time; relevant definition/comparison; purpose/question.
+6. Lower margin: context-versus-evidence distinction and a short caution that interpretation is not certainty.
+7. Small footer: Metadata helps describe fields and their meaning; next concept: Metadata.
+
+**Visual continuity:** warm off-white paper, organic pencil/fineliner/marker strokes, hand-lettered title, dark ink outlines, restrained pastel accents and generous whitespace. Retain the visual language and recurring transaction motif of Page 01 where possible, but do not copy its layout or turn this into a corporate slide.
+
+**Space discipline:** one dominant illustration; avoid six equal panels, a radial mind map, three fraud branches or a dense technical sidebar. The Shannon note is omitted from this beginner prototype.
+
+### 5. Exact image prompt — approved for this one-generation test
+
+“Create one 16:9 landscape, high-resolution, full-colour, genuinely hand-drawn educational sketch-note page titled ‘When does Data become Information?’ on warm off-white paper. It should look like a knowledgeable human educator’s illustrated field notebook, with visible organic coloured-pencil and fineliner strokes, hand-lettered headings, explanatory doodles, natural arrows and generous breathing room. Use one dominant visual story: the same illustrative transaction slip from the companion Data page is being examined through a question lens or magnifying glass. Keep the recorded values unchanged and show only these relevant fields clearly: Amount ₹25,000; City Delhi; Time 10:35 AM; Status Completed. Connect the question ‘What transaction was recorded as completed in Delhi?’ to the interpretation ‘A transaction of ₹25,000 was recorded as completed in Delhi.’ Around the central illustration add no more than four concise contextual prompts: ‘What does the field mean?’, ‘When was it recorded?’, ‘Which definition or comparison matters?’, and ‘What question are we answering?’ Include the exact distinction ‘Context helps us interpret a record; evidence supports or weakens a claim.’ Add a small caution that an interpretation is not automatically complete or certain, and a brief forward link: ‘Metadata helps describe fields and their meaning.’ Teach Information only; do not reteach the definition or forms of Data, and do not teach Metadata. Do not imply fraud, unusual behaviour, customer intent, certainty, or a mechanical data-processing pipeline. Do not add a fraud threshold or invent facts. Use one organic reading path and one dominant illustration; avoid corporate infographic, dashboard, PowerPoint, worksheet, card-grid or multi-panel styling. Keep all wording accurate and legible. If exact wording cannot be rendered reliably, leave clean uncluttered space for editable typesetting rather than generating pseudo-text.”
+
+### 6. Pre-generation decision
+
+- Concept/dependency review: **PASS**
+- Teaching/content review: **PASS**
+- Cross-page review: **PASS**
+- Storyboard/composition review: **PASS**
+- Prompt/factual consistency review: **PASS**
+- Author instruction: **one Information candidate requested**
+- Generation policy: **one attempt only by default; no exploratory variants**
+
+### 7. Candidate record — to complete after rendering
+
+- Candidate: pending.
+- Intended path after author acceptance: assets/pages/FND-05-information-v01.png
+- Visual QA: pending actual rendered image.
+- Author acceptance: pending.
