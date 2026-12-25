@@ -12,6 +12,40 @@ image_generation: "AUTHORISED"
 last_reviewed: "2026-12-25"
 ---
 
+
+
+# Current pilot guide — simple execution view
+
+**Current content baseline:** approved page blueprints v0.4. Earlier v0.1–v0.3 versions and their review/approval history are retained below.  
+**Current production rule:** one concept per page; each page teaches its concept holistically.  
+**Visual canvas:** one separate 16:9 landscape PNG per page.  
+**Visual style:** original, genuinely hand-drawn handwritten learning notes—not a corporate infographic, slide or card grid.
+
+## Two concepts, two pages
+
+| Page | Canonical concept | What this page must teach | What it must not become |
+|---|---|---|---|
+| P01 | Data — FND-04 | What data are: recorded representations of values, observations, events or states; why recording matters; concrete examples; data need not be raw or meaningless. | A lesson about Information, Metadata or Data Quality. |
+| P02 | Information — FND-05 | How data are interpreted in context to answer a question or serve a purpose; how meaning, context and evidence bound the interpretation. | A second Data definition page or a Metadata lesson. |
+
+**Dependency:** Information depends on Data and Context and Meaning (FND-09). Data is taught on P01. Introduce only the Context and Meaning foundation needed to understand P02 before relying on it.  
+**Forward link:** Metadata (FND-06) may be named briefly as the next concept; do not teach it here.
+
+## Holistic page test
+
+Each page should help a beginner explain its concept in their own words. Use the relevant parts of this sequence: definition → why it matters → mental model → how it works → concrete example → limits/common confusion → connections. These are not mandatory boxes or separate panels. The visual should tell one coherent story.
+
+## Current production status
+
+- Page plans: v0.4 approved.
+- P01 image: not yet generated or accepted.
+- P02 image: wait until P01 establishes the visual style.
+- Next action: generate P01 only in the second ChatGPT account; return the PNG and exact prompt for review here.
+- No image is an accepted book asset until the author approves it.
+
+---
+
+
 # FND-SP-01 — Data vs Information
 
 **Topic status:** Blueprint v0.4 approved by the author on 25 December 2026; Page 01 visual prototyping authorised.  
