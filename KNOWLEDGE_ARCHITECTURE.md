@@ -4,6 +4,23 @@
 **Purpose:** Define what the handbook covers, how concepts connect, and how readers move between learning and reference.  
 **Companion:** `PROJECT_BIBLE.md` defines the book and editorial rules; `PILOT_PLAN.md` defines the first test of this architecture.
 
+## Simple reading guide — the architecture behind the book
+
+This file answers two questions: **what concepts must the book teach, and what must a reader understand first?**
+
+- The nine domains are the book's broad subject areas.
+- Each concept has one stable ID and one canonical teaching home.
+- The table of contents follows prerequisite order within and across domains. A concept appears once; extra pages are labelled Part I / Part II under that same concept.
+- The prerequisite graph is the completeness check. Every essential prerequisite must have its own earlier page or be explicitly taught before it is used. Helpful prerequisites may be briefly recalled.
+- Related concepts are cross-referenced, not re-explained. This prevents repetition.
+- The conceptual backbone is a navigation aid, not a rigid chapter sequence.
+
+Before a concept is approved for the contents, check: (1) its meaning and scope are distinct; (2) its essential prerequisites are identified; (3) each prerequisite has a teaching home; (4) no existing concept already covers it; (5) its place in the learning sequence is clear.
+
+The detailed domain maps, concept inventory and relationship rules below remain the source of truth. The architecture has not been fully audited for every possible coverage gap yet; do not describe it as complete until that audit is done.
+
+---
+
 ## 1. The architecture in brief
 
 Build one connected map of Data and AI. Give every important idea a clear home, explain it from first principles, connect it to related ideas, and make it findable by either its concept or its industry name.
@@ -182,7 +199,7 @@ The nine domains are **navigation homes**, not isolated silos. Assign each conce
 
 ## 4. How concepts are represented
 
-A concept is the smallest unit that deserves a stable explanation and its own place in the knowledge map. It is not automatically a page, a glossary entry or a vendor feature.
+A concept is the smallest unit with a stable explanation and one canonical place in the knowledge map. In this book, each canonical concept receives one complete visual page by default. A genuinely complex concept may use Part I / Part II pages, but it retains one concept ID and appears only once in the contents.
 
 ### Concept types
 
@@ -203,7 +220,7 @@ A single topic can have more than one useful aspect, but give it one primary typ
 
 ### When does a term deserve its own concept?
 
-Create a distinct concept node when it has a meaning, mechanism, problem or mental model that the reader should understand separately. Prefer an alias or cross-reference when the difference is only naming. Use a combined spread when two distinct concepts are best taught together, but keep their node identities separate.
+Create a distinct concept node when it has a meaning, mechanism, problem or mental model that the reader should understand separately. Prefer an alias or cross-reference when the difference is only naming. Do not combine two distinct concepts into one teaching page. Give each concept its own page and connect them with cross-references.
 
 Examples:
 
@@ -714,3 +731,21 @@ Use Domain → canonical concept → page/part. Keep the nine-domain structure u
 
 ### 19.4 Pilot interpretation
 The Data vs Information pilot contains two canonical concepts, FND-04 Data and FND-05 Information. It will test one page for each. The concepts remain connected: Data is a foundation for Information, and FND-09 Context and Meaning remains an essential foundation for Information. No new concept node or prerequisite edge is introduced by this redesign.
+
+
+## Simple completeness and no-gap audit
+
+Before the full contents is frozen, review every concept in prerequisite order and record:
+
+| Check | Required answer |
+|---|---|
+| Canonical home | Where is this concept taught? |
+| Essential prerequisites | What must the reader already understand? |
+| Prerequisite homes | Where is each prerequisite taught earlier? |
+| Local foundation | If a prerequisite is not a separate earlier concept, where is it clearly explained before use? |
+| Duplication | Is the same concept already taught elsewhere? |
+| Next connections | Which later concepts build on this one? |
+
+A concept is **not ready for the final table of contents** while an essential prerequisite has no teaching home. If a dependency is missing, add or reposition the prerequisite concept, or revise the dependency with an explicit reason. Do not hide gaps by adding unexplained jargon to a page.
+
+The table of contents is derived from the validated learning sequence: **Domain → Concept → optional Part I / Part II**. Keep the concept listed once even when it has multiple pages.
