@@ -20,18 +20,27 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Keep updates simple and commit directly to main.
 - Fetch the latest file before editing and verify after editing.
 
-## Active task — FND-08: Data Types, Values and Units
+## Current topic blueprints — FND-09 to FND-12
 
-The topic blueprint exists on `main`:
+Four new topic blueprints have been committed to `main` and are ready for author review:
 
-- File: `topics/FND-08-data-types-values-and-units.md`
-- Direct URL: https://github.com/ankit-rathi/data-ai-visual-handbook/blob/main/topics/FND-08-data-types-values-and-units.md
-- Planned image: `assets/pages/data-types-values-and-units-v01.png`
-- Current status: **Text blueprint ready for author review; image generation is not yet authorised.**
+| Concept | File |
+|---|---|
+| FND-09 — Representation, Formats and Encoding | `topics/FND-09-representation-formats-and-encoding.md` |
+| FND-10 — Structured, Semi-Structured and Unstructured Data | `topics/FND-10-structured-semi-structured-and-unstructured-data.md` |
+| FND-11 — Metadata | `topics/FND-11-metadata.md` |
+| FND-12 — Schemas, Semantics and Vocabularies | `topics/FND-12-schemas-semantics-and-vocabularies.md` |
 
-Fetch this exact file from the `main` branch before asking the author to provide it. The README also links to FND-08 in its Topic blueprints section. If the file cannot be retrieved, report the access or retrieval error precisely; do not claim that the blueprint is absent from the repository.
+Review the four pages as a connected teaching sequence. Check that each concept has one clear home, that the examples build coherently, and that later concepts are not taught prematurely. In particular:
+- FND-09 distinguishes the content/value from its representation, format and encoding conventions.
+- FND-10 distinguishes data by the degree and form of its predefined organisation.
+- FND-11 introduces descriptive information about a data resource.
+- FND-12 distinguishes expected structure (schema), meaning (semantics) and shared terms (vocabulary).
 
-Next action: review the FND-08 blueprint and propose the final visual composition in text. Wait for the author's explicit approval before generating the one 16:9 landscape PNG. Only an author-approved final image belongs in `assets/pages/`.
+Do not generate images yet. Each page is marked as ready for author review, not author-approved. First present any recommended textual revisions and a concise visual composition for each page. Generate a page only after the author explicitly approves that page's content and visual plan.
+
+Only author-approved final PNGs belong in `assets/pages/`. Keep drafts elsewhere. Planned filenames are specified in each blueprint.
 
 ## Following concept
-After FND-08 is completed, the next concept is **FND-09 — Representation, Formats and Encoding**. Its topic blueprint has not yet been created.
+
+After this sequence, the next concept is **FND-13 — Bits, Bytes and Binary**. Its topic blueprint has not yet been created.
