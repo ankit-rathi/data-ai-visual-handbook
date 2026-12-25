@@ -68,17 +68,26 @@ A beautiful image that teaches the wrong thing—or looks like a corporate slide
 ## Use of AI
 AI may research, explain, draft, challenge and create candidate illustrations. It is not the source of truth. The author owns the knowledge architecture, concept scope, examples, final wording and approval. Review every generated image for accuracy and legibility. Use editable overlays where image-generated text is unreliable.
 
-## Simple production loop
-1. Choose the next concept from the knowledge architecture.
-2. Check its prerequisites and confirm it has not already been taught.
-3. Prepare one complete concept explanation and one page plan.
-4. Approve the page plan.
-5. Generate one 16:9 hand-drawn visual-note image.
-6. Review content, concept focus, handwriting, visual teaching and legibility.
-7. Accept or revise the image.
-8. Move to the next concept only when the current one is sound.
+## Text-first production loop — mandatory
+Image generation is the final rendering step, not a way to discover, write or debug the lesson. Complete all reasoning and quality review in text before spending an image-generation attempt.
 
-For a multi-part concept, review the parts together for progression and repetition.
+1. **Concept and dependency review:** confirm canonical scope, prerequisites, downstream links and that the concept has not already been taught.
+2. **Teaching review:** write and challenge the complete explanation, example, misconceptions, boundaries and reader outcome. Check accuracy, beginner comprehension, completeness and duplication.
+3. **Textual visual storyboard:** specify the dominant visual story, reading path, composition, relative emphasis, illustrations, labels, exact wording and whitespace. Review the storyboard for clarity and crowding without generating an image.
+4. **Production/prompt review:** check every fact, number, label and relationship; remove ambiguity; confirm that the design is achievable on one 16:9 page. Finalise the exact prompt and any editable text/diagram requirements.
+5. **Author approval:** obtain approval of the textual page plan and prompt before image generation.
+6. **One image attempt by default:** generate one 16:9 candidate from the approved specification.
+7. **Visual acceptance:** inspect the actual rendering for fidelity, legibility, visual hierarchy, hand-drawn identity and technical accuracy. Regenerate only for a material defect that cannot reasonably be fixed with editable text or diagram overlays.
+8. **Record and continue:** record the prompt, candidate, review and decision in the existing topic file. Move on when the author permits.
+
+### Image-generation discipline
+- Do not use image generation for brainstorming, layout exploration, content validation or routine quality assurance.
+- Do not generate multiple variants merely to compare aesthetics. One attempt is the default.
+- Textual checks can assess intended design but cannot certify actual rendering, handwriting or legibility; inspect the final image once.
+- Preserve exact technical text and relationships. If the model cannot render them reliably, leave clean space for editable typesetting or create the text/diagram separately.
+- Treat a generated image as a candidate, never as an accepted page until author approval.
+
+For a multi-part concept, review the parts together for progression and repetition before generating any of them.
 
 ## Product direction
 Working title: **The Visual Handbook of Data & AI**  
