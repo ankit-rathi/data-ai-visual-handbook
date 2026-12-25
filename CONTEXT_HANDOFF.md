@@ -6,19 +6,26 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 1. README.md
 2. KNOWLEDGE_ARCHITECTURE.md
 3. PROJECT_BIBLE.md
-4. PILOT_PLAN.md
-5. pilot/FND-SP-01-data-vs-information.md
+4. The relevant topic blueprint under `topics/` or `pilot/`
+5. templates/VISUAL_NOTE_PROMPT.md
 
 ## Rules
 - Follow the concept order in KNOWLEDGE_ARCHITECTURE.md.
 - One worthwhile concept per sketch-note page.
-- Do all content and layout review in text first.
-- Generate one image only after the author approves the page plan.
-- Do not repeat concepts or invent facts.
+- Treat the topic blueprint as the source of truth for that page.
+- If a topic blueprint is missing, do not invent teaching content; ask for one.
+- Review content and visual plan in text before image generation.
+- Generate one image only after author approval.
+- Do not repeat concepts or introduce later concepts prematurely.
 - Keep updates simple and commit directly to main.
 - Fetch the latest file before editing and verify after editing.
 
-## Current work
-The pilot is Data followed by Information. The Data candidate exists in the first account but is not approved or committed. The Information text plan and prompt are recorded in the pilot topic file; its image has not yet been generated because the first account reached its image-generation usage limit.
+## Current next concept
+**FND-01 — Reality, events and observations**
 
-Continue from the repository, not from guesses or a separate plan.
+Blueprint: `topics/FND-01-reality-events-and-observations.md`
+
+The blueprint is ready for author review. An image has not been generated or approved. Intended final path:
+`assets/pages/reality-events-and-observations-v01.png`
+
+Do not generate until the author approves the blueprint and visual plan.
