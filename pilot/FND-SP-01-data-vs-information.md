@@ -4,7 +4,7 @@ topic: "Data vs Information"
 canonical_concept_ids:
   - "FND-04"
   - "FND-05"
-status: "BLUEPRINT_REVIEW"
+status: "VISUAL_PRODUCTION"
 active_blueprint: "v0.4"
 blueprint_score: null
 human_approval: "APPROVED"
