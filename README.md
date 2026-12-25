@@ -66,6 +66,12 @@ Each page teaches its own concept completely, without repeating the other page. 
 - Original, adult-oriented, hand-drawn sketch notes: organic pencil/fineliner/marker lines, explanatory illustrations, hand-lettered headings, warm paper, restrained colour and generous whitespace.
 - Exact technical labels, numbers, formulas and diagrams must be accurate and legible. Use editable text overlays if image generation cannot render them reliably.
 
+## Page image storage and visual contents
+
+Accepted page images live in `assets/pages/`, one PNG per page, named `{CONCEPT-ID}-{concept-slug}-v{NN}.png` (for example `FND-04-data-v01.png`). The knowledge architecture contents links each concept title directly to its accepted image. Candidate images are not listed as finished pages until accepted. Keep prompt, version and review history in the existing topic file.
+
+**First image candidate:** FND-04 Data has been generated in this conversation. It is not yet committed to the repository; its planned repository path is `assets/pages/FND-04-data-v01.png`. The first visual review is still pending.
+
 ## Current status and next action
 The nine-domain knowledge architecture and existing concept/dependency inventory are retained. The prerequisite graph was previously checked for cycles; a complete coverage/dependency audit remains part of book-wide architecture review.
 
