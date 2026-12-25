@@ -11,7 +11,7 @@ A connected book of original, hand-drawn visual notes that teaches Data and AI f
 2. **No repetition.** Teach each concept fully in one canonical place. Later pages may use it, deepen it or link back—but do not reteach it.
 3. **Build in learning order.** Every concept has prerequisites. Teach or briefly establish those foundations before relying on them.
 4. **Hand-drawn visual notes.** Pages should look like an educator's illustrated notebook—not corporate infographics or PowerPoint slides.
-5. **Keep it simple.** One knowledge map, one contents list, one topic file per active pilot topic, one image per page.
+5. **Keep it simple.** One knowledge map, one contents list, one topic file per active pilot topic, one image per page. Complete all reviews in text before generating an image.
 
 ## How the book is organised
 Nine domains provide the broad map:
@@ -66,6 +66,10 @@ Each page teaches its own concept completely, without repeating the other page. 
 - Original, adult-oriented, hand-drawn sketch notes: organic pencil/fineliner/marker lines, explanatory illustrations, hand-lettered headings, warm paper, restrained colour and generous whitespace.
 - Exact technical labels, numbers, formulas and diagrams must be accurate and legible. Use editable text overlays if image generation cannot render them reliably.
 
+## Text-first production
+
+Complete concept, dependency, teaching, cross-page, storyboard and prompt reviews in text before image generation. One image attempt per page is the default; do not generate variants for brainstorming. Inspect the actual candidate once for fidelity, legibility and visual quality. Use editable overlays where exact text or diagrams need correction.
+
 ## Page image storage and visual contents
 
 Accepted page images live in `assets/pages/`, one PNG per page, named `{CONCEPT-ID}-{concept-slug}-v{NN}.png` (for example `FND-04-data-v01.png`). The knowledge architecture contents links each concept title directly to its accepted image. Candidate images are not listed as finished pages until accepted. Keep prompt, version and review history in the existing topic file.
@@ -75,9 +79,9 @@ Accepted page images live in `assets/pages/`, one PNG per page, named `{CONCEPT-
 ## Current status and next action
 The nine-domain knowledge architecture and existing concept/dependency inventory are retained. The prerequisite graph was previously checked for cycles; a complete coverage/dependency audit remains part of book-wide architecture review.
 
-The Data and Information page blueprints (v0.4) are approved. The first Data visual candidate has now been generated and recorded in the pilot topic file; it is awaiting author review and is not yet stored as a repository asset.
+The Data and Information page blueprints (v0.4) are approved. The Data candidate remains unapproved and its binary is not stored in the repository. The Information candidate is being generated as a one-attempt test of the text-first method; it is also not accepted until author review.
 
-**Next:** review the first Data candidate. Once accepted, place it at `assets/pages/FND-04-data-v01.png` and link the Data entry in the knowledge-architecture contents directly to that image. Generate Page 02 only after the visual direction is accepted.
+**Next:** review both candidates as one teaching experience. Accept them, request targeted corrections, or defer image production. Do not generate variants merely to explore alternatives.
 
 ## Author
 Ankit Rathi · From Data To Decisions
