@@ -159,6 +159,16 @@ Each title links to its planned visual-note image. Links become active as review
 117. [AI safety, misuse and human oversight](assets/pages/ai-safety-misuse-and-human-oversight-v01.png)
 118. [Risk assessment, controls and regulation](assets/pages/risk-assessment-controls-and-regulation-v01.png)
 
+## Topic blueprints
+
+These Markdown pages define the teaching content and boundaries for visual-note generation. Read the relevant blueprint before creating an image.
+
+1. [FND-01 — Reality, events and observations](topics/FND-01-reality-events-and-observations.md)
+2. [FND-02 — Observation and measurement](topics/FND-02-observation-and-measurement.md)
+3. [FND-03 — Entities, attributes and relationships](topics/FND-03-entities-attributes-and-relationships.md)
+4. [FND-04 — Data](topics/FND-04-data.md)
+5. [FND-05 — Information](topics/FND-05-information.md)
+
 ## Style and format
 
 Original, adult-friendly hand-drawn visual notes on warm paper. Clear illustrations, natural reading flow, restrained colours and accurate labels. One 16:9 landscape PNG per concept.
