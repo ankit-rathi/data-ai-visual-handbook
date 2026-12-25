@@ -27,14 +27,19 @@ Create **The Visual Handbook of Data & AI**: original, hand-drawn visual notes i
 - The two concepts must be taught separately without repeating each other.
 - The topic file preserves research, approved v0.4 page plans and prior review history.
 
+## Current candidate and next task
+A first Data visual candidate has been generated in the primary ChatGPT conversation. The topic file records its exact brief, dimensions, proposed asset path and initial review note. The image itself is not yet committed to the repository. If the author supplies the rendered candidate, review it against the blueprint; do not generate a replacement unless asked.
+
+If the candidate is not supplied to you, use the page blueprint as the authority and wait for the author to provide the image. Do not assume an image file exists in GitHub.
+
 ## Task for the second ChatGPT account
-Generate only **FND-SP-01-P01 — Data**:
+If asked to generate/revise the candidate, work only on **FND-SP-01-P01 — Data**:
 - One separate 16:9 landscape PNG.
 - Hand-drawn, handwritten visual-note aesthetic: organic pen/pencil/marker lines, hand-lettered headings, explanatory doodles and diagrams, warm paper, restrained colours and whitespace.
 - One dominant visual story; avoid card grids, corporate layouts and PowerPoint appearance.
 - Teach Data holistically but do not turn Information or Metadata into additional lessons.
 - Preserve approved concept content and exact examples. If exact text cannot be rendered, leave clean space for editable text.
-- Return the PNG and exact prompt.
+- Return the PNG and exact prompt. The intended repository path for an accepted image is `assets/pages/FND-04-data-v01.png`.
 
 Do not generate Page 02 yet or edit the manuscript. The author will submit the candidate for independent review.
 
