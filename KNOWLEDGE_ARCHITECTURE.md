@@ -754,6 +754,6 @@ Example: `assets/pages/FND-04-data-v01.png`
 
 For a concept that genuinely needs multiple pages, retain the same concept ID and use a part suffix, for example `FND-XX-concept-part-01-v01.png`. Use a new version number for a materially revised candidate; never overwrite an accepted image. The topic file records which version is accepted.
 
-**Contents entry format:** link the concept title directly to the image using a repository-relative link, for example `[Data](../assets/pages/FND-04-data-v01.png)`. The image should open directly, not through a separate asset catalogue.
+**Contents entry format:** link the concept title directly to the image using a repository-relative link, for example `[Data](assets/pages/FND-04-data-v01.png)`. The image should open directly, not through a separate asset catalogue.
 
 When a candidate is not yet accepted, label it as a candidate in the topic file and do not present it as a finished book page in the reader-facing contents. Add the direct image link when the image file has actually been committed.
