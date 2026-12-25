@@ -172,6 +172,10 @@ Original, adult-friendly hand-drawn visual notes on warm paper. Clear illustrati
 
 Only author-reviewed pages belong in `assets/pages/`. Keep drafts elsewhere.
 
+## Next concept blueprint
+
+The next concept is **Reality, events and observations**. Its text blueprint is [FND-01](topics/FND-01-reality-events-and-observations.md). Review and approve the blueprint before asking an image agent to generate the page.
+
 ## Repository guide
 
 - [Full learning journey and page estimate](KNOWLEDGE_ARCHITECTURE.md)
