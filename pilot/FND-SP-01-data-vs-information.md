@@ -4,12 +4,12 @@ topic: "Data vs Information"
 canonical_concept_ids:
   - "FND-04"
   - "FND-05"
-status: "VISUAL_PRODUCTION"
+status: "BLUEPRINT_REVIEW"
 active_blueprint: "v0.4"
 blueprint_score: null
 human_approval: "NOT_GRANTED"
 image_generation: "HOLD"
-last_reviewed: "2026-12-24"
+last_reviewed: "2026-12-25"
 ---
 
 # FND-SP-01 — Data vs Information
