@@ -54,7 +54,7 @@ The repository is designed to keep author effort focused on intellectual work an
 
 ## Current project status
 
-**Overall status: PILOT GRAPH VALIDATED — PRODUCTION SYSTEM v2.0 DRAFTED; CONCEPT 01 BLUEPRINT v0.4 AWAITING AUTHOR APPROVAL.**
+**Overall status: PILOT GRAPH VALIDATED — PRODUCTION SYSTEM v2.0 MERGED TO MAIN; CONCEPT 01 BLUEPRINT v0.4 APPROVED; PAGE 01 VISUAL PROTOTYPING AUTHORISED.**
 
 The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The production method is concept-first: research and write each canonical concept, specify one learning outcome per page, obtain approval, create a genuinely hand-drawn visual page, and review it against the approved content. The v0.3 approval remains historical; v0.4 is a new draft and image generation is on hold pending author approval. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
@@ -99,7 +99,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 visual prototype and QA
 
-The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved on 24 December 2026 and remains preserved as a historical approval. Production System v2.0 separates the two canonical concepts: FND-04 Data receives Page 01 and FND-05 Information receives Page 02. Blueprint v0.4 is a new draft awaiting author approval; its score is not yet assessed and image generation is on hold. After approval, generate only Page 01 (Data) from the second account and submit it for review before producing Page 02.
+The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved on 24 December 2026 and remains preserved as a historical approval. Production System v2.0 separates the two canonical concepts: FND-04 Data receives Page 01 and FND-05 Information receives Page 02. Blueprint v0.4 was approved on 25 December 2026; its score is not yet assessed. Page 01 image generation is authorised; Page 02 remains on hold. After approval, generate only Page 01 (Data) from the second account and submit it for review before producing Page 02.
 
 ## Suggested working rhythm
 
@@ -123,7 +123,7 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 - [x] Apply the new operating model to Concept 01: audit dependencies, first-principles teaching, evidence boundaries and production gates; record findings in the topic file.
 - [x] Prepare blueprint v0.3 with the limited refinements identified in the operating-system audit; preserve v0.1 and v0.2.
 - [x] Review and explicitly approve both v0.3 page blueprints together (author approval recorded 24 December 2026).
-- [ ] Review and approve or revise the concept-separated v0.4 page blueprints.
+- [x] Approve the concept-separated v0.4 page blueprints.
 - [ ] Generate one candidate hand-drawn Page 01 (Data) from the second ChatGPT account; submit the image, prompt and editable source for review.
 - [ ] After Page 01 visual direction is accepted, produce Page 02 (Information), then review the two-page concept sequence.
 - [ ] Test actual-size printing and reader comprehension; resolve print ratio, trim and binding feasibility.
