@@ -1565,9 +1565,10 @@ Read PROJECT_BIBLE.md Section 16 and this blueprint before generating. Required 
 Use the page-specific title, learning outcome, teaching content, visual anchor and must-not-imply rules above. Generate only one page per request.
 
 ### 14.10.6. Review and approval
-- v0.4 status: DRAFT — AWAITING AUTHOR REVIEW.
-- Score: NOT YET ASSESSED.
-- Human approval: NOT_GRANTED.
-- Image generation: HOLD.
-- Earlier v0.3 approval dated 24 December 2026 remains an approved historical decision; it does not approve v0.4.
-- Next action: author reviews and approves the concept separation and page specifications. If approved, authorise one candidate image for FND-SP-01-P01 (Data) from the second ChatGPT account. Submit image, prompt and editable source for review before generating Page 02.
+- v0.4 status: APPROVED by the author on 25 December 2026.
+- Score: NOT YET ASSESSED; visual quality and reader comprehension require rendered-page testing.
+- Human approval: APPROVED.
+- Image generation: AUTHORISED for Page 01 (Data) only as the first visual prototype.
+- Page 02 (Information): wait until Page 01 establishes an accepted visual direction.
+- Earlier v0.3 approval dated 24 December 2026 remains preserved as historical approval.
+- Next action: generate one candidate image for FND-SP-01-P01 (Data) from the second ChatGPT account and submit the image and exact prompt for review.
