@@ -15,12 +15,23 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Treat the topic blueprint as the source of truth for that page.
 - If a topic blueprint is missing, do not invent teaching content; ask for one.
 - Review content and visual plan in text before image generation.
-- Generate one image only after author approval.
+- Generate one image only after explicit author approval of the blueprint and visual plan.
 - Do not repeat concepts or introduce later concepts prematurely.
 - Keep updates simple and commit directly to main.
 - Fetch the latest file before editing and verify after editing.
 
-## Current next concept
-**FND-09 — Representation, Formats and Encoding**
+## Active task — FND-08: Data Types, Values and Units
 
-The next topic blueprint has not yet been created. Read the architecture and project rules, then author and review the text blueprint before any image generation. Do not generate an image until the author approves the blueprint and visual plan.
+The topic blueprint exists on `main`:
+
+- File: `topics/FND-08-data-types-values-and-units.md`
+- Direct URL: https://github.com/ankit-rathi/data-ai-visual-handbook/blob/main/topics/FND-08-data-types-values-and-units.md
+- Planned image: `assets/pages/data-types-values-and-units-v01.png`
+- Current status: **Text blueprint ready for author review; image generation is not yet authorised.**
+
+Fetch this exact file from the `main` branch before asking the author to provide it. The README also links to FND-08 in its Topic blueprints section. If the file cannot be retrieved, report the access or retrieval error precisely; do not claim that the blueprint is absent from the repository.
+
+Next action: review the FND-08 blueprint and propose the final visual composition in text. Wait for the author's explicit approval before generating the one 16:9 landscape PNG. Only an author-approved final image belongs in `assets/pages/`.
+
+## Following concept
+After FND-08 is completed, the next concept is **FND-09 — Representation, Formats and Encoding**. Its topic blueprint has not yet been created.
