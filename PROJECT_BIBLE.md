@@ -40,5 +40,12 @@ Do all thinking and reviews in text. Do not spend image generations brainstormin
 ## Ownership
 AI can help research, explain, challenge and illustrate. The author decides what belongs in the book and approves the final pages.
 
-## Format
-The working digital format is one 16:9 landscape PNG per page. Print size, paper and binding can be decided after the pilot.
+## Format and file naming
+The working digital format is one 16:9 landscape PNG per page.
+
+Store only author-approved visual notes in `assets/pages/`. Use this filename pattern:
+`<topic-slug>-v01.png`
+
+Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved. Keep drafts outside `assets/pages/`.
+
+Print size, paper and binding can be decided after the pilot.
