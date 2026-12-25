@@ -54,9 +54,9 @@ The repository is designed to keep author effort focused on intellectual work an
 
 ## Current project status
 
-**Overall status: PILOT GRAPH VALIDATED — CONCEPT 01 BLUEPRINT v0.3 APPROVED; VISUAL PROTOTYPING IN PROGRESS.**
+**Overall status: PILOT GRAPH VALIDATED — PRODUCTION SYSTEM v2.0 DRAFTED; CONCEPT 01 BLUEPRINT v0.4 AWAITING AUTHOR APPROVAL.**
 
-The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. No new visual generation is authorised until the blueprint passes its human approval gate. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
+The product direction, editorial constitution, nine-domain coverage map and pilot scope are defined. The pilot graph contains 16 canonical pilot concepts and 34 supporting concepts; 50 directed prerequisite links are classified as essential or helpful and the prerequisite graph passed an acyclic check. Concept 01, Data vs Information, has a migrated research dossier, manuscript draft v0.1, visual teaching brief and two-page textual blueprints v0.1 and v0.2 in its dedicated topic file. The agreed production method is blueprint-first: research and write, specify each page in text, approve the blueprint, generate one sketch-note image per page, review each image against the approved text, then assemble the approved images into a PDF. The v0.3 approval remains historical; v0.4 is a new draft and image generation is on hold pending author approval. The current visual asset prototype uses 16:9 image canvases; this is a digital/master-artwork choice, not a locked physical book trim. Landscape print dimensions, page adaptation, binding and printer feasibility remain open until a physical dummy is tested.
 
 ### Status key
 
@@ -99,7 +99,7 @@ Update the status in this table as work progresses. A phase is not complete beca
 
 ### Current working focus — Concept 01 visual prototype and QA
 
-The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved by the author on 24 December 2026. It includes the refined Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **Two separate 16:9 landscape visual prototypes are now authorised.** Each page must pass page-level QA and the two-page teaching experience must pass spread-level review before acceptance. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
+The active deliverable is `Data vs Information` in [`pilot/FND-SP-01-data-vs-information.md`](pilot/FND-SP-01-data-vs-information.md). Blueprint v0.3 was approved by the author on 24 December 2026. It includes the refined Page 01 title, explicit `FND-09 Context and Meaning` foundation, a concise context-versus-evidence distinction and corrected currency wording. Versions v0.1 and v0.2 remain preserved; the v0.2 score of 91/100 is not carried forward. **No v0.4 visual prototypes are authorised yet.** Each page must pass page-level QA and the two-page teaching experience must pass spread-level review before acceptance. The 16:9 image canvas is the agreed pilot artwork format; final physical book trim remains uncommitted and must be tested separately.
 
 ## Suggested working rhythm
 
@@ -135,3 +135,14 @@ Keep work concept-led: **research → explain → visualise → lay out → test
 **Brand:** From Data To Decisions
 
 The visual identity must be original. Educational sketch-note and mind-map publications may inspire accessibility and visual energy, but their layouts, trade dress and artwork must not be copied.
+
+---
+
+## Production System v2.0 — navigation and page rules
+
+- Knowledge architecture remains unchanged: nine domains, concept IDs and prerequisite graph.
+- Contents hierarchy: Domain → canonical concept → page/part. List each concept once.
+- Page rule: one canonical concept, one learning outcome and one memory statement per page.
+- Visual rule: original adult-oriented hand-drawn sketch notes. Reject corporate infographic, dashboard, slide and repeated-card defaults.
+- Pilot change: Data (FND-04) and Information (FND-05) receive separate pages; Context and Meaning (FND-09) remains supporting context; Metadata (FND-06) remains a bridge.
+- Next milestone: author approval of v0.4, then generate only FND-SP-01-P01 (Data) from the second account and submit the candidate image and prompt for review.
