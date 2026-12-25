@@ -304,3 +304,37 @@ The report must distinguish proposed content from accepted decisions and draft s
 ### 14.5 Keep the operating system small
 
 Do not add agents, plugins, databases, dashboards or scripts merely because they are available. First use the topic template, the concept graph and the repeatable task contract. Add automation only when the same manual check repeatedly causes delay or defects. The success metric is human hours per accepted, reader-tested spread, not number of generated assets.
+
+
+---
+
+## 13. Production System v2.0 — concept-first pilot rules
+
+This section supersedes earlier spread-first assumptions where they conflict. The pilot remains a test of the same knowledge architecture; its editorial unit is the canonical concept and its page(s), not a bundled spread.
+
+### 13.1 What changes and what does not
+**Unchanged:** nine domains; canonical concept inventory and stable IDs; essential/helpful prerequisite relationships and validated acyclic graph; 12 pilot topic areas and completed research; conceptual backbone.
+**Changed:** one canonical concept per page; further parts only for genuine complexity; separately teach distinct concepts previously bundled for comparison; mandatory adult-oriented hand-drawn visual identity; individual blueprint, approval, asset and QA for each page.
+
+### 13.2 Updated pilot register interpretation
+The existing 12 pilot rows remain topic clusters for research planning, not a promise that each row becomes one spread or one page. Count canonical concepts and page treatments separately.
+- FND-04 Data → dedicated concept page.
+- FND-05 Information → dedicated concept page.
+- FND-09 Context and Meaning → prerequisite foundation introduced only as needed; not a third primary page in this pilot.
+- FND-06 Metadata → forward reference only.
+- TXN-1042 / C-208 remains an illustrative example, but the former three-question threshold/fraud composition is no longer the dominant page design.
+
+### 13.3 Concept-first workflow
+1. Select a canonical concept and confirm scope/dependencies.
+2. Use one page by default; justify every additional part by conceptual complexity.
+3. Research and draft the concept explanation.
+4. Define one learning outcome, memory statement and dominant visual teaching device per page.
+5. Write the exact page blueprint and hand-drawn visual brief.
+6. Obtain explicit human blueprint approval.
+7. Produce one page image, using editable text/diagram overlays where needed.
+8. Review the image against the approved blueprint and visual contract.
+9. For multi-page concepts, review progression and non-repetition.
+10. Update topic file, pilot register and README only when gates pass.
+
+### 13.4 First visual prototype acceptance
+The first image from the second ChatGPT account is a candidate, not an accepted asset. It must teach only Data (FND-04) or only Information (FND-05); look unmistakably hand-drawn, not corporate/slide/card-based; follow exact approved content; have one dominant teaching illustration and clear reading path; preserve technical text and numbers or leave editable reconstruction space; and pass independent conceptual, visual and legibility review. Submit the original image, exact prompt, page ID and editable source if available. Do not place it in the accepted-assets location before review.

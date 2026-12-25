@@ -650,3 +650,54 @@ Track only a few useful measures:
 - Reader ability to explain the concept after viewing the spread.
 
 The primary productivity measure is **human hours per accepted, reader-tested spread**, not pages generated or tokens consumed. The system is successful when it reduces repetitive work while preserving the author's understanding and the book's quality.
+
+
+---
+
+## 16. Production System v2.0 — concept-first, hand-drawn page system
+
+**Authority:** This section supersedes earlier rules that treat a multi-concept spread, companion explanation page, fixed two-page spread or polished infographic as the default. Earlier decisions remain historical; this section governs new production from 25 December 2026.
+
+### 16.1 One canonical concept per page
+- The canonical concept is the knowledge unit in the architecture. A page is the smallest self-contained visual teaching unit.
+- Every page has exactly one primary canonical concept, one central learning outcome and one core memory statement.
+- Prerequisites, contrasts, examples, applications and downstream concepts may appear as supporting context, but not as equal primary lessons.
+- One page is the default. Add further pages only when the concept's mechanism, mathematics, architecture, applications or limitations genuinely require progressive explanation.
+- Label multiple pages Concept — Part I, Concept — Part II, etc. All parts retain the same canonical concept ID. Later parts deepen or apply the concept; they are not overflow pages.
+- Do not compress type, overload a page or add a second primary concept to meet a page-count target.
+- Distinct canonical concepts must not be bundled into one teaching page merely because they are often compared. Use cross-references; comparison may be supporting context only.
+
+### 16.2 Table of contents
+- Preserve the nine-domain architecture and canonical concept IDs unless a separate evidence-based graph review justifies change.
+- Contents hierarchy: Domain → canonical concept → page/part.
+- List each concept once. If complex, show its parts beneath that concept (e.g. Part I / Part II), not as duplicate concepts.
+- Cross-links and indexes connect concepts without changing canonical identity.
+- Page allocation is an editorial decision, not automatically a knowledge-graph change.
+
+### 16.3 Mandatory original hand-drawn visual identity
+The page must read as an illustrated educator's notebook or field guide—not a corporate infographic, dashboard or PowerPoint slide.
+
+Required: organic pencil/fineliner/marker linework; hand-drawn explanatory illustrations and visual metaphors; hand-lettered display headings and concise annotations; hand-drawn arrows, braces, circles and underlines; warm off-white paper; restrained pastel accents; dark ink outlines; intentional whitespace; an organic but clear reading path. Composition must suit the concept; do not default to radial mind maps or grids of cards.
+
+Reject: corporate slide/dashboard appearance; repeated rounded rectangles as dominant layout; uniform vector icon collections; rigid panel grids; decorative doodle clutter; childish clip art; pseudo-text or unreadable scribbles; article-like typesetting with token decorative icons.
+
+Hand-drawn does not mean inaccurate or illegible. Exact technical text, formulas, code, numbers, labels, axes and system relationships must be editable or carefully proofread. Use hand-lettering for headings and short annotations only where legibility survives at final print size.
+
+### 16.4 Page blueprint contract
+Every page blueprint must state: canonical concept ID/name; part label if needed; one-sentence learning outcome; core memory statement; reader's starting question or misconception; one dominant visual teaching device and why it teaches; supporting examples/callouts/cross-links; reading path and hierarchy; exact approved wording, numbers, units, formulas and diagram semantics; must-not-imply constraints; sources and page QA checks.
+
+Apply the one-sentence test: a beginner should be able to say what this page taught them in one sentence. If the answer contains two unrelated ideas, split or refocus the page.
+
+### 16.5 Visual production contract
+- The image model is an illustrator, not the author or technical authority.
+- Every page prompt must explicitly request a genuinely hand-drawn notebook/field-guide page and prohibit corporate infographic, dashboard, slide, UI and repeated-card defaults.
+- Ask for an organic, intentional composition, visible hand-drawn illustrations/linework, hand-lettered headings, concise labels and one dominant explanatory visual.
+- Generate one page per request. Use editable Figma/SVG or equivalent for exact text and technical diagrams when needed.
+- Never accept pseudo-text, misspellings, invented values, altered examples, false arrows or inaccurate relationships.
+- Preserve the A-series landscape physical design baseline and print feasibility work. A digital image canvas must not silently determine the physical trim.
+
+### 16.6 Review gates
+Editorial gate: one canonical concept, one learning outcome, approved content and justified page count.
+Visual gate: unmistakably hand-drawn identity, concept focus, teaching value, hierarchy, whitespace, legibility, technical fidelity and book-wide consistency.
+Sequence gate: for multi-page concepts, check progression, non-repetition, continuity and standalone readability.
+A beautiful page that fails concept focus or technical fidelity is rejected. Human approval remains mandatory.

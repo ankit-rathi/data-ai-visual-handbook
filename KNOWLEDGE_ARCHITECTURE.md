@@ -687,3 +687,30 @@ For each proposed concept or edge change, produce a small change note:
 - Human decision: accept, reject or defer.
 
 Do not regenerate the whole architecture for a local change. Make the smallest correct edit and preserve the graph's history in the repository commit.
+
+
+---
+
+## 19. Editorial page allocation and table-of-contents rules
+
+This adds a page/navigation layer above the canonical concept graph. It does not change the nine domains, concept IDs, prerequisite edges, aliases or semantic relationships.
+
+### 19.1 Keep three layers distinct
+- Domain: a navigation home within the nine-domain structure.
+- Canonical concept: a stable knowledge identity represented by one concept node and one primary home.
+- Page / concept part: the editorial treatment. One concept has one page by default; complex concepts may have Part I, Part II or more.
+
+A concept can span several pages without becoming several concepts. Two concepts remain distinct even when an earlier draft bundled them into one spread.
+
+### 19.2 Contents model
+Use Domain → canonical concept → page/part. Keep the nine-domain structure unchanged. List each canonical concept once under its primary domain. Where needed, show Part I / Part II beneath that concept. Use cross-references rather than duplicate entries. The contents is a reader-navigation view, not a new graph.
+
+### 19.3 Page allocation
+- Every page has one primary canonical concept ID.
+- Prerequisites and related concepts may appear as supporting context.
+- All parts of a multi-page concept retain the same canonical ID; page IDs are unique.
+- Changing page count, sequence or visual treatment does not itself justify changing the prerequisite graph.
+- Change graph nodes or edges only when research reveals a genuine conceptual distinction or dependency; validate separately.
+
+### 19.4 Pilot interpretation
+The Data vs Information pilot contains two canonical concepts, FND-04 Data and FND-05 Information. It will test one page for each. The concepts remain connected: Data is a foundation for Information, and FND-09 Context and Meaning remains an essential foundation for Information. No new concept node or prerequisite edge is introduced by this redesign.
