@@ -145,3 +145,29 @@ The repository is intended to be a lightweight, model-agnostic publishing system
 - Prefer editable/vector layout for exact labels, text, formulas, numbers, arrows and technical diagrams. AI artwork must not be treated as the technical source of truth.
 - Keep the workflow lean: one spread at a time, one concise decision packet per human review, and automate recurring checks before introducing agent orchestration.
 
+
+
+---
+
+## 13. Production System v2.0 — current authoritative instructions
+
+**Effective date:** 25 December 2026. This section supersedes earlier spread-first, companion-page or generic infographic instructions.
+
+### Editorial model
+- Preserve the nine domains, canonical concept IDs and validated prerequisite graph.
+- Contents hierarchy: Domain → canonical concept → page/part.
+- One canonical concept per page, one learning outcome and one memory statement.
+- One page by default. Multiple pages only for genuine complexity; label Concept — Part I / Part II and retain the same concept ID.
+- Supporting concepts may be referenced but not taught as equal primary lessons on the page.
+
+### Mandatory visual identity
+Original adult-oriented hand-drawn sketch notes / illustrated field guide: organic pencil/fineliner/marker lines, explanatory illustrations, hand-lettered headings and annotations, warm paper, restrained pastels, dark ink and generous whitespace. Reject corporate infographics, dashboards, slide layouts, repeated rounded cards, rigid grids, decorative doodle clutter and childish clip art. Exact technical text, labels, numbers, code, formulas and diagram semantics must be editable or proofread.
+
+### Pilot
+FND-04 Data and FND-05 Information remain distinct concepts and receive separate pages. FND-09 Context and Meaning remains an essential foundation for Information and may be introduced as supporting context; it is not a third primary page. FND-06 Metadata is a forward reference only. The v0.3 two-page specification and its 24 December 2026 approval remain historical. v0.4 is a new draft, not yet author-approved; image generation is HOLD until explicit approval. Do not reuse the old three-question infographic as the page layout.
+
+### Next action
+After v0.4 approval, generate one candidate for FND-SP-01-P01 (Data) using the second ChatGPT account. Submit original image, exact prompt, page ID and editable source here for review. Do not generate Page 02 until Page 01 passes review and the author confirms the visual direction.
+
+### Repository discipline
+Read README first. The topic file remains the single source of truth for research, manuscript, all page blueprints, reviews, approvals and asset records. Keep versions inline; no separate per-page/per-version Markdown files. Work on a branch and use a pull request; do not change main directly.
