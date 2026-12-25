@@ -21,11 +21,6 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Fetch the latest file before editing and verify after editing.
 
 ## Current next concept
-**FND-01 — Reality, events and observations**
+**FND-09 — Representation, Formats and Encoding**
 
-Blueprint: `topics/FND-01-reality-events-and-observations.md`
-
-The blueprint is ready for author review. An image has not been generated or approved. Intended final path:
-`assets/pages/reality-events-and-observations-v01.png`
-
-Do not generate until the author approves the blueprint and visual plan.
+The next topic blueprint has not yet been created. Read the architecture and project rules, then author and review the text blueprint before any image generation. Do not generate an image until the author approves the blueprint and visual plan.
