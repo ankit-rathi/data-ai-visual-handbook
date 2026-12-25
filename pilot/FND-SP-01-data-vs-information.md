@@ -7,18 +7,18 @@ canonical_concept_ids:
 status: "BLUEPRINT_REVIEW"
 active_blueprint: "v0.4"
 blueprint_score: null
-human_approval: "NOT_GRANTED"
-image_generation: "HOLD"
+human_approval: "APPROVED"
+image_generation: "AUTHORISED"
 last_reviewed: "2026-12-25"
 ---
 
 # FND-SP-01 — Data vs Information
 
-**Topic status:** Blueprint v0.3 was approved on 24 December 2026; v0.4 applies Production System v2.0 and awaits author approval.  
-**Image generation:** HOLD for v0.4 pending explicit author approval; v0.3 authorisation remains historical.  
+**Topic status:** Blueprint v0.4 approved by the author on 25 December 2026; Page 01 visual prototyping authorised.  
+**Image generation:** AUTHORISED for FND-SP-01-P01 (Data) only; Page 02 remains on hold until Page 01 visual direction is reviewed.  
 **Canonical concepts:** `FND-04` Data; `FND-05` Information.  
 **Spread:** `FND-SP-01` (two pages).  
-**Current active blueprint:** v0.4 (DRAFT — awaiting author approval).  
+**Current active blueprint:** v0.4 (author-approved 25 December 2026).  
 **History:** v0.1 and v0.2 remain historical; v0.3 remains an earlier author-approved specification; v0.4 is the current restructuring draft.  
 **Migration note:** This file consolidates the complete Concept 01 research dossier, manuscript, visual teaching brief, production blueprint v0.1 and v0.2 from the former Sections 12 and 14 of `PILOT_PLAN.md`. Content and approval status are preserved.
 
