@@ -371,26 +371,18 @@ Research the concept, not just the phrase. For each entry, record enough evidenc
 
 Use primary sources when possible. A vendor document may establish what that vendor's product does; it does not automatically establish a universal definition. Avoid citing a source merely because it repeats a popular claim.
 
-## 11. Pilot graph: 12 spreads, 16 canonical concepts
+## 11. Pilot concept sequence
 
-The initial pilot uses 12 editorial spreads to test the concept-first method across several core domains. It does not represent all nine domains equally. Some spreads compare two concepts; those concepts remain separate nodes.
+The pilot is a small test of the book's one-concept-per-page method. It is not a collection of multi-concept spreads.
 
-| Spread | Editorial topic | Canonical node(s) |
-|---:|---|---|
-| 1 | Data vs Information | `FND-04` Data; `FND-05` Information |
-| 2 | Metadata | `FND-06` Metadata |
-| 3 | SQL | `DE-05` SQL |
-| 4 | ETL vs ELT | `DE-06` ETL; `DE-07` ELT |
-| 5 | Data Mesh | `DA-06` Data Mesh |
-| 6 | Data Quality | `DQ-01` Data Quality |
-| 7 | Correlation vs Causation | `STAT-02` Correlation; `STAT-03` Causation |
-| 8 | Overfitting | `ML-04` Overfitting |
-| 9 | Embeddings | `ML-06` Embedding |
-| 10 | Transformer and Attention | `GEN-03` Transformer; `GEN-02` Attention |
-| 11 | RAG | `GEN-07` Retrieval-Augmented Generation |
-| 12 | AI Agent | `AG-01` AI Agent |
+| Order | Canonical concept | Concept ID | Pilot page |
+|---:|---|---|---|
+| 1 | Data | `FND-04` | `FND-SP-01-P01` |
+| 2 | Information | `FND-05` | `FND-SP-01-P02` |
 
-**Count check:** 12 spreads; 16 distinct concept nodes. A spread is an editorial unit, not necessarily a single graph node.
+Each page teaches its own concept completely. Data is a foundation for Information; Context and Meaning (`FND-09`) is also an essential foundation for Information and must be established before it is relied upon. Metadata (`FND-06`) is a later concept and is only a brief forward reference in this pilot.
+
+The wider concept inventory may contain other pilot candidates, but no comparison topic (for example ETL vs ELT or Correlation vs Causation) is automatically a combined teaching page. Each canonical concept receives its own page and canonical home.
 
 ### Supporting foundation nodes
 
@@ -749,3 +741,19 @@ Before the full contents is frozen, review every concept in prerequisite order a
 A concept is **not ready for the final table of contents** while an essential prerequisite has no teaching home. If a dependency is missing, add or reposition the prerequisite concept, or revise the dependency with an explicit reason. Do not hide gaps by adding unexplained jargon to a page.
 
 The table of contents is derived from the validated learning sequence: **Domain → Concept → optional Part I / Part II**. Keep the concept listed once even when it has multiple pages.
+
+
+### 19.5 Visual contents and image links
+
+The reader-facing contents follows the validated concept order. Each concept entry links directly to its accepted page image in the repository. Keep the image path beside the concept entry so the contents itself opens the visual note.
+
+**Asset location:** `assets/pages/`
+
+**Filename rule:** `{CONCEPT-ID}-{concept-slug}-v{NN}.png`  
+Example: `assets/pages/FND-04-data-v01.png`
+
+For a concept that genuinely needs multiple pages, retain the same concept ID and use a part suffix, for example `FND-XX-concept-part-01-v01.png`. Use a new version number for a materially revised candidate; never overwrite an accepted image. The topic file records which version is accepted.
+
+**Contents entry format:** link the concept title directly to the image using a repository-relative link, for example `[Data](../assets/pages/FND-04-data-v01.png)`. The image should open directly, not through a separate asset catalogue.
+
+When a candidate is not yet accepted, label it as a candidate in the topic file and do not present it as a finished book page in the reader-facing contents. Add the direct image link when the image file has actually been committed.
