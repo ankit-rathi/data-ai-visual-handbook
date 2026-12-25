@@ -1572,3 +1572,16 @@ Use the page-specific title, learning outcome, teaching content, visual anchor a
 - Page 02 (Information): wait until Page 01 establishes an accepted visual direction.
 - Earlier v0.3 approval dated 24 December 2026 remains preserved as historical approval.
 - Next action: generate one candidate image for FND-SP-01-P01 (Data) from the second ChatGPT account and submit the image and exact prompt for review.
+
+
+## First generated visual candidate — FND-SP-01-P01 Data
+
+- **Candidate status:** GENERATED — AWAITING AUTHOR REVIEW. Not yet an accepted book asset.
+- **Concept:** Data (`FND-04`).
+- **Canvas:** 1672 × 941 px, landscape, approximately 16:9.
+- **Visual direction:** hand-drawn coloured-pencil / marker sketchnote on warm paper; handwritten title and annotations; organic arrows and illustrations; one page teaching Data.
+- **Proposed repository path after approval:** `assets/pages/FND-04-data-v01.png`.
+- **Image generation:** created in ChatGPT on 25 December 2026.
+- **Exact prompt brief:** “Create one 16:9 landscape, high-resolution, full-colour, genuinely hand-drawn handwritten visual-note page titled ‘What do we mean by Data?’ on warm off-white paper. Use organic coloured-pencil and fineliner strokes, hand-lettered headings, explanatory doodles, natural arrows and generous whitespace. Explain the definition ‘Data are recorded representations of values, observations, events or states’; illustrate value (32°C), observation (sky is cloudy), event (purchase made) and state (Status: Completed), noting that these are common illustrative forms and may overlap. Include the exact illustrative transaction record TXN-1042, customer C-208, amount ₹25,000, currency INR, city Delhi, time 10:35 AM, status Completed. Explain why data are recorded and correct the misconception that data must be raw, meaningless or unstructured. End with ‘Data are what we record about the world’ and a small bridge to Information. Teach Data only; do not teach Information or Metadata. Avoid corporate infographic, PowerPoint, dashboard and card-grid styling. Keep all wording accurate and legible.”
+- **Initial review note:** The candidate has a clear hand-drawn notebook feel, a readable definition, distinct illustrative examples, a concrete transaction record and a useful clarification that the four forms may overlap. It is a promising prototype, not yet approved. Check the transaction slip labels and all text at normal viewing size, and judge whether the page gives sufficient holistic understanding without overcrowding.
+- **Next action:** author reviews the generated image. If accepted, commit it at the proposed path and add a direct image link to the FND-04 entry in the visual contents. If revisions are needed, generate v02; do not overwrite v01.
