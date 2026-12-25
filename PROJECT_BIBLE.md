@@ -88,3 +88,14 @@ Language: English.
 Direction: large-format, full-colour, landscape illustrated handbook. Final print specification remains open.
 
 Meiosis Publications may inform the accessibility and visual energy of visual learning. All artwork, page compositions and layouts must be original.
+
+
+## Where page images live
+
+Store every accepted page image in `assets/pages/` at the repository root. Use one PNG per page and this filename pattern:
+
+`{CONCEPT-ID}-{concept-slug}-v{NN}.png`
+
+Example: `assets/pages/FND-04-data-v01.png`.
+
+The knowledge architecture's contents entry links directly to the accepted image. Keep candidate images out of the reader-facing contents until approved. Never overwrite an accepted version; create the next version number and record the decision in the concept's existing topic file. Keep the exact generation prompt and review note inline in that topic file. Do not create a separate prompt or image-register document.
