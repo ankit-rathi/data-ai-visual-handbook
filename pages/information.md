@@ -11,7 +11,7 @@ image: ../assets/information-v01.png
 
 ![Information — approved visual note](../assets/information-v01.png)
 
-**Visual note:** Author-approved. This page displays the final visual note stored in `assets/pages/information-v01.png`.
+**Visual note:** Author-approved. This page displays the final visual note stored in `assets/information-v01.png`.
 
 ---
 
