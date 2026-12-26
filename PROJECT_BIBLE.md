@@ -137,6 +137,6 @@ Use lowercase words separated by hyphens, for example `data-v01.png` and `inform
 - Each page embeds its PNG using a relative image link; readers should open the Markdown page, not the raw asset.
 - Every page has navigation links to the Table of Contents, previous concept and next concept. At the ends of the book, use the appropriate Part/TOC link instead of a missing page.
 - `topics/` is the authoring blueprint; `pages/` is the reading/navigation layer; `assets/` contains approved image assets.
-- The README is the Table of Contents and links to concept Markdown pages, not directly to PNGs.
+- `KNOWLEDGE_ARCHITECTURE.md` is the single complete Table of Contents and learning map. The README is project orientation and links to the architecture and concept Markdown pages, not directly to PNGs.
 
 Print size, paper and binding can be decided after the pilot.
