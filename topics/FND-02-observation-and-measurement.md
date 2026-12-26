@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 2  
 **Planned image:** assets/pages/observation-and-measurement-v01.png  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Visual note author-approved by manual upload to `assets/pages/observation-and-measurement-v01.png`.
 
 ## Purpose
 
@@ -81,11 +81,11 @@ An observation is something noticed. A measurement is a value determined for a p
 - [ ] No data recording, schemas or analytics are taught.
 - [ ] The page is understandable to a complete beginner.
 - [ ] Wording is concise and technically sound.
-- [ ] Author has approved the text and visual plan.
+- [x] Author approval recorded by manual upload of the correctly named final PNG.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** observation-and-measurement-v01.png
 - **Path:** assets/pages/observation-and-measurement-v01.png
