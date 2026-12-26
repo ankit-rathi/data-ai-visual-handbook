@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 6  
-**Planned image:** assets/pages/context-and-meaning-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/pages/context-and-meaning-v01.png`.
+**Planned image:** assets/context-and-meaning-v01.png  
+**Status:** Visual note author-approved by manual upload to `assets/context-and-meaning-v01.png`.
 
 ## Purpose
 
@@ -97,8 +97,8 @@ A value, word or observation does not always explain itself. The surrounding cir
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** context-and-meaning-v01.png
-- **Path:** assets/pages/context-and-meaning-v01.png
+- **Path:** assets/context-and-meaning-v01.png
 - **Format:** PNG, landscape, exactly 16:9.
