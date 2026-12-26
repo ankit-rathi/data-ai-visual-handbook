@@ -13,7 +13,7 @@ A page explains the idea, why it matters, how it works, one useful example, and 
 
 ## The learning journey
 
-The book has nine parts. Read them in order.
+The book has nine parts. Read them in order. The four mathematical-foundation concepts sit inside Part 5 as a deliberate bridge from analytics to probability and machine learning.
 
 ### Part 1 — Understanding the world and data
 1. Reality, events and observations
@@ -81,16 +81,20 @@ The book has nine parts. Read them in order.
 55. Descriptive, diagnostic, predictive and prescriptive analytics
 56. Measurement, metrics and KPIs
 57. Data visualisation
-58. Probability
-59. Distributions
-60. Sampling
-61. Descriptive statistics
-62. Statistical inference, estimation and hypothesis testing
-63. Correlation, regression and causation
-64. Experiments and A/B testing
-65. Bias and confounding
-66. Forecasting and time series
-67. Optimisation and decision analysis
+62. Mathematical thinking, algebra and notation
+63. Functions, graphs and change
+64. Vectors and matrices
+65. Calculus, gradients and optimisation
+66. Probability
+63. Distributions
+64. Sampling
+65. Descriptive statistics
+66. Statistical inference, estimation and hypothesis testing
+67. Correlation, regression and causation
+68. Experiments and A/B testing
+69. Bias and confounding
+70. Forecasting and time series
+71. Decision analysis
 
 ### Part 6 — Machine learning
 68. Artificial intelligence, machine learning and deep learning
@@ -151,11 +155,45 @@ The book has nine parts. Read them in order.
 117. AI safety, misuse and human oversight
 118. Risk assessment, controls and regulation
 
+## Mathematical foundations and cross-page boundaries
+
+The first architecture pass relied on readers picking up mathematics implicitly. That is not sufficient for a book intended for complete beginners. Part 5 now includes four explicit foundations before probability and the later machine-learning mathematics:
+
+- **Mathematical thinking, algebra and notation:** symbols, variables, expressions, equations, rearranging simple equations and reading mathematical notation.
+- **Functions, graphs and change:** inputs and outputs, functions, coordinates, graphs, rates of change at an intuitive level and interpreting relationships.
+- **Vectors and matrices:** numbers arranged as vectors and matrices, dimensions, simple operations and transformations at a conceptual level.
+- **Calculus, gradients and optimisation:** change, slope, derivatives as rates of change, gradients as directions of change, and the idea of improving an objective. Keep the treatment intuitive before formal derivations.
+
+The later topics should apply these foundations rather than reteach them. **Vectors and matrices** teaches the mathematical objects; **Vectors and embeddings** (position 86) teaches how learned representations use vectors. The latter must not repeat matrix arithmetic or linear algebra foundations.
+
+### Important topic boundaries
+
+| Related topics | Distinct teaching responsibility |
+|---|---|
+| Observation and measurement / Data types, values and units | First introduces a measured attribute; later formalises type, value and unit. |
+| Data / Representation, formats and encoding | Data is a recorded representation; the later page explains alternative forms and the conventions used to express them. |
+| Information / Context and meaning | Information is interpretation for a question; context and meaning deepen why an expression signifies what it does. |
+| Structured data / Metadata / Schemas and semantics | Organisation of content / description of a resource / expected structure and shared meaning. |
+| Probability and statistics / Bias and confounding | Quantifies uncertainty and variation / explains systematic distortion and alternative explanations. |
+| Mathematical optimisation / Decision analysis | Mathematical methods for improving an objective / choosing among actions with consequences, constraints and preferences. |
+| Decision trees, ensembles and neural networks / Neural networks and sequence models | Introduces model families at a survey level / explains neural-network structure and sequence-oriented architectures. |
+| Vectors and matrices / Vectors and embeddings | Mathematical foundations / learned representations and their use in similarity and retrieval. |
+| Data quality / Data leakage, distribution shift and model drift | General fitness of data for use / specific ML risks across training and deployment. |
+| Bias and confounding / Fairness and bias | Statistical bias and causal confounding / societal and model fairness concerns. |
+| Data governance / Data and AI governance | Responsibilities for data assets / broader governance across data and AI systems. |
+| Model evaluation / Generative AI evaluation / Agent evaluation | Predictive model performance / generative output, inference and cost / end-to-end agent behaviour and recovery. |
+| AI agents / Observe–reason–act feedback loop | The complete agentic system / the recurring control-loop mental model within it. |
+
+These are scope contracts, not reasons to remove connected topics. Each page should point to related pages without teaching their central lesson again.
+
+### Remaining coverage checks
+
+As later blueprints are authored, explicitly check for: data ethics and responsible use; human-computer interaction and usability for AI applications; evaluation of data products from the consumer's perspective; and the deployment/monitoring lifecycle for ML and generative systems. Add a separate page only if the existing topics cannot teach the idea adequately without becoming overloaded.
 ## How many pages?
 
-This first pass contains **118 candidate sketch-note topics**. Some may merge if they are genuinely one idea; others may split if a single page cannot teach them properly. After a careful coverage and duplication check, plan for roughly **110–125 concept pages**.
+This revised map contains **122 candidate sketch-note topics**, including four explicit mathematical-foundation pages. Some may merge if they are genuinely one idea; others may split if a single page cannot teach them properly. After a careful coverage and duplication check, plan for roughly **120–130 concept pages**.
 
-Add a small introduction, contents and index, and a practical book-length estimate is **115–130 pages**. This is a working estimate, not a fixed target.
+Add a small introduction, contents and index, and a practical book-length estimate is **125–140 pages**. This is a working estimate, not a fixed target.
 
 ## Keep the book complete, not bloated
 
