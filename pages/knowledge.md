@@ -2,14 +2,14 @@
 topic_id: FND-07
 title: "Knowledge"
 visual_status: author-approved
-image: ../assets/pages/knowledge-v01.png
+image: ../assets/knowledge-v01.png
 ---
 
 # FND-07 — Knowledge
 
 [↑ Table of Contents](../README.md)
 
-![Knowledge — approved visual note](../assets/pages/knowledge-v01.png)
+![Knowledge — approved visual note](../assets/knowledge-v01.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/pages/knowledge-v01.png`.
 
