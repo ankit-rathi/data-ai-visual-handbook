@@ -15,7 +15,9 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Treat the topic blueprint as the source of truth for that page.
 - If a topic blueprint is missing, do not invent teaching content; ask for one.
 - Review content and visual plan in text before image generation.
-- Generate one image only after explicit author approval of the blueprint and visual plan.
+- A correctly named PNG manually uploaded to `assets/pages/` is author-approved; no separate approval message is required.
+- Every uploaded visual note must be displayed through a reader-facing Markdown page under `pages/`, with links to the Table of Contents, previous concept and next concept.
+- `README.md` is the Table of Contents; it links to concept Markdown pages, never directly to raw PNGs.
 - Do not repeat concepts or introduce later concepts prematurely.
 - Keep updates simple and commit directly to main.
 - Fetch the latest file before editing and verify after editing.
@@ -37,9 +39,9 @@ Review the four pages as a connected teaching sequence. Check that each concept 
 - FND-11 introduces descriptive information about a data resource.
 - FND-12 distinguishes expected structure (schema), meaning (semantics) and shared terms (vocabulary).
 
-Do not generate images yet. Each page is marked as ready for author review, not author-approved. First present any recommended textual revisions and a concise visual composition for each page. Generate a page only after the author explicitly approves that page's content and visual plan.
+The FND-09 to FND-12 blueprints remain subject to author review. Do not generate images until the author approves the text and visual plan. If the author manually uploads a correctly named PNG, treat that upload as approval and update the reader page and status.
 
-Only author-approved final PNGs belong in `assets/pages/`. Keep drafts elsewhere. Planned filenames are specified in each blueprint.
+Only author-approved final PNGs belong in `assets/pages/`. Keep drafts elsewhere. A manual upload using the blueprint's exact filename is author approval. Keep `topics/` as authoring blueprints and `pages/` as reader-facing pages.
 
 ## Following concept
 
