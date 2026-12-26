@@ -6,7 +6,7 @@ A first-principles visual journey from data to modern AI.
 
 ## Read the book
 
-The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete Table of Contents and learning map**. It defines all nine parts, the 130 candidate concepts, their intended order and their boundaries. Use it for the full reading sequence; this README is project orientation, not a second or partial contents list.
+The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete Table of Contents and learning map**. It defines all nine parts, the 132 candidate concepts, their intended order and their boundaries. Use it for the full reading sequence; this README is project orientation, not a second or partial contents list.
 
 Reader-facing concept pages live in `pages/`. Each page embeds its approved visual note from `assets/` and links to the Table of Contents, previous concept and next concept. Topic blueprints in `topics/` are the source of truth for teaching content.
 
@@ -43,6 +43,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. Resolve the Part 2 visual header convention before generating these images.
 - FND-18 onward: remaining concepts are listed in the learning architecture; create blueprints and reader pages in sequence after checking prerequisites, depth, boundaries and adjacent topics.
+- FND-111 and FND-112: initial text blueprints have been drafted for author review; visual briefs and image generation are not yet approved. Confirm the Part 7 and Part 8 visual header conventions before visual production.
 
 ## Repository layout
 
