@@ -230,7 +230,24 @@ Two concepts are added because each has a distinct teaching responsibility that 
 
 The audit does **not** recommend standalone pages for data ethics or data-product consumer evaluation. Their teaching responsibilities belong inside existing concepts and should be made explicit in those blueprints.
 
-The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. The two new concepts must still pass the normal blueprint, boundary and teaching-depth reviews before visual-note generation.
+### Pass 5 — Blueprint integration requirements
+
+The repository currently contains detailed topic blueprints through FND-17. The following concepts were therefore not available as individual files to revise during this pass. These are explicit requirements for their future blueprint drafts, not claims that those drafts have already been updated.
+
+| Future blueprint | Required integration from Pass 4 | Boundary to preserve |
+|---|---|---|
+| **Data Products** (#46) | Start from the consumer's problem and intended outcome. Address usefulness, fitness for purpose, discoverability, usability, trust, adoption and feedback alongside publisher responsibilities. | Do not turn the topic into generic product management or repeat data quality, contracts and observability in depth. |
+| **Data Quality and Validation** (#53) | Explain quality relative to consumer needs and intended use; show how expectations are specified and checked. | Keep operational signals and investigation of changing pipeline behaviour for Data Observability. |
+| **Data Observability** (#54) | Show how consumers and operators use freshness, volume, schema and quality signals to detect and investigate issues that affect trust in a data product. | Do not redefine data quality or become a general monitoring-platform catalogue. |
+| **Data Stewardship and Governance** (#57) | Integrate responsible collection and use, purpose, ownership, accountability, appropriate access and downstream consequences into everyday data stewardship. | Keep privacy's individual rights and safeguards, and AI governance's AI lifecycle responsibilities, in their own topics. |
+| **Privacy, Consent and Data Minimisation** (#124) | Make responsible use operational through purpose limitation, appropriate collection, consent where applicable, minimisation, retention and careful handling. | Do not present privacy as the entirety of data ethics or repeat the full security lesson. |
+| **AI Governance** (#125) | Explain organisational accountability across an AI system's lifecycle, including roles, policies, oversight and monitoring of obligations. | Keep concrete risk identification/control design in AI Risk Assessment and Controls; external obligations in AI Regulation and Compliance. |
+| **Fairness and Bias** (#126) | Address who may be affected, how harms or unequal outcomes can arise, and why context and evaluation matter. | Distinguish societal/model fairness from statistical bias and confounding in Part 5. |
+| **AI Risk Assessment and Controls** (#131) | Include proportionate controls, ownership, residual risk, monitoring and reassessment as systems and context change. | Do not duplicate the full governance framework or regulatory survey. |
+
+The two new blueprints are drafted as **FND-111 — Deploying and Operating Generative AI Systems** and **FND-112 — Human-Centred AI Applications and Interaction**. They are text drafts for author review, not approved production blueprints. Their visual briefs remain proposals. The Part 7 and Part 8 visual header conventions must be confirmed before either visual brief is approved.
+
+The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. This is a targeted completeness improvement, not a page-count target. The two new concepts must still pass the normal blueprint, boundary and teaching-depth reviews before visual-note generation.
 ## Learning depth and sequence
 
 A concept is complete when the reader can:
