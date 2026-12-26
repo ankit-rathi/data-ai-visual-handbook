@@ -11,7 +11,7 @@ blueprint: ../topics/FND-11-metadata.md
 
 <small>Visual note pending author-approved upload.</small>
 
-The authoring blueprint for this concept is available at [FND-11 — Metadata](../topics/FND-11-metadata.md). Once the final PNG is manually uploaded to `assets/pages/metadata-v01.png`, this page will display it and its status will be updated to author-approved.
+The authoring blueprint for this concept is available at [FND-11 — Metadata](../topics/FND-11-metadata.md). Once the final PNG is manually uploaded to `assets/metadata-v01.png`, this page will display it and its status will be updated to author-approved.
 
 ---
 
