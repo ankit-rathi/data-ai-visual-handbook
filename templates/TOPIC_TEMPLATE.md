@@ -11,6 +11,7 @@
 - Previous and next concepts:
 
 ## 2. Teaching responsibility
+- Teaching shape: Foundational / Comparative or relational / Process or system (choose what fits; combine if useful):
 - Why this concept needs its own page:
 - One-sentence central idea:
 - Beginner-friendly explanation / canonical definition:
@@ -19,12 +20,25 @@
 - Essential limits or common confusion:
 - What the reader should remember:
 
+### Conceptual completeness check
+- Understand: what should the reader be able to explain in their own words?
+- Connect: what earlier idea, real-world situation or wider system does it connect to?
+- See it work: what example, process or relationship makes it concrete?
+- Why it matters: what problem does it solve or why is it useful?
+- Know its limits: what boundary, uncertainty or misunderstanding must be clear?
+
+These are prompts, not five mandatory page sections. Address only what is relevant, with enough depth for accuracy and understanding.
+
 ## 3. Boundaries and coherence
 - This page teaches:
 - It does not teach:
 - Earlier ideas it relies on (do not repeat):
 - Later ideas it prepares for (do not teach early):
 - Related topics and how this page differs from them:
+- What prerequisite understanding does this page rely on, and where was it taught?
+- What should this page prepare the reader to understand next without teaching it early?
+- Does the previous-to-current-to-next sequence form a coherent hand-off?
+- Are examples being reused intentionally or repeated without adding learning value?
 - Possible gap or overlap found in the architecture review:
 - Decision: keep as-is / adjust this topic / propose an architecture change:
 
