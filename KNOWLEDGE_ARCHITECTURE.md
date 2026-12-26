@@ -48,9 +48,9 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 ### Part 3 — Working with data
 27. Files and object storage
 28. Databases and database management systems
-29. Relational data, tables, keys and constraints
-30. Non-relational databases
-31. Data modelling
+29. Data modelling
+30. Relational data, tables, keys and constraints
+31. Non-relational databases
 32. SQL and queries
 33. Data ingestion
 34. Data transformation
@@ -127,9 +127,9 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 96. Language models and next-token prediction
 97. Attention and self-attention
 98. Transformers
-99. Pre-training
-100. Fine-tuning, instruction tuning and alignment
-101. Foundation models, large language models and multimodal models
+99. Foundation models, large language models and multimodal models
+100. Pre-training
+101. Fine-tuning, instruction tuning and alignment
 102. Context windows and positional information
 103. Prompting
 104. Sampling, temperature and decoding
@@ -142,10 +142,10 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 
 ### Part 8 — Agents and AI applications
 111. AI agents and agentic systems
-112. Tool use and function calling
-113. Planning and task decomposition
-114. State, context and memory
-115. The observe–reason–act feedback loop
+112. The observe–reason–act feedback loop
+113. Tool use and function calling
+114. Planning and task decomposition
+115. State, context and memory
 116. Workflows, orchestration and automation
 117. Multi-agent systems
 118. Model Context Protocol (MCP) and tool connections
@@ -173,7 +173,7 @@ The initial architecture relied on readers picking up mathematics implicitly. Th
 - **Vectors and matrices:** numbers arranged as vectors and matrices, dimensions, simple operations and transformations at a conceptual level.
 - **Calculus, gradients and optimisation:** change, slope, derivatives as rates of change, gradients as directions of change, and the idea of improving an objective. Keep the treatment intuitive before formal derivations.
 
-The later topics should apply these foundations rather than reteach them. **Vectors and matrices** teaches the mathematical objects; **Vectors and embeddings** (position 86) teaches how learned representations use vectors. The latter must not repeat matrix arithmetic or linear algebra foundations.
+The later topics should apply these foundations rather than reteach them. **Vectors and matrices** teaches the mathematical objects; **Vectors and embeddings** (position 91) teaches how learned representations use vectors. The latter must not repeat matrix arithmetic or linear algebra foundations.
 
 ### Important topic boundaries
 
@@ -211,11 +211,25 @@ These are scope contracts, not reasons to remove connected topics. Each page sho
 ### Remaining coverage checks
 
 As later blueprints are authored, explicitly check for: data ethics and responsible use; human-computer interaction and usability for AI applications; evaluation of data products from the consumer's perspective; and the deployment/monitoring lifecycle for ML and generative systems. Add a separate page only if the existing topics cannot teach the idea adequately without becoming overloaded.
+## Learning depth and sequence
+
+A concept is complete when the reader can:
+
+1. **Understand** it in their own words.
+2. **Connect** it to the world, related concepts or a wider system.
+3. **See it work** through a meaningful example, process or relationship.
+4. **Recognise why it matters** and what problem it helps address.
+5. **Know its limits** and avoid the most important misunderstanding.
+
+These are teaching responsibilities, not a mandatory page layout or a demand for equal space. A foundational concept may need a clear explanation and one example; a comparative concept may need distinctions and relationships; a process or system concept may need components, interactions, behaviour and failure modes. Choose the teaching shape that suits the idea. Do not force every topic into the same depth, word count, diagram count or visual density.
+
+The order is intentional: each part should build on earlier understanding, while each topic should be checked against its prerequisites and neighbouring concepts. Use earlier topics as foundations without reteaching them; prepare the reader for later topics without teaching those lessons prematurely. Part introductions and transitions should explain why the next stage follows, not add new concept pages.
+
 ## How many pages?
 
-This revised map contains **130 candidate sketch-note topics**, including four explicit mathematical-foundation pages and the scope splits made in Pass 1. Some may merge if they are genuinely one idea; others may split if a single page cannot teach them properly. After the later learning-depth and coverage passes, some topics may still merge or split. For now, plan for roughly **130–140 concept pages**; this is a working range, not a target.
+This map contains **130 candidate concepts**. The number is a planning inventory, not a quota or a final printed-page commitment. Topics may merge when they teach one coherent idea, or split when a single page cannot teach the concept accurately and clearly. Decide from the actual blueprints, not to balance topic counts.
 
-Add a small introduction, contents and index, and a practical book-length estimate is **125–140 pages**. This is a working estimate, not a fixed target.
+The final concept-page count will be known only after the blueprints and coverage review are complete. Front matter, contents and index add to the printed length; estimate total book length after the content scope is stable.
 
 ## Keep the book complete, not bloated
 
@@ -235,4 +249,4 @@ Add a small introduction, contents and index, and a practical book-length estima
 
 ## Status
 
-This is a **working contents list**, not a claim that every subject has been exhaustively audited. Continue in this order, one concept at a time. Keep this file as the single contents list.
+This is a **working contents list and learning map**, not a claim that every subject has been exhaustively audited. Continue in this order, one concept at a time. Revisit the sequence only when prerequisite, depth or coverage evidence justifies a change. Keep this file as the single contents list.
