@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 4  
-**Planned image:** assets/pages/data-v01.png  
-**Status:** Teaching plan and final visual note author-approved; PNG present in `assets/pages/data-v01.png`.
+**Planned image:** assets/data-v01.png  
+**Status:** Teaching plan and final visual note author-approved; PNG present in `assets/data-v01.png`.
 
 ## Purpose
 
@@ -91,11 +91,11 @@ Data are recorded representations of selected aspects of the world. They help pr
 - [x] Misconception and takeaway approved.
 - [x] Teaching boundary from Information agreed.
 - [x] Visual note reviewed and author-approved.
-- [x] Final PNG uploaded to assets/pages/data-v01.png.
+- [x] Final PNG uploaded to assets/data-v01.png.
 
 ## Image generation and asset
 
 - **Filename:** data-v01.png
-- **Path:** assets/pages/data-v01.png
+- **Path:** assets/data-v01.png
 - **Format:** PNG, landscape, exactly 16:9.
 - **Status:** Do not regenerate unless the author requests a revision.
