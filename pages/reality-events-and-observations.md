@@ -9,7 +9,7 @@ image: ../assets/reality-events-and-observations-v01.png
 
 [↑ Table of Contents](../README.md)
 
-![Reality, Events and Observations — approved visual note](../assets/reality-events-and-observations-v01.png)
+![Reality, Events and Observations — approved visual note](../assets/reality-events-and-observations-v03.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/reality-events-and-observations-v01.png`.
 
