@@ -11,7 +11,7 @@ blueprint: ../topics/FND-12-schemas-semantics-and-vocabularies.md
 
 <small>Visual note pending author-approved upload.</small>
 
-The authoring blueprint for this concept is available at [FND-12 — Schemas, Semantics and Vocabularies](../topics/FND-12-schemas-semantics-and-vocabularies.md). Once the final PNG is manually uploaded to `assets/pages/schemas-semantics-and-vocabularies-v01.png`, this page will display it and its status will be updated to author-approved.
+The authoring blueprint for this concept is available at [FND-12 — Schemas, Semantics and Vocabularies](../topics/FND-12-schemas-semantics-and-vocabularies.md). Once the final PNG is manually uploaded to `assets/schemas-semantics-and-vocabularies-v01.png`, this page will display it and its status will be updated to author-approved.
 
 ---
 
