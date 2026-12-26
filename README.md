@@ -24,6 +24,31 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of 
 
 ### Part 2 — Understanding computers and software
 13. [Bits, bytes and binary](pages/bits-bytes-and-binary.md)
+14. [Computer hardware](pages/computer-hardware.md)
+15. [Memory and storage](pages/memory-and-storage.md)
+16. [Operating systems and processes](pages/operating-systems-and-processes.md)
+17. [Programming languages](pages/programming-languages.md)
+18. [Algorithms](pages/algorithms.md)
+
+### Part 3 — Working with data
+26. [Files and object storage](pages/files-and-object-storage.md)
+27. [Databases and database management systems](pages/databases-and-database-management-systems.md)
+28. [Relational data, tables, keys and constraints](pages/relational-data-tables-keys-and-constraints.md)
+29. [Non-relational databases](pages/non-relational-databases.md)
+30. [Data modelling](pages/data-modelling.md)
+31. [SQL and queries](pages/sql-and-queries.md)
+32. [Data ingestion](pages/data-ingestion.md)
+33. [Data transformation](pages/data-transformation.md)
+34. [ETL and ELT](pages/etl-and-elt.md)
+35. [Batch processing](pages/batch-processing.md)
+36. [Streaming, events and change data capture](pages/streaming-events-and-change-data-capture.md)
+37. [Data pipelines and orchestration](pages/data-pipelines-and-orchestration.md)
+38. [Warehouses, data lakes and lakehouses](pages/warehouses-data-lakes-and-lakehouses.md)
+39. [Data formats, partitioning and compression](pages/data-formats-partitioning-and-compression.md)
+40. [Distributed processing and query engines](pages/distributed-processing-and-query-engines.md)
+41. [Testing, deployment and operating data systems](pages/testing-deployment-and-operating-data-systems.md)
+
+*Parts 3–9 remain in the learning architecture and will be linked here as their reader pages are authored.*
 
 ## Project guide
 
@@ -38,7 +63,8 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of 
 
 - FND-01 to FND-08: author-approved visual notes are in `assets/` and displayed through their reader pages.
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await manual upload.
-- FND-13: reader-page placeholder exists; its topic blueprint is the next to be created.
+- FND-13 to FND-17: topic blueprints and reader pages now exist; visual notes await author review and later generation.
+- FND-18 onward: remaining concepts are listed in the learning architecture; reader pages and blueprints will be authored in sequence.
 
 ## Repository layout
 
