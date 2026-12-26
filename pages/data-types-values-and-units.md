@@ -9,7 +9,7 @@ image: ../assets/data-types-values-and-units-v01.png
 
 [↑ Table of Contents](../README.md)
 
-![Data Types, Values and Units — approved visual note](../assets/data-types-values-and-units-v01.png)
+![Data Types, Values and Units — approved visual note](../assets/data-types-values-and-units-v02.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/data-types-values-and-units-v01.png`.
 
