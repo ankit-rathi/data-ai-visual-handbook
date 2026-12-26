@@ -2,14 +2,14 @@
 topic_id: FND-06
 title: "Context and Meaning"
 visual_status: author-approved
-image: ../assets/pages/context-and-meaning-v01.png
+image: ../assets/context-and-meaning-v01.png
 ---
 
 # FND-06 — Context and Meaning
 
 [↑ Table of Contents](../README.md)
 
-![Context and Meaning — approved visual note](../assets/pages/context-and-meaning-v01.png)
+![Context and Meaning — approved visual note](../assets/context-and-meaning-v01.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/pages/context-and-meaning-v01.png`.
 
