@@ -31,7 +31,7 @@ Each available concept page opens a reader-facing Markdown page that embeds its 
 
 ### Part 2 — Understanding computers and software
 
-13. Bits, bytes and binary
+13. [Bits, bytes and binary](pages/bits-bytes-and-binary.md)
 14. Computer hardware
 15. Memory and storage
 16. Operating systems and processes
