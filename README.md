@@ -8,7 +8,7 @@ A visual journey from first principles to modern Data and AI.
 
 **One worthwhile concept = one complete hand-drawn sketch note = one page.**
 
-Read the concepts in order below. The first-pass map contains 118 candidate topics; the expected finished book is approximately 110–125 concept pages, plus front matter and an index.
+Read the concepts in order below. The current map contains 122 candidate topics; the working estimate is approximately 120–130 concept pages, plus front matter and an index.
 
 ## Visual contents
 
@@ -24,10 +24,10 @@ Each available concept page opens a reader-facing Markdown page that embeds its 
 6. [Context and meaning](pages/context-and-meaning.md)
 7. [Knowledge](pages/knowledge.md)
 8. [Data types, values and units](pages/data-types-values-and-units.md)
-9. Representation, formats and encoding
-10. Structured, semi-structured and unstructured data
-11. Metadata
-12. Schemas, semantics and vocabularies
+9. [Representation, formats and encoding](pages/representation-formats-and-encoding.md)
+10. [Structured, semi-structured and unstructured data](pages/structured-semi-structured-and-unstructured-data.md)
+11. [Metadata](pages/metadata.md)
+12. [Schemas, semantics and vocabularies](pages/schemas-semantics-and-vocabularies.md)
 
 ### Part 2 — Understanding computers and software
 
@@ -85,96 +85,101 @@ Each available concept page opens a reader-facing Markdown page that embeds its 
 55. Descriptive, diagnostic, predictive and prescriptive analytics
 56. Measurement, metrics and KPIs
 57. Data visualisation
-58. Probability
-59. Distributions
-60. Sampling
-61. Descriptive statistics
-62. Statistical inference, estimation and hypothesis testing
-63. Correlation, regression and causation
-64. Experiments and A/B testing
-65. Bias and confounding
-66. Forecasting and time series
-67. Optimisation and decision analysis
+58. Mathematical thinking, algebra and notation
+59. Functions, graphs and change
+60. Vectors and matrices
+61. Calculus, gradients and optimisation
+62. Probability
+63. Distributions
+64. Sampling
+65. Descriptive statistics
+66. Statistical inference, estimation and hypothesis testing
+67. Correlation, regression and causation
+68. Experiments and A/B testing
+69. Bias and confounding
+70. Forecasting and time series
+71. Decision analysis
+
 
 ### Part 6 — Machine learning
 
-68. Artificial intelligence, machine learning and deep learning
-69. ML problem framing, labels and features
-70. Supervised learning
-71. Unsupervised learning
-72. Reinforcement learning
-73. Training, validation and test data
-74. Models, parameters, loss and objectives
-75. Model training and optimisation
-76. Generalisation
-77. Overfitting, underfitting and regularisation
-78. Data leakage, distribution shift and model drift
-79. Classification and regression
-80. Clustering and dimensionality reduction
-81. Decision trees, ensembles and neural networks
-82. Vectors and embeddings
-83. Model evaluation, calibration and deployment
+72. Artificial intelligence, machine learning and deep learning
+73. ML problem framing, labels and features
+74. Supervised learning
+75. Unsupervised learning
+76. Reinforcement learning
+77. Training, validation and test data
+78. Models, parameters, loss and objectives
+79. Model training and optimisation
+80. Generalisation
+81. Overfitting, underfitting and regularisation
+82. Data leakage, distribution shift and model drift
+83. Classification and regression
+84. Clustering and dimensionality reduction
+85. Decision trees, ensembles and neural networks
+86. Vectors and embeddings
+87. Model evaluation, calibration and deployment
 
 ### Part 7 — Generative AI
 
-84. Neural networks and sequence models
-85. Tokens and tokenisation
-86. Language models and next-token prediction
-87. Attention and self-attention
-88. Transformers
-89. Pre-training
-90. Fine-tuning, instruction tuning and alignment
-91. Foundation models, large language models and multimodal models
-92. Context windows and positional information
-93. Prompting
-94. Sampling, temperature and decoding
-95. Information retrieval and semantic search
-96. Vector search
-97. Retrieval-Augmented Generation (RAG)
-98. Hallucinations and model limitations
-99. Generative AI evaluation, inference and cost
+88. Neural networks and sequence models
+89. Tokens and tokenisation
+90. Language models and next-token prediction
+91. Attention and self-attention
+92. Transformers
+93. Pre-training
+94. Fine-tuning, instruction tuning and alignment
+95. Foundation models, large language models and multimodal models
+96. Context windows and positional information
+97. Prompting
+98. Sampling, temperature and decoding
+99. Information retrieval and semantic search
+100. Vector search
+101. Retrieval-Augmented Generation (RAG)
+102. Hallucinations and model limitations
+103. Generative AI evaluation, inference and cost
 
 ### Part 8 — Agents and AI applications
 
-100. AI agents and agentic systems
-101. Tool use and function calling
-102. Planning and task decomposition
-103. State, context and memory
-104. The observe–reason–act feedback loop
-105. Workflows, orchestration and automation
-106. Multi-agent systems
-107. Model Context Protocol (MCP) and tool connections
-108. Permissions, sandboxes and human approval
-109. Agent evaluation, reliability and failure recovery
+104. AI agents and agentic systems
+105. Tool use and function calling
+106. Planning and task decomposition
+107. State, context and memory
+108. The observe–reason–act feedback loop
+109. Workflows, orchestration and automation
+110. Multi-agent systems
+111. Model Context Protocol (MCP) and tool connections
+112. Permissions, sandboxes and human approval
+113. Agent evaluation, reliability and failure recovery
 
 ### Part 9 — Trustworthy data and AI
 
-110. Security and threat modelling
-111. Privacy, consent and data minimisation
-112. Data and AI governance
-113. Fairness and bias
-114. Transparency, interpretability and explainability
-115. Provenance, auditability and reproducibility
-116. Robustness, reliability and resilience
-117. AI safety, misuse and human oversight
-118. Risk assessment, controls and regulation
+114. Security and threat modelling
+115. Privacy, consent and data minimisation
+116. Data and AI governance
+117. Fairness and bias
+118. Transparency, interpretability and explainability
+119. Provenance, auditability and reproducibility
+120. Robustness, reliability and resilience
+121. AI safety, misuse and human oversight
+122. Risk assessment, controls and regulation
 
 ## Topic blueprints
 
 These Markdown pages define the teaching content and boundaries for visual-note generation. Read the relevant blueprint before creating an image.
 
-1. [FND-01 — Reality, events and observations](topics/FND-01-reality-events-and-observations.md)
-2. [FND-02 — Observation and measurement](topics/FND-02-observation-and-measurement.md)
-3. [FND-03 — Entities, attributes and relationships](topics/FND-03-entities-attributes-and-relationships.md)
-4. [FND-04 — Data](topics/FND-04-data.md)
-5. [FND-05 — Information](topics/FND-05-information.md)
-6. [FND-06 — Context and meaning](topics/FND-06-context-and-meaning.md)
-7. [FND-07 — Knowledge](topics/FND-07-knowledge.md)
-8. [FND-08 — Data types, values and units](topics/FND-08-data-types-values-and-units.md)
-9. [FND-09 — Representation, formats and encoding](topics/FND-09-representation-formats-and-encoding.md)
-10. [FND-10 — Structured, semi-structured and unstructured data](topics/FND-10-structured-semi-structured-and-unstructured-data.md)
-11. [FND-11 — Metadata](topics/FND-11-metadata.md)
-12. [FND-12 — Schemas, semantics and vocabularies](topics/FND-12-schemas-semantics-and-vocabularies.md)
+5. [FND-01 — Reality, events and observations](topics/FND-01-reality-events-and-observations.md)
+6. [FND-02 — Observation and measurement](topics/FND-02-observation-and-measurement.md)
+7. [FND-03 — Entities, attributes and relationships](topics/FND-03-entities-attributes-and-relationships.md)
+8. [FND-04 — Data](topics/FND-04-data.md)
+9. [FND-05 — Information](topics/FND-05-information.md)
+10. [FND-06 — Context and meaning](topics/FND-06-context-and-meaning.md)
+11. [FND-07 — Knowledge](topics/FND-07-knowledge.md)
+12. [FND-08 — Data types, values and units](topics/FND-08-data-types-values-and-units.md)
+13. [FND-09 — Representation, formats and encoding](topics/FND-09-representation-formats-and-encoding.md)
+14. [FND-10 — Structured, semi-structured and unstructured data](topics/FND-10-structured-semi-structured-and-unstructured-data.md)
+15. [FND-11 — Metadata](topics/FND-11-metadata.md)
+16. [FND-12 — Schemas, semantics and vocabularies](topics/FND-12-schemas-semantics-and-vocabularies.md)
 
 ## Style and format
 
@@ -182,10 +187,10 @@ Original, adult-friendly hand-drawn visual notes on warm paper. Clear illustrati
 
 ## Add a reviewed visual note
 
-1. Save the approved image as `assets/pages/<topic-slug>-v01.png`.
-2. Use lowercase words separated by hyphens; keep the version suffix.
-3. Upload it to `assets/pages/` on the `main` branch.
-4. Update the page version only when a revised image is approved.
+5. Save the approved image as `assets/pages/<topic-slug>-v01.png`.
+6. Use lowercase words separated by hyphens; keep the version suffix.
+7. Upload it to `assets/pages/` on the `main` branch.
+8. Update the page version only when a revised image is approved.
 
 Only author-reviewed pages belong in `assets/pages/`. Keep drafts elsewhere.
 
