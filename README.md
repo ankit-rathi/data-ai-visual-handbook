@@ -6,49 +6,9 @@ A first-principles visual journey from data to modern AI.
 
 ## Read the book
 
-The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of Contents and learning map. Reader-facing pages live in `pages/`; each page embeds its approved visual note from `assets/` and links to the previous and next concepts.
+The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete Table of Contents and learning map**. It defines all nine parts, the 130 candidate concepts, their intended order and their boundaries. Use it for the full reading sequence; this README is project orientation, not a second or partial contents list.
 
-### Part 1 — Understanding the world and data
-1. [Reality, events and observations](pages/reality-events-and-observations.md)
-2. [Observation and measurement](pages/observation-and-measurement.md)
-3. [Entities, attributes and relationships](pages/entities-attributes-and-relationships.md)
-4. [Data](pages/data.md)
-5. [Information](pages/information.md)
-6. [Context and meaning](pages/context-and-meaning.md)
-7. [Knowledge](pages/knowledge.md)
-8. [Data types, values and units](pages/data-types-values-and-units.md)
-9. [Representation, formats and encoding](pages/representation-formats-and-encoding.md)
-10. [Structured, semi-structured and unstructured data](pages/structured-semi-structured-and-unstructured-data.md)
-11. [Metadata](pages/metadata.md)
-12. [Schemas, semantics and vocabularies](pages/schemas-semantics-and-vocabularies.md)
-
-### Part 2 — Understanding computers and software
-13. [Bits, bytes and binary](pages/bits-bytes-and-binary.md)
-14. [Computer hardware](pages/computer-hardware.md)
-15. [Memory and storage](pages/memory-and-storage.md)
-16. [Operating systems and processes](pages/operating-systems-and-processes.md)
-17. [Programming languages](pages/programming-languages.md)
-18. [Algorithms](pages/algorithms.md)
-
-### Part 3 — Working with data
-26. [Files and object storage](pages/files-and-object-storage.md)
-27. [Databases and database management systems](pages/databases-and-database-management-systems.md)
-28. [Relational data, tables, keys and constraints](pages/relational-data-tables-keys-and-constraints.md)
-29. [Non-relational databases](pages/non-relational-databases.md)
-30. [Data modelling](pages/data-modelling.md)
-31. [SQL and queries](pages/sql-and-queries.md)
-32. [Data ingestion](pages/data-ingestion.md)
-33. [Data transformation](pages/data-transformation.md)
-34. [ETL and ELT](pages/etl-and-elt.md)
-35. [Batch processing](pages/batch-processing.md)
-36. [Streaming, events and change data capture](pages/streaming-events-and-change-data-capture.md)
-37. [Data pipelines and orchestration](pages/data-pipelines-and-orchestration.md)
-38. [Warehouses, data lakes and lakehouses](pages/warehouses-data-lakes-and-lakehouses.md)
-39. [Data formats, partitioning and compression](pages/data-formats-partitioning-and-compression.md)
-40. [Distributed processing and query engines](pages/distributed-processing-and-query-engines.md)
-41. [Testing, deployment and operating data systems](pages/testing-deployment-and-operating-data-systems.md)
-
-*Parts 3–9 remain in the learning architecture and will be linked here as their reader pages are authored.*
+Reader-facing concept pages live in `pages/`. Each page embeds its approved visual note from `assets/` and links to the Table of Contents, previous concept and next concept. Topic blueprints in `topics/` are the source of truth for teaching content.
 
 ## How a topic becomes a book page
 
@@ -82,7 +42,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. Resolve the Part 2 visual header convention before generating these images.
-- FND-18 onward: remaining concepts are listed in the learning architecture; create blueprints and reader pages in sequence after checking adjacent topics.
+- FND-18 onward: remaining concepts are listed in the learning architecture; create blueprints and reader pages in sequence after checking prerequisites, depth, boundaries and adjacent topics.
 
 ## Repository layout
 
