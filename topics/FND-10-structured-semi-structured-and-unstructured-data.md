@@ -39,11 +39,11 @@ Use the same plant-care information shown in three forms:
 1. **Structured table:**  
    Plant = Maple | Height = 24 cm | Condition = Healthy
 2. **Semi-structured labelled record:**  
-   `{"plant":"Maple","height":"24 cm","condition":"Healthy"}`
+   `{"plant":"Maple","height":24,"unit":"cm","condition":"Healthy"}`
 3. **Unstructured note:**  
    “The young maple near the path is about 24 centimetres tall and looks healthy.”
 
-The JSON-like example is illustrative only. Do not turn the page into a lesson on JSON syntax or data formats.
+The JSON-like example is illustrative only. Keep the measured height numeric and its unit separate, consistent with FND-08. Do not turn the page into a lesson on JSON syntax or data formats.
 
 The same basic subject is described in each example, but the information is organised differently. Do not imply that every unstructured paragraph is impossible to analyse or that every JSON document is automatically well-designed.
 
