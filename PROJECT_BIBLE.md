@@ -35,6 +35,16 @@ Aim for a balanced, purposeful page—not the fullest page and not the emptiest 
 - Avoid dense clusters, long paragraphs, tiny handwriting, repeated definitions, decorative labels and multiple competing focal points. Simplify before shrinking text.
 - Keep all text comfortably readable at normal page view, with clear contrast and safe margins.
 
+## The visual note and its companion page
+
+The two formats have complementary responsibilities:
+- **Visual note:** establish the central mental model, show the primary example and communicate the essential distinction or relationship quickly.
+- **Companion reader page:** carry fuller explanations, qualifications, secondary examples, exceptions, useful context and further reading.
+
+Do not cram every blueprint detail into the image. Do not remove a qualification that is essential to prevent a misleading interpretation. Move supporting nuance to the companion page when the central visual remains accurate without it. The image must stand on its own as a clear introduction; the reader page must deepen it rather than merely repeat it.
+
+A useful first test is whether a beginner can identify the page's central idea within a few seconds. This is a test of hierarchy and comprehension, not a demand for superficial simplification.
+
 ## Look and feel
 - Original hand-drawn educator's notebook.
 - Warm paper, pencil and fineliner strokes, hand lettering and restrained colour.
@@ -53,6 +63,19 @@ Aim for a balanced, purposeful page—not the fullest page and not the emptiest 
 7. Add a concept only when it genuinely improves the reader's understanding.
 8. Do not sacrifice conceptual accuracy to fit a visual style or word budget.
 
+## Review and approval gates
+
+Review every image at three scales:
+1. **Full resolution:** factual accuracy, spelling, exact labels, malformed text and technical details.
+2. **Normal page size:** comfortable legibility, spacing and reading flow.
+3. **Thumbnail:** immediate central idea, title hierarchy and dominant visual.
+
+Also compare it with the previous and next concepts. A page can pass on its own but fail as part of the learning sequence if it repeats a lesson or introduces a later concept too early.
+
+A page passes only when identity, teaching accuracy, composition, legibility, shared style, sequence and reader-page integration are satisfactory. A beautiful image with garbled text or a confusing reading path is not publishable.
+
+The practical guidance of two to four supporting annotations and roughly 40–70 meaningful words is flexible, not a quota. Use fewer when the concept is simple; exceed the guide only when the blueprint genuinely needs it. Clarity and accuracy outrank word count.
+
 ## Production method
 1. Choose the next concept in the book map.
 2. Review the blueprint and confirm its teaching content and boundaries.
@@ -61,7 +84,8 @@ Aim for a balanced, purposeful page—not the fullest page and not the emptiest 
 5. Check the shared visual identity and density standards in this document.
 6. Finalise the image prompt and generate one image.
 7. Inspect the image at full size and as a small thumbnail; check content, title, ID, hierarchy, balance, spelling and legibility.
-8. Compare it beside the other pages in the same part. Fix meaningful inconsistencies; do not polish endlessly.
+8. Inspect at full resolution, normal page size and thumbnail; compare beside the previous and next concepts. Fix meaningful issues; do not polish endlessly.
+9. Update the topic blueprint, reader page and project status to reflect the selected approved asset. Preserve older approved versions.
 
 Do all thinking and reviews in text. Do not spend image generations brainstorming or testing layouts. Use editable text or diagrams when exact wording matters.
 

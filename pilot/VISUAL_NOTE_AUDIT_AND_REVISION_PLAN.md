@@ -1,0 +1,153 @@
+# Visual note audit and revision plan
+
+**Project:** The Visual Handbook of Data & AI  
+**Audit scope:** First eight concepts, all uploaded visual-note variants, and the current cover direction  
+**Decision date:** 26 December 2026  
+**Purpose:** Convert the visual review into a repeatable production and revision workflow.
+
+## 1. Executive decisions
+
+The book's learning architecture, concept order, one-concept-per-page model, hand-drawn educator's-notebook identity, landscape format and separation between topic blueprints, reader pages and approved assets remain unchanged.
+
+The audit identifies an editorial improvement, not a new art direction:
+
+**The visual note establishes the central mental model. The companion reader page carries nuance, qualifications, additional examples and depth.**
+
+Do not force every useful sentence from a blueprint onto the image. Do not remove a necessary qualification merely to hit a word count. The image should be understandable quickly, while remaining technically accurate.
+
+### Audit verdicts
+
+| Concept | Preferred asset / status | Decision |
+|---|---|---|
+| FND-01 — Reality, Events and Observations | v02 | Prefer v02; revise only if producing a new version to restore the different-observers point with one short annotation. |
+| FND-02 — Observation and Measurement | v01 | Keep unchanged. Strong distinction, example and legibility. |
+| FND-03 — Entities, Attributes and Relationships | v01 | Revise composition: retain the library scene, three entities, one attribute each and two labelled relationships; remove duplicate explanatory/diagram regions. |
+| FND-04 — Data | v01 | Keep unchanged. Current benchmark for clarity, content and visual restraint. |
+| FND-05 — Information | v02 | Prefer v02. It improves title hierarchy and the question-to-interpretation flow. Check transaction-field legibility at normal page size. |
+| FND-06 — Context and Meaning | v02 | Prefer v02. The two BANK settings communicate context efficiently; retain the caution that context guides but does not guarantee interpretation. |
+| FND-07 — Knowledge | v01 | Regenerate. Simplify around the gardener's learning journey; remove the repeated ambiguity example and redundant side panels. Correct all text artefacts. |
+| FND-08 — Data Types, Values and Units | v01 | Regenerate. Centre the page on the 24 cm example; simplify supporting examples and restore exact identity text. |
+
+The cover asset `assets/data-ai-handbook-cover-v01.png` is a promising visual direction, not a locked final cover. Confirm final book title and subtitle before final cover production.
+
+**Asset approval rule remains in force:** correctly named PNGs manually uploaded to `assets/` are author-approved. The audit's preferred-version recommendations do not silently revoke that approval. Keep existing variants; do not delete or overwrite them. A newly revised image receives the next available version number and is added only after author approval.
+
+## 2. Step-by-step production and revision plan
+
+### Phase 1 — Lock the editorial standard
+
+1. Keep `KNOWLEDGE_ARCHITECTURE.md` as the single Table of Contents and learning map.
+2. Keep each topic blueprint as the source of truth for definitions, examples, claims, limits and scope boundaries.
+3. Keep one worthwhile concept per visual note and one reader-facing Markdown page per concept.
+4. Apply the visual-note / companion-page division: image for the central idea and essential explanation; reader page for deeper nuance.
+5. Preserve the established hand-drawn style, warm paper, restrained pastel palette, natural linework, hand lettering, adult-friendly tone and 16:9 landscape format.
+6. Keep composition flexible. Consistency comes from identity and craft, not identical panels or layouts.
+
+### Phase 2 — Revise the first eight concept notes in a controlled order
+
+Work in this order to strengthen the opening sequence and avoid unnecessary image generation:
+
+1. **FND-01:** select v02 as the preferred existing composition. If revising, add only the concise point that two observers may notice different aspects of the same situation. Do not restore v01's density.
+2. **FND-02:** retain v01 unchanged.
+3. **FND-03:** prepare a simpler composition brief. One coherent library scene; Reader, Book and Library; one attribute per entity; two labelled relationship arrows; one tiny key. Remove duplicate lower diagrams and repeated explanatory panels.
+4. **FND-04:** retain v01 unchanged and use it as the primary visual benchmark.
+5. **FND-05:** select v02. Check the transaction fields and the distinction between the record, question and interpretation remain readable.
+6. **FND-06:** select v02. Keep the two BANK contexts and the short context/meaning distinction. Do not reintroduce the optional 12 example unless a future review identifies a genuine gap.
+7. **FND-07:** prepare a new brief around one visual journey: information about dry soil/drooping leaves → checking evidence and drawing on experience → a practical, revisable understanding of the plant. Remove the 12 ambiguity example, large explicit/tacit panels and redundant takeaways from the image. Keep nuance about uncertainty in one short note or in the companion page. No garbled or pseudo-text is acceptable.
+8. **FND-08:** prepare a new brief centred on one enlarged plant-height measurement: Type = Number; Value = 24; Unit = cm. Retain 24 cm = 0.24 m as one supporting visual. Add only a few small non-measurement examples (for example Text, Boolean and Date) and a short reminder that not every value has a physical unit. Remove the full notebook table and redundant callouts.
+
+### Phase 3 — Text-first approval before image generation
+
+For each item marked revise or regenerate:
+
+1. Re-read the topic blueprint and the immediately previous and next blueprints.
+2. Write a compact composition brief before generating anything.
+3. State the exact title, exact part/ID label, central message, primary example, reading path, essential labels, takeaway and explicit omissions.
+4. Check that the brief does not reteach the previous concept or introduce a later concept prematurely.
+5. Review the brief against the quality gates in `PROJECT_BIBLE.md` and `templates/VISUAL_NOTE_PROMPT.md`.
+6. Approve the text brief before spending an image generation.
+7. Generate one final image only. Do not create exploratory variations.
+
+### Phase 4 — Image inspection and approval
+
+Inspect every candidate:
+- At full resolution for factual accuracy, spelling, text artefacts and legibility.
+- At normal page size for comfortable reading.
+- As a thumbnail for immediate comprehension, title hierarchy and visual dominance.
+- Beside its previous and next concept to check sequence, overlap and visual consistency.
+
+If wording is malformed, correct it before approval; do not accept pseudo-text. If a small annotation is unreadable, remove or simplify it rather than shrinking it. If the page is dense, remove secondary content before reducing text size.
+
+Only after author approval should the revised PNG be uploaded to `assets/` under the next version number and embedded in its reader page. Update the topic blueprint's status and planned asset path consistently. Preserve older variants.
+
+### Phase 5 — Close the loop
+
+1. Update the relevant reader page to display the selected approved asset.
+2. Check TOC, previous and next navigation.
+3. Update the topic blueprint with the selected version, review decision and status.
+4. Update README and this handoff only when the overall project status changes.
+5. Review the opening sequence FND-01 to FND-08 together before declaring the Part 1 visual pilot complete.
+
+## 3. Shared quality gates
+
+A visual note passes only when all essential gates pass:
+
+### Identity
+- Exact part/series label and zero-padded topic ID, as specified by the topic blueprint and approved part convention.
+- Full exact topic title, prominent and clearly the largest text.
+- No invented or shortened title; no decorative subtitle unless approved by the blueprint.
+
+### Teaching
+- One central concept is immediately understandable to a beginner.
+- The main illustration teaches the concept rather than merely decorating it.
+- The primary example and all values/labels match the blueprint.
+- Important limitations are not contradicted or lost.
+- No unsupported claims and no premature teaching of adjacent topics.
+
+### Composition
+- One dominant visual idea and one clear reading path.
+- Usually two to four purposeful supporting annotations; fewer are welcome.
+- One memorable takeaway.
+- Neither unfinished nor overcrowded.
+- No duplicate explanations, decorative filler or competing focal points.
+- The image and companion page have complementary jobs.
+
+### Legibility and craft
+- Text is spelled correctly and readable at normal page size.
+- No pseudo-text, garbled labels or invented lettering presented as factual wording.
+- Strong contrast, comfortable spacing and safe margins.
+- Warm paper, hand-drawn pencil/fineliner, restrained pastel colour and coherent lettering.
+- Landscape PNG at exactly 16:9.
+
+### Sequence and publication
+- Reviewed alongside the previous and next concepts.
+- Reader page embeds the correct approved asset.
+- Navigation to TOC, previous and next concept works.
+- Only approved assets are published in `assets/`.
+
+**Word-count guidance:** roughly 40–70 meaningful words excluding title and ID can be a useful starting point, not a quota or pass/fail test. Conceptual clarity, accuracy and legibility take priority.
+
+## 4. What must not change
+
+- The nine-part learning architecture and its concept order.
+- The first-principles progression from reality to data, intelligence and AI.
+- One worthwhile concept per sketch-note page.
+- Topic blueprints as the content authority.
+- The companion Markdown page for each concept, with image and navigation.
+- The shared hand-drawn visual identity and 16:9 landscape format.
+- Flexible, concept-led composition; no rigid universal layout.
+- The author-approval rule for correctly named manual uploads.
+- The root-level separation of `topics/`, `pages/` and `assets/`.
+- Direct commits to `main`; avoid unnecessary branches, folders and process documents.
+
+## 5. Open decision before Part 2 image production
+
+The current standards prescribe `FOUNDATIONS • FND-XX` for Part 1. The Part 2 label convention is not yet explicitly resolved in `PROJECT_BIBLE.md`. Do not invent or assume a new Part 2 label. Resolve it in the project standards before generating FND-13 or later Part 2 images.
+
+## 6. Immediate next actions
+
+1. Treat FND-02, FND-04, FND-05 v02 and FND-06 v02 as the current strong reference set.
+2. Write and approve the revised text composition briefs for FND-03, FND-07 and FND-08.
+3. Decide whether the small FND-01 v02 annotation merits a new version or whether the current image is sufficient.
+4. Generate only after those briefs pass review.
+5. Complete the FND-01–08 sequence review before moving into a larger image-generation batch.

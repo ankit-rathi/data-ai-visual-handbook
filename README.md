@@ -50,6 +50,12 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of 
 
 *Parts 3–9 remain in the learning architecture and will be linked here as their reader pages are authored.*
 
+## Visual production and review
+
+The visual production standard is maintained in [Project Bible](PROJECT_BIBLE.md) and [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md). The first-eight-concept audit, preferred-version decisions and step-by-step revision workflow are recorded in [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md).
+
+Current audit direction: retain FND-02 and FND-04; prefer FND-01 v02, FND-05 v02 and FND-06 v02; simplify FND-03; regenerate FND-07 and FND-08. Existing uploaded assets remain author-approved; the audit does not delete or overwrite variants.
+
 ## Project guide
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)

@@ -25,3 +25,12 @@ Use the same simple transaction example across both pages where useful. Page 2 m
 
 ## Next
 Review the two existing reader pages (`pages/data.md` and `pages/information.md`) as one learning experience. Confirm the images and navigation are legible and consistent.
+
+
+## Learning from the first visual-note audit
+
+The audit of the uploaded first-eight concept notes established that the visual note and companion reader page have complementary jobs: the image teaches the central mental model; the Markdown page carries fuller nuance, qualifications and secondary examples.
+
+Preferred existing versions and revisions are recorded in `pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md`. FND-04 v01 is the primary benchmark. FND-02 v01 is a strong example of teaching a distinction. FND-05 v02 is a strong example of a clear question-to-interpretation sequence.
+
+Do not regenerate strong pages for cosmetic reasons. Preserve uploaded approved assets and use a new version number for any newly approved revision.

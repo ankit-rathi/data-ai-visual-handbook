@@ -23,6 +23,14 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Keep `topics/`, `pages/` and `assets/` as sibling folders at repository root.
 - Keep updates simple and commit directly to `main`. Fetch the latest file before editing and verify after editing.
 
+## Visual production lessons and current revision plan
+
+Read `pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md` before producing or revising images. The core lesson is that the visual note establishes the central mental model; the companion reader page carries fuller nuance and supporting examples. Keep one dominant visual, a clear reading path, only necessary annotations and one takeaway. Use the word-count range as guidance, never a quota. Inspect every candidate at full resolution, normal page size and thumbnail, and compare adjacent concepts.
+
+Current first-eight decisions: retain FND-02 v01 and FND-04 v01; prefer FND-01 v02, FND-05 v02 and FND-06 v02; simplify FND-03; regenerate FND-07 and FND-08. Existing uploaded images remain author-approved. Do not delete or overwrite them; add a newly approved revision with the next version number.
+
+Part 2 header convention remains unresolved. Do not invent a label for FND-13 onward; resolve it in `PROJECT_BIBLE.md` before generating Part 2 images.
+
 ## Current reader pages and topic blueprints — FND-01 to FND-17
 Reader-facing pages exist for FND-01 to FND-17. FND-01 to FND-08 have approved PNGs in `assets/`. FND-09 to FND-12 have blueprints and reader pages; visual notes await upload. FND-13 to FND-17 now have blueprints and reader pages; visual notes await author review and later generation.
 
