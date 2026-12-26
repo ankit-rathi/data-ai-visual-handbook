@@ -139,30 +139,32 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 108. Hallucinations and model limitations
 109. Generative AI evaluation
 110. Inference and cost
+111. Deploying and operating generative AI systems
 
 ### Part 8 — Agents and AI applications
-111. AI agents and agentic systems
-112. The observe–reason–act feedback loop
-113. Tool use and function calling
-114. Planning and task decomposition
-115. State, context and memory
-116. Workflows, orchestration and automation
-117. Multi-agent systems
-118. Model Context Protocol (MCP) and tool connections
-119. Permissions, sandboxes and human approval
-120. Agent evaluation, reliability and failure recovery
+112. Human-centred AI applications and interaction
+113. AI agents and agentic systems
+114. The observe–reason–act feedback loop
+115. Tool use and function calling
+116. Planning and task decomposition
+117. State, context and memory
+118. Workflows, orchestration and automation
+119. Multi-agent systems
+120. Model Context Protocol (MCP) and tool connections
+121. Permissions, sandboxes and human approval
+122. Agent evaluation, reliability and failure recovery
 
 ### Part 9 — Trustworthy data and AI
-121. Security and threat modelling
-122. Privacy, consent and data minimisation
-123. AI governance
-124. Fairness and bias
-125. Transparency, interpretability and explainability
-126. Provenance, auditability and reproducibility
-127. Robustness, reliability and resilience
-128. AI safety, misuse and human oversight
-129. AI risk assessment and controls
-130. AI regulation and compliance
+123. Security and threat modelling
+124. Privacy, consent and data minimisation
+125. AI governance
+126. Fairness and bias
+127. Transparency, interpretability and explainability
+128. Provenance, auditability and reproducibility
+129. Robustness, reliability and resilience
+130. AI safety, misuse and human oversight
+131. AI risk assessment and controls
+132. AI regulation and compliance
 
 ## Mathematical foundations and cross-page boundaries
 
@@ -208,9 +210,27 @@ These are scope contracts, not reasons to remove connected topics. Each page sho
 - **Generative AI evaluation** concerns output and task quality. **Inference and cost** concerns runtime generation, latency and resource trade-offs.
 - **AI risk assessment and controls** concerns identifying, evaluating and reducing risk. **AI regulation and compliance** concerns the role of external requirements and organisational compliance.
 
-### Remaining coverage checks
+### Pass 4 — Coverage and completeness audit
 
-As later blueprints are authored, explicitly check for: data ethics and responsible use; human-computer interaction and usability for AI applications; evaluation of data products from the consumer's perspective; and the deployment/monitoring lifecycle for ML and generative systems. Add a separate page only if the existing topics cannot teach the idea adequately without becoming overloaded.
+The coverage audit tested whether the learning journey gives a beginner a coherent route from representing reality and building data systems through analytics, machine learning, generative AI, applications, agents and trustworthy use. It focused especially on four previously identified checks and on data ethics/responsible use.
+
+| Coverage area | Audit finding | Where it belongs |
+|---|---|---|
+| Data ethics and responsible use | Important, but not a missing standalone concept. Its practical responsibilities span collection, purpose, quality, ownership, privacy, fairness, accountability and governance. A separate ethics page would risk becoming a disconnected principles list. | Integrate responsible collection, appropriate use, stewardship and downstream consequences into **Data stewardship and governance**; connect them to **Privacy, consent and data minimisation**, **Fairness and bias**, **AI governance** and **AI risk assessment and controls**. |
+| Human-computer interaction and usability for AI applications | A genuine gap. APIs, workflows, agents, permissions and oversight explain system mechanisms, but do not adequately teach how people understand, use, correct and rely on AI applications. | Add **Human-centred AI applications and interaction** in Part 8. Cover user goals, interaction patterns, feedback, accessibility, user control, uncertainty communication and appropriate trust. |
+| Consumer evaluation of data products | Not a separate gap. The consumer's problem, usefulness, discoverability, usability, trust, quality expectations and adoption are central to what makes a data product valuable. | Make the consumer perspective explicit in **Data products**. Connect product usefulness and fitness for purpose to **Data quality and validation**, **Data contracts and interoperability**, and **Data observability**. |
+| Deployment and monitoring lifecycle for ML and generative systems | ML deployment and monitoring are explicitly covered. Generative AI inference and cost are covered, but the production lifecycle of a generative AI system—release, versioning, operational signals, feedback and safe change—is not sufficiently explicit. | Add **Deploying and operating generative AI systems** after **Inference and cost** in Part 7. Keep model/application release and runtime operations distinct from the core mechanics and economics of inference. |
+
+#### Resulting scope changes
+
+Two concepts are added because each has a distinct teaching responsibility that would overload or blur the existing topics:
+
+- **Deploying and operating generative AI systems** — production release and serving; model, prompt and configuration versioning; operational monitoring; latency, availability and cost signals; feedback and incident response; controlled updates and rollback. It should connect to, but not repeat, ML deployment, data-system operations, inference mechanics or agent evaluation.
+- **Human-centred AI applications and interaction** — designing the interaction between people and AI applications: user goals, clear system capabilities and limits, useful feedback, correction and recovery, accessibility, user control, uncertainty communication and calibrated trust. It should not become a generic UI-design catalogue or repeat AI safety and governance.
+
+The audit does **not** recommend standalone pages for data ethics or data-product consumer evaluation. Their teaching responsibilities belong inside existing concepts and should be made explicit in those blueprints.
+
+The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. The two new concepts must still pass the normal blueprint, boundary and teaching-depth reviews before visual-note generation.
 ## Learning depth and sequence
 
 A concept is complete when the reader can:
@@ -244,7 +264,7 @@ These hand-offs belong in concise part introductions or transitions, not in addi
 
 ## How many pages?
 
-This map contains **130 candidate concepts**. The number is a planning inventory, not a quota or a final printed-page commitment. Topics may merge when they teach one coherent idea, or split when a single page cannot teach the concept accurately and clearly. Decide from the actual blueprints, not to balance topic counts.
+This map contains **132 candidate concepts**. The number is a planning inventory, not a quota or a final printed-page commitment. Topics may merge when they teach one coherent idea, or split when a single page cannot teach the concept accurately and clearly. Decide from the actual blueprints, not to balance topic counts.
 
 The final concept-page count will be known only after the blueprints and coverage review are complete. Front matter, contents and index add to the printed length; estimate total book length after the content scope is stable.
 
