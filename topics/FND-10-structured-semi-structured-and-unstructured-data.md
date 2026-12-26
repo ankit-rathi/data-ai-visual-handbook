@@ -115,5 +115,5 @@ Structured, semi-structured and unstructured data differ mainly in how explicitl
 Generate one image only after author approval.
 
 - **Filename:** structured-semi-structured-and-unstructured-data-v01.png
-- **Path:** `assets/pages/structured-semi-structured-and-unstructured-data-v01.png`
+- **Path:** `assets/structured-semi-structured-and-unstructured-data-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.

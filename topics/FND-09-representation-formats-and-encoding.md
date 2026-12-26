@@ -114,5 +114,5 @@ A value or piece of content is not identical to the form in which it is expresse
 Generate one image only after author approval.
 
 - **Filename:** representation-formats-and-encoding-v01.png
-- **Path:** `assets/pages/representation-formats-and-encoding-v01.png`
+- **Path:** `assets/representation-formats-and-encoding-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
