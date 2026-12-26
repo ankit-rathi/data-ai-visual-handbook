@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 5  
 **Planned image:** assets/pages/information-v01.png  
-**Status:** Teaching plan approved in the Data and Information pilot; visual note not yet generated and approved.
+**Status:** Teaching plan and final visual note author-approved by manual upload; PNG present in `assets/pages/information-v01.png`.
 
 ## Purpose
 
@@ -108,11 +108,11 @@ Information emerges when recorded data is interpreted in context to answer a que
 - [x] Question and interpretation approved.
 - [x] Context-versus-evidence distinction approved.
 - [x] Boundaries from Data and Metadata agreed.
-- [ ] Visual note generated, reviewed and author-approved.
+- [x] Visual note present in `assets/pages/`; manual upload is author approval.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** information-v01.png
 - **Path:** assets/pages/information-v01.png
