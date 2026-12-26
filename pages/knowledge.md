@@ -9,7 +9,7 @@ image: ../assets/knowledge-v01.png
 
 [↑ Table of Contents](../README.md)
 
-![Knowledge — approved visual note](../assets/knowledge-v01.png)
+![Knowledge — approved visual note](../assets/knowledge-v02.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/knowledge-v01.png`.
 
