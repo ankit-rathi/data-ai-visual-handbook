@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 7  
-**Planned image:** assets/pages/knowledge-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/pages/knowledge-v01.png`.
+**Planned image:** assets/knowledge-v01.png  
+**Status:** Visual note author-approved by manual upload to `assets/knowledge-v01.png`.
 
 ## Purpose
 
@@ -92,8 +92,8 @@ Knowledge is a developing understanding. It connects information with evidence a
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** knowledge-v01.png
-- **Path:** assets/pages/knowledge-v01.png
+- **Path:** assets/knowledge-v01.png
 - **Format:** PNG, landscape, exactly 16:9.
