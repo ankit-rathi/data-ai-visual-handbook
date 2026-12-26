@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 6  
 **Planned image:** assets/pages/context-and-meaning-v01.png  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Visual note author-approved by manual upload to `assets/pages/context-and-meaning-v01.png`.
 
 ## Purpose
 
@@ -93,11 +93,11 @@ A value, word or observation does not always explain itself. The surrounding cir
 - [ ] The page is understandable to a complete beginner.
 - [ ] No interpretation is presented as certain without support.
 - [ ] Wording is concise, accurate and readable.
-- [ ] Author has approved the text and visual plan.
+- [x] Author approval recorded by manual upload of the correctly named final PNG.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** context-and-meaning-v01.png
 - **Path:** assets/pages/context-and-meaning-v01.png
