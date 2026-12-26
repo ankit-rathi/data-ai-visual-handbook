@@ -27,11 +27,11 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of 
 
 ## Project guide
 
-- [Project rules](PROJECT_BIBLE.md)
+- [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Pilot plan](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
-- [Visual-note prompt](templates/VISUAL_NOTE_PROMPT.md)
+- [Aligned visual-note prompt](templates/VISUAL_NOTE_PROMPT.md)
 - [AI handoff](CONTEXT_HANDOFF.md)
 
 ## Current status

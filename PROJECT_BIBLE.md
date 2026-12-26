@@ -6,7 +6,34 @@ Create **The Visual Handbook of Data & AI**, under **From Data To Decisions**: a
 ## The rule
 **One worthwhile concept = one complete hand-drawn sketch note = one page.**
 
-Each page should make the reader understand the idea, why it matters, how it works and where it is useful. Include an example and important limits where they help. Do not force every page into the same layout.
+Each page should make the reader understand the idea, why it matters, how it works and where it is useful. Include an example and important limits where they help. Do not force every concept into the same diagram or composition.
+
+## Shared visual identity
+Every page must look like part of the same book, even when its illustration and layout differ.
+
+### Required page identity
+Use this exact hierarchy on every visual note:
+1. **Series/part label:** `FOUNDATIONS • FND-XX` for Part 1. Keep the word FOUNDATIONS, separator, zero-padded ID and uppercase styling consistent.
+2. **Concept title:** the full, exact topic title from the blueprint, clearly the largest text on the page.
+3. **Teaching visual:** the main illustration or diagram that explains the concept.
+4. **Supporting labels:** concise annotations placed close to what they explain.
+5. **Takeaway:** one short, clearly distinguished sentence near the bottom or natural end of the reading path.
+
+The concept title is mandatory and must never be omitted, abbreviated to a generic word, hidden inside a small callout, or treated as an ordinary label. For example, FND-05 must visibly carry **Information** as its page title, not merely as a word inside a box. Do not invent subtitles. A short subtitle is optional only when the blueprint supplies one and it genuinely clarifies the concept.
+
+### Consistent, not templated
+- Keep the same paper feel, line quality, restrained pastel palette, hand-lettering character, title hierarchy, ID treatment, annotation style and takeaway treatment across pages.
+- Vary the composition to suit the concept. Do not force identical panels, columns, boxes, arrows or a fixed number of illustrations onto every page.
+- Use one dominant visual idea and a clear reading path. Supporting elements must explain that idea, not compete with it.
+- Use recurring examples or characters only where the topic blueprint calls for them. Do not add a garden, character or prop simply to fill space.
+
+### Visual density and legibility
+Aim for a balanced, purposeful page—not the fullest page and not the emptiest page.
+- The main visual should occupy enough space to teach at a glance; whitespace should separate ideas and make the page breathe.
+- As a practical content budget, prefer one dominant visual, around two to four supporting annotations or small elements, and one takeaway. Use fewer when the idea is simple; use more only when the blueprint genuinely requires them.
+- Avoid large unused areas that make a page feel unfinished. Add meaningful explanation or enlarge the main visual; never add decoration or unrelated facts just to fill space.
+- Avoid dense clusters, long paragraphs, tiny handwriting, repeated definitions, decorative labels and multiple competing focal points. Simplify before shrinking text.
+- Keep all text comfortably readable at normal page view, with clear contrast and safe margins.
 
 ## Look and feel
 - Original hand-drawn educator's notebook.
@@ -18,22 +45,23 @@ Each page should make the reader understand the idea, why it matters, how it wor
 
 ## Teaching rules
 1. Follow the order in KNOWLEDGE_ARCHITECTURE.md.
-2. Explain prerequisites before relying on them.
-3. Give every concept one home.
-4. Do not repeat lessons.
+2. Treat the relevant topic blueprint as the source of truth for meaning, facts, examples and boundaries.
+3. Explain prerequisites before relying on them.
+4. Give every concept one home; do not repeat lessons assigned to other pages.
 5. Use simple examples before technical complexity.
 6. Be accurate about uncertainty, limitations and competing definitions.
 7. Add a concept only when it genuinely improves the reader's understanding.
+8. Do not sacrifice conceptual accuracy to fit a visual style or word budget.
 
-## Simple production method
+## Production method
 1. Choose the next concept in the book map.
-2. Write and review the explanation.
-3. Sketch the page plan in words.
-4. Check accuracy, completeness, clarity and repetition.
-5. Finalise the image prompt.
-6. Generate one image.
-7. Inspect it once for correctness and readability.
-8. Fix only meaningful defects; then move to the next concept.
+2. Review the blueprint and confirm its teaching content and boundaries.
+3. Write a compact page plan: title, central teaching idea, visual metaphor/example, essential labels, takeaway and intended reading path.
+4. Check the page plan against the previous and next concepts for gaps, overlap and repetition.
+5. Check the shared visual identity and density standards in this document.
+6. Finalise the image prompt and generate one image.
+7. Inspect the image at full size and as a small thumbnail; check content, title, ID, hierarchy, balance, spelling and legibility.
+8. Compare it beside the other pages in the same part. Fix meaningful inconsistencies; do not polish endlessly.
 
 Do all thinking and reviews in text. Do not spend image generations brainstorming or testing layouts. Use editable text or diagrams when exact wording matters.
 
@@ -43,17 +71,16 @@ AI can help research, explain, challenge and illustrate. The author decides what
 ## Format and file naming
 The working digital format is one 16:9 landscape PNG per page.
 
-A manually uploaded PNG in `assets/` using the correct topic filename is, by definition, author-approved. Do not ask for a separate approval confirmation for that uploaded image. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
+A manually uploaded PNG in `assets/` using the correct topic filename is, by definition, author-approved. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
 `<topic-slug>-v01.png`
 
-Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved. Keep drafts outside `assets/`.
+Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
 
 ## Reader-facing concept pages
-
 - Every concept with a visual note has a reader-facing Markdown page under `pages/`.
 - Each page embeds its PNG using a relative image link; readers should open the Markdown page, not the raw asset.
 - Every page has navigation links to the Table of Contents, previous concept and next concept. At the ends of the book, use the appropriate Part/TOC link instead of a missing page.
-- `topics/` remains the authoring blueprint; `pages/` is the reading/navigation layer; `assets/` contains approved image assets.
-- The README is the Table of Contents and links to concept Markdown pages, not directly to PNG files.
+- `topics/` is the authoring blueprint; `pages/` is the reading/navigation layer; `assets/` contains approved image assets.
+- The README is the Table of Contents and links to concept Markdown pages, not directly to PNGs.
 
 Print size, paper and binding can be decided after the pilot.

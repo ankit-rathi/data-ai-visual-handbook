@@ -1,11 +1,12 @@
 # Topic Blueprint Template
 
-> The blueprint is the authoring source of truth. The reader-facing page lives in `pages/`; the approved visual asset lives in `assets/pages/`.
+> The blueprint is the source of truth for teaching content. The reader-facing page lives in `pages/`; the approved visual asset lives in `assets/`.
 
 ## Identity and learning position
-- Topic ID and title:
+- Topic ID and exact title:
 - Part / position:
 - Slug:
+- Required visual header label (e.g. `FOUNDATIONS • FND-01`):
 - Prerequisites:
 - Concepts this page introduces:
 - Related pages and explicit boundaries:
@@ -26,11 +27,17 @@
 - Later concepts it may point toward (do not teach prematurely):
 
 ## Visual plan
-- Main visual and reading path:
-- Exact labels, values, formulas and claims:
+- One-sentence central teaching message:
+- Main visual / metaphor and reading path:
+- Essential labels, values, formulas and claims (exact wording):
+- Supporting annotations (only what is needed):
+- Required page title (repeat exact title):
+- Required series/ID label (repeat exact label):
+- Takeaway (exact or approved wording):
 - What must be shown:
 - What must not be implied:
-- Visual density / legibility notes:
+- Density intention (simple / moderate / information-rich, with reason):
+- What to omit to protect clarity:
 
 ## Review and production status
 - Text status: Draft / In review / Author-approved
@@ -39,9 +46,9 @@
 - Reader page status: Not created / Created / Checked
 - Last reviewed:
 
-**Approval rule:** a correctly named PNG manually uploaded to `assets/pages/` is author-approved. Update this blueprint and its reader page to match. Do not infer approval for drafts stored elsewhere.
-
 ## Files
 - Reader page: `pages/[topic-slug].md`
-- Image: `assets/pages/[topic-slug]-v01.png`
+- Image: `assets/[topic-slug]-v01.png`
 - Prompt / production notes:
+
+**Approval rule:** a correctly named PNG manually uploaded to `assets/` is author-approved. Update this blueprint and its reader page to match. Do not infer approval for drafts stored elsewhere.
