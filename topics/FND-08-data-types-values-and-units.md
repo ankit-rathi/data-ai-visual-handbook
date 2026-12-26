@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 8  
-**Planned image:** assets/pages/data-types-values-and-units-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/pages/data-types-values-and-units-v01.png`.
+**Planned image:** assets/data-types-values-and-units-v01.png  
+**Status:** Visual note author-approved by manual upload to `assets/data-types-values-and-units-v01.png`.
 
 ## Purpose
 
@@ -111,8 +111,8 @@ A type classifies the kind of value, a value is the particular content, and a un
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** data-types-values-and-units-v01.png
-- **Path:** assets/pages/data-types-values-and-units-v01.png
+- **Path:** assets/data-types-values-and-units-v01.png
 - **Format:** PNG, landscape, exactly 16:9.
