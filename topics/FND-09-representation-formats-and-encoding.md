@@ -2,7 +2,7 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 9  
-**Planned image:** `assets/pages/representation-formats-and-encoding-v01.png`  
+**Planned image:** `assets/representation-formats-and-encoding-v01.png`  
 **Status:** Text blueprint ready for author review; image generation not yet authorised.
 
 ## Purpose

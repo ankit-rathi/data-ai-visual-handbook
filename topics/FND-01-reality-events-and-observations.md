@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 1  
 **Planned image:** `assets/reality-events-and-observations-v03.png`  
-**Status:** Existing v01 and v02 visual notes are preserved and author-approved. v02 is the preferred composition base; the v03 text brief is approved for image generation.
+**Status:** Existing v01 and v02 visual notes are preserved and author-approved. v03 visual brief is author-approved for image generation; the v02 composition is the reference.
 
 ## Purpose
 
@@ -97,9 +97,10 @@ Reality is not the same as our view of it. Events happen in the world; observati
 
 Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
-- **Filename:** `reality-events-and-observations-v01.png`
-- **Path:** `assets/reality-events-and-observations-v01.png`
+- **Next revision:** `reality-events-and-observations-v03.png`
+- **Path after approval:** `assets/reality-events-and-observations-v03.png`
 - **Format:** PNG, landscape, exactly 16:9.
+- Preserve v01 and v02; upload v03 only after author approval.
 
 
 ## Approved v03 visual composition brief

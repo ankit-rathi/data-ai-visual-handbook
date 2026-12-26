@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 7  
-**Planned image:** assets/knowledge-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/knowledge-v01.png`.
+**Planned image:** assets/knowledge-v02.png  
+**Status:** Existing v01 is preserved and author-approved. The v02 visual brief is author-approved for image generation.
 
 ## Purpose
 
@@ -92,16 +92,16 @@ Knowledge is a developing understanding. It connects information with evidence a
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Generate v02 from the approved composition brief below. Preserve the author-approved v01 image.
 
-- **Filename:** knowledge-v01.png
-- **Path:** assets/knowledge-v01.png
+- **Filename:** knowledge-v02.png
+- **Path after approval:** assets/knowledge-v02.png
 - **Format:** PNG, landscape, exactly 16:9.
 
 
-## Proposed v02 visual composition brief
+## Approved v02 visual composition brief
 
-**Revision status:** Text brief approved for image generation on 26 December 2026. The existing v01 image remains preserved and author-approved. Generate v02 only after using this approved brief; do not overwrite v01.
+**Revision status:** Author-approved for image generation on 26 December 2026. The existing v01 image remains preserved and author-approved. Generate v02 only after using this approved brief; do not overwrite v01.
 
 ### The one idea the image must teach
 

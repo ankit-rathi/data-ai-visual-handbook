@@ -6,7 +6,7 @@ A first-principles visual journey from data to modern AI.
 
 ## Read the book
 
-The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of Contents and learning map. Reader-facing pages live in `pages/`; each page embeds its approved visual note from `assets/` and links to the previous and next concept.
+The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of Contents and learning map. Reader-facing pages live in `pages/`; each page embeds its approved visual note from `assets/` and links to the previous and next concepts.
 
 ### Part 1 — Understanding the world and data
 1. [Reality, events and observations](pages/reality-events-and-observations.md)
@@ -50,11 +50,23 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the complete Table of 
 
 *Parts 3–9 remain in the learning architecture and will be linked here as their reader pages are authored.*
 
-## Visual production and review
+## How a topic becomes a book page
 
-The visual production standard is maintained in [Project Bible](PROJECT_BIBLE.md) and [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md). The first-eight-concept audit, preferred-version decisions and step-by-step revision workflow are recorded in [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md).
+Work in this order. **Do the thinking and review in text before generating an image.**
 
-Current audit direction: retain FND-02 and FND-04; prefer FND-01 v02, FND-05 v02 and FND-06 v02; simplify FND-03; regenerate FND-07 and FND-08. Existing uploaded assets remain author-approved; the audit does not delete or overwrite variants.
+1. **Choose the concept.** Select the next topic from [the learning architecture](KNOWLEDGE_ARCHITECTURE.md). Confirm its place, prerequisites and purpose.
+2. **Draft the topic blueprint.** Use [the topic blueprint template](templates/TOPIC_TEMPLATE.md) to define the central idea, beginner explanation, example, limits and what belongs elsewhere.
+3. **Check the whole learning journey.** Compare the draft with the architecture and relevant existing, previous and next blueprints. Identify missing coverage, overlap, repeated examples and concepts being taught too early. Refine the architecture only when a genuine gap or boundary problem is found.
+4. **Simplify and approve the teaching.** Keep one clear teaching responsibility for the page. Remove material that does not help explain it; move useful nuance to the reader page. Check that a beginner can understand the idea without making it inaccurate. The author approves the text.
+5. **Approve the visual brief.** Decide what the image must communicate, its main visual and reading path, essential wording and what to leave out. Check it beside adjacent topics. Do not generate exploratory images to solve a writing problem.
+6. **Generate and inspect.** Use the [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) with the approved blueprint and brief. Generate one candidate. Inspect full resolution, normal page size and thumbnail; check accuracy, spelling, legibility, balance and coherence with neighbouring pages. Revise only meaningful issues.
+7. **Publish and connect.** After author approval, upload the correctly versioned PNG to `assets/`, update the blueprint status, create or update its reader page in `pages/`, add navigation and update this README when needed. Preserve earlier approved versions.
+
+**The quality test:** Does every element earn its place by making the concept clearer? Keep the simplest explanation that remains accurate and complete for the page's purpose. Complexity is not a virtue; neither is oversimplification.
+
+## Visual production standards
+
+The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual standards. The [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md) turns an approved blueprint into an image-generation instruction. The [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md) records the first-eight audit and revision decisions.
 
 ## Project guide
 
@@ -67,10 +79,10 @@ Current audit direction: retain FND-02 and FND-04; prefer FND-01 v02, FND-05 v02
 
 ## Current status
 
-- FND-01 to FND-08: author-approved visual notes are in `assets/` and displayed through their reader pages.
-- FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await manual upload.
-- FND-13 to FND-17: topic blueprints and reader pages now exist; visual notes await author review and later generation.
-- FND-18 onward: remaining concepts are listed in the learning architecture; reader pages and blueprints will be authored in sequence.
+- FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
+- FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
+- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. Resolve the Part 2 visual header convention before generating these images.
+- FND-18 onward: remaining concepts are listed in the learning architecture; create blueprints and reader pages in sequence after checking adjacent topics.
 
 ## Repository layout
 

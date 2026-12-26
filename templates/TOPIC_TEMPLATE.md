@@ -1,54 +1,63 @@
 # Topic Blueprint Template
 
-> The blueprint is the source of truth for teaching content. The reader-facing page lives in `pages/`; the approved visual asset lives in `assets/`.
+> Use one blueprint for one worthwhile concept. It is the source of truth for the page's teaching content; the reader page and visual note serve different purposes.
 
-## Identity and learning position
+## 1. Identity and place in the book
 - Topic ID and exact title:
 - Part / position:
 - Slug:
-- Required visual header label (e.g. `FOUNDATIONS • FND-01`):
+- Required visual header label:
 - Prerequisites:
-- Concepts this page introduces:
-- Related pages and explicit boundaries:
+- Previous and next concepts:
 
-## Teaching blueprint
-- Purpose:
-- Canonical definition:
+## 2. Teaching responsibility
+- Why this concept needs its own page:
+- One-sentence central idea:
+- Beginner-friendly explanation / canonical definition:
 - Why it matters:
-- How it works:
-- Beginner example / running example:
-- Important limitations, uncertainty or common confusions:
+- One useful example:
+- Essential limits or common confusion:
 - What the reader should remember:
 
-## Scope control
+## 3. Boundaries and coherence
 - This page teaches:
-- This page deliberately does not teach:
-- Earlier concepts it relies on (do not reteach):
-- Later concepts it may point toward (do not teach prematurely):
+- It does not teach:
+- Earlier ideas it relies on (do not repeat):
+- Later ideas it prepares for (do not teach early):
+- Related topics and how this page differs from them:
+- Possible gap or overlap found in the architecture review:
+- Decision: keep as-is / adjust this topic / propose an architecture change:
 
-## Visual plan
-- One-sentence central teaching message:
-- Main visual / metaphor and reading path:
-- Essential labels, values, formulas and claims (exact wording):
-- Supporting annotations (only what is needed):
-- Required page title (repeat exact title):
-- Required series/ID label (repeat exact label):
-- Takeaway (exact or approved wording):
+## 4. Visual brief
+- What the image must make clear:
+- Main visual or example:
+- Natural reading path:
+- Essential labels, values or wording:
+- Takeaway:
 - What must be shown:
 - What must not be implied:
-- Density intention (simple / moderate / information-rich, with reason):
-- What to omit to protect clarity:
+- What to omit:
+- Density intention and why:
 
-## Review and production status
-- Text status: Draft / In review / Author-approved
-- Visual plan status: Draft / In review / Author-approved
-- Image status: Not uploaded / Uploaded and author-approved / Revision requested
-- Reader page status: Not created / Created / Checked
-- Last reviewed:
+**Simplicity test:** If an element is removed, does the central idea become unclear or inaccurate? If not, remove it. Keep supporting detail only when it earns its place.
+
+## 5. Companion reader page
+- What needs fuller explanation:
+- Useful qualifications, secondary examples or exceptions:
+- Related pages to link:
+- What the image should not be forced to carry:
+
+## 6. Review and approval
+- Teaching text: Draft / In review / Author-approved
+- Architecture and boundary review: Not reviewed / Reviewed / Change proposed
+- Visual brief: Draft / In review / Author-approved
+- Image: Not generated / Draft / Author-approved / Revision requested
+- Reader page: Not created / Draft / Checked
+- Author review date:
 
 ## Files
-- Reader page: `pages/[topic-slug].md`
-- Image: `assets/[topic-slug]-v01.png`
-- Prompt / production notes:
+- Blueprint: `topics/[topic-id]-[slug].md`
+- Reader page: `pages/[slug].md`
+- Approved image: `assets/[slug]-v01.png`
 
-**Approval rule:** a correctly named PNG manually uploaded to `assets/` is author-approved. Update this blueprint and its reader page to match. Do not infer approval for drafts stored elsewhere.
+**Approval rule:** Only a correctly named PNG manually uploaded to `assets/` is treated as author-approved. Preserve earlier approved versions; use the next version number for a revision.

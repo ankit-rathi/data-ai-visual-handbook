@@ -2,7 +2,7 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 10  
-**Planned image:** `assets/pages/structured-semi-structured-and-unstructured-data-v01.png`  
+**Planned image:** `assets/structured-semi-structured-and-unstructured-data-v01.png`  
 **Status:** Text blueprint ready for author review; image generation not yet authorised.
 
 ## Purpose

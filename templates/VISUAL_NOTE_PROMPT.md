@@ -4,71 +4,80 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Concept/topic:** [EXACT TOPIC ID AND TITLE]  
-**Required part/series label:** [EXACT LABEL FROM APPROVED TOPIC BLUEPRINT]  
-**Required image filename:** [topic-slug]-v01.png
+**Production type:** [NEW TOPIC / REVISION]  
+**Approved image filename:** [EXACT NEXT VERSIONED FILENAME]  
+**Required part/series label:** [EXACT LABEL FROM APPROVED BLUEPRINT]
 
 ## Read before creating
+
 Read the latest:
-1. `PROJECT_BIBLE.md`
-2. `KNOWLEDGE_ARCHITECTURE.md`
-3. The complete relevant topic blueprint under `topics/` (or approved pilot blueprint under `pilot/`)
-4. The immediately preceding and following topic blueprints, to avoid gaps and repetition
-5. The companion reader page, if present
-6. Existing visual notes supplied as style references
+1. `PROJECT_BIBLE.md` and `KNOWLEDGE_ARCHITECTURE.md`
+2. The complete approved topic blueprint, including its approved visual brief
+3. The immediately previous and next topic blueprints; also check any related topics named in the blueprint
+4. The companion reader page, if present
+5. Existing approved visual notes supplied as style and sequence references
 
-Treat the topic blueprint as the authority for teaching content. If it is missing, incomplete or conflicts with another approved source, stop and ask rather than inventing facts. Do not assume repository access means every image asset has been visually inspected.
+The blueprint and its approved visual brief are the authority for this page. Do not invent or expand the teaching content. If the text or visual brief is not author-approved, or the required series label is unresolved, stop and request approval. Do not assume that repository access means every image asset has been visually inspected.
 
-## Non-negotiable page identity
-- At the top, use the exact part/series label specified in the topic blueprint and approved project standards. For Part 1 this is **FOUNDATIONS • FND-XX**. Do not invent a Part 2 label; if the convention is unresolved, stop and ask.
-- Display the **full exact topic title** prominently as the page's main heading. It must be unmistakable at a glance and should be the largest text. Do not abbreviate, paraphrase, replace "and" with "&", or hide the title inside a diagram.
-- Near the natural end of the reading path, include one concise, approved takeaway.
+## For a new topic or a revision
+
+- **New topic:** create the first candidate using only the approved blueprint and visual brief. Do not introduce material merely because it appears elsewhere in the book.
+- **Revision:** use the specified previous approved image as the composition reference. Preserve what already works; make only the changes authorised by the revised brief. Do not redesign the page from scratch unless the brief explicitly calls for it.
+- Use the exact next version number supplied above. Never overwrite or delete an earlier approved image.
+
+## Page identity
+
+- Use the exact series/part label and zero-padded topic ID from the approved blueprint.
+- Display the full, exact topic title prominently as the main heading. Do not abbreviate, paraphrase, replace “and” with “&”, or hide the title in a diagram.
+- Include one concise approved takeaway near the natural end of the reading path.
 - Do not invent a subtitle.
 
-## Teach one central idea
-Teach this one concept to a beginner. The visual note's job is to establish the central mental model, show the primary example and communicate the essential distinction or relationship. The companion Markdown page carries fuller nuance, qualifications, secondary examples and further explanation.
+## Teach the central idea — no more, no less
 
-Preserve all essential meaning, definitions, examples, values, formulas and limits from the blueprint. Do not cram every useful sentence onto the image. Move supporting nuance to the companion page only when the image remains accurate and not misleading without it. Never remove a qualification that is essential to conceptual correctness.
+The image should make the topic's central idea understandable at a glance. Use the main visual to explain the idea, not decorate it. Preserve every fact, distinction, value and qualification that is essential to conceptual accuracy.
 
-## Composition and density
-- Use one dominant illustration, diagram or visual story that carries the central idea.
-- Add only the supporting annotations needed to make the idea clear (usually two to four; fewer is fine).
-- Include one approved takeaway.
-- Give the reader one natural reading path.
-- Let the concept determine the composition. Do not force fixed grids, equal columns, repeated panels or identical layouts.
-- Avoid both unfinished empty space and overcrowding. If sparse, strengthen or enlarge the main visual or add one genuinely useful explanation. If dense, remove secondary material before reducing text size.
-- Prefer short labels and phrases over paragraphs.
-- Roughly 40–70 meaningful words excluding title and ID is a guide, not a quota. Go outside it when the concept genuinely needs it.
-- Do not add a second example merely to fill space or because it appears in the blueprint as optional.
-- Do not repeat a previous concept or teach a later concept prematurely.
+Do not try to fit the entire blueprint onto the image. Supporting explanation, secondary examples, nuance and exceptions belong on the companion reader page when the image remains accurate without them. Do not remove a qualification if doing so would make the image misleading.
+
+## Composition and simplicity
+
+- Use one dominant visual or visual story and one natural reading path.
+- Include only labels and supporting details that help the reader understand that visual.
+- Let the concept determine the composition; do not force a fixed grid, number of panels or recurring layout.
+- Prefer short, precise wording. Avoid paragraphs, repeated definitions and duplicate diagrams.
+- Keep the page balanced: whitespace should separate ideas; every included element should earn its place.
+- If crowded, remove secondary content before shrinking text. If sparse, strengthen or enlarge the main visual before adding anything.
+- Do not add examples, icons, decorations or labels just to fill space.
+- Do not repeat an earlier concept or teach a later concept prematurely.
+- The 40–70 meaningful-word range and two-to-four supporting annotations are optional guides, not targets.
+
+**Final simplicity test:** If removing an element does not reduce understanding or accuracy, remove it. Do not simplify so far that the concept becomes vague, false or incomplete.
 
 ## Shared book style
+
 Create an original, genuinely hand-drawn educator's-notebook page:
-- Warm off-white paper.
-- Natural pencil and fineliner strokes.
-- Handwritten headings and annotations with consistent lettering character.
-- Restrained, harmonious pastel palette.
+- Warm off-white paper; natural pencil and fineliner strokes.
+- Consistent, readable hand-lettering.
+- Restrained, harmonious pastel colours.
 - Meaningful illustrations, diagrams and organic arrows.
-- Adult-friendly, approachable, thoughtful and technically accurate.
-- Consistent paper, palette, line quality, title/ID hierarchy, annotation style and takeaway treatment across the book.
+- Adult-friendly, approachable and technically accurate.
+- Consistent paper, palette, line quality, title/ID hierarchy and takeaway treatment across the book.
 
-Avoid corporate infographics, PowerPoint layouts, rigid card grids, dashboards, stock icons, childish clip art, decorative filler, random icons and irrelevant props. Visual consistency does not mean identical composition.
+Avoid corporate infographics, PowerPoint layouts, rigid card grids, dashboards, stock icons, childish clip art, decorative filler and irrelevant props. Visual consistency does not mean identical composition.
 
-## Output and final self-check
-Create one high-resolution PNG, landscape, exactly 16:9. Keep all important content inside the page.
+## Output and inspection
 
-Before presenting the image, check:
-- [ ] Exact part/series label and zero-padded ID match the approved convention.
-- [ ] Full exact topic title is present and visually dominant.
-- [ ] A beginner can identify the central idea quickly.
-- [ ] The main visual teaches rather than decorates.
-- [ ] All labels, values, examples and claims match the blueprint.
-- [ ] Important limitations are preserved; no unsupported claims are added.
-- [ ] No repeated or premature teaching from adjacent concepts.
-- [ ] One clear reading path, one dominant visual and one takeaway.
-- [ ] Neither sparse nor overcrowded; supporting elements earn their space.
-- [ ] All text is correctly spelled and comfortably legible at normal page size.
-- [ ] No pseudo-text, malformed words or garbled labels.
-- [ ] Style matches the book without forcing an identical layout.
-- [ ] Image is landscape and exactly 16:9.
+Create one high-resolution PNG, landscape, exactly 16:9, with all important content inside safe margins. Generate one final candidate, not exploratory variations.
 
-Inspect at full resolution, normal page size and thumbnail, then compare with the previous and next concept. Generate one final image only; do not create exploratory variations. Report any text that may need precise editable typesetting. Do not upload to `assets/` until the author approves it. A correctly named manual upload to `assets/` is author-approved; use the next version number and preserve older versions.
+Before presenting it, check:
+- [ ] Exact filename, part label, ID and full title.
+- [ ] Central idea is immediately understandable to a beginner.
+- [ ] Main visual teaches the concept rather than decorating it.
+- [ ] All wording, examples, values and claims match the approved brief.
+- [ ] Essential qualifications remain; no unsupported claims are added.
+- [ ] No unnecessary detail, repeated teaching or premature content.
+- [ ] Clear reading path, balanced whitespace and legible text.
+- [ ] No spelling errors, pseudo-text or malformed labels.
+- [ ] Shared visual identity is consistent without forcing a repeated layout.
+- [ ] Image is exactly 16:9 landscape.
+
+Inspect at full resolution, normal page size and thumbnail. Compare it beside the previous and next concepts and check the companion reader page. Report any wording that needs precise editable typesetting. Do not upload the image to `assets/` until the author approves it. A correctly named manual upload to `assets/` is author approval.
