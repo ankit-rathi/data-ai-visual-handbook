@@ -11,7 +11,7 @@ image: ../assets/entities-attributes-and-relationships-v01.png
 
 ![Entities, Attributes and Relationships — approved visual note](../assets/entities-attributes-and-relationships-v01.png)
 
-**Visual note:** Author-approved. This page displays the final visual note stored in `assets/pages/entities-attributes-and-relationships-v01.png`.
+**Visual note:** Author-approved. This page displays the final visual note stored in `assets/entities-attributes-and-relationships-v01.png`.
 
 ---
 
