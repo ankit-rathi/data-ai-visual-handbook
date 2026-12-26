@@ -26,4 +26,4 @@ You have creative freedom over the composition and illustrations, but not over t
 
 Generate one final image only; do not create exploratory variations. After generation, check conceptual accuracy, completeness, readability and consistency with the book style. Report any text that may need precise editable typesetting.
 
-Suggested filename: `assets/pages/[topic-slug]-v01.png`. Only place an author-approved final image in `assets/pages/`.
+Suggested filename: `assets/[topic-slug]-v01.png`. Only place an author-approved final image in `assets/`.
