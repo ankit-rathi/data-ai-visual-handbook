@@ -15,7 +15,7 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Treat the topic blueprint as the source of truth for that page.
 - If a topic blueprint is missing, do not invent teaching content; ask for one.
 - Review content and visual plan in text before image generation.
-- A correctly named PNG manually uploaded to `assets/pages/` is author-approved; no separate approval message is required.
+- A correctly named PNG manually uploaded to `assets/` is author-approved; no separate approval message is required.
 - Every uploaded visual note must be displayed through a reader-facing Markdown page under `pages/`, with links to the Table of Contents, previous concept and next concept.
 - `README.md` is the Table of Contents; it links to concept Markdown pages, never directly to raw PNGs.
 - Do not repeat concepts or introduce later concepts prematurely.
@@ -41,7 +41,7 @@ Review the four pages as a connected teaching sequence. Check that each concept 
 
 The FND-09 to FND-12 blueprints remain subject to author review. Do not generate images until the author approves the text and visual plan. If the author manually uploads a correctly named PNG, treat that upload as approval and update the reader page and status.
 
-Only author-approved final PNGs belong in `assets/pages/`. Keep drafts elsewhere. A manual upload using the blueprint's exact filename is author approval. Keep `topics/` as authoring blueprints and `pages/` as reader-facing pages.
+Only author-approved final PNGs belong in `assets/`. Keep drafts elsewhere. A manual upload using the blueprint's exact filename is author approval. Keep `topics/` as authoring blueprints and `pages/` as reader-facing pages.
 
 ## Following concept
 
