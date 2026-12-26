@@ -225,6 +225,23 @@ These are teaching responsibilities, not a mandatory page layout or a demand for
 
 The order is intentional: each part should build on earlier understanding, while each topic should be checked against its prerequisites and neighbouring concepts. Use earlier topics as foundations without reteaching them; prepare the reader for later topics without teaching those lessons prematurely. Part introductions and transitions should explain why the next stage follows, not add new concept pages.
 
+### Hand-offs between parts
+
+| Transition | What the reader carries forward |
+|---|---|
+| Part 1 → Part 2 | Data represents aspects of reality; computers encode, store and process representations. |
+| Part 2 → Part 3 | Computers and software provide mechanisms; data engineering organises them into usable data systems. |
+| Part 3 → Part 4 | Building data systems is not enough; organisations need ownership, shared meaning, quality and accountability. |
+| Part 4 → Part 5 | Well-managed data enables analysis, but evidence still needs interpretation and sound decisions. |
+| Part 5 → Part 6 | Machine learning learns patterns from data and builds on problem framing, statistics and optimisation. |
+| Part 6 → Part 7 | Generative AI builds on machine learning and deep learning to generate new content. |
+| Part 7 → Part 8 | A model generating an answer differs from an application that uses tools, maintains state and pursues a task. |
+| Part 8 → Part 9 | Greater capability and autonomy increase the importance of security, oversight, accountability and risk management. |
+
+These hand-offs belong in concise part introductions or transitions, not in additional concept pages. Trustworthiness is not something added only after a system is built: security, privacy and human oversight should appear as design considerations throughout the book, while Part 9 studies their wider disciplines together.
+
+**Pacing is not topic-count equality.** Parts 3, 5, 6 and 7 are likely to carry the greatest teaching workload. Give engineering, mathematical, statistical and AI concepts the space they need. Parts 8 and 9 should remain focused rather than being expanded merely to match other parts' counts.
+
 ## How many pages?
 
 This map contains **130 candidate concepts**. The number is a planning inventory, not a quota or a final printed-page commitment. Topics may merge when they teach one coherent idea, or split when a single page cannot teach the concept accurately and clearly. Decide from the actual blueprints, not to balance topic counts.
