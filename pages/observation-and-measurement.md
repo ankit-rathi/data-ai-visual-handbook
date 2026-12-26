@@ -11,7 +11,7 @@ image: ../assets/observation-and-measurement-v01.png
 
 ![Observation and Measurement — approved visual note](../assets/observation-and-measurement-v01.png)
 
-**Visual note:** Author-approved. This page displays the final visual note stored in `assets/pages/observation-and-measurement-v01.png`.
+**Visual note:** Author-approved. This page displays the final visual note stored in `assets/observation-and-measurement-v01.png`.
 
 ---
 
