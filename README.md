@@ -41,9 +41,10 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 - FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
-- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. Resolve the Part 2 visual header convention before generating these images.
-- FND-18 onward: remaining concepts are listed in the learning architecture; create blueprints and reader pages in sequence after checking prerequisites, depth, boundaries and adjacent topics.
-- FND-111 and FND-112: initial text blueprints have been drafted for author review; visual briefs and image generation are not yet approved. Confirm the Part 7 and Part 8 visual header conventions before visual production.
+- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. The proposed Part 2 series label is `COMPUTERS & SOFTWARE • FND-XX`; author confirmation is still required.
+- FND-18: the Algorithms teaching blueprint and companion reader page have been drafted and editorially reviewed. Author approval is pending; the visual brief and image generation are not approved.
+- FND-19 onward: remaining concepts are listed in the learning architecture; continue blueprint and reader-page authoring in sequence after checking prerequisites, depth, boundaries and adjacent topics.
+- FND-111 and FND-112: paired editorial review is complete; no blocking architecture or teaching-boundary issue was found. Text and visual briefs remain subject to author approval. Proposed series labels are `GENERATIVE AI • FND-XX` (Part 7) and `AGENTS & AI APPLICATIONS • FND-XX` (Part 8); author confirmation is still required. Image generation is not authorised.
 
 ## Repository layout
 
