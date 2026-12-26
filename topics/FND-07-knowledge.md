@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 7  
 **Planned image:** assets/pages/knowledge-v01.png  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Visual note author-approved by manual upload to `assets/pages/knowledge-v01.png`.
 
 ## Purpose
 
@@ -88,11 +88,11 @@ Knowledge is a developing understanding. It connects information with evidence a
 - [ ] No premature lesson on wisdom, decisions, analytics or AI is introduced.
 - [ ] The page is understandable to a complete beginner.
 - [ ] Wording is concise, accurate and readable.
-- [ ] Author has approved the text and visual plan.
+- [x] Author approval recorded by manual upload of the correctly named final PNG.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** knowledge-v01.png
 - **Path:** assets/pages/knowledge-v01.png
