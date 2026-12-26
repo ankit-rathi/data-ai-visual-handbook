@@ -1,0 +1,178 @@
+# FND-18 — Algorithms
+
+**Part:** 2 — Understanding computers and software  
+**Position:** Concept 18  
+**Prerequisites:** FND-13 — Bits, Bytes and Binary; FND-16 — Operating Systems and Processes; FND-17 — Programming Languages  
+**Previous concept:** FND-17 — Programming Languages  
+**Next concept:** FND-19 — Data Structures  
+**Required visual header label:** Proposed: `COMPUTERS & SOFTWARE • FND-018` (Part 2 series-label convention awaits author confirmation).  
+**Planned image:** `assets/algorithms-v01.png`  
+**Status:** Text blueprint drafted and editorially reviewed; author approval pending. Visual brief is a proposal, not approved. Image generation is not authorised.
+
+## Purpose
+
+Explain an algorithm as a precise, finite sequence of steps for solving a problem or carrying out a task. Show how a problem becomes a procedure, how the procedure transforms input into an output, and why correctness and efficiency matter.
+
+The reader should leave with a practical mental model of algorithmic thinking—not a catalogue of named algorithms or a programming lesson.
+
+## Teaching responsibility
+
+- **Teaching shape:** Foundational, supported by a simple process example.
+- **Why this concept needs its own page:** FND-17 explains the formal languages used to express instructions. It does not explain how to design the steps that solve a problem. FND-19 will explain how data is organised; this page explains the procedure that works on the data.
+- **One-sentence central idea:** An algorithm is a clear, finite procedure that takes input, follows defined steps and produces an intended result.
+- **Beginner-friendly explanation:** An algorithm is a reliable set of instructions for solving a particular problem: it says what to do, in what order, what to do when conditions differ, and when the task is complete.
+- **Why it matters:** Computers can carry out instructions quickly, but speed alone does not make a solution correct. Algorithms help people describe, reason about, compare and improve the procedures behind software and data processing.
+
+## Core teaching
+
+### From problem to procedure
+
+An algorithm begins with a clearly understood problem or goal. It defines:
+
+1. **Input:** the information or starting conditions it needs.
+2. **Steps:** the ordered operations and decisions to perform.
+3. **Output:** the result it is intended to produce.
+4. **Stopping condition:** how the procedure knows it is finished.
+
+The steps must be sufficiently precise that they do not depend on someone guessing what the instructions mean. A procedure that can continue forever or never reaches a defined result is not a useful solution to a task that is expected to finish.
+
+### A worked example: find the tallest plant
+
+Use a small set of measured plant heights. The task is to identify the tallest plant without needing to sort every plant from shortest to tallest.
+
+1. Start by treating the first plant as the tallest seen so far.
+2. Look at the next plant.
+3. If it is taller than the current tallest, remember this plant instead.
+4. Continue until every plant has been checked.
+5. Report the plant currently remembered as tallest.
+
+The input is the set of plant measurements; the repeated comparison is the procedure; the output is the tallest plant. The process stops after the last plant has been checked.
+
+This example makes sequence, comparison, a conditional choice, repetition and a stopping condition visible without requiring code.
+
+### What makes an algorithm useful?
+
+- **Clear:** each step has an unambiguous meaning.
+- **Finite:** it reaches a stopping point for the inputs it is designed to handle.
+- **Correct:** it produces the intended result when its assumptions and input conditions are met.
+- **Practical:** it uses reasonable time and resources for the size of the problem.
+
+These are qualities to reason about, not a formal checklist that every beginner must memorise. An algorithm can be correct but too slow for a large problem; a fast procedure can be useless if it gives the wrong answer.
+
+### More than one solution
+
+A problem can often be solved by different algorithms. They may produce the same correct result while differing in the number of steps, memory used, clarity or suitability for the situation. The best choice depends on the problem, its inputs and the constraints.
+
+Do not introduce formal complexity analysis here. The reader only needs the intuition that the amount of work can grow as the input grows, and that this affects practicality.
+
+## Essential limits and common confusion
+
+- An **algorithm** is the procedure; a **program** expresses instructions in a programming language so a computer system can carry them out. An algorithm can be described without being implemented as a program.
+- A programming language is not an algorithm. The same algorithm can be expressed in different languages.
+- An algorithm is not simply any list of steps: the steps must address a defined problem and lead to an intended result under stated conditions.
+- Correctness depends on the problem definition, assumptions and valid inputs. Ambiguous requirements can make an apparently precise procedure solve the wrong problem.
+- Efficiency is not only about how quickly one small example runs. The amount of work and resources may matter much more as inputs grow.
+- Not every problem has a known practical algorithm that solves it exactly within available resources.
+- Do not imply there is always one best algorithm independent of context.
+
+## Boundaries and coherence
+
+**This page teaches:**
+- The idea of an algorithm as a precise, finite procedure.
+- The relationship between a problem, input, steps, decisions, stopping condition and output.
+- Why clarity, correctness and practical efficiency matter.
+- That different procedures can solve the same problem with different trade-offs.
+
+**It does not teach:**
+- A coding tutorial, programming syntax, variables, loops or functions in a specific language (FND-17 introduces programming languages).
+- Data structures and their operations or trade-offs (FND-19).
+- A catalogue or implementation of searching, sorting, graph, cryptographic or machine-learning algorithms.
+- Formal time/space complexity, Big O notation, proofs of correctness, recursion, dynamic programming or algorithm-design paradigms.
+- Computer architecture or how processors execute machine instructions (FND-13 and FND-14).
+
+**Earlier ideas it relies on:** computers execute instructions; operating systems manage running processes; programming languages let people express instructions and computations.
+
+**Later ideas it prepares for:** data structures organise information so algorithms can access and manipulate it; later data and AI topics apply algorithms to larger and more specialised problems.
+
+**Related topics and distinction:**
+- **FND-17 — Programming Languages:** how people express computational instructions; FND-18 concerns the logic and sequence of the solution those instructions express.
+- **FND-19 — Data Structures:** how data is organised; FND-18 concerns the procedure that operates on data. Algorithms and data structures work together, but answer different questions.
+- **FND-32 — SQL and Queries:** query languages let users express data requests; the database system uses algorithms internally to execute them. Do not teach query planning here.
+
+**Sequence check:** FND-17 → FND-18 → FND-19 is a coherent progression from expressing instructions, to designing a procedure, to organising the data those procedures use.
+
+## Suggested visual brief — draft only
+
+**One idea the image should teach:** An algorithm turns a clearly defined task and its input into an output through precise, finite steps.
+
+**Main visual:** A single left-to-right or gently looping visual story showing the tallest-plant procedure. Show a small group of plants with simple height markers; one plant is initially remembered as tallest; each next plant is compared; the remembered tallest changes only when a taller plant is found; the process ends after the final plant and identifies the tallest.
+
+**Natural reading path:** task and input → initialise current tallest → compare next plant → update or keep → repeat until all checked → output.
+
+**Essential labels:**
+- **INPUT: plant heights**
+- **COMPARE**
+- **IF TALLER → UPDATE**
+- **CHECK NEXT**
+- **ALL CHECKED?**
+- **OUTPUT: tallest plant**
+
+Use a small loop/return arrow only if it makes repetition clear. The stopping condition must be visible.
+
+**Takeaway proposal:**
+
+**An algorithm is a clear set of steps that turns input into a result—and knows when it is done.**
+
+**What must not be implied:**
+- That an algorithm is the same as source code or a programming language.
+- That every algorithm must be drawn as a flowchart or written in code.
+- That the example sorts all plants; it only tracks the tallest.
+- That an algorithm is automatically correct just because its steps are explicit.
+- That one procedure is always best for every input size or situation.
+
+**What to omit:** Code syntax, pseudocode blocks, formal flowchart symbols, Big O notation, complexity graphs, algorithm name catalogues, processor diagrams, data-structure diagrams and decorative computer imagery.
+
+**Density intention:** One example and one continuous procedure. The visual should make the repeated comparison and stopping condition immediately understandable. Keep correctness and efficiency as brief supporting ideas for the companion page rather than adding separate panels.
+
+## Companion reader page
+
+The reader page should deepen the visual note with:
+- A plain-language explanation of problem definition, input, procedure, output and stopping condition.
+- Why instructions need to be precise and why assumptions about valid inputs matter.
+- The full tallest-plant example, including why it returns the correct result.
+- A short comparison between a correct but inefficient approach and a more practical approach, without formal complexity notation.
+- The distinction between an algorithm and a program, and how the same algorithm can be expressed in different programming languages.
+- The relationship between algorithms and data structures, preparing for FND-19 without teaching its content.
+
+The image should carry the central procedure; the reader page should explain why it works and where the idea generalises.
+
+## Review and approval
+
+- **Teaching text:** Draft; editorial review completed; author approval pending.
+- **Architecture and boundary review:** Reviewed; no architecture change proposed.
+- **Visual brief:** Draft proposal; author approval pending.
+- **Image:** Not generated; generation not authorised.
+- **Reader page:** Draft navigation/companion page to be checked after text approval.
+- **Author review date:** Pending.
+
+## Review gates before image generation
+
+- [ ] The algorithm is distinguished from a program and programming language.
+- [ ] Input, steps, output and stopping condition are clear.
+- [ ] The tallest-plant example demonstrates comparison, conditional update and repetition accurately.
+- [ ] The example is not misrepresented as sorting.
+- [ ] Correctness and efficiency are introduced without formal complexity theory.
+- [ ] The distinction from FND-17 and FND-19 is clear.
+- [ ] No code tutorial or algorithm catalogue is introduced.
+- [ ] The page is understandable to a complete beginner.
+- [ ] The visual brief has one dominant idea and a natural reading path.
+- [ ] The Part 2 series label is confirmed by the author.
+- [ ] Author approves the teaching text and visual brief separately.
+
+## Image generation
+
+Do not generate an image until the teaching text, visual brief and Part 2 series label are author-approved.
+
+- **Filename:** `algorithms-v01.png`
+- **Path:** `assets/algorithms-v01.png`
+- **Format:** PNG, landscape, exactly 16:9.
