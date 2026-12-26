@@ -19,9 +19,9 @@ Use the same simple transaction example across both pages where useful. Page 2 m
 
 ## Current status
 - The two page plans are approved in the pilot topic file.
-- The Data visual note is present as `assets/pages/data-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/data.md`.
-- The Information visual note is present as `assets/pages/information-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/information.md`.
-- Only author-approved PNGs belong in `assets/pages/`. A correctly named manual upload is author approval. Each image is displayed through its Markdown reader page in `pages/`.
+- The Data visual note is present as `assets/data-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/data.md`.
+- The Information visual note is present as `assets/information-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/information.md`.
+- Only author-approved PNGs belong in `assets/`. A correctly named manual upload is author approval. Each image is displayed through its Markdown reader page in `pages/`.
 
 ## Next
 Review the two existing reader pages (`pages/data.md` and `pages/information.md`) as one learning experience. Confirm the images and navigation are legible and consistent.
