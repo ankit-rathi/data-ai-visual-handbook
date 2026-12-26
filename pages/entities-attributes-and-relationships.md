@@ -9,7 +9,7 @@ image: ../assets/entities-attributes-and-relationships-v01.png
 
 [↑ Table of Contents](../README.md)
 
-![Entities, Attributes and Relationships — approved visual note](../assets/entities-attributes-and-relationships-v01.png)
+![Entities, Attributes and Relationships — approved visual note](../assets/entities-attributes-and-relationships-v02.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/entities-attributes-and-relationships-v01.png`.
 
