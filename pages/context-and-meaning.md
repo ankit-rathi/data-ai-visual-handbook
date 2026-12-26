@@ -9,7 +9,7 @@ image: ../assets/context-and-meaning-v01.png
 
 [↑ Table of Contents](../README.md)
 
-![Context and Meaning — approved visual note](../assets/context-and-meaning-v01.png)
+![Context and Meaning — approved visual note](../assets/context-and-meaning-v02.png)
 
 **Visual note:** Author-approved. This page displays the final visual note stored in `assets/context-and-meaning-v01.png`.
 
