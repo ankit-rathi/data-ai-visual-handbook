@@ -210,7 +210,8 @@ The next concept in the learning journey is **Bits, Bytes and Binary (FND-13)**.
 
 ## Current status
 
-- **Data:** author-approved visual note; upload its final PNG to `pages/data.md`.
-- **Information:** text plan approved; visual note not yet approved or uploaded.
-- Continue one concept at a time, following the learning journey.
+- **FND-01 to FND-08:** approved visual notes are embedded in their reader-facing Markdown pages under `pages/`.
+- **FND-09 to FND-12:** topic blueprints and navigation pages exist; visual notes are pending manual upload.
+- **FND-13:** navigation placeholder exists; topic blueprint is pending.
+- Continue one concept at a time, following `KNOWLEDGE_ARCHITECTURE.md`.
 
