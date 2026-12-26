@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 3  
-**Planned image:** assets/pages/entities-attributes-and-relationships-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/pages/entities-attributes-and-relationships-v01.png`.
+**Planned image:** assets/entities-attributes-and-relationships-v01.png  
+**Status:** Visual note author-approved by manual upload to `assets/entities-attributes-and-relationships-v01.png`.
 
 ## Purpose
 
@@ -92,8 +92,8 @@ To describe a situation clearly, identify the things involved, the characteristi
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** entities-attributes-and-relationships-v01.png
-- **Path:** assets/pages/entities-attributes-and-relationships-v01.png
+- **Path:** assets/entities-attributes-and-relationships-v01.png
 - **Format:** PNG, landscape, exactly 16:9.
