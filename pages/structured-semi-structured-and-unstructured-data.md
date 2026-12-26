@@ -11,7 +11,7 @@ blueprint: ../topics/FND-10-structured-semi-structured-and-unstructured-data.md
 
 <small>Visual note pending author-approved upload.</small>
 
-The authoring blueprint for this concept is available at [FND-10 — Structured, Semi-Structured and Unstructured Data](../topics/FND-10-structured-semi-structured-and-unstructured-data.md). Once the final PNG is manually uploaded to `assets/pages/structured-semi-structured-and-unstructured-data-v01.png`, this page will display it and its status will be updated to author-approved.
+The authoring blueprint for this concept is available at [FND-10 — Structured, Semi-Structured and Unstructured Data](../topics/FND-10-structured-semi-structured-and-unstructured-data.md). Once the final PNG is manually uploaded to `assets/structured-semi-structured-and-unstructured-data-v01.png`, this page will display it and its status will be updated to author-approved.
 
 ---
 
