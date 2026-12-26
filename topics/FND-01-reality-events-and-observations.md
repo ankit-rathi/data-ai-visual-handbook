@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 1  
 **Planned image:** `assets/pages/reality-events-and-observations-v01.png`  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Visual note author-approved by manual upload to `assets/pages/reality-events-and-observations-v01.png`.
 
 ## Purpose
 
@@ -91,11 +91,11 @@ Reality is not the same as our view of it. Events happen in the world; observati
 - [ ] The page is understandable to a complete beginner.
 - [ ] The illustration does most of the explanatory work.
 - [ ] Wording is concise, accurate and readable.
-- [ ] Author has approved the text and visual plan.
+- [x] Author approval recorded by manual upload of the correctly named final PNG.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** `reality-events-and-observations-v01.png`
 - **Path:** `assets/pages/reality-events-and-observations-v01.png`
