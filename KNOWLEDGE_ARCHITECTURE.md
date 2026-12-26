@@ -155,7 +155,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 ### Part 9 — Trustworthy data and AI
 121. Security and threat modelling
 122. Privacy, consent and data minimisation
-123. Data and AI governance
+123. AI governance
 124. Fairness and bias
 125. Transparency, interpretability and explainability
 126. Provenance, auditability and reproducibility
@@ -189,7 +189,7 @@ The later topics should apply these foundations rather than reteach them. **Vect
 | Vectors and matrices / Vectors and embeddings | Mathematical foundations / learned representations and their use in similarity and retrieval. |
 | Data quality / Data leakage, distribution shift and model drift | General fitness of data for use / specific ML risks across training and deployment. |
 | Bias and confounding / Fairness and bias | Statistical bias and causal confounding / societal and model fairness concerns. |
-| Data governance / AI governance | Data stewardship, ownership and policies / governance across AI systems and their lifecycle. |
+| Data stewardship and governance / AI governance | Ownership, stewardship, policies and decision rights for data / governance across AI systems and their lifecycle. |
 | Model evaluation / Generative AI evaluation / Agent evaluation | Predictive model performance and calibration / generative output quality / end-to-end agent behaviour and recovery. |
 | AI agents / Observe–reason–act feedback loop | The complete agentic system / the recurring control-loop mental model within it. |
 
