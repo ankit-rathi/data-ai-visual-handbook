@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 1  
-**Planned image:** `assets/pages/reality-events-and-observations-v01.png`  
-**Status:** Visual note author-approved by manual upload to `assets/pages/reality-events-and-observations-v01.png`.
+**Planned image:** `assets/reality-events-and-observations-v01.png`  
+**Status:** Visual note author-approved by manual upload to `assets/reality-events-and-observations-v01.png`.
 
 ## Purpose
 
@@ -95,8 +95,8 @@ Reality is not the same as our view of it. Events happen in the world; observati
 
 ## Image generation
 
-Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
+Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** `reality-events-and-observations-v01.png`
-- **Path:** `assets/pages/reality-events-and-observations-v01.png`
+- **Path:** `assets/reality-events-and-observations-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
