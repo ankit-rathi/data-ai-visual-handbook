@@ -213,7 +213,7 @@ These are scope contracts, not reasons to remove connected topics. Each page sho
 As later blueprints are authored, explicitly check for: data ethics and responsible use; human-computer interaction and usability for AI applications; evaluation of data products from the consumer's perspective; and the deployment/monitoring lifecycle for ML and generative systems. Add a separate page only if the existing topics cannot teach the idea adequately without becoming overloaded.
 ## How many pages?
 
-This revised map contains **131 candidate sketch-note topics**, including four explicit mathematical-foundation pages and the scope splits made in Pass 1. Some may merge if they are genuinely one idea; others may split if a single page cannot teach them properly. After the later learning-depth and coverage passes, some topics may still merge or split. For now, plan for roughly **130–140 concept pages**; this is a working range, not a target.
+This revised map contains **130 candidate sketch-note topics**, including four explicit mathematical-foundation pages and the scope splits made in Pass 1. Some may merge if they are genuinely one idea; others may split if a single page cannot teach them properly. After the later learning-depth and coverage passes, some topics may still merge or split. For now, plan for roughly **130–140 concept pages**; this is a working range, not a target.
 
 Add a small introduction, contents and index, and a practical book-length estimate is **125–140 pages**. This is a working estimate, not a fixed target.
 
