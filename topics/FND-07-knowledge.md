@@ -101,7 +101,7 @@ Manual upload of the correctly named PNG to `assets/` is treated as author appro
 
 ## Proposed v02 visual composition brief
 
-**Revision status:** Text brief prepared for author review. The existing v01 image remains author-approved. Do not generate or upload v02 until this brief is approved.
+**Revision status:** Text brief approved for image generation on 26 December 2026. The existing v01 image remains preserved and author-approved. Generate v02 only after using this approved brief; do not overwrite v01.
 
 ### The one idea the image must teach
 

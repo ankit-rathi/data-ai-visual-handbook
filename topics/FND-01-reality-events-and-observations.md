@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 1  
-**Planned image:** `assets/reality-events-and-observations-v01.png`  
-**Status:** Visual note author-approved by manual upload to `assets/reality-events-and-observations-v01.png`.
+**Planned image:** `assets/reality-events-and-observations-v03.png`  
+**Status:** Existing v01 and v02 visual notes are preserved and author-approved. v02 is the preferred composition base; the v03 text brief is approved for image generation.
 
 ## Purpose
 
@@ -100,3 +100,65 @@ Manual upload of the correctly named PNG to `assets/` is treated as author appro
 - **Filename:** `reality-events-and-observations-v01.png`
 - **Path:** `assets/reality-events-and-observations-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
+
+
+## Approved v03 visual composition brief
+
+**Revision status:** Text brief approved for image generation on 26 December 2026. Use v02 as the composition base. Preserve v01 and v02; do not overwrite either asset.
+
+### The one idea the image must teach
+
+**The world exists independently of us; events happen in it; each observer notices only some aspects.**
+
+The added annotation restores the different-observers point without making it a second lesson or suggesting that reality changes with the observer.
+
+### Page identity
+
+- Series label: **FOUNDATIONS • FND-01**
+- Exact title: **Reality, Events and Observations**
+- Keep the ID visible but secondary to the full title.
+- Landscape, exactly 16:9.
+- Retain the established warm-paper, hand-drawn pencil/fineliner and restrained pastel style.
+
+### Composition
+
+Retain v02's open, coherent garden-during-rain scene and its visual hierarchy. Do not restore the denser v01 arrangement.
+
+Make the three ideas visible in the same scene:
+
+- **Reality:** the whole garden and its surroundings.
+- **Event:** rain falling in the garden.
+- **Observation:** what a person notices about the scene.
+
+Keep the existing observer treatment. Add one small, natural annotation beside the observers:
+
+**Different observers may notice different aspects.**
+
+The note should sit close to the people and their distinct attention cues, not in a new panel, callout cluster or separate diagram. It must read as a qualification of observation, not as a claim that the underlying garden or rainfall changes.
+
+Retain the central takeaway:
+
+**The world is bigger than what any one of us observes.**
+
+### Scope and exclusions
+
+- Do not introduce measurement, quantities, instruments, data, recording, information or knowledge.
+- Do not imply that an observation is the whole of reality.
+- Do not imply that different observers create different realities.
+- Do not suggest that every observation is accurate, complete or unbiased.
+- Do not add a second example, explanatory panel or duplicate flow diagram.
+
+### Density and reading path
+
+The reader should first see the whole garden, then recognise the rainfall event, then notice what the observers attend to. The new sentence is the only additional annotation. Preserve v02's whitespace and visual simplicity; if it does not fit legibly, simplify nearby decorative detail rather than shrinking the text.
+
+### Final review gates for v03
+
+- [ ] Exact series label, ID and full title are correct.
+- [ ] Reality, event and observation remain clearly distinct.
+- [ ] The garden and rainfall remain one coherent example.
+- [ ] The added sentence is present once, legible and visually secondary.
+- [ ] Different attention is shown without implying different underlying realities.
+- [ ] No measurement, data or later concept is introduced.
+- [ ] The v02 composition's openness is preserved.
+- [ ] Inspect at full resolution, normal page size and thumbnail, then beside FND-02 and FND-03.
