@@ -63,6 +63,38 @@ A useful first test is whether a beginner can identify the page's central idea w
 7. Add a concept only when it genuinely improves the reader's understanding.
 8. Do not sacrifice conceptual accuracy to fit a visual style or word budget.
 
+## Conceptual completeness and learning sequence
+
+A concept should be complete for its purpose, not exhaustive. Use these five teaching responsibilities as a depth check:
+
+1. **Understand:** Can a beginner explain the idea in their own words?
+2. **Connect:** Can they relate it to the world, an earlier idea or a wider system?
+3. **See it work:** Is there a meaningful example, process or relationship?
+4. **Recognise why it matters:** Is the problem it solves or the value it provides clear?
+5. **Know its limits:** Are the important boundary, uncertainty or common misunderstanding clear?
+
+These are responsibilities to satisfy, not five required sections on every page. Give each only the space the concept needs. The visual note should establish the central mental model and primary example; the companion reader page should carry necessary nuance, qualifications, secondary examples and exceptions.
+
+Choose a teaching shape that fits the concept:
+- **Foundational:** establish one idea, its meaning and a useful example or distinction.
+- **Comparative / relational:** explain how connected ideas differ, relate and why the distinction matters.
+- **Process / system:** show components, interactions, sequence, behaviour and relevant failure modes or limits.
+
+These are not difficulty levels or fixed templates. A page may combine them. Do not equalise word counts, page lengths, diagram counts or visual density. Simplify the explanation, not the concept; never remove detail that is necessary for accuracy.
+
+### Sequence and balance
+
+- Check the concept's prerequisites and whether they have already been introduced clearly enough.
+- Compare the blueprint with the previous and next concepts, and with any closely related concepts elsewhere in the book.
+- Reuse an example when it creates meaningful continuity; change it when repetition obscures a new teaching responsibility.
+- Refer back to earlier ideas without reteaching them. Prepare for later ideas without teaching them prematurely.
+- Explain transitions between parts so the reader understands why the next stage follows.
+- Judge balance by learning workload and conceptual difficulty, not by equal topic counts or identical page lengths.
+- If a concept is dense, give it the explanation and visual space it needs. If it is simple, do not inflate it to match neighbouring pages.
+- Split or merge topics only when the actual teaching shows a genuine overload, gap or lack of distinct mental model.
+
+A page may be accurate in isolation and still fail as part of the book. Sequence, boundaries and hand-offs are therefore part of the teaching review, not optional polish.
+
 ## Review and approval gates
 
 Review every image at three scales:
