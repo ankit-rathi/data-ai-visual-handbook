@@ -81,11 +81,11 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 55. Descriptive, diagnostic, predictive and prescriptive analytics
 56. Measurement, metrics and KPIs
 57. Data visualisation
-62. Mathematical thinking, algebra and notation
-63. Functions, graphs and change
-64. Vectors and matrices
-65. Calculus, gradients and optimisation
-66. Probability
+58. Mathematical thinking, algebra and notation
+59. Functions, graphs and change
+60. Vectors and matrices
+61. Calculus, gradients and optimisation
+62. Probability
 63. Distributions
 64. Sampling
 65. Descriptive statistics
@@ -96,64 +96,65 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 70. Forecasting and time series
 71. Decision analysis
 
+
 ### Part 6 — Machine learning
-68. Artificial intelligence, machine learning and deep learning
-69. ML problem framing, labels and features
-70. Supervised learning
-71. Unsupervised learning
-72. Reinforcement learning
-73. Training, validation and test data
-74. Models, parameters, loss and objectives
-75. Model training and optimisation
-76. Generalisation
-77. Overfitting, underfitting and regularisation
-78. Data leakage, distribution shift and model drift
-79. Classification and regression
-80. Clustering and dimensionality reduction
-81. Decision trees, ensembles and neural networks
-82. Vectors and embeddings
-83. Model evaluation, calibration and deployment
+72. Artificial intelligence, machine learning and deep learning
+73. ML problem framing, labels and features
+74. Supervised learning
+75. Unsupervised learning
+76. Reinforcement learning
+77. Training, validation and test data
+78. Models, parameters, loss and objectives
+79. Model training and optimisation
+80. Generalisation
+81. Overfitting, underfitting and regularisation
+82. Data leakage, distribution shift and model drift
+83. Classification and regression
+84. Clustering and dimensionality reduction
+85. Decision trees, ensembles and neural networks
+86. Vectors and embeddings
+87. Model evaluation, calibration and deployment
 
 ### Part 7 — Generative AI
-84. Neural networks and sequence models
-85. Tokens and tokenisation
-86. Language models and next-token prediction
-87. Attention and self-attention
-88. Transformers
-89. Pre-training
-90. Fine-tuning, instruction tuning and alignment
-91. Foundation models, large language models and multimodal models
-92. Context windows and positional information
-93. Prompting
-94. Sampling, temperature and decoding
-95. Information retrieval and semantic search
-96. Vector search
-97. Retrieval-Augmented Generation (RAG)
-98. Hallucinations and model limitations
-99. Generative AI evaluation, inference and cost
+88. Neural networks and sequence models
+89. Tokens and tokenisation
+90. Language models and next-token prediction
+91. Attention and self-attention
+92. Transformers
+93. Pre-training
+94. Fine-tuning, instruction tuning and alignment
+95. Foundation models, large language models and multimodal models
+96. Context windows and positional information
+97. Prompting
+98. Sampling, temperature and decoding
+99. Information retrieval and semantic search
+100. Vector search
+101. Retrieval-Augmented Generation (RAG)
+102. Hallucinations and model limitations
+103. Generative AI evaluation, inference and cost
 
 ### Part 8 — Agents and AI applications
-100. AI agents and agentic systems
-101. Tool use and function calling
-102. Planning and task decomposition
-103. State, context and memory
-104. The observe–reason–act feedback loop
-105. Workflows, orchestration and automation
-106. Multi-agent systems
-107. Model Context Protocol (MCP) and tool connections
-108. Permissions, sandboxes and human approval
-109. Agent evaluation, reliability and failure recovery
+104. AI agents and agentic systems
+105. Tool use and function calling
+106. Planning and task decomposition
+107. State, context and memory
+108. The observe–reason–act feedback loop
+109. Workflows, orchestration and automation
+110. Multi-agent systems
+111. Model Context Protocol (MCP) and tool connections
+112. Permissions, sandboxes and human approval
+113. Agent evaluation, reliability and failure recovery
 
 ### Part 9 — Trustworthy data and AI
-110. Security and threat modelling
-111. Privacy, consent and data minimisation
-112. Data and AI governance
-113. Fairness and bias
-114. Transparency, interpretability and explainability
-115. Provenance, auditability and reproducibility
-116. Robustness, reliability and resilience
-117. AI safety, misuse and human oversight
-118. Risk assessment, controls and regulation
+114. Security and threat modelling
+115. Privacy, consent and data minimisation
+116. Data and AI governance
+117. Fairness and bias
+118. Transparency, interpretability and explainability
+119. Provenance, auditability and reproducibility
+120. Robustness, reliability and resilience
+121. AI safety, misuse and human oversight
+122. Risk assessment, controls and regulation
 
 ## Mathematical foundations and cross-page boundaries
 
