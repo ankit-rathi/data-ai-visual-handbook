@@ -78,7 +78,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 54. Data observability
 55. Master data and reference data
 56. Data lifecycle, retention and archival
-57. Access, stewardship and data governance
+57. Data stewardship and governance
 
 ### Part 5 — Learning from data and making decisions
 58. Descriptive, diagnostic, predictive and prescriptive analytics
