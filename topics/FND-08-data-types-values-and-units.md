@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 8  
 **Planned image:** assets/pages/data-types-values-and-units-v01.png  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Visual note author-approved by manual upload to `assets/pages/data-types-values-and-units-v01.png`.
 
 ## Purpose
 
@@ -107,11 +107,11 @@ A type classifies the kind of value, a value is the particular content, and a un
 - [ ] No premature lesson on formats, schemas or programming is introduced.
 - [ ] The page is understandable to a complete beginner.
 - [ ] Wording is concise, accurate and readable.
-- [ ] Author has approved the text and visual plan.
+- [x] Author approval recorded by manual upload of the correctly named final PNG.
 
 ## Image generation
 
-Generate one image only after author approval.
+Manual upload of the correctly named PNG to `assets/pages/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
 - **Filename:** data-types-values-and-units-v01.png
 - **Path:** assets/pages/data-types-values-and-units-v01.png
