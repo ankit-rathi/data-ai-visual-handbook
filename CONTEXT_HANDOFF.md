@@ -22,9 +22,9 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Keep updates simple and commit directly to main.
 - Fetch the latest file before editing and verify after editing.
 
-## Current topic blueprints — FND-09 to FND-12
+## Current reader pages and topic blueprints — FND-01 to FND-13
 
-Four new topic blueprints have been committed to `main` and are ready for author review:
+Reader-facing pages have been created for FND-01 to FND-13. FND-01 to FND-08 embed author-approved PNGs. FND-09 to FND-12 are navigation pages with visual notes pending upload; their authoring blueprints are available for review. FND-13 is a navigation placeholder because its blueprint has not yet been created.
 
 | Concept | File |
 |---|---|
@@ -45,4 +45,4 @@ Only author-approved final PNGs belong in `assets/pages/`. Keep drafts elsewhere
 
 ## Following concept
 
-After this sequence, the next concept is **FND-13 — Bits, Bytes and Binary**. Its topic blueprint has not yet been created.
+After FND-12, the next concept is **FND-13 — Bits, Bytes and Binary**. Its navigation page exists at `pages/bits-bytes-and-binary.md`; its topic blueprint has not yet been created.
