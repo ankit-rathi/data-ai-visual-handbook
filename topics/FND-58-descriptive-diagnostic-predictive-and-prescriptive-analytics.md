@@ -48,12 +48,12 @@
 Explain how the four modes can interact and why a business question should be translated into an analytical question before choosing data or tools. Include a second brief example only if it adds a different perspective. Clarify that diagnostic analysis supports investigation, not causal proof. Link FND-59, FND-60, FND-71–75 and FND-92.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — no change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
