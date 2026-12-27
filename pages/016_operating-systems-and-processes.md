@@ -1,18 +1,19 @@
 ---
 topic_id: FND-16
 title: "Operating Systems and Processes"
-visual_status: not-yet-uploaded
+page_status: editorial-placeholder
+visual_status: pending
 blueprint: ../topics/FND-16-operating-systems-and-processes.md
 ---
 
 # FND-16 — Operating Systems and Processes
 
-[↑ Table of Contents](../README.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-<small>Visual note pending author-approved upload.</small>
+<small>Editorial placeholder — not yet a published reader page.</small>
 
-The authoring blueprint is available at [FND-16 — Operating Systems and Processes](../topics/FND-16-operating-systems-and-processes.md). Once the final PNG is manually uploaded to `assets/operating-systems-and-processes-v01.png`, this page will display it and its status will be updated to author-approved.
+This concept's teaching blueprint is available at [FND-16 — Operating Systems and Processes](../topics/FND-16-operating-systems-and-processes.md). The reader-facing explanation and approved visual note will be added after the teaching text and visual brief have passed their review gates and the author-approved image is available.
 
 ---
 
-[← Previous: FND-15 — Memory and Storage](./015_memory-and-storage.md)  |  [Next: FND-17 — Programming Languages](./017_programming-languages.md)
+[← Previous: FND-15 — Memory and Storage](./015_memory-and-storage.md) | [Next: FND-17 — Programming Languages](./017_programming-languages.md)
