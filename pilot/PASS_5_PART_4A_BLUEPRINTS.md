@@ -1,9 +1,9 @@
 # Pass 5 — Part 4A Topic Blueprints
 
 **Date:** 27 December 2026  
-**Status:** Drafts prepared; awaiting author review.  
+**Status:** Complete — author-approved before Pass 6.  
 **Scope:** Part 4 — Organising and Managing Data; FND-44–50.  
-**Author checkpoint:** Passes 1–4 are accepted by the author.  
+**Author checkpoint:** Passes 1–5 are accepted by the author.  
 **Next scheduled Vision & Coherence Audit:** VCA-02 after Pass 6.
 
 ## 1. Inputs and preserved decisions
@@ -49,15 +49,15 @@ Each blueprint includes teaching responsibility, beginner explanation, example, 
 - Visual briefs identify a central mental model and omit details better handled by companion pages.
 - Simplicity is balanced with sufficient depth; no essential distinction is removed for brevity.
 - FND-46 explicitly includes consumer usefulness and adoption without becoming generic product management.
-- All seven teaching texts and visual briefs remain drafts; no artwork, reader page or production approval is implied.
+- All seven teaching texts and visual briefs are author-approved. No artwork, reader page or production approval is implied.
 
 ## 5. Open items and dependencies
 
-1. Author review and approval of the seven teaching texts and visual briefs.
+1. Author approval received for all seven teaching texts and visual briefs.
 2. Confirm the Part 4 series label centrally in PROJECT_BIBLE.md before approving these visual briefs for image generation.
 3. Part 4B (FND-51–57) must complete before the Part 4 overview and recap can be finalised.
 4. Revisit Part 4 end-to-end coherence after Pass 6, then run VCA-02 across Parts 1–4 and the cumulative repository.
 
 ## 6. Next step
 
-After author review, proceed to **Pass 6 — Part 4B (FND-51–57)**, including the Part 4 sequence/coverage review and its overview/recap. Run VCA-02 at the end of Pass 6.
+Pass 5 was accepted by the author. Pass 6 has now prepared FND-51–57 and Part 4 overview/recap; see [Pass 6 completion record](PASS_6_PART_4B_COMPLETION.md). VCA-02 is recorded in [Vision & Coherence Audit 02](VISION_COHERENCE_AUDIT_02.md).
