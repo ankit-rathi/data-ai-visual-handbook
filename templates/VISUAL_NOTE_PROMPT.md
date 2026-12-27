@@ -19,6 +19,20 @@ Read the latest:
 
 The blueprint and its approved visual brief are the authority for this page. Do not invent or expand the teaching content. If the text or visual brief is not author-approved, or the required series label is unresolved, stop and request approval. Do not assume that repository access means every image asset has been visually inspected.
 
+## Production release gate — check before generating
+
+This reusable prompt is for execution **after** the book-wide visual-production gate has passed. An approved topic brief or an earlier statement that image generation is authorised is not, by itself, permission to bypass the current production plan.
+
+Before generating, verify:
+1. The teaching text and topic-specific visual brief are author-approved.
+2. The exact series label is confirmed in the Project Bible and topic blueprint.
+3. The book-wide editorial and visual-brief audit is complete for the current production release.
+4. The shared visual identity and this prompt have an explicitly approved version.
+5. The representative pilot has passed and the author has released the relevant production batch.
+6. The requested image records the identity-guide and prompt versions used.
+
+If any gate is incomplete, **stop before image generation**. Report the missing gate and return to text-based work. Do not improvise a new style, palette, layout rule or series identity within an individual image request. Global changes must be made in the canonical standards and propagated to all affected briefs before the next batch.
+
 ## For a new topic or a revision
 
 - **New topic:** create the first candidate using only the approved blueprint and visual brief. Do not introduce material merely because it appears elsewhere in the book.
