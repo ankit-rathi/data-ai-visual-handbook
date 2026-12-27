@@ -2,12 +2,12 @@
 
 **Part:** 3 — Working with Data  
 **Position:** Concept 36  
-**Prerequisites:** FND-33 — Data Ingestion; FND-38 — Data Pipelines and Orchestration  
+**Prerequisites:** FND-33 — Data Ingestion  
 **Previous concept:** FND-35 — ETL and ELT  
 **Next concept:** FND-37 — Streaming, Events and Change Data Capture  
 **Required visual header label:** `WORKING WITH DATA • FND-36`  
 **Planned image:** `assets/batch-processing-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ A batch can run frequently; batch does not mean outdated. Late-arriving records,
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Batch processing collects or handles a bounded group of records together, usually on a schedule or when a defined amount of work is ready.
+**One idea the image should teach:** Batch processing handles a bounded set of records together as one processing run.
 
-**Main visual:** A stream of arriving records collected into a labelled batch, then processed together into a result; clock or threshold trigger.
+**Main visual:** Individual store transactions accumulate into a clearly bounded set labelled ‘today’s transactions’. A schedule or threshold triggers one processing run; the group is processed together into a daily sales summary. Make the batch boundary unmistakable. Clarify batch can run frequently or on demand; do not imply it is necessarily slow or daily.
 
-**Natural reading path:** A stream of arriving records collected into a labelled batch, then processed together into a result; clock or threshold trigger.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-36. Use only labels needed to explain the example.
 
-**Takeaway:** Batch processing collects or handles a bounded group of records together, usually on a schedule or when a defined amount of work is ready.
+**Takeaway:** Batch is about processing a bounded group together, not about being slow or outdated.
 
-**What must not be implied:** A batch can run frequently; batch does not mean outdated. Late-arriving records, partial failures and reruns need explicit handling to avoid omissions or double counting.
+**What must not be implied:** Batch may run frequently or on demand; late data, partial failure and reruns need care to avoid omissions or double counting.
 
-**What to omit:** Streaming platform internals, distributed scheduling and complex window semantics.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-36.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
