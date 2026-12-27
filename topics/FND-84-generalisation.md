@@ -50,10 +50,10 @@ Explain why training performance alone is insufficient, how held-out evaluation 
 ## 6. Review and approval
 - Teaching text: Author-approved
 - Architecture and boundary review: Reviewed in VCA-03; no architecture change proposed
-- Visual brief: Author-approved; Part 6 series label remains unconfirmed
+- Visual brief: Author-approved; Part 6 label `MACHINE LEARNING • FND-XX` is author-confirmed
 - Image: Not generated
 - Reader page: Not created
 - Author review date: 27 December 2026
 
 ## 7. Production record
-FND-84 is individually author-approved for teaching text and visual direction. Pass 9 as a whole remains open pending review of FND-76–83. Evaluation-pilot image generation remains blocked until the exact Part 6 series label is confirmed centrally in PROJECT_BIBLE.md. This approval does not release book-wide production.
+FND-84 is individually author-approved for teaching text and visual direction. Pass 9 as a whole remains open pending review of FND-76–83. The author-confirmed Part 6 label is `MACHINE LEARNING • FND-XX`; FND-84 is authorised for evaluation-only image generation. This does not release book-wide production.
