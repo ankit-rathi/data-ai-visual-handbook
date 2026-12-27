@@ -1,7 +1,7 @@
 # Pass 7 — Part 2 Completion Draft: FND-19 to FND-26
 
 **Date:** 27 December 2026  
-**Status:** Draft batch prepared for integrated author review; no teaching text or visual brief in this pass is author-approved.  
+**Status:** Draft batch prepared for integrated author review. FND-25 was subsequently approved for an isolated evaluation pilot and its v01 artwork was uploaded and author-approved; FND-19–24 and FND-26 remain pending integrated review. This exception does not approve the full batch.  
 **Scope:** Complete the remaining eight concepts in Part 2, using the canonical sequence in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Why this batch
@@ -48,11 +48,11 @@ The exact palette values, lettering treatment and any additional global craft ch
 
 ## Approval and production status
 
-- All eight teaching texts: draft; author approval pending.
-- All eight visual briefs: draft; author approval pending.
+- FND-19–24 and FND-26 teaching texts and visual briefs: draft; author approval pending.
+- FND-25 teaching text and visual brief: approved for evaluation pilot; v01 artwork uploaded and author-approved. This does not constitute batch or book-wide production approval.
 - Part 2 series label: already confirmed; no change proposed.
-- Images: none generated; no image generation authorised.
-- Reader-facing pages: not created in this pass; create or finalise only after the teaching batch is accepted.
+- Images: FND-25 v01 uploaded and author-approved after its isolated evaluation; no other images authorised by this pass.
+- Reader-facing pages: FND-25 page created; remaining pages should follow their individual teaching and visual approvals.
 - Knowledge architecture: unchanged; no TOC or navigation links changed.
 
 ## Next action
