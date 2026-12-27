@@ -5,33 +5,61 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Concept/topic:** [EXACT TOPIC ID AND TITLE]  
 **Production type:** [NEW TOPIC / REVISION]  
-**Approved image filename:** [EXACT NEXT VERSIONED FILENAME]  
+**Execution mode:** [EVALUATION PILOT / PRODUCTION]
+**Output filename:** [PILOT CANDIDATE NAME OR EXACT APPROVED PRODUCTION FILENAME]  
 **Required part/series label:** [EXACT LABEL FROM APPROVED BLUEPRINT]
 
 ## Read before creating
 
 Read the latest:
 1. `PROJECT_BIBLE.md` and `KNOWLEDGE_ARCHITECTURE.md`
-2. The complete approved topic blueprint, including its approved visual brief
-3. The immediately previous and next topic blueprints; also check any related topics named in the blueprint
+2. The complete topic blueprint, including its visual brief and current approval status
+3. The immediately previous and next topic blueprints; also check related topics named in the blueprint
 4. The companion reader page, if present
 5. Existing approved visual notes supplied as style and sequence references
 
-The blueprint and its approved visual brief are the authority for this page. Do not invent or expand the teaching content. If the text or visual brief is not author-approved, or the required series label is unresolved, stop and request approval. Do not assume that repository access means every image asset has been visually inspected.
+The topic blueprint is the authority for teaching content. Do not invent or expand it. Distinguish approved material from drafts when reading neighbouring topics. A neighbouring draft may be used to understand sequence and avoid premature teaching; it is not authority for adding content to the image.
 
-## Production release gate — check before generating
+## Choose the correct execution mode
 
-This reusable prompt is for execution **after** the book-wide visual-production gate has passed. An approved topic brief or an earlier statement that image generation is authorised is not, by itself, permission to bypass the current production plan.
+This prompt supports two modes. The mode must be stated explicitly at the top. Never silently change modes.
+
+### EVALUATION PILOT — test the illustration workflow
+
+Use this mode to test whether an approved blueprint can be translated into a visual note before the book-wide production standard is frozen.
+
+Required gates:
+1. The selected topic's teaching text is author-approved.
+2. The selected topic's visual brief is author-approved.
+3. Its exact series label and topic ID are confirmed.
+4. The Project Bible's confirmed visual identity invariants are followed.
+5. Previous/next and related topics are inspected for sequence and boundaries, even if those neighbouring topics are still drafts.
+
+An evaluation pilot does **not** require the complete book-wide audit, frozen palette/lettering/print parameters, a previously passed pilot, or a production-batch release. Those are the things the pilot is intended to help validate.
+
+Pilot safeguards:
+- Generate only from the selected topic's approved teaching text and visual brief.
+- Treat unresolved visual-identity parameters as provisional; do not invent permanent book-wide rules.
+- Return the image as an **evaluation candidate**, not as approved book artwork.
+- Do not upload it to `assets/`, do not update the topic's production status, and do not imply that the image is publishable.
+- Use an evaluation-only filename, such as `algorithms-pilot-v01.png`; do not consume or reserve the production asset version number.
+- Report any visual-identity decisions the image appears to require, but do not unilaterally change the Project Bible or prompt.
+
+If the selected topic's teaching text, visual brief or series label is not approved/confirmed, stop. An evaluation pilot is not permission to test an unapproved concept.
+
+### PRODUCTION — create a production candidate
+
+Use this mode only after the book-wide production release has been granted.
 
 Before generating, verify:
 1. The teaching text and topic-specific visual brief are author-approved.
 2. The exact series label is confirmed in the Project Bible and topic blueprint.
 3. The book-wide editorial and visual-brief audit is complete for the current production release.
-4. The shared visual identity and this prompt have an explicitly approved version.
+4. The shared visual identity and this prompt have explicitly approved, versioned releases.
 5. The representative pilot has passed and the author has released the relevant production batch.
 6. The requested image records the identity-guide and prompt versions used.
 
-If any gate is incomplete, **stop before image generation**. Report the missing gate and return to text-based work. Do not improvise a new style, palette, layout rule or series identity within an individual image request. Global changes must be made in the canonical standards and propagated to all affected briefs before the next batch.
+If any production gate is incomplete, stop before generation and report the missing gate. Do not treat topic-level approval or an evaluation pilot as a production release.
 
 ## For a new topic or a revision
 
