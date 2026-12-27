@@ -48,12 +48,12 @@
 Explain slope and derivative intuitively, partial change across multiple inputs, gradient direction, objective functions, constraints and why local search can fail to find a global optimum. Link FND-61–63, FND-75, FND-82 and FND-83.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — mathematical foundation retained
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
