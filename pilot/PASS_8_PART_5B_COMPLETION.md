@@ -31,7 +31,7 @@ The author requested review and approval of work completed to date if it aligned
 
 **Editorial decision: FND-58–67 teaching text and visual direction are approved.** The sequence is coherent and beginner-oriented; no concept addition, removal, merge, split, renumbering or reordering is justified.
 
-Approval is limited to intellectual content and concept-specific visual direction. The Part 5 series label remains unconfirmed in PROJECT_BIBLE.md; therefore exact visual identity cannot yet be finalised and image generation remains blocked.
+Approval is limited to intellectual content and concept-specific visual direction. The Part 5 series label has since been author-confirmed in PROJECT_BIBLE.md as `LEARNING FROM DATA • FND-XX`. Only the selected FND-64 and FND-74 evaluation topics are authorised for evaluation-only generation; this does not release the full Part 5 batch.
 
 ## 3. Part 5B learning progression
 
@@ -66,7 +66,7 @@ The overview introduces the learning journey in five stages: analytical question
 
 The recap reconstructs the complete reasoning path and gives the reader a practical evidence-check sequence. It is a synthesis, not a duplicate Table of Contents or a second teaching of every concept.
 
-Both Part pages are author-approved. The Part 5 series label remains unconfirmed, so visual production remains blocked.
+Both Part pages are author-approved. The Part 5 series label is now author-confirmed; selected evaluation-only generation is limited to FND-64 and FND-74.
 
 ## 6. Vision and quality review
 
@@ -81,8 +81,8 @@ The pass follows the book's enduring principles:
 
 ## 7. Open items and gates
 
-1. Part 5 series label remains to be confirmed centrally in PROJECT_BIBLE.md; do not invent it.
-2. No image generation or reader pages were created in this pass.
+1. Part 5 series label is confirmed centrally in PROJECT_BIBLE.md as `LEARNING FROM DATA • FND-XX`.
+2. No image generation or reader pages were created in this pass. The later author-selected FND-64/FND-74 evaluation is authorised separately.
 3. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
 
 ## 8. Next step
