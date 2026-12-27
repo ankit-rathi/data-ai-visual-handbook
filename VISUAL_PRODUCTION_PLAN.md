@@ -238,3 +238,10 @@ This plan applies beyond concept illustrations. Every reader-facing page and des
 For every page family, the production record must cover purpose, content, dependencies, visual hierarchy/layout, identity treatment, technical requirements, approval and proof status. Cover/spine/back-cover work additionally requires verified publication metadata and actual print specifications. Preface, book overview and how-to-use pages must be checked against the book that is actually being produced. The publication TOC and whole-book concluding recap remain provisional until the complete page inventory and content are stable.
 
 The existing visual-note pilot and production-release gates remain in force for concept artwork. They do not automatically authorise cover or other publication design. Each page family has its own readiness and proof requirements; no print-ready claim is made before final publisher specifications and proof review.
+
+
+## Simplicity and recurring vision audit
+
+Visual validation must test **simplicity with sufficient depth**, not minimalism for its own sake. A beginner should recognise the central mental model quickly, but no essential relationship, step, example or qualification may be removed merely to make the image sparse. Check the visual note and companion explanation as one learning unit: the note introduces the core idea; the companion page deepens it without repeating the image or leaving necessary nuance unexplained.
+
+At the recurring Vision & Coherence Audit checkpoints in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md), inspect the actual repository and the book's visual/editorial system for unnecessary complexity, concept duplication, visual monotony, identity drift, unclear page boundaries, stale statuses and competing sources of truth. The first audit is [VCA-01](pilot/VISION_COHERENCE_AUDIT_01.md). Audit findings must be evidence-led; do not change a global standard based on a single stylistic preference or add process without a quality benefit.
