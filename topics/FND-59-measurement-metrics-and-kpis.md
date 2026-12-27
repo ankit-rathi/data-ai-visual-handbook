@@ -48,12 +48,12 @@
 Explain counts, rates, ratios and time-based measures at an intuitive level; discuss operational definitions, data sources, granularity, denominator choice, comparability and metric gaming. Link FND-02, FND-08, FND-58, FND-60, FND-68 and FND-69.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — no change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
