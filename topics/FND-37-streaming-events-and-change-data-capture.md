@@ -132,3 +132,9 @@ Expand the difference between business events and database change events, common
 ## Image generation
 
 **Image uploaded and author-approved.** The v01 artwork is embedded in the reader-facing page. Topic-level approval does not release book-wide production.
+
+## Visual review — uploaded v01
+
+- Visual QA: Pass. The series label and topic ID are correct; the business-event path and source-database/CDC path are distinct; both feed an event stream; a downstream consumer processes the flow.
+- The image communicates the key distinction without implying that CDC and streaming are synonyms or that all events originate in databases. The time cue shows ongoing arrival without suggesting a globally ordered timeline.
+- No blocking accuracy, hierarchy, legibility or spelling issue observed.
