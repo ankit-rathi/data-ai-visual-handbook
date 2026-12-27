@@ -111,12 +111,16 @@ If an API changes in a way that breaks callers, connected software may stop work
 
 Explain user interfaces versus software interfaces, API operations and data expectations, local versus remote APIs, compatibility and why documentation matters. Distinguish APIs from protocols, services and data contracts. Link to FND-20, FND-21, FND-23, FND-26 and FND-50.
 
-## Review and approval
+## Integrated review — Pass 7
 
-- Teaching text: Draft for integrated author review.
-- Architecture and boundary review: Initial review completed; author review pending.
-- Visual brief: Draft; author review pending.
-- Part 2 series label: Confirmed in Project Bible.
-- Image: Not generated; generation not authorised.
-- Reader page: Not created.
-- Author approval date: Not approved.
+- Teaching text: Author-approved after integrated Part 2 review.
+- Architecture, prerequisites, boundaries and sequence: Passed; no Part 2 topic additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-22`.
+- Image: Not generated; no production asset exists. Individual evaluation-pilot eligibility does not release book-wide production.
+- Reader page: To be created when an approved visual note is uploaded.
+- Editorial approval date: 27 December 2026.
+
+## Pass 7 integrated review notes
+
+The topic was reviewed as part of the complete FND-19–FND-26 sequence. Its teaching responsibility, prerequisite assumptions, adjacent-topic boundary, example and visual composition were found coherent with the Part 2 learning journey. No architecture change is required.
