@@ -65,9 +65,21 @@ These are prompts, not five mandatory page sections. Address only what is releva
 - Teaching text: Draft / In review / Author-approved
 - Architecture and boundary review: Not reviewed / Reviewed / Change proposed
 - Visual brief: Draft / In review / Author-approved
-- Image: Not generated / Draft / Author-approved / Revision requested
-- Reader page: Not created / Draft / Checked
+- Image: Not generated / Evaluation candidate / Author-approved / Revision requested
+- Reader page: Not created / Editorial placeholder / Draft / Published
 - Author review date:
+
+## 7. Production record (complete only when image work begins)
+
+- Execution mode: Evaluation pilot / Production
+- Identity baseline: provisional repository commit or released identity version
+- Reusable prompt: repository commit or released prompt version
+- Generation date:
+- Evaluation candidate filename/location (keep outside `assets/` until author approval):
+- Selected approved image path and version:
+- Image review / author-approval date:
+
+Keep this section concise. Do not claim a candidate is approved before the author has accepted it and uploaded the correctly named PNG to `assets/`.
 
 ## Files
 - Blueprint: `topics/[topic-id]-[slug].md`
