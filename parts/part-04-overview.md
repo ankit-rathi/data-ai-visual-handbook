@@ -1,6 +1,6 @@
 # Part 4 — Organising and Managing Data
 
-> **Editorial status:** Draft — awaiting author review.  
+> **Editorial status:** Author-approved — 27 December 2026.  
 > **Scope:** FND-44–57.
 
 Data systems do not become useful to an organisation simply because they can store, process and deliver information. People must know what data exists, understand what it means, decide who is accountable for it, use it safely and keep it fit for purpose over time.
