@@ -7,7 +7,7 @@
 **Next concept:** FND-40 — Data Formats, Partitioning and Compression  
 **Required visual header label:** `WORKING WITH DATA • FND-39`  
 **Planned image:** `assets/warehouses-data-lakes-and-lakehouses-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,24 @@ These are architectural patterns, not strict product categories. A lake is not a
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Data warehouses, data lakes and lakehouses organise analytical data for different mixes of structure, flexibility, governance and processing needs.
+**One idea the image should teach:** Warehouses, lakes and lakehouses are analytical data architecture patterns with overlapping capabilities but different emphases.
 
-**Main visual:** Three overlapping landscape views showing typical data shape/use and governance/query strengths; show overlap rather than a winner ladder.
+**Main visual:** Three adjacent, slightly overlapping spaces around one organisation's analytical data needs. Warehouse: curated, structured, governed tables for repeatable analytics. Lake: varied data at scale, often retained in original or lightly processed form for multiple uses. Lakehouse: lake-style storage with managed tables and capabilities such as reliable table updates and analytical access. Show a shared analytical ecosystem rather than three isolated product boxes or a winner ladder.
 
-**Natural reading path:** Three overlapping landscape views showing typical data shape/use and governance/query strengths; show overlap rather than a winner ladder.
+**Natural reading path:** Different data needs → three architectural emphases → overlap and trade-offs.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Curated analytical tables; varied/raw data; managed tables + analytical capabilities. Include the exact title and `WORKING WITH DATA • FND-39`.
 
-**Takeaway:** Data warehouses, data lakes and lakehouses organise analytical data for different mixes of structure, flexibility, governance and processing needs.
+**Takeaway:** Choose and combine patterns according to data, governance and workload needs; names do not define a single fixed product feature set.
 
-**What must not be implied:** These are architectural patterns, not strict product categories. A lake is not automatically a swamp; a warehouse is not limited to one schema; a lakehouse is not automatically simpler or cheaper.
+**What must not be implied:** A lake is not automatically ungoverned or a swamp; a warehouse is not limited to one schema; a lakehouse is not automatically simpler or cheaper. Modern platforms overlap, and architecture may combine all three patterns.
 
-**What to omit:** Vendor product comparisons, medallion layer doctrine, file format details and distributed query engine internals.
+**What to omit:** Vendor product comparisons, medallion-layer doctrine, file format details and distributed query-engine internals.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** A comparative landscape with meaningful overlap. The companion page should explain trade-offs and use cases rather than add a feature checklist for every product.
+
 
 ## Companion reader page
 
@@ -97,14 +98,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group C. This topic compares analytical storage/management patterns; FND-40 covers physical data representation/layout, FND-41 covers execution, and FND-44 later covers broader data architecture.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-39`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
