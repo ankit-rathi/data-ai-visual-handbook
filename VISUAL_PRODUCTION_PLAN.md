@@ -177,3 +177,26 @@ The previously approved FND-18, FND-111 and FND-112 teaching text and visual bri
 6. Generate the pilot only after the author releases Gate 4; then refine, freeze and batch-produce.
 
 **The governing principle:** do the expensive illustration only after the inexpensive thinking, writing and system-level review have made the brief and the visual language stable.
+
+## Sequential editorial batch sizing and review cadence
+
+The editorial pipeline should also be batched deliberately. Do not attempt to draft all 132 concepts in one uninterrupted pass: the risk of hidden overlap, terminology drift and weak hand-offs grows when the review window becomes too large.
+
+Use a **coherent batch of approximately 6–10 consecutive concepts**, preferably finishing a complete Part or a natural sub-section. The batch size is a planning range, not a quota. Reduce it when concepts are unusually dense or interdependent; expand it only when the topics form a tightly connected unit and quality remains reviewable.
+
+For each batch:
+1. Fetch the current architecture, relevant neighbouring blueprints and canonical templates before drafting.
+2. Draft the teaching text for the whole batch before treating any individual visual brief as final.
+3. Check the batch internally and against the preceding/following concepts for duplication, missing prerequisites, premature teaching and terminology consistency.
+4. Prepare a complete concept-specific visual brief for every drafted concept, grounded in its teaching text.
+5. Review the visual briefs together for composition variety and shared identity; do not make every topic use the same metaphor or layout.
+6. Record unresolved questions and any proposed architecture changes separately. Do not silently change the canonical TOC.
+7. Present the entire batch for author review. Until reviewed, mark teaching and visual briefs as drafts; do not create approval claims or generate images.
+8. Apply the author's feedback at the narrowest correct scope and re-check the entire batch after changes.
+
+### Current editorial batch — Part 2 completion
+
+Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its review record is [PASS_7_PART_2_COMPLETION.md](pilot/PASS_7_PART_2_COMPLETION.md).
+
+The next batch begins at FND-27 only after the author has reviewed the Part 2 batch. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
+
