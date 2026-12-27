@@ -7,7 +7,7 @@
 **Next concept:** FND-35 — ETL and ELT  
 **Required visual header label:** `WORKING WITH DATA • FND-34`  
 **Planned image:** `assets/data-transformation-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ Cleaning is not neutral: removing records or filling missing values changes evid
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Data transformation changes data from its received form into a form suited to a defined use, while making the rules and meaning of the changes explicit.
+**One idea the image should teach:** Transformation applies explicit rules to change received data into a form suited to a defined use.
 
-**Main visual:** Before-and-after data rows passing through a few labelled transformation rules; show a derived field and one rejected/flagged value.
+**Main visual:** Show a small received-sales table with inconsistent date formats and a missing value. Pass it through explicit rules (standardise date, derive order total, flag missing value) into a prepared output table. Make input → rule → output visible. Show that rules encode assumptions and that cleaning is not automatically neutral.
 
-**Natural reading path:** Before-and-after data rows passing through a few labelled transformation rules; show a derived field and one rejected/flagged value.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-34. Use only labels needed to explain the example.
 
-**Takeaway:** Data transformation changes data from its received form into a form suited to a defined use, while making the rules and meaning of the changes explicit.
+**Takeaway:** Transformation changes data for a purpose; its rules can change meaning and evidence.
 
-**What must not be implied:** Cleaning is not neutral: removing records or filling missing values changes evidence. A technically successful transformation may still encode incorrect assumptions.
+**What must not be implied:** Removing or filling values is not neutral; a successful run can still apply an incorrect rule.
 
-**What to omit:** ETL/ELT lifecycle comparison, complex code, machine learning feature engineering and tool-specific pipelines.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-34.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
