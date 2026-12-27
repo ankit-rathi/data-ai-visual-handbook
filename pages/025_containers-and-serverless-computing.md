@@ -40,4 +40,4 @@ Neither approach guarantees security, portability, lower cost or unlimited scali
 
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-24 — Cloud Computing](../topics/FND-24-cloud-computing.md) | [Next concept: FND-26 — Identity, Authentication and Authorisation](../topics/FND-26-identity-authentication-and-authorisation.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-24 — Cloud Computing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-26 — Identity, Authentication and Authorisation](../KNOWLEDGE_ARCHITECTURE.md)
