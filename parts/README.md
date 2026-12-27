@@ -15,7 +15,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
 | 4 — Organising and managing data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author on 27 December 2026. |
-| 5 — Learning from data and making decisions | Draft | Draft | Pass 8 drafts prepared for FND-68–75, overview and recap; awaiting author review. Pass 7 FND-58–67 is author-approved for editorial content and visual direction. Part 5 series label remains unconfirmed. |
+| 5 — Learning from data and making decisions | Author-approved | Author-approved | Pass 8 FND-68–75 and overview/recap accepted by the author on 27 December 2026. Part 5 series label remains unconfirmed; visual production is blocked. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
@@ -58,11 +58,18 @@ Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs 
 
 - [Pass 5 — Part 4A blueprints](../pilot/PASS_5_PART_4A_BLUEPRINTS.md)
 
-## Part 5 — editorial drafts
+## Part 5 — author-approved editorial content
 
-- [Part 5 overview](part-05-overview.md) — awaiting author review
-- [Part 5 recap](part-05-recap.md) — awaiting author review
+- [Part 5 overview](part-05-overview.md) — author-approved
+- [Part 5 recap](part-05-recap.md) — author-approved
 - [Pass 7 — Part 5A blueprints](../pilot/PASS_7_PART_5A_COMPLETION.md) — author-approved for editorial content and visual direction
-- [Pass 8 — Part 5B completion](../pilot/PASS_8_PART_5B_COMPLETION.md) — drafts awaiting author review
+- [Pass 8 — Part 5B completion](../pilot/PASS_8_PART_5B_COMPLETION.md) — author-approved
 
-The Part 5 series label is not yet confirmed. No Part 5 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
+The Part 5 series label remains unconfirmed. No Part 5 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
+
+## Part 6 — editorial drafts
+
+- [Pass 9 — Part 6A blueprints](../pilot/PASS_9_PART_6A_COMPLETION.md) — FND-76–84 drafts awaiting author review
+- [VCA-03 — Vision & Coherence Audit](../pilot/VISION_COHERENCE_AUDIT_03.md)
+
+The Part 6 series label is unconfirmed. No Part 6 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
