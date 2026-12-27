@@ -1,7 +1,9 @@
 ---
 topic_id: FND-18
 title: "Algorithms"
-visual_status: uploaded-author-approved
+page_status: published
+visual_status: author-approved
+image: ../assets/algorithms-v01.png
 blueprint: ../topics/FND-18-algorithms.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -9,13 +11,13 @@ visual_brief_status: author-approved
 
 # FND-18 — Algorithms
 
-[↑ Table of Contents](../README.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
 ![FND-18 — Algorithms](../assets/algorithms-v01.png)
 
-<small>Uploaded visual note. The current image header has a series-label mismatch; see the topic blueprint and project review notes.</small>
+<small>Author-approved visual note. Its current image carries the earlier series label; preserve this version. The confirmed label is documented in the topic blueprint, and a corrected image can be considered in a future revision.</small>
 
-An algorithm is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make, and when to stop. Its purpose is to produce an intended result—not simply to list actions.
+An **algorithm** is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make and when to stop. Its purpose is to produce an intended result—not simply to list actions.
 
 ## From a problem to a procedure
 
@@ -40,7 +42,7 @@ Imagine a group of plants whose heights have been measured. We want to identify 
 
 After each comparison, the remembered plant is the tallest among all the plants checked so far. When every plant has been checked, it must therefore be the tallest in the whole group. The stopping condition is clear: there are no unchecked plants left.
 
-This small procedure contains the building blocks of many algorithms: sequence, comparison, conditional choice, repetition and termination.
+This small procedure contains building blocks of many algorithms: sequence, comparison, conditional choice, repetition and termination.
 
 ## Correctness and practicality
 
@@ -60,4 +62,4 @@ A **data structure** is a way of organising data. Algorithms and data structures
 
 ---
 
-[← Previous: FND-17 — Programming Languages](./017_programming-languages.md)  |  [Next: FND-19 — Data Structures](../topics/FND-19-data-structures.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[← Previous: FND-17 — Programming Languages](./017_programming-languages.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-19 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)
