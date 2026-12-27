@@ -58,6 +58,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
+- [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Pilot plan](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
@@ -70,7 +71,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
 - FND-18: Algorithms teaching text and visual brief are author-approved. The confirmed visual label is `COMPUTERS & SOFTWARE • FND-18`; image generation is authorised but the image has not yet been generated.
-- FND-19 onward: remaining concepts are listed in the learning architecture; continue blueprint and reader-page authoring in sequence after checking prerequisites, depth, boundaries and adjacent topics.
+- FND-19 to FND-26: Part 2 completion blueprints and visual briefs are drafted in Pass 7 for integrated author review. They are not approved; no images or reader pages have been created. Review the complete batch before beginning FND-27.
 - FND-111 and FND-112: paired teaching text and their visual briefs are author-approved. Confirmed labels are `GENERATIVE AI • FND-111` (Part 7) and `AGENTS & AI APPLICATIONS • FND-112` (Part 8). Image generation is authorised for both; neither image has yet been generated.
 
 ## Repository layout
