@@ -15,4 +15,4 @@ image: ../assets/data-v01.png
 
 ---
 
-[← Previous: FND-03 — Entities, Attributes and Relationships](./003_topic-3-entities-attributes-and-relationships.md)  |  [Next: FND-05 — Information](./005_topic-5-information.md)
+[← Previous: FND-03 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md)  |  [Next: FND-05 — Information](./005_information.md)

@@ -15,4 +15,4 @@ The authoring blueprint is available at [FND-17 — Programming Languages](../to
 
 ---
 
-[← Previous: FND-16 — Operating Systems and Processes](./016_topic-16-operating-systems-and-processes.md)  |  [Next: FND-18 — Algorithms](./018_topic-18-algorithms.md)
+[← Previous: FND-16 — Operating Systems and Processes](./016_operating-systems-and-processes.md)  |  [Next: FND-18 — Algorithms](./018_algorithms.md)

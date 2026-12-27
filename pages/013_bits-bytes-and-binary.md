@@ -15,4 +15,4 @@ The authoring blueprint is available at [FND-13 — Bits, Bytes and Binary](../t
 
 ---
 
-[← Previous: FND-12 — Schemas, Semantics and Vocabularies](./012_topic-12-schemas-semantics-and-vocabularies.md)  |  [Next: FND-14 — Computer Hardware](./014_topic-14-computer-hardware.md)
+[← Previous: FND-12 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md)  |  [Next: FND-14 — Computer Hardware](./014_computer-hardware.md)

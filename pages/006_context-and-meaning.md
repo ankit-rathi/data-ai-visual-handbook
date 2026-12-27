@@ -15,4 +15,4 @@ image: ../assets/context-and-meaning-v01.png
 
 ---
 
-[← Previous: FND-05 — Information](./005_topic-5-information.md)  |  [Next: FND-07 — Knowledge](./007_topic-7-knowledge.md)
+[← Previous: FND-05 — Information](./005_information.md)  |  [Next: FND-07 — Knowledge](./007_knowledge.md)

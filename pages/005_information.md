@@ -15,4 +15,4 @@ image: ../assets/information-v01.png
 
 ---
 
-[← Previous: FND-04 — Data](./004_topic-4-data.md)  |  [Next: FND-06 — Context and Meaning](./006_topic-6-context-and-meaning.md)
+[← Previous: FND-04 — Data](./004_data.md)  |  [Next: FND-06 — Context and Meaning](./006_context-and-meaning.md)

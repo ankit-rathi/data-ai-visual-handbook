@@ -15,4 +15,4 @@ image: ../assets/entities-attributes-and-relationships-v01.png
 
 ---
 
-[← Previous: FND-02 — Observation and Measurement](./002_topic-2-observation-and-measurement.md)  |  [Next: FND-04 — Data](./004_topic-4-data.md)
+[← Previous: FND-02 — Observation and Measurement](./002_observation-and-measurement.md)  |  [Next: FND-04 — Data](./004_data.md)

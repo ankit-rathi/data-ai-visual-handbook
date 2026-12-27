@@ -15,4 +15,4 @@ The authoring blueprint is available at [FND-16 — Operating Systems and Proces
 
 ---
 
-[← Previous: FND-15 — Memory and Storage](./015_topic-15-memory-and-storage.md)  |  [Next: FND-17 — Programming Languages](./017_topic-17-programming-languages.md)
+[← Previous: FND-15 — Memory and Storage](./015_memory-and-storage.md)  |  [Next: FND-17 — Programming Languages](./017_programming-languages.md)

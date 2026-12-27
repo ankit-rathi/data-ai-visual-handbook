@@ -15,4 +15,4 @@ The authoring blueprint for this concept is available at [FND-11 — Metadata](.
 
 ---
 
-[← Previous: FND-10 — Structured, Semi-Structured and Unstructured Data](./010_topic-10-structured-semi-structured-and-unstructured-data.md)  |  [Next: FND-12 — Schemas, Semantics and Vocabularies](./012_topic-12-schemas-semantics-and-vocabularies.md)
+[← Previous: FND-10 — Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md)  |  [Next: FND-12 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md)

@@ -15,4 +15,4 @@ image: ../assets/observation-and-measurement-v01.png
 
 ---
 
-[← Previous: FND-01 — Reality, Events and Observations](./001_topic-1-reality-events-and-observations.md)  |  [Next: FND-03 — Entities, Attributes and Relationships](./003_topic-3-entities-attributes-and-relationships.md)
+[← Previous: FND-01 — Reality, Events and Observations](./001_reality-events-and-observations.md)  |  [Next: FND-03 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md)
