@@ -65,6 +65,11 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 ## Project guide
 
+### Repository-wide audits
+
+- [Pass 1 — Repository inventory and governance audit](pilot/PASS_1_REPOSITORY_AUDIT.md)
+- [Pass 2 — Learning architecture audit](pilot/PASS_2_LEARNING_ARCHITECTURE_AUDIT.md)
+
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
