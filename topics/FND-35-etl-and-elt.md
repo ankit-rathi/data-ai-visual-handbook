@@ -7,7 +7,7 @@
 **Next concept:** FND-36 — Batch Processing  
 **Required visual header label:** `WORKING WITH DATA • FND-35`  
 **Planned image:** `assets/etl-and-elt-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ ELT is not automatically better because storage is cheap; ETL is not obsolete. P
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** ETL transforms data before loading it into the target; ELT loads data first and transforms it within the target environment.
+**One idea the image should teach:** ETL and ELT differ in where transformation occurs relative to loading into the target.
 
-**Main visual:** Parallel side-by-side flows with the same source and target, moving the transformation block before or after loading.
+**Main visual:** Two parallel flows use the same sales source and intended target. ETL: Extract → Transform → Load, with transformation before target. ELT: Extract → Load → Transform, with transformation inside target environment. Keep source and final result identical so placement is the comparison. Do not imply either pattern is universally better or that ELT means ungoverned raw data.
 
-**Natural reading path:** Parallel side-by-side flows with the same source and target, moving the transformation block before or after loading.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-35. Use only labels needed to explain the example.
 
-**Takeaway:** ETL transforms data before loading it into the target; ELT loads data first and transforms it within the target environment.
+**Takeaway:** ETL transforms before loading; ELT loads before transforming. Neither is universally better.
 
-**What must not be implied:** ELT is not automatically better because storage is cheap; ETL is not obsolete. Privacy, latency, cost, data volume, skills and platform capabilities influence choice.
+**What must not be implied:** ETL and ELT are patterns, not product categories or mutually exclusive architectures; real systems may combine them.
 
-**What to omit:** Batch/streaming details, orchestration, vendor stacks and rigid medallion architecture.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-35.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
