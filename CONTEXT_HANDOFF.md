@@ -18,6 +18,8 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Review the previous and next topic blueprints for continuity, overlap and repetition.
 - Use the reusable prompt in templates/VISUAL_NOTE_PROMPT.md. Do not invent missing blueprint content.
 - A correctly named PNG manually uploaded to `assets/` is author-approved; no separate approval message is required.
+- Editorial authoring proceeds in coherent batches of roughly 6–10 consecutive concepts (not a quota); review each complete batch for internal coherence before moving to the next Part.
+- Draft teaching and visual briefs are not author-approved. Do not generate images until the book-wide visual production gates in `VISUAL_PRODUCTION_PLAN.md` pass.
 - Every uploaded visual note must be displayed through a reader-facing Markdown page under `pages/`, with links to the Table of Contents, previous concept and next concept.
 - README.md is the Table of Contents; it links to concept Markdown pages, never directly to raw PNGs.
 - Keep `topics/`, `pages/` and `assets/` as sibling folders at repository root.
@@ -29,12 +31,12 @@ Read `pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md` before producing or revising
 
 Current first-eight decisions: retain FND-02 v01 and FND-04 v01; prefer FND-01 v02, FND-05 v02 and FND-06 v02; simplify FND-03; regenerate FND-07 and FND-08. Existing uploaded images remain author-approved. Do not delete or overwrite them; add a newly approved revision with the next version number.
 
-Part 2 header convention remains unresolved. Do not invent a label for FND-13 onward; resolve it in `PROJECT_BIBLE.md` before generating Part 2 images.
+Part 2 header convention is confirmed as `COMPUTERS & SOFTWARE • FND-XX` in `PROJECT_BIBLE.md`.
 
-## Current reader pages and topic blueprints — FND-01 to FND-17
-Reader-facing pages exist for FND-01 to FND-17. FND-01 to FND-08 have approved PNGs in `assets/`. FND-09 to FND-12 have blueprints and reader pages; visual notes await upload. FND-13 to FND-17 now have blueprints and reader pages; visual notes await author review and later generation.
+## Current reader pages and topic blueprints — FND-01 to FND-26
+Reader-facing pages exist for FND-01 to FND-18. FND-01 to FND-08 have approved PNGs in `assets/`. FND-09 to FND-17 have blueprints and reader pages; visual notes await their respective review and production gates. FND-18 teaching and visual brief are author-approved; its image has not been generated. FND-19 to FND-26 have draft teaching blueprints and visual briefs prepared in Pass 7; the batch awaits integrated author review and no images have been generated.
 
 Review adjacent concepts as a connected teaching sequence. Each concept should have one clear home; avoid repeating earlier lessons or teaching later concepts prematurely.
 
 ## Following concept
-The next concept is **FND-18 — Algorithms**. Its position in the learning architecture is established; create its topic blueprint and reader page only after checking the surrounding concepts and project standards.
+The next concept awaiting author review is **FND-19 — Data Structures**, followed by the remainder of the Part 2 completion batch (FND-20 to FND-26). Review Pass 7 as one connected learning sequence before beginning FND-27. The canonical architecture and existing navigation links remain authoritative.
