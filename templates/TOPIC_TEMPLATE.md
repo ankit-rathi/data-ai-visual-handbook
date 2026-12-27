@@ -71,7 +71,7 @@ These are prompts, not five mandatory page sections. Address only what is releva
 
 ## Files
 - Blueprint: `topics/[topic-id]-[slug].md`
-- Reader page: `pages/[slug].md`
+- Reader page: `pages/[three-digit-position]_[slug].md (for example, `pages/018_algorithms.md` or `pages/112_human-centred-ai-applications-and-interaction.md`)`
 - Approved image: `assets/[slug]-v01.png`
 
 **Approval rule:** Only a correctly named PNG manually uploaded to `assets/` is treated as author-approved. Preserve earlier approved versions; use the next version number for a revision.
