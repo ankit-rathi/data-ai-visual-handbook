@@ -1,7 +1,9 @@
 ---
 topic_id: FND-37
 title: "Streaming, Events and Change Data Capture"
-visual_status: uploaded-author-approved
+page_status: published
+visual_status: author-approved
+image: ../assets/streaming-events-and-change-data-capture-v01.png
 blueprint: ../topics/FND-37-streaming-events-and-change-data-capture.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -11,7 +13,7 @@ visual_brief_status: author-approved
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-37 — Streaming, Events and Change Data Capture](../assets/streaming-events-and-change-data-capture-v01.png)
+![Streaming, Events and Change Data Capture — approved visual note](../assets/streaming-events-and-change-data-capture-v01.png)
 
 An **event** is a record of something that happened. Events can be emitted by applications or captured from existing systems. **Streaming** handles an ongoing flow of events as they arrive. **Change data capture (CDC)** is one way to identify changes in a source database and make those changes available as events.
 
@@ -43,4 +45,4 @@ An application can emit business events directly into a stream. A separate CDC p
 
 ---
 
-[← Previous: FND-36 — Batch Processing](../topics/FND-36-batch-processing.md) | [Next: FND-38 — Data Pipelines and Orchestration](../topics/FND-38-data-pipelines-and-orchestration.md) | [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-36 — Batch Processing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-38 — Data Pipelines and Orchestration](../KNOWLEDGE_ARCHITECTURE.md)
