@@ -31,7 +31,6 @@ Every later step—from measuring and recording to interpreting data—begins wi
 
 **Remember:** The world is bigger than what any one of us observes.
 
-[Read the topic blueprint](../topics/FND-01-reality-events-and-observations.md).
 
 ---
 
