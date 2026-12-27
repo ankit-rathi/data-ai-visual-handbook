@@ -36,7 +36,6 @@ Recording makes it possible to revisit information after the original event or o
 
 **Remember:** Data are what we record about the world—not the world itself.
 
-[Read the topic blueprint](../topics/FND-04-data.md).
 
 ---
 
