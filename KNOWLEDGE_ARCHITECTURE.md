@@ -13,9 +13,10 @@ A page explains the idea, why it matters, how it works, one useful example, and 
 
 ## The learning journey
 
-The book has nine parts. Read them in order. The four mathematical-foundation concepts sit inside Part 5 as a deliberate bridge from analytics to probability and machine learning.
+The book has nine parts. Read them in order. The four mathematical-foundation concepts sit inside Part 5 as a deliberate bridge from analytics to probability and machine learning. Each Part also has an opening overview and a closing recap; these are learning pages, not additional concepts. Their status is tracked in [the Part-page index](parts/README.md).
 
 ### Part 1 — Understanding the world and data
+[Part 1 overview](parts/part-01-overview.md) · [Part 1 recap](parts/part-01-recap.md) *(editorial drafts)*
 1. Reality, events and observations
 2. Observation and measurement
 3. Entities, attributes and relationships
