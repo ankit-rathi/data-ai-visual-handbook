@@ -1,0 +1,62 @@
+# Book Page Register
+
+This is the inventory and status index for non-concept publication pages and book-wide designed surfaces. It complements, and does not replace, the canonical concept sequence in [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md).
+
+Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_SYSTEM.md). Use [the page blueprint template](../templates/BOOK_PAGE_TEMPLATE.md) for each item. Concept pages and Part pages remain in their existing directories; link them here as inventory coverage is completed.
+
+## Status vocabulary
+
+- **Planned:** purpose and inclusion are not yet fully briefed.
+- **Content draft:** content blueprint/copy is in progress.
+- **Editorially approved:** author accepted the content.
+- **Brief approved:** visual/layout brief and identity treatment accepted.
+- **Production-ready:** all applicable inputs and dependencies pass the relevant gate.
+- **Design candidate:** a draft design exists; not approved.
+- **Proofing:** design is being checked in intended output context.
+- **Author-approved:** final page treatment accepted.
+- **Published:** integrated into final publication files.
+- **Omitted:** deliberately excluded, with rationale recorded.
+
+## Front matter and publication identity
+
+| ID | Page / element | Current status | Notes |
+|---|---|---|---|
+| BM-COVER-01 | Front cover | Planned | Cover concept may be explored early; final copy and technical production depend on format/publisher. |
+| BM-COVER-02 | Spine | Planned | Applicability and dimensions depend on final binding/page thickness. |
+| BM-COVER-03 | Back cover | Planned | Final copy, barcode/ISBN area and publisher details require verified inputs. |
+| BM-FRONT-01 | Half-title | Planned | Optional; decide against final format. |
+| BM-FRONT-02 | Title page | Planned | Exact title, author and imprint to be confirmed. |
+| BM-FRONT-03 | Copyright/publication information | Planned | Legal text, ISBN, edition and publisher details must be verified, never invented. |
+| BM-FRONT-04 | Dedication / epigraph | Planned | Optional; author decision/content required. |
+| BM-FRONT-05 | Preface | Planned | Author voice; scope, motivation, audience and limits. |
+| BM-FRONT-06 | How to use this book | Planned | Explain learning sequence and visual-note/companion-page relationship. |
+| BM-FRONT-07 | Book overview / learning journey | Planned | Whole-book orientation aligned to final architecture. |
+| BM-FRONT-08 | Publication table of contents | Planned | Finalise from complete approved page inventory and pagination. |
+| BM-FRONT-09 | Acknowledgements | Planned | Optional; author-provided content. |
+
+## Main body coverage
+
+| Page family | Inventory source | Current status |
+|---|---|---|
+| Part overview and recap pages | [parts/README.md](../parts/README.md) | Part 1 author-approved; Part 2 drafts prepared; remaining Parts planned. |
+| Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | In progress; 132 concepts in architecture, not all blueprints/pages complete. |
+| Section dividers / transitions | To be identified only if needed | Not yet justified; no filler pages planned. |
+
+## Back matter
+
+| ID | Page / element | Current status | Notes |
+|---|---|---|---|
+| BM-BACK-01 | Whole-book concluding recap | Planned | Final synthesis across all Parts; write after full content is stable. |
+| BM-BACK-02 | Glossary | Planned | Decide based on retrieval value and terminology audit. |
+| BM-BACK-03 | References / further reading | Planned | Verify sources and distinguish relied-upon sources from recommendations. |
+| BM-BACK-04 | Index | Planned | Optional; assess reader value, length, format and production cost. |
+| BM-BACK-05 | About the author | Planned | Accurate, relevant, author-approved biography. |
+| BM-BACK-06 | Colophon / production note | Planned | Optional; only if useful and facts are known. |
+| BM-BACK-07 | Final closing page | Planned | Optional; avoid duplicating whole-book conclusion. |
+
+## Decisions and next actions
+
+- No final page count or pagination is fixed yet.
+- Optional elements must be explicitly included or marked omitted with rationale.
+- Final TOC, page numbers, cover/spine specifications and print metadata depend on final format and publisher inputs.
+- Next: maintain Part overview/recap completion within Passes 3–14; complete publication-level pages and full integration in Pass 15.
