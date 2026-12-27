@@ -16,7 +16,7 @@ A page explains the idea, why it matters, how it works, one useful example, and 
 The book has nine parts. Read them in order. The four mathematical-foundation concepts sit inside Part 5 as a deliberate bridge from analytics to probability and machine learning. Each Part also has an opening overview and a closing recap; these are learning pages, not additional concepts. Their status is tracked in [the Part-page index](parts/README.md).
 
 ### Part 1 — Understanding the world and data
-[Part 1 overview](parts/part-01-overview.md) · [Part 1 recap](parts/part-01-recap.md) *(editorial drafts)*
+[Part 1 overview](parts/part-01-overview.md) · [Part 1 recap](parts/part-01-recap.md) *(author-approved)*
 1. Reality, events and observations
 2. Observation and measurement
 3. Entities, attributes and relationships
@@ -31,7 +31,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 12. Schemas, semantics and vocabularies
 
 ### Part 2 — Understanding computers and software
-[Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(editorial drafts)*
+[Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(author-approved)*
 13. Bits, bytes and binary
 14. Computer hardware
 15. Memory and storage
@@ -48,6 +48,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 26. Identity, authentication and authorisation
 
 ### Part 3 — Working with data
+[Part 3 overview](parts/part-03-overview.md) · [Part 3 recap](parts/part-03-recap.md) *(editorial drafts)*
 27. Files and object storage
 28. Databases and database management systems
 29. Data modelling
