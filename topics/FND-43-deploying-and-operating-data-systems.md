@@ -7,7 +7,7 @@
 **Next concept:** FND-44 — Data Architecture  
 **Required visual header label:** `WORKING WITH DATA • FND-43`  
 **Planned image:** `assets/deploying-and-operating-data-systems-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,27 @@ A successful deployment does not prove the data is fit for use. A green job does
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Deploying a data system makes a tested configuration available for real use; operating it keeps data delivery dependable through monitoring, incident response, maintenance and controlled change.
+**One idea the image should teach:** Deployment releases a tested version into real use; operations keep the live service dependable and respond as conditions change.
 
-**Main visual:** A lifecycle loop: prepare → release → run → observe → respond/recover → improve, with separate service-health and data-quality evidence lanes.
+**Main visual:** A lifecycle: prepare and version a tested release → deploy → run → observe → respond/recover → improve and release a controlled change. Beneath “observe”, show two distinct signal lanes:
+- Service/system health: availability, latency, failed jobs, resource use.
+- Data/service outcomes: freshness, completeness, expected delivery and consumer impact.
+A source delay creates a missed delivery; the operator investigates, communicates impact, recovers safely and records learning before the next controlled change.
 
-**Natural reading path:** A lifecycle loop: prepare → release → run → observe → respond/recover → improve, with separate service-health and data-quality evidence lanes.
+**Natural reading path:** Release → live operation → signals → incident response/recovery → controlled improvement.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Release/version, deploy, run, monitor, incident, recover, improve. Include the exact title and `WORKING WITH DATA • FND-43`.
 
-**Takeaway:** Deploying a data system makes a tested configuration available for real use; operating it keeps data delivery dependable through monitoring, incident response, maintenance and controlled change.
+**Takeaway:** Deployment starts production use; operation is the continuing responsibility for dependable service and safe change.
 
-**What must not be implied:** A successful deployment does not prove the data is fit for use. A green job does not prove completeness or correctness. Monitoring detects signals; it does not automatically diagnose or resolve every issue.
+**What must not be implied:** A successful deployment or green job does not prove data correctness or fitness for use. Monitoring detects signals but does not automatically diagnose or resolve issues. Testing (FND-42) checks defined expectations; operational monitoring watches a running service. Detailed data quality and data observability concepts are developed in Part 4.
 
-**What to omit:** Cloud provider instructions, CI/CD tool syntax, detailed SRE metrics and data governance catalogue.
+**What to omit:** Cloud-provider instructions, CI/CD syntax, detailed SRE metric catalogues, governance frameworks and vendor runbooks.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** One readable operational lifecycle with two clearly separated evidence lanes. Do not let the diagram become an exhaustive operations checklist.
+
 
 ## Companion reader page
 
@@ -97,14 +101,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group C. FND-42 tests defined expectations; FND-43 releases and operates the live system. It distinguishes system health from data/service outcomes and prepares for Part 4's broader ownership, quality and observability topics without reteaching them.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-43`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
