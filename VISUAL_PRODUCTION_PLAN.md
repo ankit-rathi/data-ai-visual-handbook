@@ -229,3 +229,12 @@ Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its
 
 Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. Pass 8 integrated review and the final all-17-topic coherence review of Part 3, FND-27–FND-43, are complete; Part 3 is editorially closed. The next editorial sequence is Part 4, beginning at FND-44. Continue the editorial-first workflow and run isolated visual evaluation pilots in parallel. Do not block teaching and visual-brief authoring on image generation; do not confuse topic-level pilot approval with book-wide production release.
 
+
+
+## Whole-publication page production
+
+This plan applies beyond concept illustrations. Every reader-facing page and designed publication surface must be registered and pass the relevant stages of the [Book-Wide Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md). Concept pages continue to use teaching blueprints, visual briefs, visual identity and the existing illustration gates. Non-concept pages use fit-for-purpose content blueprints and visual/layout briefs.
+
+For every page family, the production record must cover purpose, content, dependencies, visual hierarchy/layout, identity treatment, technical requirements, approval and proof status. Cover/spine/back-cover work additionally requires verified publication metadata and actual print specifications. Preface, book overview and how-to-use pages must be checked against the book that is actually being produced. The publication TOC and whole-book concluding recap remain provisional until the complete page inventory and content are stable.
+
+The existing visual-note pilot and production-release gates remain in force for concept artwork. They do not automatically authorise cover or other publication design. Each page family has its own readiness and proof requirements; no print-ready claim is made before final publisher specifications and proof review.
