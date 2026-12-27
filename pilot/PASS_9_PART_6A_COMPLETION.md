@@ -1,7 +1,7 @@
 # Pass 9 — Part 6A: Machine Learning Foundations
 
 **Date:** 27 December 2026  
-**Status:** Editorial drafts prepared; awaiting author review.  
+**Status:** Editorial drafts prepared; FND-84 individually author-approved; FND-76–83 still await author review.  
 **Scope:** FND-76–84.  
 **Author checkpoint:** Pass 8 accepted; its topic blueprints and Part 5 overview/recap are now author-approved.  
 **Architecture:** Canonical order and IDs preserved.
@@ -59,7 +59,7 @@ The nine blueprints apply the project's governing principles:
 
 ## 5. Open items and production gates
 
-1. Author review of FND-76–84 as a connected sequence.
+1. Author review of FND-76–83 as a connected sequence. FND-84 has been individually approved by the author; this does not constitute acceptance of the complete Pass 9 batch.
 2. Part 6 series label remains unconfirmed in PROJECT_BIBLE.md. Do not invent one.
 3. No image generation or reader-page creation in this pass.
 4. Part 6 overview/recap are deferred to Pass 10 after FND-85–93.
@@ -67,4 +67,4 @@ The nine blueprints apply the project's governing principles:
 
 ## 6. Next step
 
-Review FND-76–84, especially the distinction between supervised, unsupervised and reinforcement learning; the roles of train/validation/test data; the model–loss–training progression; and the distinction between generalisation, overfitting and distribution shift. After the author checkpoint, proceed to Pass 10 — Part 6B (FND-85–93), then complete the Part 6 overview and recap.
+Review FND-76–83, especially the distinction between supervised, unsupervised and reinforcement learning; the roles of train/validation/test data; the model–loss–training progression; and the distinction between generalisation, overfitting and distribution shift. After the author checkpoint, proceed to Pass 10 — Part 6B (FND-85–93), then complete the Part 6 overview and recap.
