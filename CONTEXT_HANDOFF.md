@@ -77,7 +77,8 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 - Part 3 FND-27–43 teaching texts and visual briefs are author-approved following Pass 8 and its all-17-topic coherence review. FND-28 and FND-37 have published pages and approved visuals.
 - FND-111 and FND-112 teaching texts and visual briefs are author-approved. FND-112 has approved artwork and a published page; FND-111 does not yet have an image/page.
 - FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label remains unconfirmed, so visual production is blocked.
-- FND-58–67 are Pass 7 Part 5A drafts awaiting author review; the Part 5 series label is also unconfirmed.
+- FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is unconfirmed, so image generation remains blocked.
+- FND-68–75 are Pass 8 Part 5B editorial drafts awaiting author review. Part 5 overview/recap drafts are also awaiting review.
 - Book-wide production release remains **pending**. Evaluation-pilot eligibility is not permission for scaled production.
 
 ## Active work and next review
