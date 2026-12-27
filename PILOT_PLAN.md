@@ -1,51 +1,46 @@
-# Pilot
+# Original Data and Information pilot — historical record
 
 ## Purpose
-Test the book's basic promise: one concept, one useful explanation, one hand-drawn visual page.
 
-## First two pages
-1. **Data** — what data are and why we record it.
+The original pilot tested the book's promise: one concept, one useful explanation and one hand-drawn visual page. It established the value of pairing a central visual mental model with a fuller companion explanation.
+
+This file records the original Data/Information pilot. It is **not** the current production plan. Current workflow, release gates and next actions are governed by [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md).
+
+## Original pilot concepts
+
+1. **Data** — what data are and why we record them.
 2. **Information** — how data are interpreted in context to answer a question.
 
-Use the same simple transaction example across both pages where useful. Page 2 must add interpretation; it must not repeat Page 1.
+The two concepts were intended to share a simple transaction example where useful, while ensuring that the Information page adds interpretation rather than repeating the Data lesson.
 
-## Method
-1. Review the concept and explanation in text.
-2. Review the page composition in text.
-3. Check the two pages together for gaps and repetition.
-4. Finalise the prompt.
-5. Generate one image per page.
-6. Inspect each image once for accuracy and legibility.
+## Historical assets and page locations
 
-## Current status
-- The two page plans are approved in the pilot topic file.
-- The Data visual note is present as `assets/data-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/data.md`.
-- The Information visual note is present as `assets/information-v01.png`; its manual upload is author approval. Its reader-facing page is `pages/information.md`.
-- Only author-approved PNGs belong in `assets/`. A correctly named manual upload is author approval. Each image is displayed through its Markdown reader page in `pages/`.
+The original pilot artwork remains preserved:
+- Data: [assets/data-v01.png](assets/data-v01.png)
+- Information: [assets/information-v01.png](assets/information-v01.png)
 
-## Next
-Review the two existing reader pages (`pages/data.md` and `pages/information.md`) as one learning experience. Confirm the images and navigation are legible and consistent.
+The current reader pages use the canonical numbered naming convention:
+- [FND-04 — Data](pages/004_data.md)
+- [FND-05 — Information](pages/005_information.md)
 
+Older unnumbered paths such as `pages/data.md` and `pages/information.md` are obsolete and must not be recreated.
 
-## Learning from the first visual-note audit
+## Lessons retained
 
-The audit of the uploaded first-eight concept notes established that the visual note and companion reader page have complementary jobs: the image teaches the central mental model; the Markdown page carries fuller nuance, qualifications and secondary examples.
+The first-eight visual-note audit established that the visual note and companion reader page have complementary jobs:
+- The image teaches the central mental model.
+- The Markdown page carries fuller nuance, qualifications and secondary examples.
 
-Preferred existing versions and revisions are recorded in `pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md`. FND-04 v01 is the primary benchmark. FND-02 v01 is a strong example of teaching a distinction. FND-05 v02 is a strong example of a clear question-to-interpretation sequence.
+Preferred existing versions and revision decisions are recorded in [VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md). Do not regenerate strong pages for cosmetic reasons. Preserve uploaded approved assets and use a new version number for any newly approved revision.
 
-Do not regenerate strong pages for cosmetic reasons. Preserve uploaded approved assets and use a new version number for any newly approved revision.
+## Current governing workflow
 
+The book-wide production sequence is defined in [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md). The original pilot and first-eight audit remain useful historical evidence, but they do not release scaled image production.
 
-## Book-wide production strategy — supersedes earlier immediate-next-step wording
-
-The original Data/Information pilot and the first-eight visual audit remain valid historical work. Their approved assets and decisions are preserved. They do not remove the need for a fresh, representative pilot of the consolidated production standard before scaling the remaining image work.
-
-The current production sequence is governed by [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md):
-1. Complete and approve the teaching blueprints across the learning architecture.
-2. Complete all topic visual briefs and confirmed series identities.
-3. Conduct a cross-book audit of content, briefs, terminology, sequence and visual consistency.
-4. Freeze a versioned shared visual identity and reusable prompt.
-5. Generate a small representative pilot spanning different kinds of concepts.
-6. Refine and author-approve the standard; then generate in controlled batches.
-
-Previously approved topic briefs (including FND-18, FND-111 and FND-112) remain approved at the topic level. Their earlier image-generation authorisation is subject to this book-wide release gate and should not be interpreted as an instruction to generate immediately. Continue sequential text authoring while the visual system is prepared. Do not alter the nine-part learning architecture, topic IDs, existing TOC links or approved assets as part of this production-method change.
+The governing principles remain:
+- Complete teaching text before visual briefs.
+- Review concepts in sequence and against neighbouring topics.
+- Freeze the shared visual identity and prompt only after representative evaluation.
+- Keep evaluation candidates outside `assets/` until author approval.
+- Preserve approved images and create a new version for an approved revision.
+- Continue editorial authoring in parallel with isolated visual evaluation.
