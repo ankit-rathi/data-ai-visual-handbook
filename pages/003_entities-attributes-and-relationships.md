@@ -31,7 +31,6 @@ Before information can be organised consistently, we need to be clear about the 
 
 **Remember:** Entities are the things; attributes describe them; relationships connect them.
 
-[Read the topic blueprint](../topics/FND-03-entities-attributes-and-relationships.md).
 
 ---
 
