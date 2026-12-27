@@ -14,8 +14,8 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 1 — Understanding the world and data | Author-approved | Author-approved | Author accepted the Pass 2 review and Part 1 overview/recap drafts. |
 | 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
-| 4 — Organising and managing data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author on 27 December 2026. |
-| 5 — Learning from data and making decisions | Author-approved | Author-approved | Pass 8 FND-68–75 and overview/recap accepted by the author on 27 December 2026. Part 5 series label remains unconfirmed; visual production is blocked. |
+| 4 — Organising data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author; visual label `ORGANISING DATA • FND-XX` confirmed. |
+| 5 — Learning from data | Author-approved | Author-approved | Pass 8 FND-68–75 and overview/recap accepted by the author; visual label `LEARNING FROM DATA • FND-XX` confirmed. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
@@ -54,7 +54,7 @@ These 18 Part-level pages are one component of the complete publication. Their p
 - [Part 4 overview](part-04-overview.md)
 - [Part 4 recap](part-04-recap.md)
 
-Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs are author-approved. Visual production for Part 4 remains blocked until its series label is confirmed centrally in the Project Bible.
+Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs are author-approved. The Part 4 label is confirmed centrally in the Project Bible; the selected FND-44/FND-54 evaluation topics are eligible for evaluation-only generation.
 
 - [Pass 5 — Part 4A blueprints](../pilot/PASS_5_PART_4A_BLUEPRINTS.md)
 
@@ -65,11 +65,11 @@ Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs 
 - [Pass 7 — Part 5A blueprints](../pilot/PASS_7_PART_5A_COMPLETION.md) — author-approved for editorial content and visual direction
 - [Pass 8 — Part 5B completion](../pilot/PASS_8_PART_5B_COMPLETION.md) — author-approved
 
-The Part 5 series label remains unconfirmed. No Part 5 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
+The Part 5 label is confirmed centrally in PROJECT_BIBLE.md; selected topics FND-64/FND-74 are eligible for evaluation-only generation.
 
 ## Part 6 — editorial drafts
 
 - [Pass 9 — Part 6A blueprints](../pilot/PASS_9_PART_6A_COMPLETION.md) — FND-76–84 drafts awaiting author review
 - [VCA-03 — Vision & Coherence Audit](../pilot/VISION_COHERENCE_AUDIT_03.md)
 
-The Part 6 series label is unconfirmed. No Part 6 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
+The Part 6 label is confirmed centrally in PROJECT_BIBLE.md. FND-84 is eligible for evaluation-only generation; Pass 9 editorial review remains a separate approval gate.
