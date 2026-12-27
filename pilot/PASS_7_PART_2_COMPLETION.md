@@ -1,7 +1,7 @@
 # Pass 7 — Part 2 Completion Draft: FND-19 to FND-26
 
 **Date:** 27 December 2026  
-**Status:** Draft batch prepared for integrated author review. FND-25 was subsequently approved for an isolated evaluation pilot and its v01 artwork was uploaded and author-approved; FND-19–24 and FND-26 remain pending integrated review. This exception does not approve the full batch.  
+**Status:** Integrated editorial review complete. FND-19–FND-26 teaching texts and visual briefs are author-approved. FND-25 has uploaded, author-approved v01 artwork and a reader page. The other seven topics are eligible for isolated evaluation-pilot generation; book-wide production release remains pending.  
 **Scope:** Complete the remaining eight concepts in Part 2, using the canonical sequence in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Why this batch
@@ -24,6 +24,44 @@ The batch closes Part 2 at FND-26. Do not begin Part 3 blueprints until this bat
 | FND-26 Identity, Authentication and Authorisation | Actor identity, verification and permission | Keep distinct from broader security, privacy and agent permissions |
 
 Each blueprint includes a teaching draft, boundaries, neighbouring-topic distinctions, a complete concept-specific visual brief, companion-page intent and review status.
+
+## Integrated review outcome
+
+**Decision:** Pass 7 is complete. The eight-topic sequence is coherent and no changes to `KNOWLEDGE_ARCHITECTURE.md` are required.
+
+The progression is:
+- **FND-19–20:** organise data for computation, then combine computational building blocks into software capabilities.
+- **FND-21–23:** connect devices through networks and protocols, define software interaction through APIs, then explain cooperation and partial failure across computers.
+- **FND-24–25:** explain how computing resources are provided, then compare application packaging and managed execution abstractions.
+- **FND-26:** establish identity, authentication, authorisation and least privilege before the reader encounters files and data systems in Part 3.
+
+### Topic decisions
+
+| Topic | Integrated decision | Key review finding |
+|---|---|---|
+| FND-19 Data Structures | Approved | Complements algorithms; examples distinguish sequence and key-based lookup without becoming a catalogue or database lesson. |
+| FND-20 Software, Applications and Services | Approved | Application and service are explained as overlapping software roles, not mutually exclusive product types. |
+| FND-21 Networks, the Internet and Protocols | Approved | Internet/web and protocol/API boundaries are clear; examples stay conceptual rather than becoming network engineering. |
+| FND-22 APIs and Interfaces | Approved | Software contract is distinct from network protocol, service and later data contract. |
+| FND-23 Distributed Systems and Failure | Approved | Partial failure and timeout uncertainty are central; advanced distributed algorithms remain out of scope. |
+| FND-24 Cloud Computing | Approved | Cloud is a resource-provisioning model, not a synonym for the internet or distributed systems; provider/customer responsibilities are balanced. |
+| FND-25 Containers and Serverless Computing | Approved; image uploaded | Existing evaluation image and reader page retained; no teaching re-opened. |
+| FND-26 Identity, Authentication and Authorisation | Approved | Clarified identification (claiming an identity) separately from authentication (verifying the claim) and authorisation (deciding permitted actions). |
+
+### Cross-topic findings
+
+- The Maple/garden examples are used as continuity where useful, not as a compulsory motif. The photo-service example in distributed systems provides contrast rather than unnecessary repetition.
+- Visual briefs deliberately vary: shared-record comparison, application/service interaction, network journey, API boundary, partial-failure system, provider/customer resource model and access-decision flow.
+- No topic requires a new concept, split, merge, reorder or change to the canonical Table of Contents.
+- FND-26 is the appropriate close to Part 2: it introduces the access concepts needed by Part 3 without taking over the security, privacy or agent-permission lessons assigned later.
+
+### Visual evaluation candidates
+
+The following two topics are selected as the next Part 2 evaluation candidates because they test different visual demands from the existing FND-25 comparison:
+- **FND-19 — Data Structures:** abstract/relational contrast using the same records in different arrangements.
+- **FND-23 — Distributed Systems and Failure:** multi-component system with a clear partial-failure state.
+
+Generate these in `EVALUATION PILOT` mode only, using the current Project Bible and reusable prompt. Do not upload candidates to `assets/` until the author has reviewed and accepted them. FND-20, FND-21, FND-22, FND-24 and FND-26 remain approved in the editorial pool for later representative selection.
 
 ## Integrated review questions
 
@@ -48,13 +86,14 @@ The exact palette values, lettering treatment and any additional global craft ch
 
 ## Approval and production status
 
-- FND-19–24 and FND-26 teaching texts and visual briefs: draft; author approval pending.
-- FND-25 teaching text and visual brief: approved for evaluation pilot; v01 artwork uploaded and author-approved. This does not constitute batch or book-wide production approval.
-- Part 2 series label: already confirmed; no change proposed.
-- Images: FND-25 v01 uploaded and author-approved after its isolated evaluation; no other images authorised by this pass.
-- Reader-facing pages: FND-25 page created; remaining pages should follow their individual teaching and visual approvals.
+- FND-19–FND-24 and FND-26 teaching texts and visual briefs: author-approved after integrated review; eligible for isolated evaluation pilots.
+- FND-25 teaching text and visual brief: author-approved; v01 artwork uploaded and author-approved; reader page created.
+- Part 2 series label: confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
+- Images: FND-25 v01 is the only Part 2 image currently uploaded and author-approved. FND-19 and FND-23 are selected as the next evaluation candidates; no images have been generated by this review.
+- Reader-facing pages: FND-25 exists; create the other Part 2 reader pages after their images are uploaded.
 - Knowledge architecture: unchanged; no TOC or navigation links changed.
+- Book-wide production release: pending the wider production-readiness and pilot gates.
 
 ## Next action
 
-Review the eight blueprints as one batch. Record requested changes at the narrowest correct scope (global, series-level or concept-level). Update affected drafts and re-check the whole Part 2 sequence before marking any teaching text or visual brief approved. Once the batch is accepted, continue with FND-27 in Part 3.
+Pass 7 is complete. Proceed with the selected FND-19 and FND-23 evaluation pilots while beginning Pass 8's integrated Part 3 review. The FND-25 image remains an approved evaluation example; this does not release book-wide production.
