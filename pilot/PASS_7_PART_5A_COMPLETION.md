@@ -1,7 +1,7 @@
 # Pass 7 — Part 5A: Analytics, Measurement and Mathematical Foundations
 
 **Date:** 27 December 2026  
-**Status:** Editorial drafts prepared; awaiting author review.  
+**Status:** Complete — teaching text and visual direction author-approved on 27 December 2026; image production remains blocked pending the Part 5 series label.  
 **Scope:** FND-58–67.  
 **Previous checkpoint:** Pass 6 and Part 4 overview/recap author-approved.  
 **Architecture:** Canonical order and IDs preserved.
@@ -21,7 +21,7 @@
 | [FND-66 — Distributions](../topics/FND-66-distributions.md) | How probability or observed frequency is spread over possible values. |
 | [FND-67 — Sampling](../topics/FND-67-sampling.md) | Population, sample, selection methods, representativeness and sampling bias. |
 
-Each blueprint includes its teaching responsibility, beginner explanation, purpose, example, limits, conceptual completeness prompts, boundaries, prerequisites, sequence hand-off, visual brief and companion-page direction. Teaching text and visual briefs are drafts; no author approval or image-generation release is implied.
+Each blueprint includes its teaching responsibility, beginner explanation, purpose, example, limits, conceptual completeness prompts, boundaries, prerequisites, sequence hand-off, visual brief and companion-page direction. The author reviewed FND-58–67 as a connected sequence and approved their teaching text and concept-specific visual direction. This does not confirm the Part 5 series label or release image generation.
 
 ## 2. Learning progression and coherence
 
@@ -66,13 +66,13 @@ The batch follows the project principles:
 
 ## 5. Open items and gates
 
-1. Author review of FND-58–67 teaching text and visual briefs.
-2. Confirm the Part 5 series label centrally in `PROJECT_BIBLE.md`; until then, visual production remains blocked.
-3. After author review, integrate any requested changes and update topic approval states.
-4. Part 5 overview/recap are intentionally deferred to Pass 8, after FND-68–75 and the Part 5 sequence are complete.
-5. No reader pages or images are created in this pass.
-6. Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.md`.
+1. Part 5 series label remains to be confirmed centrally in PROJECT_BIBLE.md; image production remains blocked until then.
+2. No images or reader pages are created in this pass.
+3. Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.md`.
+
+
+
 
 ## 6. Next step
 
-Review FND-58–67 as a connected sequence, especially the mathematical-foundation bridge (FND-61–64), the distinction between probability and distributions, and sampling versus random assignment. After the author checkpoint, proceed to Pass 8 — Part 5B (FND-68–75), then complete the Part 5 overview and recap.
+Pass 7 is accepted. Pass 8 — Part 5B (FND-68–75) and the Part 5 overview/recap have now been prepared as editorial drafts; see PASS_8_PART_5B_COMPLETION.md.
