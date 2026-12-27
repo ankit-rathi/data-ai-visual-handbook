@@ -26,6 +26,8 @@ Confirmed series labels:
 | Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
 
 Use the exact topic identifier after the separator, such as `COMPUTERS & SOFTWARE • FND-18`. These labels establish a shared visual identity; they do not change topic titles, IDs or architecture.
+
+Series labels for Parts 4, 5, 6 and 9 have not yet been confirmed. Do not invent labels in future topic briefs or images. Confirm each part's label centrally in this Project Bible before approving its visual briefs or generating its images.
 2. **Concept title:** the full, exact topic title from the blueprint, clearly the largest text on the page.
 3. **Teaching visual:** the main illustration or diagram that explains the concept.
 4. **Supporting labels:** concise annotations placed close to what they explain.
@@ -175,7 +177,9 @@ AI can help research, explain, challenge and illustrate. The author decides what
 ## Format and file naming
 The working digital format is one 16:9 landscape PNG per page.
 
-A manually uploaded PNG in `assets/` using the correct topic filename is, by definition, author-approved. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
+A manually uploaded PNG in `assets/` using the correct topic filename is, by definition, author-approved.
+
+Reader-facing Markdown pages use the architecture's three-digit position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the exact `FND-XX` identifier. Do not use an unnumbered `pages/[slug].md` path. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
 `<topic-slug>-v01.png`
 
 Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
