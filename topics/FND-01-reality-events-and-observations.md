@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 1  
 **Planned image:** `assets/reality-events-and-observations-v03.png`  
-**Status:** Existing v01 and v02 visual notes are preserved and author-approved. v03 visual brief is author-approved for image generation; the v02 composition is the reference.
+**Status:** v01, v02 and v03 visual notes are present and author-approved. v03 is the selected image; its approved brief uses the v02 composition as the reference. Preserve all earlier versions.
 
 ## Purpose
 
@@ -97,15 +97,15 @@ Reality is not the same as our view of it. Events happen in the world; observati
 
 Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
-- **Next revision:** `reality-events-and-observations-v03.png`
-- **Path after approval:** `assets/reality-events-and-observations-v03.png`
+- **Selected image:** `reality-events-and-observations-v03.png`
+- **Selected asset:** `assets/reality-events-and-observations-v03.png` (uploaded and author-approved)
 - **Format:** PNG, landscape, exactly 16:9.
 - Preserve v01 and v02; upload v03 only after author approval.
 
 
 ## Approved v03 visual composition brief
 
-**Revision status:** Text brief approved for image generation on 26 December 2026. Use v02 as the composition base. Preserve v01 and v02; do not overwrite either asset.
+**Revision status:** The v03 visual brief was approved on 26 December 2026. Its corresponding PNG has since been uploaded and is author-approved. Use v02 as the composition reference; preserve v01 and v02.
 
 ### The one idea the image must teach
 
