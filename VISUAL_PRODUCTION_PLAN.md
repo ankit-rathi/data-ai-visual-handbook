@@ -90,31 +90,43 @@ Record each finding as **global**, **series-level**, **concept-level** or **prod
 
 ### Stage 5 — Representative pilot
 
-Run the representative pilot as a controlled series of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its own teaching-text, visual-brief and series-label review. The first candidate tests the workflow; it does not require the pilot to have already passed.
+Run a fresh representative pilot as a controlled set of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its teaching-text, visual-brief and exact series-label review.
 
-1. Start with one eligible, author-approved topic whose teaching text, visual brief and series label are confirmed. FND-18 Algorithms is an eligible first candidate. Generate it in **EVALUATION PILOT** mode using the provisional identity baseline.
-2. Inspect that candidate at full resolution, normal page size and thumbnail. Record issues and decisions; revise the provisional standards and prompt only after author review.
-3. Once the first candidate is satisfactory enough to test the wider identity, select two further approved concepts with different visual demands and generate them under the same revised provisional baseline.
+The original Data/Information pilot, first-eight image revisions and already-published images remain useful historical examples. They do **not** constitute the fresh representative pilot of the consolidated visual identity and prompt. In particular:
+- FND-18 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its known series-label defect must remain visible in any comparison.
+- FND-112 Human-Centred AI Applications and Interaction already has author-approved v01 artwork; do not regenerate it merely to fill a pilot role.
+- FND-25, FND-28 and FND-37 are also existing approved evaluation examples, not new evaluation candidates.
 
-The three-concept set should include:
-1. A process/decision concept with sequence, branches or repetition (FND-18 Algorithms is a suitable candidate).
-2. An abstract, relational or structural concept (choose from the completed blueprints; FND-19 Data Structures may be suitable if its teaching and brief are approved).
-3. A human-centred, generative-AI or system concept that tests a different part-series identity (FND-112 may be suitable).
+#### Proposed three-topic evaluation set
 
-The candidates are examples, not automatic approvals. Choose only concepts whose teaching and visual briefs are approved and whose exact series identities are confirmed. Avoid choosing three concepts that all test the same composition.
+The following set is recommended because all three topics have author-approved teaching text and visual briefs, their series labels are confirmed, no image has yet been generated for them, and together they test different visual demands and part identities:
 
-Use the same provisional identity and prompt revision for the three candidates in the final comparison set. These are evaluation candidates, not production assets. Do not create exploratory variations or use the pilot to reopen already-settled teaching unless an image exposes a genuine conceptual ambiguity.
+| Candidate | Visual demand | Why it is useful |
+|---|---|---|
+| **FND-38 — Data Pipelines and Orchestration** | Process/system with dependencies and controlled failure or retry | Tests a clear operational flow without becoming a tool diagram |
+| **FND-19 — Data Structures** | Abstract/relational comparison | Tests whether an abstract concept can be made concrete without a catalogue or code tutorial |
+| **FND-111 — Deploying and Operating Generative AI Systems** | Generative-AI system lifecycle; Part 7 identity | Tests a system lifecycle and a different confirmed part-series label |
 
-Inspect each at:
+This is a **proposed evaluation set**, not a claim that the author has already released image generation. Confirm the set and authorise the evaluation run before generating. If a candidate's approval status or series label changes, re-check it against the current blueprint first.
+
+#### Evaluation sequence
+
+1. Generate one selected candidate in **EVALUATION PILOT** mode using the provisional identity baseline. Do not use an existing approved asset as a reason to regenerate that topic.
+2. Inspect the candidate at full resolution, normal page size and thumbnail. Record issues and proposed identity refinements; do not unilaterally change the Project Bible.
+3. Generate the other two selected candidates under the same provisional identity and prompt revision.
+4. Compare all three candidates together and beside their previous/next concepts. Confirm that they look like one book without forcing the same composition.
+
+These are evaluation candidates, not production assets. Keep them outside `assets/` until the author has reviewed and accepted them. Use evaluation-only filenames; do not consume or reserve production asset version numbers.
+
+Inspect each candidate at:
 - **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text and technical details.
 - **Normal page size:** comfortable legibility, contrast, spacing and reading flow.
 - **Thumbnail:** immediate central idea, title hierarchy and dominant visual.
-- **Sequence view:** alongside previous/next concepts and as a three-image set, checking coherence without forced sameness.
+- **Sequence view:** beside previous/next concepts and as a three-image set, checking coherence without forced sameness.
 
-Also verify the companion reader page and navigation remain complementary and intact.
+Also verify the companion reader page and navigation remain complementary and intact. If no reader page exists yet, review the intended companion-page responsibilities in the blueprint rather than creating a premature published page.
 
-**Gate 4 passes when:** all three evaluation candidates satisfy the Project Bible's quality gates, the set demonstrates a coherent identity across different concept types, corrections are incorporated into the canonical standards, and the author explicitly accepts the pilot. The first candidate may be generated before Gate 4 passes because it is part of the evaluation process, not production.
-
+**Gate 4 passes when:** all three evaluation candidates satisfy the Project Bible's quality gates, the set demonstrates a coherent identity across different concept types and part labels, corrections are incorporated into the canonical standards, and the author explicitly accepts the pilot. These candidates test the production system; they do not release book-wide production by themselves.
 ### Stage 6 — Freeze and release the production standard
 
 Only after the representative pilot has passed and the author has accepted it:
