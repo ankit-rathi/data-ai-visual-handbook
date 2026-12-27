@@ -21,6 +21,7 @@ Confirmed series labels:
 |---|---|
 | Part 1 — Foundations | `FOUNDATIONS • FND-XX` |
 | Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` |
+| Part 3 — Working with data | `WORKING WITH DATA • FND-XX` |
 | Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
 | Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
 
