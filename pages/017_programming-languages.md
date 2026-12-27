@@ -1,18 +1,19 @@
 ---
 topic_id: FND-17
 title: "Programming Languages"
-visual_status: not-yet-uploaded
+page_status: editorial-placeholder
+visual_status: pending
 blueprint: ../topics/FND-17-programming-languages.md
 ---
 
 # FND-17 — Programming Languages
 
-[↑ Table of Contents](../README.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-<small>Visual note pending author-approved upload.</small>
+<small>Editorial placeholder — not yet a published reader page.</small>
 
-The authoring blueprint is available at [FND-17 — Programming Languages](../topics/FND-17-programming-languages.md). Once the final PNG is manually uploaded to `assets/programming-languages-v01.png`, this page will display it and its status will be updated to author-approved.
+This concept's teaching blueprint is available at [FND-17 — Programming Languages](../topics/FND-17-programming-languages.md). The reader-facing explanation and approved visual note will be added after the teaching text and visual brief have passed their review gates and the author-approved image is available.
 
 ---
 
-[← Previous: FND-16 — Operating Systems and Processes](./016_operating-systems-and-processes.md)  |  [Next: FND-18 — Algorithms](./018_algorithms.md)
+[← Previous: FND-16 — Operating Systems and Processes](./016_operating-systems-and-processes.md) | [Next: FND-18 — Algorithms](./018_algorithms.md)
