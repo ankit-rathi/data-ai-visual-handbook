@@ -54,7 +54,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 - Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
 - Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
 - Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
-- Part 4A FND-44–50 blueprints were drafted in Pass 5 and await author review; FND-51–57 and Part 5–7 FND-58–110 remain to be authored.
+- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 has drafted FND-51–57 and Part 4 overview/recap; these await author review. Part 5–7 FND-58–110 remain to be authored.
 - FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
 - Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
 - The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
@@ -68,8 +68,8 @@ If the image service/account is unavailable or rate-limited, record the deferred
 | **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Complete — author accepted |
 | **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Complete — author accepted |
 | **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Complete — author accepted |
-| **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Drafts prepared; author review pending — see [Pass 5 record](pilot/PASS_5_PART_4A_BLUEPRINTS.md) |
-| **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Pending |
+| **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Complete — author accepted; see [Pass 5 record](pilot/PASS_5_PART_4A_BLUEPRINTS.md) |
+| **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Drafts prepared; author review pending — see [Pass 6 record](pilot/PASS_6_PART_4B_COMPLETION.md) and [VCA-02](pilot/VISION_COHERENCE_AUDIT_02.md) |
 | **7 — Part 5A** | FND-58–67 | Topic blueprints and visual briefs | Pending |
 | **8 — Part 5B and closure** | FND-68–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Pending |
 | **9 — Part 6A** | FND-76–84 | Topic blueprints and visual briefs | Pending |
