@@ -11,9 +11,7 @@
 
 ## Purpose
 
-Non-relational databases use data models and access patterns beyond the traditional relational table model; different families optimise for different needs and trade-offs.
-
-This concept should give a beginner a usable mental model of the subject, show why it matters in a working data system and establish its boundaries with neighbouring concepts.
+Non-relational databases use data models and access patterns beyond the traditional relational table model. Different families organise data differently and suit different relationships, queries and operational constraints.
 
 ## Teaching responsibility
 
@@ -25,15 +23,26 @@ This concept should give a beginner a usable mental model of the subject, show w
 
 ## Core teaching
 
-Introduce document, key-value, wide-column and graph families by the shape of data and the operations they make natural. Explain flexible schemas as managed flexibility, not absence of structure. Selection depends on relationships, query patterns, consistency needs, scale, operational skill and constraints. Relational systems remain useful and often coexist with non-relational stores.
+Non-relational databases use models other than the traditional relational table model. The label covers several different families, not one common architecture. They are often chosen when a particular data shape or access pattern makes their model useful.
+
+- **Key-value:** stores a value under a key; useful when the main operation is retrieving a value by its key, such as looking up a session.
+- **Document:** stores records as documents with fields, often allowing nested or varying structures; useful for product records with differing attributes.
+- **Wide-column:** organises data into rows and flexible sets of columns grouped into column families; useful for particular large-scale, distributed access patterns.
+- **Graph:** represents entities as nodes and their connections as edges; useful when traversing relationships is central, such as social or route networks.
+
+These families differ in query capabilities, consistency and transaction support, scaling approaches, operational complexity and data modelling. Flexible schema does not mean no structure: applications and teams still need conventions and validation. Relational and non-relational systems commonly coexist, each serving workloads for which it is suitable.
 
 ### Worked example
 
-A product catalogue may fit document records; a session lookup may fit key-value access; a social network relationship query may fit a graph model.
+A shop might use a document model for product descriptions with category-specific attributes, a key-value store for short-lived shopping sessions, and a relational database for orders that need carefully managed relationships and transactions. These choices depend on workload and requirements, not a universal ranking.
 
 ### What to understand beyond the definition
 
-No family is universally faster or more scalable. 'NoSQL' is a broad umbrella, not one architecture; many systems support transactions or structured schemas in different ways.
+- No family is universally faster, cheaper or more scalable; performance depends on data, workload, design and implementation.
+- 'NoSQL' is an umbrella term, not one architecture, and does not mean 'no SQL' in every system.
+- Non-relational does not mean schema-free, transaction-free or inconsistent by definition.
+- Relational databases remain valuable and often coexist with non-relational stores.
+- Keep detailed SQL language and query teaching for FND-32.
 
 ## Essential limits and common confusion
 
@@ -66,23 +75,23 @@ No family is universally faster or more scalable. 'NoSQL' is a broad umbrella, n
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
-**One idea the image should teach:** Non-relational databases use data models and access patterns beyond the traditional relational table model; different families optimise for different needs and trade-offs.
+**One idea the image must teach:** Non-relational is an umbrella for different data models; choose a family by the shape of the data and the access pattern, not by a blanket claim that it is better.
 
-**Main visual:** A central 'choose by data shape and access pattern' branching into document, key-value, wide-column and graph examples, without ranking.
+**Main visual:** Place one central question—“What shape of data and access do we need?”—with four distinct model examples around it: key → value (session lookup); document with nested fields (product); wide row with grouped columns (time/device readings); graph nodes and edges (social connections). Keep each example recognisable and concise. A small footer can show that relational systems remain useful and may coexist.
 
-**Natural reading path:** A central 'choose by data shape and access pattern' branching into document, key-value, wide-column and graph examples, without ranking.
+**Natural reading path:** Workload need → data/access pattern → suitable model family, with trade-offs considered.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** KEY–VALUE, DOCUMENT, WIDE-COLUMN, GRAPH, DATA SHAPE, ACCESS PATTERN, TRADE-OFFS.
 
-**Takeaway:** Non-relational databases use data models and access patterns beyond the traditional relational table model; different families optimise for different needs and trade-offs.
+**Takeaway:** Non-relational databases are different models for different access patterns—not one replacement for relational databases.
 
-**What must not be implied:** No family is universally faster or more scalable. 'NoSQL' is a broad umbrella, not one architecture; many systems support transactions or structured schemas in different ways.
+**Must not imply:** All NoSQL systems are alike; any family is always faster or more scalable; flexible schema means no rules; relational databases are obsolete.
 
-**What to omit:** Vendor feature matrices, CAP theorem, database internals and claim that NoSQL replaces relational databases.
+**Omit:** Vendor logos, CAP theorem, detailed consistency models, database internals, benchmark rankings and exhaustive product comparisons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Four small, concrete model examples around one selection principle; avoid a feature-matrix poster.
 
 ## Companion reader page
 
@@ -97,14 +106,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved after integrated Pass 8 Group A review.
+- Architecture and boundary review: Passed against FND-27 through FND-31 as a connected sequence; no concept additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-31`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: To be created after the author uploads and approves the visual note.
+- Editorial approval date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+**Evaluation pilot authorised.** Generate only in `EVALUATION PILOT` mode using the approved teaching text, visual brief, current Project Bible and reusable prompt. Keep the candidate outside `assets/` until the author reviews and accepts it. This topic-level approval does not release book-wide production.
