@@ -1,4 +1,4 @@
-# Pass 7 — Part 2 Completion Draft: FND-19 to FND-26
+# Pass 7 — Part 2 Completion: FND-19 to FND-26
 
 **Date:** 27 December 2026  
 **Status:** Integrated editorial review complete. FND-19–FND-26 teaching texts and visual briefs are author-approved. FND-25 has uploaded, author-approved v01 artwork and a reader page. The other seven topics are eligible for isolated evaluation-pilot generation; book-wide production release remains pending.  
@@ -55,13 +55,13 @@ The progression is:
 - No topic requires a new concept, split, merge, reorder or change to the canonical Table of Contents.
 - FND-26 is the appropriate close to Part 2: it introduces the access concepts needed by Part 3 without taking over the security, privacy or agent-permission lessons assigned later.
 
-### Visual evaluation candidates
+### Visual evaluation candidates selected at the time of Pass 7
 
 The following two topics are selected as the next Part 2 evaluation candidates because they test different visual demands from the existing FND-25 comparison:
 - **FND-19 — Data Structures:** abstract/relational contrast using the same records in different arrangements.
 - **FND-23 — Distributed Systems and Failure:** multi-component system with a clear partial-failure state.
 
-Generate these in `EVALUATION PILOT` mode only, using the current Project Bible and reusable prompt. Do not upload candidates to `assets/` until the author has reviewed and accepted them. FND-20, FND-21, FND-22, FND-24 and FND-26 remain approved in the editorial pool for later representative selection.
+At the time of Pass 7, FND-19 and FND-23 were selected as possible evaluation candidates. This selection is historical and is superseded for the fresh representative pilot by the current proposed set in `VISUAL_PRODUCTION_PLAN.md` (FND-38, FND-19 and FND-111). The earlier selection remains part of the decision history; it does not authorise generation or reserve production asset versions.
 
 ## Integrated review questions
 
@@ -94,6 +94,6 @@ The exact palette values, lettering treatment and any additional global craft ch
 - Knowledge architecture: unchanged; no TOC or navigation links changed.
 - Book-wide production release: pending the wider production-readiness and pilot gates.
 
-## Next action
+## Next action at the time of Pass 7 (historical; superseded)
 
-Pass 7 is complete. Proceed with the selected FND-19 and FND-23 evaluation pilots while beginning Pass 8's integrated Part 3 review. The FND-25 image remains an approved evaluation example; this does not release book-wide production.
+At Pass 7 completion, FND-19 and FND-23 were selected as possible evaluation pilots while Pass 8 began. Pass 8 has since completed. The current proposed representative pilot set and release conditions are maintained in `VISUAL_PRODUCTION_PLAN.md`; consult that file rather than treating this historical candidate selection as current.
