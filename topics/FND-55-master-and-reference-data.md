@@ -49,12 +49,12 @@
 Explain master versus transactional versus reference data, stable identifiers, code-set maintenance, duplicates and conflicting records, matching and the limits of a single golden record. Link FND-03, FND-29, FND-30, FND-45, FND-56 and FND-57.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
