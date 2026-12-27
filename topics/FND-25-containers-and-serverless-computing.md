@@ -1,0 +1,120 @@
+# FND-25 — Containers and Serverless Computing
+
+**Part:** 2 — Understanding computers and software  
+**Position:** Concept 25  
+**Prerequisites:** FND-16 — Operating Systems and Processes; FND-20 — Software, Applications and Services; FND-23 — Distributed Systems and Failure; FND-24 — Cloud Computing  
+**Previous concept:** FND-24 — Cloud Computing  
+**Next concept:** FND-26 — Identity, Authentication and Authorisation  
+**Required visual header label:** `COMPUTERS & SOFTWARE • FND-25`  
+**Planned image:** `assets/containers-and-serverless-computing-v01.png`  
+**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+
+## Purpose
+
+Introduce two modern ways to package and run software: containers, which package an application with its dependencies into a consistent runnable unit, and serverless computing, which lets developers run code or services without managing the underlying server capacity directly.
+
+The central teaching responsibility is to compare what each abstraction manages and what it leaves to the user. They are not opposites and can be used together.
+
+## Teaching responsibility
+
+- **Teaching shape:** Comparative/relational.
+- **Why this concept needs its own page:** FND-24 explains cloud resources. This page explains two abstractions that change how applications are packaged, deployed and operated on those resources.
+- **Central idea:** Containers package software for consistent execution; serverless platforms abstract much of the server management and run code in response to requests or events.
+- **Beginner explanation:** A container carries an application and the software it needs to run in a defined environment. A serverless platform lets a developer provide code while the platform manages the machines and capacity needed to run it.
+- **Why it matters:** These approaches can improve consistency, deployment speed and operational focus, but they introduce different trade-offs in control, scaling, execution model and responsibility.
+
+## Core teaching
+
+### Containers package an application environment
+
+A **container** packages an application with its required libraries and dependencies so it can run in a consistent, isolated environment. Containers share the host operating system's kernel rather than each carrying a complete guest operating system as a virtual machine typically does.
+
+The package helps reduce differences between development, testing and production environments. A container still needs a host and a platform or runtime to start, manage, connect and monitor it.
+
+Do not imply containers make applications automatically secure, portable across every environment or independent of host configuration.
+
+### Serverless shifts infrastructure management to the platform
+
+**Serverless computing** is a model in which a provider manages much of the server provisioning and capacity management, while developers focus on code or application logic. Code may run in response to a request, schedule or event, and the platform manages execution resources.
+
+"Serverless" does not mean there are no servers. It means users do not manage the underlying servers in the traditional way. The platform still runs on physical infrastructure.
+
+Serverless services vary. Some are short-lived functions; others support broader application or container-based workloads. Avoid defining serverless only as one vendor's function product.
+
+### Compare the abstraction, not a false opposition
+
+Containers answer: **How do we package and run this application environment consistently?**
+
+Serverless answers: **How much of the underlying execution infrastructure do we want the platform to manage?**
+
+They can coexist. A platform may run containerised workloads while managing much of the infrastructure in a serverless way. Choice depends on workload, control needs, execution pattern, cost, portability and operational capacity.
+
+## Essential limits and common confusion
+
+- Containers are not the same as virtual machines. Containers generally share the host kernel; VMs provide a separate guest operating-system environment.
+- Containers do not remove the need for infrastructure, orchestration, security and operations.
+- Serverless does not mean server-free, cost-free or automatically scalable without limits.
+- Serverless platforms may impose execution, concurrency, runtime or configuration constraints.
+- Containers and serverless are not mutually exclusive categories.
+- Do not teach Docker commands, image layers, Kubernetes, orchestration architecture, container networking or detailed isolation internals.
+- Do not teach vendor-specific function products, pricing or cold-start optimisation.
+- Do not imply every application should use either approach.
+
+## Boundaries and coherence
+
+**This page teaches:** container packaging and runtime environment; serverless infrastructure abstraction; the distinct questions each addresses; possible coexistence and trade-offs.
+
+**It does not teach:** virtualisation in depth; container orchestration; Kubernetes; cloud service catalogues; CI/CD pipelines; detailed application architecture; identity and permissions (FND-26).
+
+**Earlier ideas it relies on:** operating systems and processes; applications and services; distributed systems; cloud resource provisioning.
+
+**Later ideas it prepares for:** data pipelines and services may be deployed using these abstractions; access control governs who can operate or invoke them.
+
+**Related distinctions:**
+- **FND-16 — Operating Systems and Processes:** processes and the operating-system environment in which software runs.
+- **FND-24 — Cloud Computing:** resource delivery model versus packaging/execution abstractions.
+- **FND-23 — Distributed Systems and Failure:** system architecture, not a deployment product.
+- **FND-26 — Identity, Authentication and Authorisation:** identity and permissions across software and infrastructure.
+
+**Sequence check:** cloud computing establishes the resource environment; containers and serverless explain different ways software is packaged or run within managed environments; identity and access control then explain how access to those resources is governed.
+
+## Visual brief — draft
+
+**One idea the image must teach:** Containers package the application environment; serverless platforms manage much of the underlying execution infrastructure.
+
+**Main visual:** A balanced side-by-side comparison using the same small application. On the container side, show the app plus dependencies inside a container boundary, running on a host. On the serverless side, show the developer supplying a function or service while the platform manages the execution environment and capacity. Include a small bridge note that serverless platforms can also run container-based workloads, so the two are not opposites.
+
+**Natural reading path:** same application need → container packaging → serverless managed execution → what each abstracts → possible coexistence.
+
+**Essential labels:**
+- **CONTAINER**
+- **APPLICATION + DEPENDENCIES**
+- **HOST / CONTAINER RUNTIME**
+- **SERVERLESS**
+- **DEVELOPER SUPPLIES CODE**
+- **PLATFORM MANAGES SERVER CAPACITY**
+- **THEY CAN COEXIST**
+
+**Takeaway:** **Containers package the environment; serverless shifts more infrastructure work to the platform.**
+
+**Must show:** what is packaged in a container; what the serverless platform manages; physical infrastructure still exists; coexistence is possible.
+
+**Must not imply:** container equals VM; serverless has no servers; the approaches are mutually exclusive; either approach guarantees security or lower cost.
+
+**Omit:** Docker/Kubernetes logos, command lines, YAML, cloud vendor brands, architecture deep dives, pricing charts, orchestration details.
+
+**Density intention:** A clear comparison with one shared application example. Avoid a technology catalogue.
+
+## Companion reader page
+
+Expand container image/runtime/host at a conceptual level; compare containers with VMs briefly; explain serverless execution and provider/customer responsibilities; discuss fit and trade-offs without prescribing one universal choice. Link to FND-16, FND-23, FND-24 and FND-26.
+
+## Review and approval
+
+- Teaching text: Draft for integrated author review.
+- Architecture and boundary review: Initial review completed; author review pending.
+- Visual brief: Draft; author review pending.
+- Part 2 series label: Confirmed in Project Bible.
+- Image: Not generated; generation not authorised.
+- Reader page: Not created.
+- Author approval date: Not approved.
