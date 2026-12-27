@@ -7,7 +7,7 @@
 **Next concept:** FND-21 — Networks, the Internet and Protocols  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-20`  
 **Planned image:** `assets/software-applications-and-services-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -77,7 +77,7 @@ Software depends on hardware, operating systems, data and often other software. 
 
 **Sequence check:** after algorithms and data structures, this page shows how software turns computational building blocks into user and system capabilities. The next topics explain how those capabilities communicate.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** An application can combine capabilities and use a service to complete a task.
 
