@@ -89,7 +89,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
-- [Pass 2 — Part 1 completion review and author checkpoint](pilot/PASS_2_PART_1_COMPLETION_REVIEW.md)
+- [Pass 2 — Part 1 completion review](pilot/PASS_2_PART_1_COMPLETION_REVIEW.md)
+- [Pass 3 — Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
 - [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
 - [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
