@@ -37,8 +37,8 @@ The following pages currently exist, listed in the same sequence as the learning
 
 These concepts have uploaded visual notes and reader-facing pages. Open the reader page to view the image with its explanation and learning-sequence navigation.
 
-- [FND-18 — Algorithms](pages/018_algorithms.md) — [visual note](assets/algorithms-v01.png)
-- [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md) — [visual note](assets/human-centred-ai-applications-and-interaction-v01.png)
+- [FND-18 — Algorithms](pages/018_algorithms.md)
+- [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
 ## How a topic becomes a book page
 
