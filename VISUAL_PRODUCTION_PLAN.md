@@ -175,7 +175,7 @@ The previously approved FND-18, FND-111 and FND-112 teaching text and visual bri
 
 ## Immediate next work
 
-1. Complete integrated author review of the prepared Part 3 batch (Pass 8, FND-27–FND-43), preserving the individual approvals already recorded for FND-28 and FND-37.
+1. Complete Pass 8 Group C (FND-39–FND-43), preserving the individual approvals already recorded for FND-28 and FND-37 and the completed Group A and Group B editorial approvals.
 2. Continue sequential teaching-blueprint and visual-brief authoring after each batch review.
 3. Confirm the complete shared visual identity and prompt versions.
 4. Conduct the cross-book readiness audit.
