@@ -35,15 +35,18 @@ The following pages currently exist, listed in the same sequence as the learning
 
 ## How a topic becomes a book page
 
-Work in this order. **Do the thinking and review in text before generating an image.**
+Work in two tracks: complete the editorial system first, then release image production only after the book-wide standards have been validated. **Image generation is not an editorial discovery tool.**
 
-1. **Choose the concept.** Select the next topic from [the learning architecture](KNOWLEDGE_ARCHITECTURE.md). Confirm its place, prerequisites and purpose.
-2. **Draft the topic blueprint.** Use [the topic blueprint template](templates/TOPIC_TEMPLATE.md) to define the central idea, beginner explanation, example, limits and what belongs elsewhere.
-3. **Check the whole learning journey.** Compare the draft with the architecture and relevant existing, previous and next blueprints. Identify missing coverage, overlap, repeated examples and concepts being taught too early. Refine the architecture only when a genuine gap or boundary problem is found.
-4. **Simplify and approve the teaching.** Keep one clear teaching responsibility for the page. Remove material that does not help explain it; move useful nuance to the reader page. Check that a beginner can understand the idea without making it inaccurate. The author approves the text.
-5. **Approve the visual brief.** Decide what the image must communicate, its main visual and reading path, essential wording and what to leave out. Check it beside adjacent topics. Do not generate exploratory images to solve a writing problem.
-6. **Generate and inspect.** Use the [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) with the approved blueprint and brief. Generate one candidate. Inspect full resolution, normal page size and thumbnail; check accuracy, spelling, legibility, balance and coherence with neighbouring pages. Revise only meaningful issues.
-7. **Publish and connect.** After author approval, upload the correctly versioned PNG to `assets/`, update the blueprint status, create or update its reader page in `pages/`, add navigation and update this README when needed. Preserve earlier approved versions.
+1. **Author the learning journey.** Select concepts from [the learning architecture](KNOWLEDGE_ARCHITECTURE.md), the single canonical Table of Contents. Confirm prerequisites, purpose, boundaries and sequence.
+2. **Complete teaching blueprints.** Use [the topic blueprint template](templates/TOPIC_TEMPLATE.md). Review each concept for understanding, connections, a meaningful example/process, why it matters and its important limits. Approve teaching text before moving to its visual brief.
+3. **Complete and audit visual briefs.** Define the central mental model, primary example, reading path, essential labels, takeaway and omissions. Check adjacent topics and the full series for overlap, repeated metaphors and terminology drift.
+4. **Freeze the shared visual identity.** Confirm series labels and reusable visual standards before image production. Record the identity and prompt versions so later changes can be traced.
+5. **Pass the book-wide readiness gate.** Audit teaching texts, briefs, labels and visual instructions together. Resolve global issues once and propagate corrections to all affected briefs before spending image generations.
+6. **Validate a representative pilot.** Generate a small set of concepts with different visual demands. Inspect each at full resolution, normal page size and thumbnail, and compare the set with adjacent concepts. Refine and author-approve the shared standard.
+7. **Produce in controlled batches.** Only after the pilot and standard are accepted, use the approved [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) and versioned briefs. Continue sequential text authoring in parallel.
+8. **Publish and connect.** After author approval, upload the correctly versioned PNG to the assets folder, update the blueprint status, create or update its reader page in pages, preserve earlier versions and verify TOC, previous and next links.
+
+The detailed gates and change-control rules are in [the Visual Production Plan](VISUAL_PRODUCTION_PLAN.md). Individual topic approval does not bypass the book-wide production gate.
 
 **The quality test:** Does every element earn its place by making the concept clearer? Keep the simplest explanation that remains accurate and complete for the page's purpose. Complexity is not a virtue; neither is oversimplification.
 
@@ -54,6 +57,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 ## Project guide
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
+- [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Pilot plan](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
