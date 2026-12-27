@@ -5,8 +5,6 @@ page_status: published
 visual_status: author-approved
 image: ../assets/human-centred-ai-applications-and-interaction-v01.png
 blueprint: ../topics/FND-112-human-centred-ai-applications-and-interaction.md
-teaching_status: author-approved
-visual_brief_status: author-approved
 ---
 
 # FND-112 — Human-Centred AI Applications and Interaction
