@@ -32,7 +32,6 @@ Without context, we can misread a message, misunderstand a measurement or draw a
 
 **Remember:** Context is the surrounding frame; meaning is what we understand within it.
 
-[Read the topic blueprint](../topics/FND-06-context-and-meaning.md).
 
 ---
 
