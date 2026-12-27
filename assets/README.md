@@ -1,34 +1,39 @@
 # Approved visual notes
 
-This folder contains final, author-approved visual-note images only.
+This folder contains author-approved visual-note images and retained earlier approved versions. A correctly named PNG manually uploaded here is treated as author-approved; no separate approval message is required.
 
-## Approval rule
-
-A PNG manually uploaded here with the correct topic filename is treated as author-approved. No separate approval message is required. The matching topic blueprint and reader-facing page under `pages/` must be updated to reflect the upload.
-
-Do not put drafts, experiments or unapproved variants here. Keep those outside this folder.
+Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
 
 ## Filename convention
 
 `<topic-slug>-v01.png`
 
-Examples: `data-v01.png`, `information-v01.png`, `context-and-meaning-v01.png`.
+Use lowercase, hyphen-separated topic names and a zero-padded version number, for example `data-v01.png`. Increment the version only when a revised image is manually uploaded as the newly approved version.
 
-Use lowercase, hyphen-separated topic names. Increase the version only when a revised image is manually uploaded as the newly approved version.
+## Selected artwork used by published reader pages
+
+The following is the currently selected image for each published page. Earlier versions remain in this folder and are not selected by the reader page.
+
+| Topic | Selected image |
+|---|---|
+| FND-01 — Reality, Events and Observations | [reality-events-and-observations-v03.png](reality-events-and-observations-v03.png) |
+| FND-02 — Observation and Measurement | [observation-and-measurement-v01.png](observation-and-measurement-v01.png) |
+| FND-03 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v02.png](entities-attributes-and-relationships-v02.png) |
+| FND-04 — Data | [data-v01.png](data-v01.png) |
+| FND-05 — Information | [information-v02.png](information-v02.png) |
+| FND-06 — Context and Meaning | [context-and-meaning-v02.png](context-and-meaning-v02.png) |
+| FND-07 — Knowledge | [knowledge-v02.png](knowledge-v02.png) |
+| FND-08 — Data Types, Values and Units | [data-types-values-and-units-v02.png](data-types-values-and-units-v02.png) |
+| FND-18 — Algorithms | [algorithms-v01.png](algorithms-v01.png) |
+| FND-25 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
+| FND-28 — Databases and Database Management Systems | [databases-and-database-management-systems-v01.png](databases-and-database-management-systems-v01.png) |
+| FND-37 — Streaming, Events and Change Data Capture | [streaming-events-and-change-data-capture-v01.png](streaming-events-and-change-data-capture-v01.png) |
+| FND-112 — Human-Centred AI Applications and Interaction | [human-centred-ai-applications-and-interaction-v01.png](human-centred-ai-applications-and-interaction-v01.png) |
 
 ## Display and navigation
 
-Every uploaded visual note must be embedded in its reader-facing Markdown page under `pages/`. The page must link to the Table of Contents, previous concept and next concept. Do not link readers directly to the raw PNG from the Table of Contents.
+Every selected visual note must be embedded in its reader-facing Markdown page under `pages/`. Published pages link to the canonical Table of Contents and provide previous/next navigation within the published reading experience. Do not link readers directly to raw PNGs from the Table of Contents.
 
-Images should be landscape, 16:9, and consistent with `PROJECT_BIBLE.md`.
+Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJECT_BIBLE.md).
 
-
-## Current approved visual notes
-
-- [Algorithms — FND-18](./algorithms-v01.png)
-- [Containers and Serverless Computing — FND-25](./containers-and-serverless-computing-v01.png)
-- [Databases and Database Management Systems — FND-28](./databases-and-database-management-systems-v01.png)
-- [Streaming, Events and Change Data Capture — FND-37](./streaming-events-and-change-data-capture-v01.png)
-- [Human-Centred AI Applications and Interaction — FND-112](./human-centred-ai-applications-and-interaction-v01.png)
-
-The root [README](../README.md) links each available visual note through its reader-facing page.
+The separate `data-ai-handbook-cover-v01.png` file is a cover exploration, not one of the concept visual notes listed above. Its approval/production status must be managed separately from topic artwork.
