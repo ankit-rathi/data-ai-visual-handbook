@@ -65,8 +65,8 @@ If the image service/account is unavailable or rate-limited, record the deferred
 | Pass | Scope | Main deliverable | Current state |
 |---|---|---|---|
 | **1 — Part-page framework** | Templates, index and Part 1 drafts | Overview/recap standard and Part 1 drafts | Complete |
-| **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Editorial review prepared; author checkpoint pending |
-| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Pending |
+| **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Complete — author accepted |
+| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Drafts prepared; author review pending |
 | **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Pending |
 | **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Pending |
 | **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Pending |
