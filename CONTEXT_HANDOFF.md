@@ -21,7 +21,7 @@ This repository is the source of truth for **The Visual Handbook of Data & AI**.
 - Editorial authoring proceeds in coherent batches of roughly 6–10 consecutive concepts (not a quota); review each complete batch for internal coherence before moving to the next Part.
 - Draft teaching and visual briefs are not author-approved. Do not generate images until the book-wide visual production gates in `VISUAL_PRODUCTION_PLAN.md` pass.
 - Every uploaded visual note must be displayed through a reader-facing Markdown page under `pages/`, with links to the Table of Contents, previous concept and next concept.
-- README.md is the Table of Contents; it links to concept Markdown pages, never directly to raw PNGs.
+- KNOWLEDGE_ARCHITECTURE.md is the single canonical Table of Contents and learning map. README.md is project orientation and links to the architecture and reader-facing concept pages, never directly to raw PNGs.
 - Keep `topics/`, `pages/` and `assets/` as sibling folders at repository root.
 - Keep updates simple and commit directly to `main`. Fetch the latest file before editing and verify after editing.
 
