@@ -7,7 +7,7 @@
 **Next concept:** FND-42 — Testing Data Systems  
 **Required visual header label:** `WORKING WITH DATA • FND-41`  
 **Planned image:** `assets/distributed-processing-and-query-engines-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,24 @@ Adding machines does not guarantee linear speedup. Small jobs may run slower; da
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Distributed processing divides work across multiple machines; a query engine plans and coordinates how a data request is executed, often using parallel work and combining results.
+**One idea the image should teach:** A distributed query execution plan divides work across workers, moves/reads relevant data, and combines partial results; parallelism adds coordination costs.
 
-**Main visual:** One query entering a coordinator, splitting into parallel worker tasks over data partitions, then merging partial results.
+**Main visual:** A query enters a coordinator/planner, which creates a simple plan. Show date partitions being read by several workers in parallel; each returns a partial sales total; the coordinator combines these into one result. Add a small “data skew / network transfer / coordination” note to show why more workers do not guarantee proportional speedup.
 
-**Natural reading path:** One query entering a coordinator, splitting into parallel worker tasks over data partitions, then merging partial results.
+**Natural reading path:** Query request → plan → parallel worker tasks → partial results → combined answer.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Query engine / plan / workers / partial results / final result. Include the exact title and `WORKING WITH DATA • FND-41`.
 
-**Takeaway:** Distributed processing divides work across multiple machines; a query engine plans and coordinates how a data request is executed, often using parallel work and combining results.
+**Takeaway:** Distributed execution can process large work in parallel, but coordination, data movement and uneven work affect performance.
 
-**What must not be implied:** Adding machines does not guarantee linear speedup. Small jobs may run slower; data skew and communication can dominate. The query engine is not the data itself.
+**What must not be implied:** SQL is the language, not the engine. A query engine is not the data store. Not every query engine is distributed, and not every distributed-processing workload is a query. Adding machines does not guarantee linear speedup.
 
-**What to omit:** Spark internals, MapReduce history, optimizer algorithms, cluster administration and formal complexity.
+**What to omit:** Spark internals, MapReduce history, optimiser algorithms, cluster administration and formal complexity.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** One dominant query-to-workers-to-result flow, with only a few annotations for the costs of distribution. Keep storage layout from FND-40 in the background as input, not the main lesson.
+
 
 ## Companion reader page
 
@@ -97,14 +98,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group C. FND-40 covers data layout; FND-41 covers execution and coordination. SQL (FND-32) expresses a request; the query engine plans and executes it. Distributed processing is broader than query engines, and not every query engine is distributed.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-41`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
