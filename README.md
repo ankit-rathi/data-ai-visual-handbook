@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1 and Part 2 overview/recap pairs are author-approved. Part 3 overview/recap drafts are prepared and await author review.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1, Part 2 and Part 3 overview/recap pairs are author-approved. Part 4 overview/recap drafts are prepared and await author review.
 
 ### Published reader pages
 
@@ -93,7 +93,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 3 — Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
 - [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
-- [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
+- [Pass 5 — Part 4A blueprints (author-approved)](pilot/PASS_5_PART_4A_BLUEPRINTS.md)\n- [Pass 6 — Part 4B and closure (drafts)](pilot/PASS_6_PART_4B_COMPLETION.md)\n- [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md)\n- [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
 - [Original Data/Information pilot record](pilot/FND-SP-01-data-vs-information.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Original Data/Information pilot plan (historical)](PILOT_PLAN.md)
