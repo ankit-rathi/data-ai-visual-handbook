@@ -1,110 +1,134 @@
 # FND-37 — Streaming, Events and Change Data Capture
 
-**Part:** 3 — Working with Data  
+**Part:** 3 — Working with data  
 **Position:** Concept 37  
 **Prerequisites:** FND-21 — Networks, the Internet and Protocols; FND-28 — Databases and Database Management Systems; FND-33 — Data Ingestion  
 **Previous concept:** FND-36 — Batch Processing  
 **Next concept:** FND-38 — Data Pipelines and Orchestration  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-37`  
 **Planned image:** `assets/streaming-events-and-change-data-capture-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief approved for an evaluation pilot. Book-wide production release remains pending.
 
 ## Purpose
 
-Streaming systems process data as events arrive over time; change data capture (CDC) records changes made to a source system so downstream systems can react or stay in sync.
+Explain how data can be processed continuously as events arrive, and how change data capture (CDC) can turn changes in a source database into events for downstream systems.
 
-This concept should give a beginner a usable mental model of the subject, show why it matters in a working data system and establish its boundaries with neighbouring concepts.
+The central distinction is that **streaming is a way of handling an ongoing flow of events; CDC is one way to produce events from changes in a source system.** They are related, but they are not the same thing.
 
 ## Teaching responsibility
 
-- **Teaching shape:** Process / system.
-- **Why this concept needs its own page:** Some uses depend on fresh information and cannot wait for a large scheduled batch.
-- **One-sentence central idea:** Streaming systems process data as events arrive over time; change data capture (CDC) records changes made to a source system so downstream systems can react or stay in sync.
-- **Beginner-friendly explanation:** Define event as a record of something that happened; explain event streams as ordered or time-associated sequences, producers/consumers and continuous processing. CDC captures inserts, updates and deletes from a source database or log. Distinguish event streaming from CDC: CDC is one way to produce change events. Mention event time versus processing time and delivery duplicates at an intuitive level.
-- **Why it matters:** Some uses depend on fresh information and cannot wait for a large scheduled batch.
+- **Teaching shape:** Process / system, with a key conceptual distinction.
+- **Why this concept needs its own page:** Some applications need to react to new activity or propagate source-system changes without waiting for a scheduled batch.
+- **Central idea:** Streaming processes events as they arrive; CDC captures changes made to a source database and makes those changes available as events.
+- **Beginner explanation:** An event is a record that something happened. Producers create or capture events; a stream carries them over time; consumers read and process them. Events may be business events emitted by an application or change events captured from a database. CDC commonly captures inserts, updates and deletes from a source database, often by reading its change log or transaction log, though implementations vary.
+- **Why it matters:** Continuous event flows can support timely updates, alerts, operational reactions and keeping downstream systems aligned with changes in source data.
 
 ## Core teaching
 
-Define event as a record of something that happened; explain event streams as ordered or time-associated sequences, producers/consumers and continuous processing. CDC captures inserts, updates and deletes from a source database or log. Distinguish event streaming from CDC: CDC is one way to produce change events. Mention event time versus processing time and delivery duplicates at an intuitive level.
+### An event records something that happened
 
-### Worked example
+An **event** is a record of an occurrence, such as an order being placed, a payment being received or a customer address being changed. It usually carries information about what happened and enough context for a consumer to interpret it.
 
-An order service emits order-created events; a CDC feed captures changes to customer records so an analytical store can update.
+Events are produced by applications or captured from existing systems. A business event describes an activity in the domain; a database change event describes a change to stored data. These may be related, but they are not necessarily identical: one business action can cause several database changes, and a database change does not always explain the business reason behind it.
 
-### What to understand beyond the definition
+### Streaming handles events as an ongoing flow
 
-Streaming does not guarantee instant, exactly-once business outcomes. Events can be delayed, duplicated or out of order; consumers need appropriate handling.
+**Stream processing** handles events as they arrive over time rather than waiting to collect a large, bounded batch before processing. Producers publish or emit events; consumers subscribe to, read or otherwise receive the flow and perform useful work.
+
+A stream is not necessarily one perfectly ordered global timeline. Ordering guarantees, where provided, are usually scoped to a particular stream, partition, key or system. Events may be delayed, duplicated or arrive in a different order from when the underlying activity occurred. Systems must account for these conditions when the result depends on them.
+
+### CDC captures changes from a source database
+
+**Change data capture (CDC)** identifies changes made to data in a source database—commonly inserts, updates and deletes—and makes those changes available to downstream consumers. Many CDC systems read a database's transaction/change log; other approaches may use queries or other mechanisms.
+
+CDC can help another system keep a copy or derived view up to date, trigger downstream processing or feed an analytical platform. It captures changes; it does not automatically explain the business meaning of those changes or guarantee that every downstream consumer has applied them correctly.
+
+### How they fit together
+
+An application can emit business events directly into a stream. Separately, a CDC process can capture database changes and publish change events into a stream. Stream consumers then process those events for their own purposes.
+
+CDC is therefore one possible source of events for streaming systems—not a synonym for streaming and not a requirement for every streaming application.
+
+### A practical example
+
+When a customer places an order, the order application may emit an **Order placed** event for fulfilment and notifications. Separately, CDC may capture the resulting order-row insert in the database so an analytical store can update. These flows are related, but the business event and the database change serve different purposes.
 
 ## Essential limits and common confusion
 
-- Do not treat a tool, product or vendor implementation as the definition of the concept.
-- Distinguish the concept's purpose from the mechanisms or technologies used to implement it.
-- A successful technical operation does not automatically prove data accuracy, completeness, fitness for use or business correctness.
-- Explain trade-offs in context; avoid universal claims such as always faster, always cheaper or infinitely scalable.
-- Preserve the distinction between this topic and its neighbours described below.
+- Streaming does not mean instantaneous; events can be delayed by networks, systems or processing.
+- Delivery may include duplicates, delays or out-of-order events. Exactly-once effects across an entire business process should not be assumed.
+- Ordering is not necessarily global; it depends on the system's guarantees and often applies only within a defined partition or key.
+- CDC captures data changes, not necessarily the business intent or full context behind them.
+- CDC is one way to produce events; many streams contain events emitted directly by applications or other sources.
+- Do not imply that a stream automatically guarantees data quality, completeness, consistency or successful downstream processing.
+- Do not teach broker internals, complex event-time windows, consensus protocols or detailed delivery-semantics theory here.
 
 ## Boundaries and coherence
 
-**This page teaches:**
-- Streaming systems process data as events arrive over time; change data capture (CDC) records changes made to a source system so downstream systems can react or stay in sync.
-- The main responsibilities, mechanisms and trade-offs described in the teaching scope.
-- The worked example and the limits necessary to avoid a misleading mental model.
+**This page teaches:** events as records of occurrences; continuous stream processing; producers and consumers; CDC as a method for capturing source-database changes; the relationship and distinction between event streaming and CDC.
 
-**It does not teach:**
-- The full implementation details of a specific vendor, product or framework.
-- The central lesson assigned to the previous or next concept.
-- Advanced internals that are not needed for a beginner's first mental model.
+**It does not teach:** the full ingestion lifecycle (FND-33); batch processing mechanics (FND-36); orchestration of multi-step pipelines (FND-38); database internals (FND-28); detailed broker architecture, stream-processing frameworks or advanced delivery guarantees.
 
-**Earlier ideas it relies on:** the stated prerequisites and the Part 1 foundations of data, representation, meaning, metadata and schemas. Refer back without reteaching them.
+**Earlier ideas it relies on:** networks and protocols (FND-21); databases and DBMSs (FND-28); data ingestion (FND-33); batch processing (FND-36). Refer back without reteaching them.
 
-**Later ideas it prepares for:** FND-38 — Data Pipelines and Orchestration. Establish the need for the next concept without teaching its central lesson prematurely.
+**Later ideas it prepares for:** data pipelines and orchestration (FND-38), which coordinates dependent data tasks and their execution. Streaming may be one input or processing pattern within a larger pipeline, but not every stream is a scheduled workflow.
 
-**Related topics and distinction:**
-- FND-36 — Batch Processing: provides the preceding capability or concept; this page builds on it rather than repeating it.
-- FND-38 — Data Pipelines and Orchestration: follows this topic in the learning journey; keep its main teaching responsibility for that page.
-- Related architecture topics should be cross-referenced where useful, not duplicated.
+**Related distinctions:**
+- **FND-33 — Data Ingestion:** the broader activity of bringing data into a system; streaming and CDC are patterns/sources that can be used within ingestion.
+- **FND-36 — Batch Processing:** handles a bounded group of records together; streaming handles an ongoing flow as events arrive. A system may use both.
+- **FND-38 — Data Pipelines and Orchestration:** connects and coordinates data-processing steps; it does not define streaming itself.
+- **FND-28 — Databases and Database Management Systems:** provides the source database whose changes CDC may capture.
 
-**Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
+**Sequence check:** The transition from batch processing to streaming introduces a different way to handle arriving data. CDC then shows how source database changes can become events. The next page can build on these capabilities to explain how multiple data tasks are connected and coordinated, without redefining event streaming.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
-**One idea the image should teach:** Streaming systems process data as events arrive over time; change data capture (CDC) records changes made to a source system so downstream systems can react or stay in sync.
+**One idea the image must teach:** Streaming is the continuous handling of events as they arrive; CDC is one way to capture source-database changes and feed them into an event stream.
 
-**Main visual:** Event producers → ordered event flow → multiple consumers; a source database change log feeding CDC events as a distinct source.
+**Main visual:** Create one clear event-flow composition with two distinct event sources converging on a shared stream:
+1. An application emits a business event card, such as **ORDER PLACED**.
+2. A source database records a change; a CDC capture step reads or detects that change and emits a separate **ORDER ROW INSERTED** change-event card.
+3. Both event types enter an ongoing stream, from which a downstream consumer reads events and updates a useful result.
 
-**Natural reading path:** Event producers → ordered event flow → multiple consumers; a source database change log feeding CDC events as a distinct source.
+Keep the two event cards visibly different so the reader understands that a business event and a database change event are related but not identical. Use a subtle time/flow cue to show events arriving over time. Do not draw a single global clock or imply perfect ordering.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Natural reading path:** Business activity / database change → event produced or captured → ongoing stream → consumer processes event → downstream result.
 
-**Takeaway:** Streaming systems process data as events arrive over time; change data capture (CDC) records changes made to a source system so downstream systems can react or stay in sync.
+**Essential labels:**
+- **APPLICATION EVENT**
+- **ORDER PLACED**
+- **SOURCE DATABASE CHANGE**
+- **CDC CAPTURES THE CHANGE**
+- **ORDER ROW INSERTED**
+- **EVENT STREAM**
+- **DOWNSTREAM CONSUMER**
 
-**What must not be implied:** Streaming does not guarantee instant, exactly-once business outcomes. Events can be delayed, duplicated or out of order; consumers need appropriate handling.
+**Takeaway:** **Streaming processes events as they arrive; CDC is one way to turn database changes into events.**
 
-**What to omit:** Specific broker products, consensus internals, deep exactly-once semantics and complex event-time windows.
+**Must show:** two distinct event origins; CDC attached specifically to the source-database change path; both paths can feed a stream; a consumer uses the flow.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Must not imply:** CDC and streaming are synonyms; all streaming events come from databases; one event equals one database row change; events are always instant, unique or globally ordered; downstream correctness is automatic.
+
+**Omit:** broker product logos, complex architecture layers, partition/rebalance internals, exactly-once protocol diagrams, complex event-time windows and vendor-specific implementation details.
+
+**Density intention:** One dominant flow with two clearly differentiated sources. The visual should make the relationship understandable at a glance; keep reliability qualifications concise and leave deeper delivery semantics to the companion page.
 
 ## Companion reader page
 
-The reader page should deepen the visual with:
-- A fuller explanation of the concept and its terminology.
-- The worked example, including assumptions and relevant steps.
-- Practical trade-offs, limitations and common misunderstandings.
-- A clear distinction from the previous and next concepts.
-- Relevant links to related concepts without repeating their central lessons.
+Expand the difference between business events and database change events, common CDC approaches, consumer use cases, and the practical consequences of delay, duplicates and ordering. Explain how streaming and batch can coexist. Link to FND-28, FND-33, FND-36 and FND-38 without repeating their central lessons.
 
-**The image should establish the mental model; the companion page should explain its nuance.**
+**The image establishes the two-source event-flow model; the companion page explains the semantics and operational qualifications.**
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Approved for evaluation pilot.
+- Architecture and boundary review: Reviewed against FND-21, FND-28, FND-33, FND-36 and FND-38; the distinction between streaming, CDC, ingestion, batch and orchestration is explicit.
+- Visual brief: Approved for evaluation pilot; separate business-event and database-change paths are required.
+- Part 3 series label: Confirmed in Project Bible — `WORKING WITH DATA • FND-37`.
+- Image: Evaluation pilot authorised; not a production asset until separately reviewed and accepted by the author.
+- Reader page: To be prepared after visual evaluation and before publication.
+- Author approval: Editorial approval recorded 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+**Evaluation pilot authorised.** Use the approved teaching text and visual brief with the current Project Bible and reusable prompt in `EVALUATION PILOT` mode. The candidate must remain outside `assets/` until the author reviews and accepts it. This topic-level approval does not release book-wide production.
