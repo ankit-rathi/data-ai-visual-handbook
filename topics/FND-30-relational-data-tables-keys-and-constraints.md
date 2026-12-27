@@ -5,7 +5,7 @@
 **Prerequisites:** FND-29 — Data Modelling; FND-28 — Databases and Database Management Systems  
 **Previous concept:** FND-29 — Data Modelling  
 **Next concept:** FND-31 — Non-Relational Databases  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-30`  
 **Planned image:** `assets/relational-data-tables-keys-and-constraints-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
