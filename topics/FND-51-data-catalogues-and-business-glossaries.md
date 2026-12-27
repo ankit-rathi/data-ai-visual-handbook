@@ -49,12 +49,12 @@
 Explain catalogue entries, search and discovery, business versus technical metadata, glossary ownership, term relationships and how catalogue records link to data products, contracts and lineage. Emphasise freshness and accountable maintenance. Link FND-11, FND-12, FND-46, FND-50, FND-52 and FND-57.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
