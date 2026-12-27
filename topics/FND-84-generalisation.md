@@ -48,12 +48,12 @@
 Explain why training performance alone is insufficient, how held-out evaluation estimates transfer, what a generalisation gap indicates and why evaluation data must reflect intended use. Link FND-81, FND-85, FND-87 and FND-92.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 9 review.
-- Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 series label remains unconfirmed.
-- Image: Not generated.
-- Reader page: Not created.
-- Author review date: Pending.
+- Teaching text: Author-approved
+- Architecture and boundary review: Reviewed in VCA-03; no architecture change proposed
+- Visual brief: Author-approved; Part 6 series label remains unconfirmed
+- Image: Not generated
+- Reader page: Not created
+- Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial draft only. Part 6 series label remains unconfirmed; no visual production.
+FND-84 is individually author-approved for teaching text and visual direction. Pass 9 as a whole remains open pending review of FND-76–83. Evaluation-pilot image generation remains blocked until the exact Part 6 series label is confirmed centrally in PROJECT_BIBLE.md. This approval does not release book-wide production.
