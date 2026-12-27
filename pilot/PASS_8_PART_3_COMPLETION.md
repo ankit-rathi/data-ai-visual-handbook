@@ -1,7 +1,7 @@
 # Pass 8 — Part 3 Editorial Completion Draft: FND-27 to FND-43
 
 **Date:** 27 December 2026  
-**Status:** Complete first-draft teaching and visual-brief set prepared for integrated author review. No FND-27–FND-43 teaching text or visual brief is author-approved.  
+**Status:** Complete first-draft teaching and visual-brief set prepared for integrated author review. FND-28 and FND-37 were subsequently approved for isolated evaluation pilots; their v01 artwork has been uploaded and author-approved. All other FND-27–FND-43 topics remain pending integrated review.  
 **Scope:** Part 3 — Working with Data; 17 concepts, in the canonical order in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Editorial intent
@@ -63,15 +63,9 @@ FND-26 introduces identity, authentication and authorisation. FND-27 applies the
 
 ## Visual identity issue — blocking before image work
 
-The Project Bible currently confirms series labels for Parts 1, 2, 7 and 8, but does not define a Part 3 label. Do not invent one in individual prompts or render a guessed label. The Part 3 blueprints explicitly mark the required header label as pending author confirmation.
+The Project Bible now confirms the Part 3 series label as `WORKING WITH DATA • FND-XX`. FND-28 and FND-37 use the exact labels in their approved briefs and uploaded artwork. The confirmed label must be propagated to the remaining Part 3 blueprints as they are reviewed; no topic should render a guessed or inconsistent label.
 
-Before any FND-27–FND-43 visual brief can be approved for image generation:
-- choose and confirm the Part 3 series label;
-- add it once to the Project Bible as the canonical rule;
-- propagate the exact label to all 17 blueprints;
-- then approve visual briefs after teaching review.
-
-No images are authorised by this pass.
+FND-28 and FND-37 have individual evaluation-pilot approval and author-approved v01 artwork. This does not approve the remaining Part 3 topics or release book-wide production.
 
 ## Book-wide consistency and production considerations
 
@@ -84,12 +78,12 @@ No images are authorised by this pass.
 
 ## Approval state
 
-- FND-27–FND-43 teaching text: draft; author approval pending.
-- FND-27–FND-43 visual briefs: draft; author approval pending.
-- Part 3 series label: not defined; author confirmation required.
+- FND-28 and FND-37 teaching texts and visual briefs: approved for isolated evaluation pilots; v01 artwork uploaded and author-approved; reader pages created.
+- FND-27, FND-29–FND-36 and FND-38–FND-43: draft; author approval pending.
+- Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX`; propagate and verify it in remaining blueprints during review.
 - Architecture changes: none proposed in this pass.
-- Images: none generated; none authorised.
-- Reader pages: not created.
+- Images: FND-28 and FND-37 v01 uploaded and author-approved; no other images authorised.
+- Reader pages: created for FND-28 and FND-37 only; others remain pending individual approval.
 - Part 2 Pass 7: still awaiting integrated author review; it remains the immediate upstream dependency.
 
 ## Recommended review order
