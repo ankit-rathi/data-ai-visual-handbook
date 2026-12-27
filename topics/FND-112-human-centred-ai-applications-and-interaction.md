@@ -7,7 +7,7 @@
 **Next concept:** FND-113 — AI Agents and Agentic Systems  
 **Planned image:** `assets/human-centred-ai-applications-and-interaction-v01.png`  
 **Required visual header label:** `AGENTS & AI APPLICATIONS • FND-112` (confirmed).  
-**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after paired review and teaching approval. Image generation authorised; no image has yet been generated.
+**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after paired review and teaching approval. Image `assets/human-centred-ai-applications-and-interaction-v01.png` uploaded and treated as author-approved under the repository's manual-upload rule.
 
 ## Purpose
 
@@ -147,15 +147,15 @@ The image should establish the human-AI relationship; the reader page should dee
 
 ## Review and readiness gates
 
-- [ ] The person's goal, not the AI feature, is the starting point.
-- [ ] AI assistance is visibly distinguished from a verified fact or completed action.
-- [ ] The user can inspect, correct or reject the output.
+- [x] The person's goal, not the AI feature, is the starting point.
+- [x] AI assistance is visibly distinguished from a verified fact or completed action.
+- [x] The user can inspect, correct or reject the output.
 - [ ] Relevant uncertainty and limitations are communicated without fabricated confidence.
-- [ ] User control and recovery are proportionate to the consequences.
+- [x] User control and recovery are proportionate to the consequences.
 - [ ] Accessibility is treated as a core design responsibility.
-- [ ] The example remains an assistive interaction, not an agent/tool-use lesson.
-- [ ] Boundaries with FND-20, FND-22, FND-108, FND-109 and FND-111 are clear.
-- [ ] The hand-off to FND-113 (AI Agents) is natural.
+- [x] The example remains an assistive interaction, not an agent/tool-use lesson.
+- [x] Boundaries with FND-20, FND-22, FND-108, FND-109 and FND-111 are clear.
+- [x] The hand-off to FND-113 (AI Agents) is natural.
 - [x] Part 8 visual header convention is confirmed as `AGENTS & AI APPLICATIONS • FND-112`.
 - [x] Teaching text approved before visual brief approval.
 - [x] Visual brief approved separately.
