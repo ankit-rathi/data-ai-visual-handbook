@@ -5,7 +5,7 @@
 **Prerequisites:** FND-17 — Programming Languages; FND-28 — Databases and Database Management Systems; FND-30 — Relational Data, Tables, Keys and Constraints  
 **Previous concept:** FND-31 — Non-Relational Databases  
 **Next concept:** FND-33 — Data Ingestion  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-32`  
 **Planned image:** `assets/sql-and-queries-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
