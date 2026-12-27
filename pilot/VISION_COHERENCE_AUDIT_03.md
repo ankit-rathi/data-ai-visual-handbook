@@ -73,9 +73,9 @@ The FND-84 → FND-85 hand-off is especially important: generalisation is the go
 
 ## 6. Repository issues found and corrections
 
-1. **Pass 8 status drift:** the author accepted Pass 8, but topic records, Part 5 overview/recap, roadmap, index and handoff still showed review pending. These are now being updated to author-approved.
+1. **Pass 8 status drift:** the author accepted Pass 8, but topic records, Part 5 overview/recap, roadmap, index and handoff still showed review pending. These have now been corrected to author-approved.
 2. **Part 6A records:** FND-76–84 and the Pass 9 completion record are now present as editorial drafts awaiting author review.
-3. **Roadmap and handoff:** current active work, topic counts, Pass 8 acceptance and Pass 9 status need to be synchronised; the Part 6 series label remains pending.
+3. **Roadmap and handoff:** current active work, topic counts, Pass 8 acceptance and Pass 9 status have been synchronised; the Part 6 series label remains pending.
 4. **Production status:** no Pass 9 image or reader page exists, and none is represented as approved. Book-wide visual production remains gated.
 
 ## 7. Decisions left unchanged
