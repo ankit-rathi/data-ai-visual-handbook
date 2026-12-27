@@ -47,12 +47,12 @@
 Develop the example with a decision table or tree. Explain expected value, sensitivity to assumptions, constraints, multi-objective trade-offs, risk tolerance and the need to revisit decisions when evidence changes. Distinguish a recommendation from the accountable act of deciding. Link FND-58, FND-64, FND-69, FND-72 and FND-74.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 8 review.
-- Architecture and boundary review: Included in the Part 5 sequence review.
-- Visual brief: Draft; exact series label is still pending.
+- Teaching text: Author-approved for editorial content.
+- Architecture and boundary review: Author-approved as part of the integrated Part 5 sequence.
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 27 December 2026.
 
 ## 7. Production record
-Editorial draft only. Part 5 series label must be confirmed centrally before visual production.
+Editorial content and visual direction author-approved. Part 5 series label remains unconfirmed; visual production is not released.
