@@ -12,8 +12,8 @@ These are part-level learning pages, not additional concept pages. They do not r
 | Part | Overview | Recap | Current note |
 |---|---|---|---|
 | 1 — Understanding the world and data | Author-approved | Author-approved | Author accepted the Pass 2 review and Part 1 overview/recap drafts. |
-| 2 — Understanding computers and software | Editorial draft | Editorial draft | Pass 3 drafts prepared; author review pending. |
-| 3 — Working with data | Planned | Planned | Draft after Part 3's teaching content is reconciled. |
+| 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
+| 3 — Working with data | Editorial draft | Editorial draft | Pass 4 drafts prepared from the accepted FND-27–FND-43 editorial record; author review pending. |
 | 4 — Organising and managing data | Planned | Planned | Develop alongside the Part 4 blueprints. |
 | 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
@@ -27,12 +27,12 @@ Use [the Part Overview template](../templates/PART_OVERVIEW_TEMPLATE.md) and [th
 
 A Part's overview can be drafted when its scope and sequence are stable. Its recap should be written only after the Part's teaching content has passed review. Both remain editorial drafts until the author approves them.
 
-## Current Part 2 drafts
+## Current Part 2 pages (author-approved)
 
 - [Part 2 overview](part-02-overview.md)
 - [Part 2 recap](part-02-recap.md)
 
-## Current Part 1 pages
+## Current Part 1 pages (author-approved)
 
 - [Part 1 overview](part-01-overview.md)
 - [Part 1 recap](part-01-recap.md)
@@ -41,3 +41,9 @@ A Part's overview can be drafted when its scope and sequence are stable. Its rec
 ## Whole-book context
 
 These 18 Part-level pages are one component of the complete publication. Their purpose, approval and visual/layout treatment are governed by [BOOK_PAGE_PRODUCTION_SYSTEM.md](../BOOK_PAGE_PRODUCTION_SYSTEM.md). The wider inventory—including cover, preface, book overview, how-to-use, publication TOC and whole-book concluding recap—is tracked in [book-pages/README.md](../book-pages/README.md). Do not treat the Part index as the complete book page inventory.
+
+
+## Current Part 3 drafts
+
+- [Part 3 overview](part-03-overview.md)
+- [Part 3 recap](part-03-recap.md)
