@@ -66,6 +66,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
+- [Pass 8 — Part 3 editorial completion draft](pilot/PASS_8_PART_3_COMPLETION.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Pilot plan](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
@@ -78,7 +79,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
 - FND-18: Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the incorrect series label `FOUNDATIONS • FND-18`; retain this version and correct the label in a future revision. The approved label is `COMPUTERS & SOFTWARE • FND-18`.
-- FND-19 to FND-26: Part 2 completion blueprints and visual briefs are drafted in Pass 7 for integrated author review. They are not approved; no images or reader pages have been created. Review the complete batch before beginning FND-27.
+- FND-19 to FND-26: Part 2 completion blueprints and visual briefs are drafted in Pass 7 and remain unapproved pending integrated author review. No images or reader pages have been created.
+- FND-27 to FND-43: Part 3 teaching blueprints and visual briefs are drafted in Pass 8 for review only. They are not approved; no images or reader pages have been created. The Part 3 series label is not yet defined and must be confirmed before visual approval.
 - FND-111: teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - FND-112: teaching text and visual brief are author-approved. `assets/human-centred-ai-applications-and-interaction-v01.png` is uploaded and linked from its reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
