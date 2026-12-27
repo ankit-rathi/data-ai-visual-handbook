@@ -52,8 +52,8 @@ If the image service/account is unavailable or rate-limited, record the deferred
 ## 3. Current repository state
 
 - Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
-- Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval, recorded in the repository's Part 2 completion record. FND-25 has approved artwork and a reader page. Part 2 overview/recap pages remain to be written.
-- Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval, recorded in the repository's Part 3 completion record. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap pages remain to be written.
+- Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
+- Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were created in Pass 4 and await author review.
 - Part 4–7 topic blueprints FND-44–110 remain to be authored.
 - FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
 - Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
@@ -66,8 +66,8 @@ If the image service/account is unavailable or rate-limited, record the deferred
 |---|---|---|---|
 | **1 — Part-page framework** | Templates, index and Part 1 drafts | Overview/recap standard and Part 1 drafts | Complete |
 | **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Complete — author accepted |
-| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Drafts prepared; author review pending |
-| **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Pending |
+| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Complete — author accepted |
+| **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Drafts prepared; author review pending |
 | **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Pending |
 | **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Pending |
 | **7 — Part 5A** | FND-58–67 | Topic blueprints and visual briefs | Pending |
@@ -160,3 +160,20 @@ Page elements may be drafted earlier when dependencies are stable, but final app
 5. Decide and complete only worthwhile glossary, references/further reading, index, acknowledgements, author bio and colophon elements.
 6. Finalise cover, spine and back-cover content/visual briefs after title, subtitle, format and publisher requirements are confirmed.
 7. Run a page-by-page editorial, visual, navigation, technical and proof audit; verify final print/digital exports against actual production specifications.
+
+
+## 6. Recurring Vision & Coherence Audit
+
+A separate, intermittent audit is now a required cross-cutting control. It does not replace, renumber or delay the content passes. It checks the actual repository and the developing book against the enduring vision and principles recorded in PROJECT_BIBLE.md and BOOK_PAGE_PRODUCTION_SYSTEM.md.
+
+The core test is **simplicity with sufficient depth**: remove unnecessary complexity, but retain the explanation, examples, distinctions, visual detail and qualifications needed for accurate beginner understanding. In particular, verify that each visual note makes its central mental model clear and its companion page deepens rather than duplicates it.
+
+Audit cadence:
+- **VCA-01:** after Pass 3 — completed; see [Vision & Coherence Audit 01](pilot/VISION_COHERENCE_AUDIT_01.md).
+- **VCA-02:** after Pass 6 — Parts 1–4 and cumulative repository.
+- **VCA-03:** after Pass 9 — Parts 1–5 and cumulative repository.
+- **VCA-04:** after Pass 12 — Parts 1–7, including AI concept boundaries.
+- **VCA-05:** after Pass 14 — all nine Parts before final integration.
+- **Pass 15:** full book-wide integration and publication-readiness audit, informed by all prior checkpoints.
+
+Trigger an additional audit after a major architecture, identity, publishing-format or production-workflow change. Keep audits evidence-led; record alignment, issues, changes, unchanged decisions and unresolved work. Do not create process for its own sake.
