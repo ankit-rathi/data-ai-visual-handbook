@@ -175,7 +175,7 @@ The image should carry the central procedure; the reader page should explain why
 
 ## Image generation
 
-The teaching text, visual brief and Part 2 series label are approved. Image generation is authorised. Generate from this approved brief; do not add code, flowchart conventions or complexity theory.
+The teaching text and visual brief are approved, and the v01 image has been uploaded and author-approved. Preserve v01. Its series label is incorrect; any future revision must correct the label to `COMPUTERS & SOFTWARE • FND-18`. Do not generate another image unless the author requests that revision.
 
 - **Filename:** `algorithms-v01.png`
 - **Path:** `assets/algorithms-v01.png` (uploaded v01; preserve)
