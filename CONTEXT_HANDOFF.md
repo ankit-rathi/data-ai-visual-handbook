@@ -26,7 +26,7 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-The latest repository inventory contains **103 tracked files**:
+The latest repository inventory contains **111 tracked files**:
 
 | Area | Current inventory |
 |---|---:|
@@ -34,10 +34,10 @@ The latest repository inventory contains **103 tracked files**:
 | Reader-page Markdown files | 22 |
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
-| PNG assets | 21, including earlier approved versions and a cover exploration |
+| Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
 | Core project documents | 6 |
 | Templates | 2 |
-| Pilot/review records | 5 |
+| Pilot/review records | 14 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
@@ -70,6 +70,6 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 
 ## Active work and next review
 
-The current repository-wide audit is being completed in controlled passes. The next content-focused pass is the teaching-content audit of the 13 published reader pages against their approved topic blueprints. Subsequent passes cover learning-experience coherence, visual-production standards, pilot records and final integration.
+Repository-wide audit status: Passes 1–5 are complete. They cover inventory/governance, learning architecture, all 45 existing topic blueprints, all 22 reader-page files, and the visual production system. Pass 6 is reconciling historical pilot and decision records with the current approved state. Pass 7 will perform final cross-repository integration and release-readiness verification.
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
