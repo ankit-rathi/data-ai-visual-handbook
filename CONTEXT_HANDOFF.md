@@ -92,3 +92,10 @@ Read the relevant pass record and current canonical files before continuing. Old
 - Do not generate book-wide production images until the representative pilot and book-wide readiness gates pass.
 - Confirm visual-series labels for Parts 4, 5, 6 and 9 before approving their visual briefs.
 - Keep cover approval and final print-format decisions separate from topic visual-note production.
+
+
+## Whole-publication page system
+
+Read [BOOK_PAGE_PRODUCTION_SYSTEM.md](BOOK_PAGE_PRODUCTION_SYSTEM.md) and [book-pages/README.md](book-pages/README.md) before creating or revising any non-concept publication page. The system covers cover/spine/back cover, title and copyright matter, preface, book overview, how-to-use, publication TOC, all Part and concept pages, whole-book concluding recap and justified back matter. Use [templates/BOOK_PAGE_TEMPLATE.md](templates/BOOK_PAGE_TEMPLATE.md) for non-concept page records. Every page needs purpose, content blueprint, visual/layout brief, identity treatment, relevant production specification and explicit approval/readiness state. Do not force cover or editorial pages into the concept-note template.
+
+Passes 2–14 must continue to include each Part's overview and recap and check book-level implications. Pass 15 now includes the full publication inventory and front/back matter, final TOC, whole-book synthesis, cover package and final proof integration. Draft publication-level material earlier only when its dependencies are stable; reconcile it against the completed book before final approval.
