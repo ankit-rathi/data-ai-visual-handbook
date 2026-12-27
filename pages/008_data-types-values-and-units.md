@@ -35,7 +35,6 @@ A value can be misread if we do not know what kind of thing it represents. A mea
 
 **Remember:** Type tells us what kind; value tells us which one; unit tells us how a measured quantity is expressed.
 
-[Read the topic blueprint](../topics/FND-08-data-types-values-and-units.md).
 
 ---
 
