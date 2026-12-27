@@ -181,9 +181,14 @@ A manually uploaded PNG in `assets/` using the correct topic filename is, by def
 Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
 
 ## Reader-facing concept pages
-- Every concept with a visual note has a reader-facing Markdown page under `pages/`.
-- Each page embeds its PNG using a relative image link; readers should open the Markdown page, not the raw asset.
-- Every page has navigation links to the Table of Contents, previous concept and next concept. At the ends of the book, use the appropriate Part/TOC link instead of a missing page.
+
+- Every concept with an author-approved visual note has a published reader-facing Markdown page under `pages/`.
+- A published page embeds the selected, author-approved PNG using a relative image link. Its front matter records the topic ID, exact title, publication status, visual status, selected image path and source blueprint.
+- The companion explanation deepens the visual note. It should explain the central idea in clear prose, develop the primary example, add necessary qualifications and limits, and connect the concept to its place in the learning journey. It must not merely repeat the image or reproduce the entire authoring blueprint.
+- Page depth is concept-led. Do not impose equal word counts, identical section headings or a fixed paragraph structure. A simple concept may need a short explanation; a complex concept may need more.
+- Use consistent navigation: link to the canonical Table of Contents, the previous concept and the next concept. Link to an adjacent reader page when it exists; otherwise link to the canonical learning architecture rather than to an authoring blueprint. Never send readers from navigation into `topics/`.
+- Files retained in `pages/` before they are ready for publication must be explicitly marked `page_status: editorial-placeholder` and must say that they are not yet published. Do not describe them as completed reader pages or imply that an image exists.
+- Published pages use `page_status: published`; their `visual_status` is `author-approved`. Keep status metadata truthful and consistent with the actual selected image file.
 - `topics/` is the authoring blueprint; `pages/` is the reading/navigation layer; `assets/` contains approved image assets.
 - `KNOWLEDGE_ARCHITECTURE.md` is the single complete Table of Contents and learning map. The README is project orientation and links to the architecture and concept Markdown pages, not directly to PNGs.
 
