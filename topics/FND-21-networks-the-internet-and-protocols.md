@@ -7,7 +7,7 @@
 **Next concept:** FND-22 — APIs and Interfaces  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-21`  
 **Planned image:** `assets/networks-the-internet-and-protocols-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -80,7 +80,7 @@ A request from a device may be broken into smaller units for transmission and tr
 
 **Sequence check:** software capabilities come first; networks provide communication; APIs then explain the software-level contract used across those connections.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** Devices exchange data across connected networks by following shared protocols.
 
