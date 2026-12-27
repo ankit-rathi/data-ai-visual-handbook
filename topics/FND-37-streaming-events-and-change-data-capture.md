@@ -7,7 +7,7 @@
 **Next concept:** FND-38 — Data Pipelines and Orchestration  
 **Required visual header label:** `WORKING WITH DATA • FND-37`  
 **Planned image:** `assets/streaming-events-and-change-data-capture-v01.png`  
-**Status:** Teaching text and visual brief approved for an evaluation pilot. Book-wide production release remains pending.
+**Status:** Teaching text and visual brief author-approved; `streaming-events-and-change-data-capture-v01.png` uploaded and author-approved. Book-wide production release remains pending.
 
 ## Purpose
 
@@ -125,10 +125,10 @@ Expand the difference between business events and database change events, common
 - Architecture and boundary review: Reviewed against FND-21, FND-28, FND-33, FND-36 and FND-38; the distinction between streaming, CDC, ingestion, batch and orchestration is explicit.
 - Visual brief: Approved for evaluation pilot; separate business-event and database-change paths are required.
 - Part 3 series label: Confirmed in Project Bible — `WORKING WITH DATA • FND-37`.
-- Image: Evaluation pilot authorised; not a production asset until separately reviewed and accepted by the author.
-- Reader page: To be prepared after visual evaluation and before publication.
+- Image: v01 uploaded to `assets/` by the author; treated as author-approved artwork under the repository approval rule.
+- Reader page: Created at `pages/037_streaming-events-and-change-data-capture.md` and linked to the visual note.
 - Author approval: Editorial approval recorded 27 December 2026.
 
 ## Image generation
 
-**Evaluation pilot authorised.** Use the approved teaching text and visual brief with the current Project Bible and reusable prompt in `EVALUATION PILOT` mode. The candidate must remain outside `assets/` until the author reviews and accepts it. This topic-level approval does not release book-wide production.
+**Image uploaded and author-approved.** The v01 artwork is embedded in the reader-facing page. Topic-level approval does not release book-wide production.
