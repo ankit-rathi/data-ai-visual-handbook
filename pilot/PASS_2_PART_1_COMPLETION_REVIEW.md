@@ -1,7 +1,7 @@
 # Pass 2 — Part 1 Completion Review and Author Checkpoint
 
 **Date:** 27 December 2026  
-**Status:** Editorial review prepared; author decisions required before Part 1 can be marked complete. No topic approval has been inferred or changed.  
+**Status:** Complete — author accepted the editorial review and Part 1 overview/recap drafts on 27 December 2026. No topic approval has been inferred or changed.  
 **Scope:** FND-01–FND-12 and the Part 1 overview/recap drafts.
 
 ## 1. Purpose and completion rule
@@ -102,9 +102,11 @@ FND-09–FND-12 are **not eligible** for image generation yet because their teac
 
 The existing approved artwork for FND-01–FND-08 remains untouched. Their approved versions must not be regenerated merely to complete a sample set.
 
-## 6. Author checkpoint
+## 6. Author decision
 
-Please review the four topic blueprints in sequence:
+The author accepted the four topic blueprints and the Part 1 overview/recap drafts on 27 December 2026. FND-09–FND-12 are now recorded as author-approved for teaching text and visual briefs. This does not authorise book-wide image production.
+
+The recommendations below remain part of the editorial decision history:
 
 - [ ] **FND-09 — Representation, Formats and Encoding:** approve as written, or request changes.
 - [ ] **FND-10 — Structured, Semi-Structured and Unstructured Data:** approve as written, or request changes.
@@ -112,7 +114,7 @@ Please review the four topic blueprints in sequence:
 - [ ] **FND-12 — Schemas, Semantics and Vocabularies:** approve as written, or request changes.
 - [ ] **Part 1 overview and recap:** accept as the basis for finalisation, or request changes.
 
-The recommendations in this record are editorial advice, not author approval. No topic status has been changed.
+The author approval has been recorded in the four topic files and both Part 1 pages.
 
 ## 7. Completion criteria and next work
 
@@ -123,4 +125,4 @@ Once the author checkpoint is resolved:
 4. Move to the next content work: Part 2 and Part 3 overview/recap pages, followed by the first new blueprint batch FND-44–FND-50.
 5. At the next suitable boundary, select one or two topics randomly from the currently eligible approved pool for independent visual-system evaluation. Keep candidates outside `assets/` until the author accepts and uploads them.
 
-**Pass 2 is prepared for author review, not yet complete.** This is the correct quality gate; editorial readiness must not be confused with author approval.
+**Pass 2 is complete.** The Part 1 content sequence and Part pages are accepted; visual production remains independently gated.
