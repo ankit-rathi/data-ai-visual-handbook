@@ -33,6 +33,13 @@ The following pages currently exist, listed in the same sequence as the learning
 17. [FND-17 — Programming Languages](pages/017_programming-languages.md)
 18. [FND-18 — Algorithms](pages/018_algorithms.md)
 
+### Available visual notes
+
+These concepts have uploaded visual notes and reader-facing pages. Open the reader page to view the image with its explanation and learning-sequence navigation.
+
+- [FND-18 — Algorithms](pages/018_algorithms.md) — [visual note](assets/algorithms-v01.png)
+- [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md) — [visual note](assets/human-centred-ai-applications-and-interaction-v01.png)
+
 ## How a topic becomes a book page
 
 Work in two tracks: complete the editorial system first, then release image production only after the book-wide standards have been validated. **Image generation is not an editorial discovery tool.**
@@ -70,9 +77,10 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
-- FND-18: Algorithms teaching text and visual brief are author-approved. The confirmed visual label is `COMPUTERS & SOFTWARE • FND-18`; image generation is authorised but the image has not yet been generated.
+- FND-18: Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the incorrect series label `FOUNDATIONS • FND-18`; retain this version and correct the label in a future revision. The approved label is `COMPUTERS & SOFTWARE • FND-18`.
 - FND-19 to FND-26: Part 2 completion blueprints and visual briefs are drafted in Pass 7 for integrated author review. They are not approved; no images or reader pages have been created. Review the complete batch before beginning FND-27.
-- FND-111 and FND-112: paired teaching text and their visual briefs are author-approved. Confirmed labels are `GENERATIVE AI • FND-111` (Part 7) and `AGENTS & AI APPLICATIONS • FND-112` (Part 8). Image generation is authorised for both; neither image has yet been generated.
+- FND-111: teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
+- FND-112: teaching text and visual brief are author-approved. `assets/human-centred-ai-applications-and-interaction-v01.png` is uploaded and linked from its reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
 ## Repository layout
 
