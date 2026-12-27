@@ -1,7 +1,9 @@
 ---
 topic_id: FND-28
 title: "Databases and Database Management Systems"
-visual_status: uploaded-author-approved
+page_status: published
+visual_status: author-approved
+image: ../assets/databases-and-database-management-systems-v01.png
 blueprint: ../topics/FND-28-databases-and-database-management-systems.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -11,7 +13,7 @@ visual_brief_status: author-approved
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-28 — Databases and Database Management Systems](../assets/databases-and-database-management-systems-v01.png)
+![Databases and Database Management Systems — approved visual note](../assets/databases-and-database-management-systems-v01.png)
 
 A **database** is an organised collection of data. A **database management system (DBMS)** is the software that defines, stores, retrieves, updates and manages that collection. The distinction matters: the data being managed is not the same thing as the software managing it.
 
@@ -45,4 +47,4 @@ The next concepts build on this foundation: data modelling explains how to repre
 
 ---
 
-[← Previous: FND-27 — Files and Object Storage](../topics/FND-27-files-and-object-storage.md) | [Next: FND-29 — Data Modelling](../topics/FND-29-data-modelling.md) | [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-27 — Files and Object Storage](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-29 — Data Modelling](../KNOWLEDGE_ARCHITECTURE.md)
