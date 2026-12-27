@@ -7,7 +7,7 @@
 **Next concept:** FND-39 — Warehouses, Data Lakes and Lakehouses  
 **Required visual header label:** `WORKING WITH DATA • FND-38`  
 **Planned image:** `assets/data-pipelines-and-orchestration-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ A green workflow status does not prove data is correct or useful. Retries can du
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** A data pipeline connects steps that move and transform data; orchestration coordinates when those steps run, what depends on what and how failures are handled.
+**One idea the image should teach:** A pipeline connects data tasks; orchestration coordinates dependencies, timing and failure response.
 
-**Main visual:** A small dependency graph with task nodes and arrows, one failed node and a controlled retry/alert path.
+**Main visual:** A compact dependency graph for daily sales: receive files → validate arrival → transform records → update reporting table. Show a coordinating layer controlling schedule/trigger and dependencies, plus one failed task with retry/alert. Distinguish task work from orchestration control. Note retries can repeat side effects unless tasks are designed safely.
 
-**Natural reading path:** A small dependency graph with task nodes and arrows, one failed node and a controlled retry/alert path.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-38. Use only labels needed to explain the example.
 
-**Takeaway:** A data pipeline connects steps that move and transform data; orchestration coordinates when those steps run, what depends on what and how failures are handled.
+**Takeaway:** The pipeline connects the work; orchestration coordinates when and how dependent work runs.
 
-**What must not be implied:** A green workflow status does not prove data is correct or useful. Retries can duplicate side effects unless tasks are designed safely. Not every event flow is a centrally scheduled DAG.
+**What must not be implied:** The orchestrator does not necessarily perform transformations; a successful workflow status does not prove data correctness; retries can repeat side effects.
 
-**What to omit:** Vendor-specific DAG syntax, infrastructure deployment, observability deep dive and complex scheduler internals.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-38.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
