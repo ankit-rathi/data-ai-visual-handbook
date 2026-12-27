@@ -46,6 +46,10 @@ These files reserve navigation positions but are **not yet published reader page
 - [FND-16 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 - [FND-17 — Programming Languages](pages/017_programming-languages.md)
 
+## Development roadmap
+
+The book is being developed in controlled editorial passes, with one or two randomly sampled evaluation images between suitable passes. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the sequence, author checkpoints and image quality gates.
+
 ## How a topic becomes a book page
 
 Editorial development and isolated visual evaluation can proceed in parallel. A topic may enter an evaluation pilot once its teaching text, visual brief and series label are approved. Book-wide production remains gated separately. **Image generation is not an editorial discovery tool.**
