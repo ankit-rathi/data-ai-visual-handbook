@@ -5,7 +5,7 @@
 **Prerequisites:** FND-27 — Files and Object Storage; FND-28 — Databases and Database Management Systems; FND-21 — Networks, the Internet and Protocols  
 **Previous concept:** FND-32 — SQL and Queries  
 **Next concept:** FND-34 — Data Transformation  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-33`  
 **Planned image:** `assets/data-ingestion-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
