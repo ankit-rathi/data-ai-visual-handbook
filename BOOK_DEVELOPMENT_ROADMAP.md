@@ -139,3 +139,24 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 5. Interleave one or two random visual-system evaluations at suitable boundaries, using the separate AI agent/account and the same quality gates.
 
 **Governing principle:** build a complete, coherent body of knowledge; test the visual translation periodically; scale production only after the system has demonstrated that it works.
+
+
+## 9. Whole-book page production is part of every pass
+
+The roadmap governs the complete publication, not just the 132 concept topics. Apply [BOOK_PAGE_PRODUCTION_SYSTEM.md](BOOK_PAGE_PRODUCTION_SYSTEM.md) and maintain the [Book Page Register](book-pages/README.md).
+
+- Pass 1 establishes the universal page lifecycle, page register and reusable non-concept page template alongside the Part overview/recap framework.
+- Pass 2–14 must complete each Part's overview and recap as well as its concept teaching blueprints and visual briefs. Each pass also checks whether its decisions affect book-level framing, terminology, navigation or a later publication page.
+- Pass 15 is expanded to cover the whole publication: opening matter, book overview, preface, how-to-use, complete publication TOC, whole-book concluding recap, justified glossary/references/index, author and publication information, cover/spine/back cover, full page-order integration and final proofing.
+
+Page elements may be drafted earlier when dependencies are stable, but final approval must reflect the completed book. The preface and book overview can begin as drafts before all content exists; the publication TOC, whole-book conclusion, glossary, index, final cover copy and pagination must be reconciled against the final page inventory. Optional elements are explicitly included or omitted with a reason, not added to increase page count.
+
+### Expanded Pass 15 deliverables
+
+1. Complete and reconcile the page register across front matter, all nine Parts, concept pages and back matter.
+2. Approve the preface, book overview, how-to-use page and other selected opening matter.
+3. Generate the publication TOC from the approved final page order and verify all page numbers and navigation.
+4. Write the whole-book concluding recap as a synthesis of the complete learning journey, not a repeat of the Part recaps.
+5. Decide and complete only worthwhile glossary, references/further reading, index, acknowledgements, author bio and colophon elements.
+6. Finalise cover, spine and back-cover content/visual briefs after title, subtitle, format and publisher requirements are confirmed.
+7. Run a page-by-page editorial, visual, navigation, technical and proof audit; verify final print/digital exports against actual production specifications.
