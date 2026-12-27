@@ -10,6 +10,10 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete 
 
 Published reader pages live in `pages/`. Each published page embeds its author-approved visual note, provides a companion explanation and links to the canonical learning map and adjacent concepts. Editorial placeholders are clearly marked and are not presented as finished book pages. Topic blueprints in `topics/` remain the source of truth for teaching scope and approval decisions.
 
+### Part-level learning pages
+
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The [Part 1 overview](parts/part-01-overview.md) and [Part 1 recap](parts/part-01-recap.md) are currently editorial drafts, not published pages.
+
 ### Published reader pages
 
 These pages currently contain an approved visual note and its companion explanation, listed in learning-architecture order.
