@@ -14,7 +14,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 1 — Understanding the world and data | Author-approved | Author-approved | Author accepted the Pass 2 review and Part 1 overview/recap drafts. |
 | 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
-| 4 — Organising and managing data | Planned | Planned | Draft after FND-51–57 and the Part 4 sequence/coverage review in Pass 6. |
+| 4 — Organising and managing data | Editorial draft | Editorial draft | Pass 6 has prepared both pages after FND-44–57; awaiting author review. |
 | 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
