@@ -51,7 +51,7 @@ The inventory below was refreshed from the current main-branch tree on 27 Decemb
 | Part-level pages and index | 11 (Parts 1–5 overview/recap pairs plus index) |
 | Pilot/review records | 27 |
 
-The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–84, FND-111 and FND-112 have blueprints; Pass 8 FND-68–75 and Part 5 overview/recap are author-approved; Pass 9 FND-76–84 are drafts awaiting author review. FND-85–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
+The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–84, FND-111 and FND-112 have blueprints; Pass 8 FND-68–75 and Part 5 overview/recap are author-approved; Pass 9 FND-76–83 are drafts awaiting author review; FND-84 is individually author-approved. FND-85–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
 ### Published reader pages and selected artwork
 
@@ -80,7 +80,7 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 - FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label remains unconfirmed, so visual production is blocked.
 - FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is unconfirmed, so image generation remains blocked.
 - FND-68–75 and the Part 5 overview/recap are Pass 8 author-approved.
-- FND-76–84 are Pass 9 Part 6A editorial drafts awaiting author review; the Part 6 series label is unconfirmed, so image generation remains blocked.
+- FND-76–83 remain Pass 9 Part 6A editorial drafts awaiting author review. FND-84 has been individually author-approved; Pass 9 as a whole remains open. The Part 6 series label is unconfirmed, so image generation remains blocked.
 - Book-wide production release remains **pending**. Evaluation-pilot eligibility is not permission for scaled production.
 
 ## Active work and next review
@@ -107,6 +107,6 @@ Passes 2–14 must continue to include each Part's overview and recap and check 
 
 ## Latest accepted direction and current pass
 
-The author has accepted work through Pass 8. Part 1–5 overview/recap pairs are author-approved. Pass 5 FND-44–50 and Pass 6 FND-51–57 are author-approved. Pass 7 FND-58–67 is author-approved for editorial content and visual direction; see [PASS_7_PART_5A_COMPLETION.md](pilot/PASS_7_PART_5A_COMPLETION.md). Pass 8 FND-68–75 and the Part 5 overview/recap are author-approved; see [PASS_8_PART_5B_COMPLETION.md](pilot/PASS_8_PART_5B_COMPLETION.md). Pass 9 FND-76–84 is drafted and awaits author review; see [PASS_9_PART_6A_COMPLETION.md](pilot/PASS_9_PART_6A_COMPLETION.md). VCA-03 is complete at [VISION_COHERENCE_AUDIT_03.md](pilot/VISION_COHERENCE_AUDIT_03.md).
+The author has accepted work through Pass 8. Part 1–5 overview/recap pairs are author-approved. Pass 5 FND-44–50 and Pass 6 FND-51–57 are author-approved. Pass 7 FND-58–67 is author-approved for editorial content and visual direction; see [PASS_7_PART_5A_COMPLETION.md](pilot/PASS_7_PART_5A_COMPLETION.md). Pass 8 FND-68–75 and the Part 5 overview/recap are author-approved; see [PASS_8_PART_5B_COMPLETION.md](pilot/PASS_8_PART_5B_COMPLETION.md). Pass 9 FND-76–83 remains under author review; FND-84 is individually approved. See [PASS_9_PART_6A_COMPLETION.md](pilot/PASS_9_PART_6A_COMPLETION.md). The author-selected five-topic evaluation set is recorded in [EVALUATION_PILOT_FND-44-54-64-74-84.md](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md); editorial approvals are complete for those five, but image generation is blocked until exact Part 4, 5 and 6 series labels are confirmed. VCA-03 is complete at [VISION_COHERENCE_AUDIT_03.md](pilot/VISION_COHERENCE_AUDIT_03.md).
 
 A recurring Vision & Coherence Audit is part of the roadmap. VCA-01 and VCA-02 are complete at [VISION_COHERENCE_AUDIT_01.md](pilot/VISION_COHERENCE_AUDIT_01.md) and [VISION_COHERENCE_AUDIT_02.md](pilot/VISION_COHERENCE_AUDIT_02.md). Future checkpoints are scheduled after Passes 9, 12 and 14, before the full Pass 15 integration. The explicit governing principle is simplicity with sufficient depth: remove what does not help, but retain whatever a beginner needs to understand the concept accurately. The visual note establishes the central mental model; the companion explanation deepens it without redundant reteaching.
