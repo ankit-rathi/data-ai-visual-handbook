@@ -51,7 +51,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 
 ## 3. Current repository state
 
-- Part 1 has 12 topic blueprints. FND-01–08 have author-approved teaching/visual work and selected approved images. FND-09–12 remain ready for author review; they are not approved for image generation.
+- Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
 - Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval, recorded in the repository's Part 2 completion record. FND-25 has approved artwork and a reader page. Part 2 overview/recap pages remain to be written.
 - Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval, recorded in the repository's Part 3 completion record. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap pages remain to be written.
 - Part 4–7 topic blueprints FND-44–110 remain to be authored.
