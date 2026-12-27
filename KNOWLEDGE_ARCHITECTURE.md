@@ -48,7 +48,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 26. Identity, authentication and authorisation
 
 ### Part 3 — Working with data
-[Part 3 overview](parts/part-03-overview.md) · [Part 3 recap](parts/part-03-recap.md) *(editorial drafts)*
+[Part 3 overview](parts/part-03-overview.md) · [Part 3 recap](parts/part-03-recap.md) *(author-approved)*
 27. Files and object storage
 28. Databases and database management systems
 29. Data modelling
