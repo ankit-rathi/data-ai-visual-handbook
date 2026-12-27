@@ -7,7 +7,7 @@
 **Next concept:** FND-29 — Data Modelling  
 **Required visual header label:** `WORKING WITH DATA • FND-28`  
 **Planned image:** `assets/databases-and-database-management-systems-v01.png`  
-**Status:** Teaching text and visual brief approved for an evaluation pilot. Book-wide production release remains pending.
+**Status:** Teaching text and visual brief author-approved; `databases-and-database-management-systems-v01.png` uploaded and author-approved. Book-wide production release remains pending.
 
 ## Purpose
 
@@ -122,10 +122,10 @@ Expand the DBMS responsibilities, the library example and the variability of gua
 - Architecture and boundary review: Reviewed against FND-27 and FND-29 through FND-32; scope and hand-offs accepted.
 - Visual brief: Approved for evaluation pilot; the application / DBMS / database distinction is made explicit.
 - Part 3 series label: Confirmed in Project Bible — `WORKING WITH DATA • FND-28`.
-- Image: Evaluation pilot authorised; not a production asset until separately reviewed and accepted by the author.
-- Reader page: To be prepared after visual evaluation and before publication.
+- Image: v01 uploaded to `assets/` by the author; treated as author-approved artwork under the repository approval rule.
+- Reader page: Created at `pages/028_databases-and-database-management-systems.md` and linked to the visual note.
 - Author approval: Editorial approval recorded 27 December 2026.
 
 ## Image generation
 
-**Evaluation pilot authorised.** Use the approved teaching text and visual brief with the current Project Bible and reusable prompt in `EVALUATION PILOT` mode. The candidate must remain outside `assets/` until the author reviews and accepts it. This topic-level approval does not release book-wide production.
+**Image uploaded and author-approved.** The v01 artwork is embedded in the reader-facing page. Topic-level approval does not release book-wide production.
