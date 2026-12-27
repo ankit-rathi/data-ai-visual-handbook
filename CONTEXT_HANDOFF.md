@@ -49,7 +49,7 @@ The inventory below was refreshed from the current main-branch tree on 27 Decemb
 | Book-page register | 1 |
 | Templates | 5 (including Part overview and recap templates) |
 | Part-level pages and index | 11 (Parts 1–5 overview/recap pairs plus index) |
-| Pilot/review records | 25 |
+| Pilot/review records | 27 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–84, FND-111 and FND-112 have blueprints; Pass 8 FND-68–75 and Part 5 overview/recap are author-approved; Pass 9 FND-76–84 are drafts awaiting author review. FND-85–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
