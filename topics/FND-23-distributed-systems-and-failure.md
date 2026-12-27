@@ -114,12 +114,16 @@ Keep these as intuitive examples, not a design manual.
 
 Explain why organisations distribute work, latency and partial failure, the difference between unavailable and slow, and why retries/timeouts/redundancy require care. Keep consistency and consensus as later or advanced topics. Link to FND-21, FND-22, FND-24, FND-43 and FND-111.
 
-## Review and approval
+## Integrated review — Pass 7
 
-- Teaching text: Draft for integrated author review.
-- Architecture and boundary review: Initial review completed; author review pending.
-- Visual brief: Draft; author review pending.
-- Part 2 series label: Confirmed in Project Bible.
-- Image: Not generated; generation not authorised.
-- Reader page: Not created.
-- Author approval date: Not approved.
+- Teaching text: Author-approved after integrated Part 2 review.
+- Architecture, prerequisites, boundaries and sequence: Passed; no Part 2 topic additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-23`.
+- Image: Not generated; no production asset exists. Individual evaluation-pilot eligibility does not release book-wide production.
+- Reader page: To be created when an approved visual note is uploaded.
+- Editorial approval date: 27 December 2026.
+
+## Pass 7 integrated review notes
+
+The topic was reviewed as part of the complete FND-19–FND-26 sequence. Its teaching responsibility, prerequisite assumptions, adjacent-topic boundary, example and visual composition were found coherent with the Part 2 learning journey. No architecture change is required.
