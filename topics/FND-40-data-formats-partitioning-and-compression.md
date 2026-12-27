@@ -7,7 +7,7 @@
 **Next concept:** FND-41 — Distributed Processing and Query Engines  
 **Required visual header label:** `WORKING WITH DATA • FND-40`  
 **Planned image:** `assets/data-formats-partitioning-and-compression-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,28 @@ Partitioning poorly can create too many tiny files or uneven partitions. Compres
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Data formats define how data is represented and read; partitioning organises data into subsets for access; compression reduces the space or transfer needed to store it.
+**One idea the image should teach:** Format, partitioning and compression are different but interacting storage-layout choices that affect how data is represented, located and transferred.
 
-**Main visual:** Show raw records reorganised into date partitions, with column selection and compressed files as distinct operations.
+**Main visual:** Use one sales dataset to show three distinct lenses:
+1. Format: the same records represented in a row-oriented layout versus a column-oriented layout.
+2. Partitioning: records organised into date-based subsets so a query for one month can skip unrelated dates.
+3. Compression: a selected representation stored/transferred using less space, with a small indication that this may require more compute to encode/decode.
+Connect them as choices that can be combined, not as three sequential mandatory processing steps.
 
-**Natural reading path:** Show raw records reorganised into date partitions, with column selection and compressed files as distinct operations.
+**Natural reading path:** Same data → representation choice / subset organisation / size reduction → query and storage consequences.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Format (how represented); partition (how organised for access); compression (how size is reduced). Include the exact title and `WORKING WITH DATA • FND-40`.
 
-**Takeaway:** Data formats define how data is represented and read; partitioning organises data into subsets for access; compression reduces the space or transfer needed to store it.
+**Takeaway:** Format, partitioning and compression solve different problems; the best combination depends on the workload.
 
-**What must not be implied:** Partitioning poorly can create too many tiny files or uneven partitions. Compression trades compute for storage/transfer and may be lossy or lossless depending on method. No format is best for every workload.
+**What must not be implied:** Row/column orientation is not the same distinction as text/binary. Partitioning is not compression. Compression may be lossless or lossy depending on method; analytical data generally needs deliberate preservation of meaning. Poor partitioning can create tiny files or skew.
 
-**What to omit:** Byte-level encoding, codec catalogues, benchmark claims and engine-specific file tuning.
+**What to omit:** Byte-level encoding, codec catalogues, benchmark claims and engine-specific tuning.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Three clear, compact lenses on the same dataset. Avoid making the page look like a sequential pipeline or an exhaustive format catalogue.
+
 
 ## Companion reader page
 
@@ -97,14 +102,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group C. FND-39 is the analytical architecture pattern; FND-40 explains representation and physical layout choices; FND-41 explains execution against data. Format, partitioning and compression are related but not interchangeable.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-40`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
