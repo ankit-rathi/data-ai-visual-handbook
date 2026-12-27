@@ -56,8 +56,7 @@ An **algorithm** is the procedure. A **program** expresses instructions in a pro
 
 A **data structure** is a way of organising data. Algorithms and data structures work together, but they answer different questions: how is the information organised, and what procedure should operate on it?
 
-[Read the approved teaching blueprint](../topics/FND-18-algorithms.md).
 
 ---
 
-[← Previous: FND-17 — Programming Languages](./017_programming-languages.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-19 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-19 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)
