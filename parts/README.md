@@ -15,7 +15,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
 | 4 — Organising and managing data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author on 27 December 2026. |
-| 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
+| 5 — Learning from data and making decisions | Draft | Draft | Pass 8 drafts prepared for FND-68–75, overview and recap; awaiting author review. Pass 7 FND-58–67 is author-approved for editorial content and visual direction. Part 5 series label remains unconfirmed. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
@@ -57,3 +57,12 @@ These 18 Part-level pages are one component of the complete publication. Their p
 Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs are author-approved. Visual production for Part 4 remains blocked until its series label is confirmed centrally in the Project Bible.
 
 - [Pass 5 — Part 4A blueprints](../pilot/PASS_5_PART_4A_BLUEPRINTS.md)
+
+## Part 5 — editorial drafts
+
+- [Part 5 overview](part-05-overview.md) — awaiting author review
+- [Part 5 recap](part-05-recap.md) — awaiting author review
+- [Pass 7 — Part 5A blueprints](../pilot/PASS_7_PART_5A_COMPLETION.md) — author-approved for editorial content and visual direction
+- [Pass 8 — Part 5B completion](../pilot/PASS_8_PART_5B_COMPLETION.md) — drafts awaiting author review
+
+The Part 5 series label is not yet confirmed. No Part 5 image generation is authorised until it is recorded in PROJECT_BIBLE.md.
