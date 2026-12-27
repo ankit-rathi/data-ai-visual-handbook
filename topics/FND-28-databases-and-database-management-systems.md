@@ -129,3 +129,9 @@ Expand the DBMS responsibilities, the library example and the variability of gua
 ## Image generation
 
 **Image uploaded and author-approved.** The v01 artwork is embedded in the reader-facing page. Topic-level approval does not release book-wide production.
+
+## Visual review — uploaded v01
+
+- Visual QA: Pass. The series label and topic ID are correct; application, DBMS and organised database are visibly distinct; the library example and central takeaway match the approved teaching text.
+- Both read and update operations are represented. For a future revision, an explicit connector from the **UPDATE / RECORD A LOAN** request to the DBMS could make the two request paths equally unmistakable. This is a minor clarity enhancement, not a blocker for the current author-approved image.
+- No blocking accuracy, hierarchy, legibility or spelling issue observed.
