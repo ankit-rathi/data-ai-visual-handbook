@@ -1,7 +1,9 @@
 ---
 topic_id: FND-112
 title: "Human-Centred AI Applications and Interaction"
-visual_status: uploaded-author-approved
+page_status: published
+visual_status: author-approved
+image: ../assets/human-centred-ai-applications-and-interaction-v01.png
 blueprint: ../topics/FND-112-human-centred-ai-applications-and-interaction.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -11,7 +13,7 @@ visual_brief_status: author-approved
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-112 — Human-Centred AI Applications and Interaction](../assets/human-centred-ai-applications-and-interaction-v01.png)
+![Human-Centred AI Applications and Interaction — approved visual note](../assets/human-centred-ai-applications-and-interaction-v01.png)
 
 A useful AI application is not successful simply because a model can produce an answer. It must help a person accomplish a real task through an interaction that is understandable, useful, accessible and appropriately controlled.
 
@@ -51,4 +53,4 @@ The application should support human judgement—not quietly transfer every resp
 
 ---
 
-[← Previous: FND-111 — Deploying and Operating Generative AI Systems](../topics/FND-111-deploying-and-operating-generative-ai-systems.md)  |  [Next: FND-113 — AI Agents and Agentic Systems](../KNOWLEDGE_ARCHITECTURE.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 8 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-111 — Deploying and Operating Generative AI Systems](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-113 — AI Agents and Agentic Systems](../KNOWLEDGE_ARCHITECTURE.md)
