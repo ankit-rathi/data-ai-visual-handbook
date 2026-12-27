@@ -6,9 +6,9 @@
 
 ## Outcome
 
-Pass 6 is complete as an editorial and drafting pass. FND-111 and FND-112 have been reviewed together; proposed series labels have been documented for author confirmation; FND-18 now has a teaching blueprint and a reader-facing page.
+Pass 6 is complete. The initial paired review and sequential drafting were followed by the author approval checkpoint recorded at the end of this file. Current outcome: FND-18, FND-111 and FND-112 teaching texts and visual briefs are author-approved; the Part 2, Part 7 and Part 8 series labels are confirmed. FND-18 and FND-112 now have uploaded, author-approved images and published reader pages; FND-111 has no image or reader page yet.
 
-**This pass does not grant author approval.** FND-111, FND-112 and FND-18 teaching text remain subject to the author's decision. None of their visual briefs is approved, and no image generation is authorised.
+**Historical draft-stage note (superseded):** At the beginning of this pass, author approval and image generation were still pending. The final author checkpoint below records the decisions that superseded that initial status.
 
 ## Stream A — FND-111 and FND-112 paired review
 
@@ -26,7 +26,7 @@ Review findings:
 
 **Editorial assessment:** Coherent and appropriately scoped. No blocking conceptual gap or architecture change identified. During author review, preserve the distinction between operational evidence and proof of output quality; avoid implying that monitoring or rollback makes a system inherently safe.
 
-**Status:** Editorial review complete; author approval pending. Visual brief remains a proposal.
+**Initial status before author checkpoint:** Editorial review complete; approval pending. Superseded by the final author checkpoint below.
 
 ### FND-112 — Human-Centred AI Applications and Interaction
 
@@ -53,26 +53,26 @@ The sequence is sound:
 
 It moves from generation mechanics, to production operation, to the person's interaction with an AI application, and then to systems that pursue tasks with greater autonomy. No sequence or architecture change is recommended.
 
-### Proposed visual-series labels
+### Original visual-series label proposals (superseded by confirmed decisions below)
 
 The Project Bible establishes the Part 1 label pattern but does not yet define the labels for all parts. To keep the identity consistent while allowing each label to identify its part, these are proposed:
 
 | Part | Proposed label pattern | Status |
 |---|---|---|
-| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` | Author confirmation pending |
-| Part 7 — Generative AI | `GENERATIVE AI • FND-XX` | Author confirmation pending |
-| Part 8 — Agents and AI applications | `AGENTS & AI APPLICATIONS • FND-XX` | Author confirmation pending |
+| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` | Confirmed at author checkpoint |
+| Part 7 — Generative AI | `GENERATIVE AI • FND-XX` | Confirmed at author checkpoint |
+| Part 8 — Agents and AI applications | `AGENTS & AI APPLICATIONS • FND-XX` | Confirmed at author checkpoint |
 
 For FND-18, the Part 2 proposal appears as `COMPUTERS & SOFTWARE • FND-18`. For FND-111 and FND-112, the corresponding labels use their exact topic IDs.
 
-These labels are proposals, not canonical standards. Once the author confirms the wording, update the Project Bible and the relevant blueprints together. Apply the Part 2 convention consistently to FND-13 through FND-26 before those visual notes are generated. Do not generate images while the relevant label remains unresolved.
+These labels were proposals at the time of the initial review. The author confirmed them at the checkpoint below, and the Project Bible now records them as canonical. The relevant blueprints have been updated with their exact part labels.
 
 ## Stream B — FND-18 Algorithms
 
 ### Files created or updated
 
 - `topics/FND-18-algorithms.md` — new teaching blueprint.
-- `pages/algorithms.md` — replaced the existing navigation placeholder with a companion reader page.
+- `pages/018_algorithms.md` — replaced the existing navigation placeholder with a companion reader page.
 
 ### Teaching responsibility
 
@@ -94,22 +94,16 @@ This demonstrates sequence, conditional choice, repetition and termination witho
 
 The sequence FND-17 → FND-18 → FND-19 is coherent. No architecture change is proposed.
 
-### Readiness
+### Readiness — current state after the author checkpoint
 
 | Gate | FND-18 |
 |---|---|
-| Teaching blueprint drafted | Yes |
-| Five-part conceptual depth considered | Yes |
-| Prerequisites and adjacent boundaries defined | Yes |
-| Worked example and central mental model defined | Yes |
-| Visual brief drafted | Yes |
-| Text author-approved | No — pending |
-| Visual brief author-approved | No — pending |
-| Part 2 series label confirmed | No — pending |
-| Image generation authorised | No |
-| Reader page created | Yes — draft |
-
-The reader page is intentionally a concise companion/navigation draft until the teaching text is approved. It does not pretend that an approved visual asset exists.
+| Teaching text author-approved | Yes |
+| Visual brief author-approved | Yes |
+| Part 2 series label confirmed | Yes — `COMPUTERS & SOFTWARE • FND-18` |
+| Image | v01 uploaded and author-approved; known series-label defect documented |
+| Reader page | Published at `pages/018_algorithms.md` |
+| Book-wide production release | Pending; the existing image does not release scaled production |
 
 ## Repository and documentation updates
 
@@ -119,7 +113,7 @@ The reader page is intentionally a concise companion/navigation draft until the 
 - No existing approved images or reader pages were overwritten.
 - All changes were committed directly to `main`.
 
-## Recommended next step
+## Pre-approval recommendation (historical; superseded by the author checkpoint)
 
 Conduct one focused author-approval checkpoint:
 
@@ -163,4 +157,4 @@ Visual briefs were reviewed and approved only after their corresponding teaching
 
 ### Production status
 
-Image generation is now authorised for FND-18, FND-111 and FND-112. No images were generated in this approval pass. Each image must follow the confirmed series label, exact topic title, shared visual identity and the approved brief. Inspect each candidate at full resolution, normal page size and thumbnail, and compare it with adjacent concepts before publication.
+At the time of the author checkpoint, image generation was authorised for all three topics. Since then, FND-18 v01 and FND-112 v01 have been uploaded and are author-approved; FND-111 remains without an image. The FND-18 artwork carries the earlier `FOUNDATIONS • FND-18` label; preserve it and correct the label only in a future approved revision. These existing images are not a substitute for the fresh representative evaluation set defined in `VISUAL_PRODUCTION_PLAN.md`.
