@@ -43,7 +43,7 @@ Review findings:
 
 **Editorial assessment:** Coherent and appropriately scoped. No blocking conceptual gap or architecture change identified. During author review, preserve the principle that human control should be proportionate to consequence and that users should not be made responsible for discovering every hidden system failure.
 
-**Status:** Editorial review complete; author approval pending. Visual brief remains a proposal.
+**Initial status before author checkpoint:** Editorial review complete; approval pending. Superseded by the final author checkpoint below.
 
 ### Paired sequence decision
 
