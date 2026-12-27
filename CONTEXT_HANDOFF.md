@@ -34,7 +34,7 @@ The latest repository inventory contains **103 tracked files**:
 | Reader-page Markdown files | 22 |
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
-| PNG assets | 20, including earlier approved versions and a cover exploration |
+| PNG assets | 21, including earlier approved versions and a cover exploration |
 | Core project documents | 6 |
 | Templates | 2 |
 | Pilot/review records | 5 |
