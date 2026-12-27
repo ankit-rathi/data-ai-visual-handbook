@@ -14,7 +14,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 1 — Understanding the world and data | Author-approved | Author-approved | Author accepted the Pass 2 review and Part 1 overview/recap drafts. |
 | 2 — Understanding computers and software | Author-approved | Author-approved | Pass 3 overview/recap accepted by the author. |
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
-| 4 — Organising and managing data | Editorial draft | Editorial draft | Pass 6 has prepared both pages after FND-44–57; awaiting author review. |
+| 4 — Organising and managing data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author on 27 December 2026. |
 | 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
 | 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
@@ -43,14 +43,17 @@ A Part's overview can be drafted when its scope and sequence are stable. Its rec
 These 18 Part-level pages are one component of the complete publication. Their purpose, approval and visual/layout treatment are governed by [BOOK_PAGE_PRODUCTION_SYSTEM.md](../BOOK_PAGE_PRODUCTION_SYSTEM.md). The wider inventory—including cover, preface, book overview, how-to-use, publication TOC and whole-book concluding recap—is tracked in [book-pages/README.md](../book-pages/README.md). Do not treat the Part index as the complete book page inventory.
 
 
-## Current Part 3 drafts
+## Current Part 3 pages (author-approved)
 
 - [Part 3 overview](part-03-overview.md)
 - [Part 3 recap](part-03-recap.md)
 
 
-## Current Part 4A blueprints
+## Current Part 4 pages (author-approved)
 
-Pass 5 has prepared FND-44–50 teaching blueprints and visual briefs. These remain drafts pending author review; Part 4 overview and recap will follow after Pass 6.
+- [Part 4 overview](part-04-overview.md)
+- [Part 4 recap](part-04-recap.md)
+
+Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs are author-approved. Visual production for Part 4 remains blocked until its series label is confirmed centrally in the Project Bible.
 
 - [Pass 5 — Part 4A blueprints](../pilot/PASS_5_PART_4A_BLUEPRINTS.md)
