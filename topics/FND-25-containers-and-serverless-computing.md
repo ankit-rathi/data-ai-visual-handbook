@@ -118,3 +118,9 @@ Expand container image/runtime/host at a conceptual level; compare containers wi
 - Image: v01 uploaded to `assets/` by the author; treated as author-approved artwork under the repository approval rule.
 - Reader page: Created at `pages/025_containers-and-serverless-computing.md` and linked to the visual note.
 - Author approval: Editorial approval recorded 27 December 2026.
+
+## Visual review — uploaded v01
+
+- Visual QA: Pass. The series label and topic ID are correct; the container clearly packages the application and dependencies above a runtime/host; the serverless platform is shown managing execution infrastructure; the coexistence relationship is explicit without claiming all serverless workloads are containers.
+- The image preserves the central distinction and uses a clear, readable comparison with the approved hand-drawn identity.
+- No blocking accuracy, hierarchy, legibility or spelling issue observed.
