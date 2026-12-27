@@ -48,12 +48,12 @@
 Explain frequency and model-based interpretations, conditional probability with a clear everyday example, independence versus mutual exclusivity, and why assumptions matter. Introduce notation only where it clarifies. Link FND-66, FND-67, FND-69 and FND-70.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — no change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
