@@ -61,7 +61,7 @@ The detailed gates and change-control rules are in [the Visual Production Plan](
 
 ## Visual production standards
 
-The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual standards. The [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md) turns an approved blueprint into an image-generation instruction. The [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md) records the first-eight audit and revision decisions.
+The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual standards. The [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md) turns an approved blueprint into an image-generation instruction. The [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md) preserves the completed first-eight audit and revision history.
 
 ## Project guide
 
@@ -75,13 +75,16 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 4A — Published reader-page audit](pilot/PASS_4A_PUBLISHED_READER_PAGE_AUDIT.md)
 - [Pass 4B — Placeholder and navigation audit](pilot/PASS_4B_PLACEHOLDER_AND_NAVIGATION_AUDIT.md)
 - [Pass 5 — Visual production system audit](pilot/PASS_5_VISUAL_PRODUCTION_SYSTEM_AUDIT.md)
+- [Pass 6 — Paired review and author approval checkpoint](pilot/PASS_6_PAIRED_REVIEW_AND_SEQUENTIAL_AUTHORING.md)
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
 - [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
+- [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
+- [Original Data/Information pilot record](pilot/FND-SP-01-data-vs-information.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
-- [Pilot plan](PILOT_PLAN.md)
+- [Original Data/Information pilot plan (historical)](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
 - [Aligned visual-note prompt](templates/VISUAL_NOTE_PROMPT.md)
 - [AI handoff](CONTEXT_HANDOFF.md)
@@ -91,7 +94,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-01–08:** all eight have author-approved visual notes and companion explanations. The pages now embed the latest approved versions available in `assets/`: FND-01 v03, FND-02 v01, FND-03 v02, FND-04 v01, FND-05 v02, FND-06 v02, FND-07 v02 and FND-08 v02. Earlier approved versions remain preserved.
 - **FND-09–17:** editorial placeholder files only; no published reader pages or approved visual notes yet. Their blueprints remain the source of truth for the next editorial and illustration gates.
 - **FND-18:** Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the earlier series label `FOUNDATIONS • FND-18`; retain this version and correct the label only in a future approved revision. The confirmed label is `COMPUTERS & SOFTWARE • FND-18`.
-- **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Pass 7 review. FND-19 and FND-23 are selected as isolated evaluation-pilot candidates.
+- **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Pass 7 review. The current proposed fresh representative pilot set is FND-38, FND-19 and FND-111; author confirmation and release are still required before image generation.
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
 - **FND-27–43:** Pass 8 and the final all-17-topic Part 3 coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
 - **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
