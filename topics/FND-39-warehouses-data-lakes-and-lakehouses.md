@@ -5,7 +5,7 @@
 **Prerequisites:** FND-27 — Files and Object Storage; FND-28 — Databases and Database Management Systems; FND-29 — Data Modelling  
 **Previous concept:** FND-38 — Data Pipelines and Orchestration  
 **Next concept:** FND-40 — Data Formats, Partitioning and Compression  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-39`  
 **Planned image:** `assets/warehouses-data-lakes-and-lakehouses-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
