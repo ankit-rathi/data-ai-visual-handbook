@@ -245,9 +245,9 @@ The repository currently contains detailed topic blueprints through FND-17. The 
 | **Fairness and Bias** (#126) | Address who may be affected, how harms or unequal outcomes can arise, and why context and evaluation matter. | Distinguish societal/model fairness from statistical bias and confounding in Part 5. |
 | **AI Risk Assessment and Controls** (#131) | Include proportionate controls, ownership, residual risk, monitoring and reassessment as systems and context change. | Do not duplicate the full governance framework or regulatory survey. |
 
-The two new blueprints are drafted as **FND-111 — Deploying and Operating Generative AI Systems** and **FND-112 — Human-Centred AI Applications and Interaction**. They are text drafts for author review, not approved production blueprints. Their visual briefs remain proposals. The Part 7 and Part 8 visual header conventions must be confirmed before either visual brief is approved.
+The two additional concepts are **FND-111 — Deploying and Operating Generative AI Systems** and **FND-112 — Human-Centred AI Applications and Interaction**. Their teaching texts and visual briefs have since been author-approved through Pass 6. The Part 7 and Part 8 series labels are confirmed in the Project Bible. FND-112 also has author-approved artwork and a published reader page; FND-111 does not yet have an image or reader page.
 
-The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. This is a targeted completeness improvement, not a page-count target. The two new concepts must still pass the normal blueprint, boundary and teaching-depth reviews before visual-note generation.
+The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. It is a planning inventory, not a claim that all 132 blueprints or pages are complete.
 ## Learning depth and sequence
 
 A concept is complete when the reader can:
