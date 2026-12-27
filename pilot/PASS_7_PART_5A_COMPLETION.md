@@ -1,7 +1,7 @@
 # Pass 7 — Part 5A: Analytics, Measurement and Mathematical Foundations
 
 **Date:** 27 December 2026  
-**Status:** Complete — teaching text and visual direction author-approved on 27 December 2026; image production remains blocked pending the Part 5 series label.  
+**Status:** Complete — teaching text and visual direction author-approved on 27 December 2026; Part 5 label subsequently confirmed. Only FND-64 and FND-74 are authorised for evaluation-only generation.  
 **Scope:** FND-58–67.  
 **Previous checkpoint:** Pass 6 and Part 4 overview/recap author-approved.  
 **Architecture:** Canonical order and IDs preserved.
@@ -21,7 +21,7 @@
 | [FND-66 — Distributions](../topics/FND-66-distributions.md) | How probability or observed frequency is spread over possible values. |
 | [FND-67 — Sampling](../topics/FND-67-sampling.md) | Population, sample, selection methods, representativeness and sampling bias. |
 
-Each blueprint includes its teaching responsibility, beginner explanation, purpose, example, limits, conceptual completeness prompts, boundaries, prerequisites, sequence hand-off, visual brief and companion-page direction. The author reviewed FND-58–67 as a connected sequence and approved their teaching text and concept-specific visual direction. This does not confirm the Part 5 series label or release image generation.
+Each blueprint includes its teaching responsibility, beginner explanation, purpose, example, limits, conceptual completeness prompts, boundaries, prerequisites, sequence hand-off, visual brief and companion-page direction. The author reviewed FND-58–67 as a connected sequence and approved their teaching text and concept-specific visual direction. The Part 5 label has since been author-confirmed as `LEARNING FROM DATA • FND-XX`. This does not release image generation for the full FND-58–67 batch; only selected evaluation topics FND-64 and FND-74 are authorised.
 
 ## 2. Learning progression and coherence
 
@@ -66,7 +66,7 @@ The batch follows the project principles:
 
 ## 5. Open items and gates
 
-1. Part 5 series label remains to be confirmed centrally in PROJECT_BIBLE.md; image production remains blocked until then.
+1. Part 5 series label is confirmed centrally in PROJECT_BIBLE.md. Selected evaluation topics FND-64 and FND-74 are eligible; the remaining topics retain their separate production gates.
 2. No images or reader pages are created in this pass.
 3. Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.md`.
 
