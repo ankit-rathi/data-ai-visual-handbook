@@ -1,7 +1,7 @@
 ---
 topic_id: FND-18
 title: "Algorithms"
-visual_status: not-yet-uploaded
+visual_status: uploaded-author-approved
 blueprint: ../topics/FND-18-algorithms.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -11,7 +11,9 @@ visual_brief_status: author-approved
 
 [↑ Table of Contents](../README.md)
 
-<small>Approved visual note pending generation and upload.</small>
+![FND-18 — Algorithms](../assets/algorithms-v01.png)
+
+<small>Uploaded visual note. The current image header has a series-label mismatch; see the topic blueprint and project review notes.</small>
 
 An algorithm is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make, and when to stop. Its purpose is to produce an intended result—not simply to list actions.
 
