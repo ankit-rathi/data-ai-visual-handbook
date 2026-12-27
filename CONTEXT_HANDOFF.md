@@ -34,9 +34,9 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-The latest editorial checkpoint is [Pass 2 — Part 1 completion review](pilot/PASS_2_PART_1_COMPLETION_REVIEW.md). It is prepared for author review; FND-09–12 remain unapproved and are not authorised for image generation. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is prepared for author review. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
-The latest repository inventory contains **120 tracked files**:
+The latest repository inventory contains **123 tracked files**:
 
 | Area | Current inventory |
 |---|---:|
@@ -47,7 +47,7 @@ The latest repository inventory contains **120 tracked files**:
 | Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
 | Core project documents | 7 (including the development roadmap) |
 | Templates | 4 (including Part overview and recap templates) |
-| Part-level pages and index | 3 |
+| Part-level pages and index | 5 |
 | Pilot/review records | 16 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
@@ -81,7 +81,7 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 
 ## Active work and next review
 
-The repository-wide audit is complete. The next active work is the book-development sequence in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). Pass 1 has established the Part overview/recap framework and drafted the Part 1 pages; Pass 2 will complete the Part 1 content and coherence review.
+The repository-wide audit is complete. The next active work is the book-development sequence in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). Passes 1 and 2 are complete. Pass 3 has prepared the Part 2 overview and recap for author review; Pass 4 is Part 3 reader synthesis.
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
 
