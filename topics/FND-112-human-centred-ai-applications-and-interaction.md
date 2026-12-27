@@ -162,7 +162,7 @@ The image should establish the human-AI relationship; the reader page should dee
 
 ## Image generation
 
-The teaching text, visual brief and Part 8 series label are approved. Image generation is authorised. Keep the AI output visibly a suggestion; the person's deliberate choice remains distinct from sending or taking a consequential action.
+The teaching text and visual brief are approved, and the v01 image has been uploaded and is author-approved. Preserve this artwork. Keep the AI output visibly a suggestion; the person's deliberate choice remains distinct from sending or taking a consequential action.
 
 - **Filename:** `human-centred-ai-applications-and-interaction-v01.png`
 - **Path:** `assets/human-centred-ai-applications-and-interaction-v01.png`
