@@ -49,12 +49,12 @@
 Explain how retention triggers are defined, how purpose and obligations influence schedules, the difference between archive and backup, how legal holds affect disposal and why copies/derived data matter. Avoid legal advice or universal retention periods. Link FND-27, FND-39, FND-45, FND-55, FND-57 and FND-124.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
