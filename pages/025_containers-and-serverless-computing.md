@@ -36,7 +36,6 @@ They can coexist. A managed platform may run containerised workloads while takin
 
 Neither approach guarantees security, portability, lower cost or unlimited scaling. Each introduces its own constraints and responsibilities.
 
-[Read the approved teaching blueprint](../topics/FND-25-containers-and-serverless-computing.md).
 
 ---
 
