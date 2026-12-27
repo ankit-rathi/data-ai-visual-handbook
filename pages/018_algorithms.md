@@ -60,4 +60,4 @@ A **data structure** is a way of organising data. Algorithms and data structures
 
 ---
 
-[← Previous: FND-17 — Programming Languages](./017_programming-languages.md)  |  [Next: FND-19 — Data Structures](./019_data-structures.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[← Previous: FND-17 — Programming Languages](./017_programming-languages.md)  |  [Next: FND-19 — Data Structures](../topics/FND-19-data-structures.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
