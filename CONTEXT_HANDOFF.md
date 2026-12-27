@@ -11,6 +11,14 @@ This repository is the working source of truth for **The Visual Handbook of Data
 5. The relevant approved or draft blueprint in `topics/`.
 6. [Reusable visual-note prompt](templates/VISUAL_NOTE_PROMPT.md), only when the relevant topic and production gates permit image work.
 
+## Part-level pages and development cadence
+
+- Every Part has an opening overview and a closing recap. These are separate from concept pages and do not receive FND IDs or concept PNGs.
+- Use `templates/PART_OVERVIEW_TEMPLATE.md` and `templates/PART_RECAP_TEMPLATE.md`; track progress in `parts/README.md`.
+- Follow [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md) for editorial passes and interleaved image evaluation.
+- At suitable pass boundaries, randomly sample one or two topics only from the author-approved evaluation pool. Never generate from unapproved teaching text, visual briefs or series labels.
+- Evaluation images remain outside `assets/` until the author accepts and uploads them.
+
 ## Non-negotiable project rules
 
 - Preserve the nine-part learning architecture, exact topic IDs and canonical sequence unless a genuine learning problem justifies a documented change.
@@ -70,7 +78,7 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09â
 
 ## Active work and next review
 
-Repository-wide audit status: **All seven passes are complete.** The final integration verified architecture coverage, all 45 existing topic blueprints, all 22 reader-page files, selected assets, internal links, production standards and historical decision records. The repository is coherent for continued editorial authoring and an isolated representative pilot, but book-wide production release remains pending.
+The repository-wide audit is complete. The next active work is the book-development sequence in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). Pass 1 has established the Part overview/recap framework and drafted the Part 1 pages; Pass 2 will complete the Part 1 content and coherence review.
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
 
