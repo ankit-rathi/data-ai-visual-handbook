@@ -7,7 +7,7 @@
 **Next concept:** FND-24 — Cloud Computing  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-23`  
 **Planned image:** `assets/distributed-systems-and-failure-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -84,7 +84,7 @@ Keep these as intuitive examples, not a design manual.
 
 **Sequence check:** the reader now understands the communication and interaction mechanisms, and why distributed components can fail independently. Cloud computing follows as one way organisations obtain and operate computing resources.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** A distributed service is made of cooperating components on different computers, so one part can fail while others remain available.
 
