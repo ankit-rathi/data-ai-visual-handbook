@@ -53,7 +53,7 @@ Explain coordinates, domain restrictions, linear versus non-linear behaviour, av
 - Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
