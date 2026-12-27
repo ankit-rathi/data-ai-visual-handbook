@@ -194,6 +194,13 @@ The later topics should apply these foundations rather than reteach them. **Vect
 | Data stewardship and governance / AI governance | Ownership, stewardship, policies and decision rights for data / governance across AI systems and their lifecycle. |
 | Model evaluation / Generative AI evaluation / Agent evaluation | Predictive model performance and calibration / generative output quality / end-to-end agent behaviour and recovery. |
 | AI agents / Observe–reason–act feedback loop | The complete agentic system / the recurring control-loop mental model within it. |
+| Data lineage and provenance (#52) / Provenance, auditability and reproducibility (#128) | The path and origin of data as it moves through data systems / the evidence needed to trace and reproduce a data or AI result, including relevant data, model, prompt, code, configuration and decision context. | Keep operational data-flow lineage distinct from broader evidential traceability across AI and organisational decisions. |
+| Deploying and operating data systems (#43) / Deploying and operating generative AI systems (#111) | General production release, service operation, data-system health and recovery / AI-specific model and application serving, prompt/configuration versioning, output-quality signals, feedback and controlled AI-system change. | FND-111 must not repeat general deployment and operations; explain the additional AI-specific lifecycle responsibilities. |
+| Model deployment and monitoring (#93) / Deploying and operating generative AI systems (#111) | Production use and monitoring of predictive ML models / the operational lifecycle of generative AI systems, including generation-specific quality, prompt/configuration changes and inference behaviour. | Connect the topics without teaching the same generic deployment lifecycle twice. |
+| Human-centred AI applications (#112) / AI agents and agentic systems (#113) | The person's goals, interaction, agency, accessibility, correction and calibrated trust / the system's ability to pursue tasks through reasoning, state and action. | FND-112 is not an agent architecture lesson; FND-113 is not a generic user-experience lesson. |
+| Identity, authentication and authorisation (#26) / Permissions, sandboxes and human approval (#121) | General identity claims, verification and access decisions / agent-specific limits on tools, execution environments, capabilities and consequential actions requiring human approval. | Do not repeat identity fundamentals in the agent-permission topic; make the move from identity to constrained action explicit. |
+| APIs and interfaces (#22) / Data contracts and interoperability (#50) | How software capabilities are exposed and invoked / the expectations and compatibility agreements governing data exchanged between producers and consumers. | An API may carry data, but an API interface is not itself a data contract. |
+| Data architecture (#44) / Data Mesh (#47) and Data Fabric (#48) | The broad structure and design of data capabilities and flows / particular organisational and technical approaches to connecting, governing and delivering data. | Do not present Mesh or Fabric as synonyms for all data architecture or as mutually exclusive universal replacements. |
 
 These are scope contracts, not reasons to remove connected topics. Each page should point to related pages without teaching their central lesson again.
 
@@ -294,12 +301,9 @@ The final concept-page count will be known only after the blueprints and coverag
 - Add or remove topics when research and writing show a real reason.
 - Do not create pages just to hit a number.
 
-## Current pilot
+## Original pilot
 
-- Page 1: Data.
-- Page 2: Information.
-- These two pages test the visual-note approach. They are not the whole of Part 1.
-- Each page should be developed and reviewed in text before generating one image.
+The original Data/Information pilot established the visual-note and companion-page approach. It is historical work, not the current production plan. Its assets and decisions remain preserved; book-wide production readiness is governed by [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md).
 
 ## Status
 
