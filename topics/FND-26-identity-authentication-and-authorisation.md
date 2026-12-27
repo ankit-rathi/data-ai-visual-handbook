@@ -7,7 +7,7 @@
 **Next concept:** FND-27 — Files and Object Storage  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-26`  
 **Planned image:** `assets/identity-authentication-and-authorisation-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; book-wide production release remains pending.
 
 ## Purpose
 
