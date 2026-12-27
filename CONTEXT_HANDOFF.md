@@ -34,7 +34,9 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-The latest repository inventory contains **119 tracked files**:
+The latest editorial checkpoint is [Pass 2 — Part 1 completion review](pilot/PASS_2_PART_1_COMPLETION_REVIEW.md). It is prepared for author review; FND-09–12 remain unapproved and are not authorised for image generation. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+
+The latest repository inventory contains **120 tracked files**:
 
 | Area | Current inventory |
 |---|---:|
