@@ -48,12 +48,12 @@
 Explain simple random, stratified, cluster and systematic sampling at an intuitive level; discuss sampling frames, coverage, non-response and sample variability. Explicitly contrast sampling with random assignment. Link FND-65, FND-66, FND-69, FND-70, FND-72 and FND-73.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — sampling versus random assignment explicitly separated
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
