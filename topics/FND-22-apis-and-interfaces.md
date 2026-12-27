@@ -7,7 +7,7 @@
 **Next concept:** FND-23 — Distributed Systems and Failure  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-22`  
 **Planned image:** `assets/apis-and-interfaces-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -81,7 +81,7 @@ If an API changes in a way that breaks callers, connected software may stop work
 
 **Sequence check:** FND-21 explains how systems communicate; FND-22 explains the software-level contract they communicate through; FND-23 examines the consequences of coordinating components across machines.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** An API is the agreed boundary that lets one software component request a capability from another.
 
