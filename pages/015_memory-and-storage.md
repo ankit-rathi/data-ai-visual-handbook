@@ -12,7 +12,6 @@ blueprint: ../topics/FND-15-memory-and-storage.md
 
 <small>Editorial placeholder — not yet a published reader page.</small>
 
-This concept's teaching blueprint is available at [FND-15 — Memory and Storage](../topics/FND-15-memory-and-storage.md). The reader-facing explanation and approved visual note will be added after the teaching text and visual brief have passed their review gates and the author-approved image is available.
 
 ---
 
