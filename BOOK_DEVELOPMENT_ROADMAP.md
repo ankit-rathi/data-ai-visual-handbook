@@ -2,113 +2,140 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial roadmap  
+**Status:** Active editorial roadmap — updated 27 December 2026  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 ## 1. Development principle
 
-Develop the book in coherent editorial passes, not as one enormous drafting exercise. Complete the teaching logic before treating visual briefs as final. Review concepts within their batch and against their neighbours. Add one opening overview and one closing recap to every Part.
+The remaining work is divided into coherent editorial passes. The main production stream is intellectual: establish what each concept teaches, why it belongs, how it depends on neighbouring concepts, and what it deliberately leaves for later. Visual production is a separate validation stream that periodically tests whether the approved intellectual content can be translated into clear, coherent visual notes.
 
-Visual evaluation runs between editorial passes. At each suitable pass boundary, randomly sample **one or two topics** from the pool whose teaching text, visual brief and series label are already author-approved. Generate evaluation candidates only, then review them against the same quality gates. Random selection must never override topic readiness, and an existing approved image must never be regenerated merely to fill a sample.
+Do not let image generation drive the meaning, sequence or scope of the book. Complete and approve the teaching text before treating a visual brief as production-ready.
 
-This rhythm tests the framework while the book is being developed. It does not grant book-wide production release.
+## 2. Two parallel workstreams
 
-## 2. Standard editorial pass
+### A. Intellectual development — primary stream
 
 Each content pass follows this cycle:
 
-1. **Scope and prerequisites:** confirm the exact concept range, learning purpose, prior knowledge and next hand-off against the canonical architecture.
-2. **Teaching blueprints:** draft or revise the whole batch before finalising individual visual briefs.
-3. **Conceptual quality review:** check first-principles accuracy, beginner comprehension, examples, limits, depth, missing prerequisites, duplication and premature teaching.
-4. **Sequence review:** compare the batch internally and with previous/next concepts; preserve useful continuity without forcing one running example everywhere.
-5. **Visual briefs:** prepare a concept-specific visual brief from approved teaching content; vary composition according to the concept.
-6. **Part pages:** draft the Part overview once its scope and sequence are stable; write the recap after the Part's teaching content has passed its coherence review.
-7. **Author checkpoint:** present the complete pass, unresolved decisions and any proposed architecture changes. Do not mark drafts approved on the author's behalf.
-8. **Repository integration:** update status, navigation, pass record, README/architecture references where needed; commit directly to `main` and verify.
+1. Confirm scope, prerequisites and the hand-off from the previous pass against the canonical architecture.
+2. Draft or revise the complete batch before polishing individual visual briefs.
+3. Review first-principles accuracy, beginner comprehension, depth, examples, limitations and terminology.
+4. Compare concepts internally and with previous/next concepts; resolve duplication, missing prerequisites and premature teaching.
+5. Complete concept-specific visual briefs only after the teaching responsibility is stable.
+6. Draft the Part overview when the scope and sequence are stable; draft the recap after the Part's teaching content has passed review.
+7. Present an author checkpoint. Do not mark drafts approved on the author's behalf.
+8. Integrate decisions, statuses, navigation and a pass record; commit directly to `main` and verify.
 
-A pass may be split when the topic count or conceptual density makes review unwieldy. The ranges below are planning boundaries, not quotas.
+A pass may be divided into smaller sub-passes where conceptual density warrants it. The ranges below are planning boundaries, not quotas.
 
-## 3. Editorial passes
+### B. Independent visual-system validation — intermittent stream
 
-| Pass | Scope | Main deliverable |
-|---|---|---|
-| **1 — Part-page framework and Part 1 drafts** | Establish the overview/recap standard; draft Part 1's two pages | Templates, Part-page index, Part 1 overview and recap drafts |
-| **2 — Part 1 completion** | FND-01–12 | Review and resolve FND-09–12; audit the full Part 1 sequence; finalise its overview and recap |
-| **3 — Part 2 integration** | FND-13–26 | Cross-topic coherence review; Part 2 overview and recap |
-| **4 — Part 3 integration** | FND-27–43 | Reconfirm the completed Part 3 sequence; Part 3 overview and recap |
-| **5 — Part 4A** | FND-44–50 | Teaching blueprints and visual briefs |
-| **6 — Part 4B and closure** | FND-51–57 | Teaching blueprints, Part 4 coherence review, overview and recap |
-| **7 — Part 5A** | FND-58–67 | Teaching blueprints and visual briefs |
-| **8 — Part 5B and closure** | FND-68–75 | Teaching blueprints, mathematical/statistical hand-off review, overview and recap |
-| **9 — Part 6A** | FND-76–84 | Teaching blueprints and visual briefs |
-| **10 — Part 6B and closure** | FND-85–93 | Teaching blueprints, ML lifecycle coherence review, overview and recap |
-| **11 — Part 7A** | FND-94–102 | Teaching blueprints and visual briefs |
-| **12 — Part 7B and closure** | FND-103–111 | Teaching blueprints, generative-AI coherence review, overview and recap |
-| **13 — Part 8 completion** | FND-112–122 | Reconcile FND-112; author remaining topics; Part 8 overview and recap |
-| **14 — Part 9 completion** | FND-123–132 | Teaching blueprints, trust/governance coherence review, overview and recap |
-| **15 — Book-wide integration** | All nine Parts and all 132 concepts | Final learning journey, cross-Part boundaries, all 18 part pages, editorial and visual production-readiness audit |
+At suitable editorial-pass boundaries, randomly select one or two topics from the current eligible pool and send the approved blueprint, current prompt and relevant context to the separate AI agent/account for image generation.
 
-### Important sequencing notes
+Eligibility requires:
+- Author-approved teaching text and visual brief.
+- Confirmed exact Part/series label.
+- Previous, next and relevant related concepts checked.
+- No already-approved image for that topic.
+- The current Project Bible and reusable prompt supplied.
+- Candidate explicitly treated as evaluation-only.
 
-- Part 1 currently has 12 concepts, with FND-09–12 still marked ready for author review. Its overview and recap are drafts until those teaching blueprints are reviewed and the author approves the Part.
-- Part 2 and Part 3 have completed topic-level editorial approvals, but their Part overview and recap pages still need to be written.
-- FND-111 belongs to Part 7; FND-112 belongs to Part 8. Their existing approvals must be preserved and integrated at their correct positions.
-- Do not create concept reader pages before the corresponding approved visual is uploaded. Part overview and recap pages are separate from concept pages and do not require concept PNGs.
-- Do not change the canonical sequence merely to make batch sizes equal.
+For each sample:
+1. Record the topic, pass boundary, prompt/identity revision and candidate identifier.
+2. Review conceptual fidelity, first-principles clarity, topic boundaries, visual communication, text integrity, legibility at full/normal/thumbnail sizes, book coherence, page economy and fit with the companion explanation.
+3. Separate global, series-level, concept-level and production-level findings.
+4. Change the Project Bible or reusable prompt only when multiple examples or a clear systemic defect justify a general rule.
+5. Keep candidates outside `assets/`. The author alone decides whether an image is accepted and uploaded.
 
-## 4. Interleaved visual evaluation sampling
+If the image service/account is unavailable or rate-limited, record the deferred sample and continue intellectual work. Image availability must not block the book.
 
-### Eligibility
+## 3. Current repository state
 
-A topic may be randomly selected for an evaluation image only when all of the following are true:
+- Part 1 has 12 topic blueprints. FND-01–08 have author-approved teaching/visual work and selected approved images. FND-09–12 remain ready for author review; they are not approved for image generation.
+- Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval, recorded in the repository's Part 2 completion record. FND-25 has approved artwork and a reader page. Part 2 overview/recap pages remain to be written.
+- Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval, recorded in the repository's Part 3 completion record. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap pages remain to be written.
+- Part 4–7 topic blueprints FND-44–110 remain to be authored.
+- FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
+- Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
+- The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
+- Existing approved images and earlier versions must be preserved. Do not regenerate approved images to fill a pilot sample.
 
-- Teaching text is author-approved.
-- Topic-specific visual brief is author-approved.
-- Exact Part/series label is confirmed.
-- The current Project Bible and reusable prompt have been read.
-- Previous, next and relevant related concepts have been checked.
-- No approved image already exists for that topic.
-- The topic has not already been used as an evaluation sample in the current pilot cycle, unless a revision is explicitly being tested.
+## 4. Remaining editorial passes
 
-The current initial eligible pool is maintained in `VISUAL_PRODUCTION_PLAN.md`. It includes FND-19, FND-38 and FND-111, subject to a fresh status check before each generation.
+| Pass | Scope | Main deliverable | Current state |
+|---|---|---|---|
+| **1 — Part-page framework** | Templates, index and Part 1 drafts | Overview/recap standard and Part 1 drafts | Complete |
+| **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Editorial review prepared; author checkpoint pending |
+| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Pending |
+| **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Pending |
+| **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Pending |
+| **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Pending |
+| **7 — Part 5A** | FND-58–67 | Topic blueprints and visual briefs | Pending |
+| **8 — Part 5B and closure** | FND-68–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Pending |
+| **9 — Part 6A** | FND-76–84 | Topic blueprints and visual briefs | Pending |
+| **10 — Part 6B and closure** | FND-85–93 | Topic blueprints; ML lifecycle review, overview and recap | Pending |
+| **11 — Part 7A** | FND-94–102 | Topic blueprints and visual briefs | Pending |
+| **12 — Part 7B and closure** | FND-103–111 | New blueprints plus integration of approved FND-111; overview and recap | Pending |
+| **13 — Part 8 completion** | FND-112–122 | Preserve/integrate approved FND-112; author FND-113–122; overview and recap | Pending |
+| **14 — Part 9 completion** | FND-123–132 | Topic blueprints; trust/governance coherence review, overview and recap | Pending |
+| **15 — Book-wide integration** | All nine Parts and all 132 concepts | Full learning-journey audit, all 18 Part pages, editorial and visual-readiness review | Pending |
 
-### Sampling rhythm
+**Numbering note:** the repository contains completed Part 2 and Part 3 completion records labelled Pass 7 and Pass 8 from the earlier sequential authoring work. Those records remain valid historical decisions. The roadmap above is now a forward-looking work plan; its pass numbers identify the remaining sequence and are not intended to rename those historical records.
 
-- After each suitable editorial pass, randomly select one or two eligible topics.
-- Prefer not to select two topics that test exactly the same visual demand in the same small sample.
-- Keep a simple sample ledger: topic, pass boundary, prompt/identity version, candidate filename, review result and lessons.
-- If fewer than one topic is eligible, do not invent a candidate. Continue editorial work until a topic passes the gates.
-- A sample may come from an earlier completed Part; it does not have to come from the pass just completed.
-- Keep evaluation candidates outside `assets/`. Do not update production image versions or reader-page publication status.
+## 5. Visual-system validation cadence
 
-### Quality gates for every evaluation candidate
+The initial proposed representative topics remain FND-19, FND-38 and FND-111, subject to fresh eligibility checks. A candidate generated for FND-111 has already been seen as an evaluation candidate; it is not an approved asset. FND-19 has not yet been generated. Do not treat the accidental non-topic image from the earlier generation attempt as a sample.
 
-1. **Conceptual fidelity:** no invented facts, missing essential qualifications or misleading simplification.
-2. **First-principles clarity:** the central idea can be understood without unexplained jargon.
-3. **Topic boundaries:** no teaching of neighbouring concepts that belong elsewhere.
-4. **Visual communication:** one clear central mental model, meaningful reading path and concept-led composition.
-5. **Text integrity:** exact title and series label; correct spelling, labels, values and readable handwriting.
-6. **Legibility:** inspect full resolution, normal intended page size and thumbnail.
-7. **Book coherence:** style belongs to the same book, while composition remains appropriate to the concept.
-8. **Page economy:** no filler, repeated definitions, unnecessary icons or density quotas.
-9. **Companion fit:** the visual note and intended reader explanation complement rather than duplicate one another.
+At the next suitable boundary:
+- Resume with a fresh eligibility check.
+- Select one or two eligible topics randomly; do not force a topic that has already been sampled in the current cycle.
+- Use the same baseline prompt/identity revision for candidates being compared.
+- Keep generated candidates outside the repository's `assets/` folder until author acceptance.
+- Record the result in a simple sample ledger and feed systemic lessons back into the canonical standard only when justified.
 
-Record failures and improve the prompt, template or Project Bible only when the evidence supports a general rule. Do not turn one image's local correction into a universal layout rule.
+The sample is an independent validation loop, not a substitute for the user's separate agent/account and not a release of book-wide production.
 
-## 5. Completion and release gates
+## 6. Quality gates
 
-A Part is editorially complete when:
-- Its teaching blueprints are author-approved.
-- Its concepts form a coherent sequence with no material prerequisite gaps or avoidable duplication.
-- Its visual briefs are approved.
-- Its overview and recap are author-approved.
-- Its cross-Part hand-offs are clear.
+### Intellectual quality
+- Accurate from first principles, with no invented facts.
+- Understandable to a complete beginner without flattening important nuance.
+- One primary teaching responsibility per concept.
+- Explicit prerequisites and clean boundaries with neighbouring topics.
+- Examples are correct, useful and not forced into a single recurring motif.
+- No avoidable repetition, missing conceptual bridge or premature jargon.
+- Limits and uncertainty are stated where they materially affect understanding.
 
-The book is editorially complete only when all nine Parts pass those conditions and the 132-concept learning journey has been reviewed as a whole.
+### Visual quality
+- One central mental model and a natural reading path.
+- Exact topic title, ID and series label.
+- Correct spelling, labels, values and symbols.
+- Legible at intended page size as well as full resolution and thumbnail.
+- Concept-led composition with coherent shared identity, not identical layouts.
+- No filler or duplication of the companion explanation.
+- Candidate is compared with relevant neighbouring concepts.
 
-Book-wide visual production remains governed by the separate gates in `VISUAL_PRODUCTION_PLAN.md`. Editorial completion, a successful sample image or an individual topic approval does not by itself authorise scaled image production.
+### Integration quality
+- Canonical concept order and IDs preserved unless a documented learning problem justifies change.
+- Topic blueprint, Part pages, architecture, README and status records agree.
+- No concept reader page is published before its author-approved image is present.
+- Previous/next/TOC navigation works.
+- All commits go directly to `main`, followed by verification.
 
-## 6. Current starting point
+## 7. Completion and release gates
 
-Pass 1 has established the Part-page framework and drafted the Part 1 overview and recap. Next is Pass 2: complete the FND-01–12 review, with particular attention to FND-09–12, then revise the Part 1 pages after the author checkpoint.
+A Part is editorially complete only when all its topic blueprints and visual briefs are author-approved, its sequence and hand-offs are coherent, and its overview and recap are author-approved.
 
+The book is editorially complete only when all nine Parts and the complete 132-concept journey pass those conditions.
+
+Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.md`. Editorial completion, topic approval or a successful evaluation image does not by itself authorise scaled image production.
+
+## 8. Immediate next work
+
+1. Resolve the Part 1 author checkpoint in `pilot/PASS_2_PART_1_COMPLETION_REVIEW.md`.
+2. After approval, finalise Part 1's overview and recap.
+3. Write Part 2 and Part 3 overview/recap pages from their already-approved teaching sequences.
+4. Begin the new intellectual-content stream at FND-44, in canonical order, in manageable batches.
+5. Interleave one or two random visual-system evaluations at suitable boundaries, using the separate AI agent/account and the same quality gates.
+
+**Governing principle:** build a complete, coherent body of knowledge; test the visual translation periodically; scale production only after the system has demonstrated that it works.
