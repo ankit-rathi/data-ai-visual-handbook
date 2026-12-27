@@ -49,12 +49,12 @@
 Explain governance operating principles, policy hierarchy, decision rights, stewardship activities and how roles coordinate across domains. Include responsible collection, appropriate use, quality, access, retention, privacy and downstream consequences as integrated concerns—not a disconnected “ethics checklist”. Discuss proportionate governance and how to avoid bottlenecks. Link FND-44–56 and FND-123–125.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — Part 4 synthesis and Part 9 boundary checked
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
