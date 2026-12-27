@@ -32,26 +32,32 @@ The following pages currently exist, listed in the same sequence as the learning
 16. [FND-16 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 17. [FND-17 — Programming Languages](pages/017_programming-languages.md)
 18. [FND-18 — Algorithms](pages/018_algorithms.md)
+19. [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+20. [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+21. [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
 
 ### Available visual notes
 
-These concepts have uploaded visual notes and reader-facing pages. Open the reader page to view the image with its explanation and learning-sequence navigation.
+These concepts have uploaded, author-approved visual notes and reader-facing pages. Open the reader page to view the image with its explanation and learning-sequence navigation.
 
 - [FND-18 — Algorithms](pages/018_algorithms.md)
+- [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+- [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+- [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
 - [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
 ## How a topic becomes a book page
 
-Work in two tracks: complete the editorial system first, then release image production only after the book-wide standards have been validated. **Image generation is not an editorial discovery tool.**
+Editorial development and isolated visual evaluation can proceed in parallel. A topic may enter an evaluation pilot once its teaching text, visual brief and series label are approved. Book-wide production remains gated separately. **Image generation is not an editorial discovery tool.**
 
 1. **Author the learning journey.** Select concepts from [the learning architecture](KNOWLEDGE_ARCHITECTURE.md), the single canonical Table of Contents. Confirm prerequisites, purpose, boundaries and sequence.
 2. **Complete teaching blueprints.** Use [the topic blueprint template](templates/TOPIC_TEMPLATE.md). Review each concept for understanding, connections, a meaningful example/process, why it matters and its important limits. Approve teaching text before moving to its visual brief.
 3. **Complete and audit visual briefs.** Define the central mental model, primary example, reading path, essential labels, takeaway and omissions. Check adjacent topics and the full series for overlap, repeated metaphors and terminology drift.
 4. **Freeze the shared visual identity.** Confirm series labels and reusable visual standards before image production. Record the identity and prompt versions so later changes can be traced.
-5. **Pass the book-wide readiness gate.** Audit teaching texts, briefs, labels and visual instructions together. Resolve global issues once and propagate corrections to all affected briefs before spending image generations.
-6. **Validate a representative pilot.** Generate a small set of concepts with different visual demands. Inspect each at full resolution, normal page size and thumbnail, and compare the set with adjacent concepts. Refine and author-approve the shared standard.
-7. **Produce in controlled batches.** Only after the pilot and standard are accepted, use the approved [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) and versioned briefs. Continue sequential text authoring in parallel.
-8. **Publish and connect.** After author approval, upload the correctly versioned PNG to the assets folder, update the blueprint status, create or update its reader page in pages, preserve earlier versions and verify TOC, previous and next links.
+5. **Run isolated evaluation pilots when a topic is ready.** A topic with approved teaching text, visual brief and exact series label may be generated and reviewed while editorial work continues. Inspect the candidate at full resolution, normal page size and thumbnail, and compare it with relevant neighbouring concepts. A pilot does not release book-wide production.
+6. **Pass the book-wide production-readiness gate.** Audit teaching texts, briefs, labels and visual instructions together. Resolve global issues once and propagate corrections to all affected briefs before authorising production batches.
+7. **Produce in controlled batches.** After the shared standard and book-wide gate are accepted, use the approved [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) and versioned briefs. Continue sequential text authoring in parallel.
+8. **Publish and connect.** When the author uploads a correctly versioned PNG to `assets/`, treat it as author-approved artwork. Update the blueprint status, create or update its reader page in `pages/`, preserve earlier versions and verify TOC, previous and next links.
 
 The detailed gates and change-control rules are in [the Visual Production Plan](VISUAL_PRODUCTION_PLAN.md). Individual topic approval does not bypass the book-wide production gate.
 
@@ -79,8 +85,9 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
 - FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
 - FND-18: Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the incorrect series label `FOUNDATIONS • FND-18`; retain this version and correct the label in a future revision. The approved label is `COMPUTERS & SOFTWARE • FND-18`.
-- FND-19 to FND-26: Part 2 completion blueprints and visual briefs are drafted in Pass 7 and remain unapproved pending integrated author review. No images or reader pages have been created.
-- FND-27 to FND-43: Part 3 teaching blueprints and visual briefs are drafted in Pass 8 for review only. They are not approved; no images or reader pages have been created. The Part 3 series label is not yet defined and must be confirmed before visual approval.
+- FND-19 to FND-24 and FND-26: Part 2 completion blueprints and visual briefs remain drafts pending integrated author review.
+- FND-25: Teaching text and visual brief approved; v01 image uploaded and author-approved; reader page created. Book-wide production release remains pending.
+- FND-27 to FND-43: Part 3 teaching blueprints and visual briefs are in the Pass 8 review batch. FND-28 and FND-37 have approved teaching text/visual briefs, uploaded author-approved v01 images and reader pages. Other topics remain drafts pending review. The Part 3 series label is confirmed as `WORKING WITH DATA • FND-XX`.
 - FND-111: teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - FND-112: teaching text and visual brief are author-approved. `assets/human-centred-ai-applications-and-interaction-v01.png` is uploaded and linked from its reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
