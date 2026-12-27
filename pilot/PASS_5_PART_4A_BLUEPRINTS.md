@@ -1,0 +1,63 @@
+# Pass 5 — Part 4A Topic Blueprints
+
+**Date:** 27 December 2026  
+**Status:** Drafts prepared; awaiting author review.  
+**Scope:** Part 4 — Organising and Managing Data; FND-44–50.  
+**Author checkpoint:** Passes 1–4 are accepted by the author.  
+**Next scheduled Vision & Coherence Audit:** VCA-02 after Pass 6.
+
+## 1. Inputs and preserved decisions
+
+- Canonical sequence and exact topic titles in [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md) were preserved.
+- The Part 3 → Part 4 hand-off remains: building data systems is not enough; organisations need ownership, shared meaning, quality and accountability.
+- The Pass 4 integration requirement for Data Products (#46) was applied: consumer problem, intended outcome, usefulness, fitness for purpose, discoverability, usability, trust, adoption and feedback are explicit.
+- Existing approved blueprints and artwork were not modified.
+- The Part 4 series label remains unconfirmed in PROJECT_BIBLE.md. No label was invented and no image generation was released.
+
+## 2. Deliverables
+
+Seven new topic blueprints were created:
+
+| Topic | Teaching responsibility |
+|---|---|
+| [FND-44 — Data Architecture](../topics/FND-44-data-architecture.md) | System-wide arrangement of data capabilities, flows and design decisions. |
+| [FND-45 — Data Domains and Ownership](../topics/FND-45-data-domains-and-ownership.md) | Business meaning, domain boundaries, accountability and decision rights. |
+| [FND-46 — Data Products](../topics/FND-46-data-products.md) | Consumer-centred, supported data offering with purpose and expectations. |
+| [FND-47 — Data Mesh](../topics/FND-47-data-mesh.md) | Domain ownership, data as a product, self-service platform and federated governance. |
+| [FND-48 — Data Fabric](../topics/FND-48-data-fabric.md) | Metadata-driven connection, integration and automation across distributed data. |
+| [FND-49 — Self-Service Data Platforms](../topics/FND-49-self-service-data-platforms.md) | Reusable capabilities and guardrails that enable teams. |
+| [FND-50 — Data Contracts and Interoperability](../topics/FND-50-data-contracts-and-interoperability.md) | Explicit producer-consumer expectations and meaningful data exchange. |
+
+Each blueprint includes teaching responsibility, beginner explanation, example, limits, boundaries, prerequisites, next-concept hand-off, visual brief and approval/production status.
+
+## 3. Coherence and boundary review
+
+- **FND-44 vs FND-47/FND-48:** architecture is the broad system view; Mesh and Fabric are distinct approaches that may coexist, not universal replacements or synonyms.
+- **FND-45 vs FND-57:** domain ownership establishes accountability and decision rights; stewardship/governance later develops ongoing practices and controls.
+- **FND-46 vs FND-50/FND-53/FND-54:** product thinking starts with consumer value and expectations; contracts formalise producer-consumer agreements; quality validates fitness; observability detects and investigates operational signals.
+- **FND-47 vs FND-49:** Mesh includes self-service infrastructure as one principle; FND-49 explains the platform concept independently and more broadly.
+- **FND-48 vs FND-51:** a catalogue can support discovery within a fabric but is not the whole architecture.
+- **FND-50 vs FND-22:** APIs expose software capabilities; data contracts specify expectations about data exchanged through interfaces. An API is not itself a data contract.
+- No split, merge, reorder or additional concept is proposed.
+
+## 4. Vision and teaching checks
+
+- First-principles explanations precede specialist terminology.
+- Durable concepts are prioritised over vendor products and implementation fashions.
+- The blueprints are not forced into equal length or identical visual layouts.
+- Examples are used to clarify distinct responsibilities rather than create a repeated fictional organisation across every page.
+- Visual briefs identify a central mental model and omit details better handled by companion pages.
+- Simplicity is balanced with sufficient depth; no essential distinction is removed for brevity.
+- FND-46 explicitly includes consumer usefulness and adoption without becoming generic product management.
+- All seven teaching texts and visual briefs remain drafts; no artwork, reader page or production approval is implied.
+
+## 5. Open items and dependencies
+
+1. Author review and approval of the seven teaching texts and visual briefs.
+2. Confirm the Part 4 series label centrally in PROJECT_BIBLE.md before approving these visual briefs for image generation.
+3. Part 4B (FND-51–57) must complete before the Part 4 overview and recap can be finalised.
+4. Revisit Part 4 end-to-end coherence after Pass 6, then run VCA-02 across Parts 1–4 and the cumulative repository.
+
+## 6. Next step
+
+After author review, proceed to **Pass 6 — Part 4B (FND-51–57)**, including the Part 4 sequence/coverage review and its overview/recap. Run VCA-02 at the end of Pass 6.
