@@ -1,4 +1,4 @@
-# Part 4 Recap — Organising and Managing Data
+# Part 4 Recap — Organising data
 
 > **Editorial status:** Author-approved — 27 December 2026.  
 > **Scope:** FND-44–57.
