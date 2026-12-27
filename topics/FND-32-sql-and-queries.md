@@ -7,7 +7,7 @@
 **Next concept:** FND-33 — Data Ingestion  
 **Required visual header label:** `WORKING WITH DATA • FND-32`  
 **Planned image:** `assets/sql-and-queries-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ SQL dialects vary. Query output order is not guaranteed without ORDER BY. A quer
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** SQL is a language for expressing requests to work with relational data; a query describes the desired result while the DBMS determines how to retrieve it.
+**One idea the image should teach:** A SQL query expresses the result wanted from relational data; the DBMS determines how to retrieve it.
 
-**Main visual:** Show a natural-language question becoming a simple query shape over two related tables and a result set; labels for filter, join and group.
+**Main visual:** Question → Members and Loans tables linked by MemberID → query intent (SELECT/FROM/JOIN/WHERE) → result set of member names with active loans. Teach clauses by their role, not as a syntax tutorial. Show only a compact readable query shape. Keep ORDER BY as a small qualification: result order is not guaranteed without it. Omit grammar, window functions and query-plan internals.
 
-**Natural reading path:** Show a natural-language question becoming a simple query shape over two related tables and a result set; labels for filter, join and group.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-32. Use only labels needed to explain the example.
 
-**Takeaway:** SQL is a language for expressing requests to work with relational data; a query describes the desired result while the DBMS determines how to retrieve it.
+**Takeaway:** SQL states what relational result is wanted; the DBMS determines how to retrieve it.
 
-**What must not be implied:** SQL dialects vary. Query output order is not guaranteed without ORDER BY. A query can be syntactically valid but semantically wrong or inefficient.
+**What must not be implied:** Rows have no guaranteed display order without ORDER BY; dialects vary; syntactic validity does not guarantee correct meaning or good performance.
 
-**What to omit:** Full SQL grammar, window functions, query-plan operators, stored procedures and database administration.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-32.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
