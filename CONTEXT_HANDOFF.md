@@ -34,7 +34,7 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-The latest repository inventory contains **113 tracked files**:
+The latest repository inventory contains **119 tracked files**:
 
 | Area | Current inventory |
 |---|---:|
@@ -43,8 +43,9 @@ The latest repository inventory contains **113 tracked files**:
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
 | Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
-| Core project documents | 6 |
-| Templates | 2 |
+| Core project documents | 7 (including the development roadmap) |
+| Templates | 4 (including Part overview and recap templates) |
+| Part-level pages and index | 3 |
 | Pilot/review records | 16 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
