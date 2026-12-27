@@ -2,7 +2,7 @@
 
 **Page type:** Part recap  
 **Part:** 5 — Concepts 58–75  
-**Status:** Editorial draft prepared in Pass 8; awaiting author review
+**Status:** Author-approved on 27 December 2026
 
 Part 5 has shown that using data well is not simply a matter of calculating a number or building a chart. It is a connected act of reasoning: frame the question, understand the observations, assess the evidence, recognise uncertainty and choose an action with its consequences in view.
 
