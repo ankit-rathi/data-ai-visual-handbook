@@ -38,5 +38,8 @@ Reader-facing pages exist for FND-01 to FND-18. FND-01 to FND-08 have approved P
 
 Review adjacent concepts as a connected teaching sequence. Each concept should have one clear home; avoid repeating earlier lessons or teaching later concepts prematurely.
 
-## Following concept
-The next concept awaiting author review is **FND-19 — Data Structures**, followed by the remainder of the Part 2 completion batch (FND-20 to FND-26). Review Pass 7 as one connected learning sequence before beginning FND-27. The canonical architecture and existing navigation links remain authoritative.
+## Current editorial batches
+- **Pass 7 — Part 2, FND-19 to FND-26:** draft teaching and visual briefs; awaiting integrated author review. This is the immediate upstream dependency before Part 3 can be approved.
+- **Pass 8 — Part 3, FND-27 to FND-43:** first-draft teaching blueprints and visual briefs are prepared for integrated review. They remain unapproved. The Part 3 series label is not defined; do not invent or render one. Revalidate the FND-26 → FND-27 hand-off after Pass 7 is accepted.
+
+Read `pilot/PASS_8_PART_3_COMPLETION.md` for the Part 3 sequence, boundary audit, unresolved decisions and review order. The canonical architecture and existing navigation links remain authoritative.
