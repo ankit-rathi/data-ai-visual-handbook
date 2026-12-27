@@ -14,7 +14,7 @@
 
 ## Deliverables
 
-- [Part 3 overview](../parts/part-03-overview.md) — editorial draft.
+- [Part 3 overview](../parts/part-03-overview.md) — author-approved.
 - [Part 3 recap](../parts/part-03-recap.md) — editorial draft.
 - Part 3 overview/recap status and navigation integrated into [parts/README.md](../parts/README.md) and [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md).
 
@@ -31,7 +31,7 @@ The overview frames the learning journey from storage and database foundations t
 
 ## Repository alignment
 
-The VCA-01 audit identified stale status descriptions in the roadmap and book navigation. These were corrected: Part 1 and Part 2 overview/recap pages are author-approved; Part 3 pages are now registered as editorial drafts. The Project Bible now states the principle of simplicity with sufficient depth, and the roadmap defines recurring audit checkpoints after Passes 3, 6, 9, 12 and 14.
+The VCA-01 audit identified stale status descriptions in the roadmap and book navigation. These were corrected: Part 1, Part 2 and Part 3 overview/recap pages are author-approved. The Project Bible now states the principle of simplicity with sufficient depth, and the roadmap defines recurring audit checkpoints after Passes 3, 6, 9, 12 and 14.
 
 ## Next step
 
