@@ -5,8 +5,6 @@ page_status: published
 visual_status: author-approved
 image: ../assets/databases-and-database-management-systems-v01.png
 blueprint: ../topics/FND-28-databases-and-database-management-systems.md
-teaching_status: author-approved
-visual_brief_status: author-approved
 ---
 
 # FND-28 — Databases and Database Management Systems
