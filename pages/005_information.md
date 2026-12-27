@@ -35,7 +35,6 @@ The same data may help answer different questions. An interpretation can also be
 
 **Remember:** Context helps us interpret a record; evidence supports or weakens a claim.
 
-[Read the topic blueprint](../topics/FND-05-information.md).
 
 ---
 
