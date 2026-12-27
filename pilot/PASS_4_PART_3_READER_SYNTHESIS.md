@@ -1,7 +1,7 @@
 # Pass 4 — Part 3 Reader Synthesis
 
 **Date:** 27 December 2026  
-**Status:** Editorial drafts prepared; awaiting author review.  
+**Status:** Complete — author-approved following Pass 4 author checkpoint.  
 **Scope:** Part 3 — Working with Data; FND-27–FND-43.  
 **Vision checkpoint:** VCA-01 completed; see [Vision & Coherence Audit 01](VISION_COHERENCE_AUDIT_01.md).
 
@@ -27,7 +27,7 @@ The overview frames the learning journey from storage and database foundations t
 - The key distinctions are preserved: database/DBMS, modelling/relational representation, ingestion/transformation, ETL/ELT, batch/streaming, pipeline/orchestration, testing/monitoring and deployment/operations.
 - The pages use only enough complexity to make the system understandable; further implementation detail remains in the concept pages.
 - No new concept, reordering, split or merge was justified.
-- Both pages remain editorial drafts until author review. No artwork or production approval is implied.
+- Both pages are author-approved as reader-facing editorial content. No artwork or production approval is implied.
 
 ## Repository alignment
 
@@ -35,4 +35,4 @@ The VCA-01 audit identified stale status descriptions in the roadmap and book na
 
 ## Next step
 
-Present the Part 3 overview and recap for author review. After acceptance, proceed to Part 4A (FND-44–50). The next scheduled Vision & Coherence Audit is VCA-02 after Pass 6.
+The author accepted the Part 3 overview and recap. Pass 5 proceeds with Part 4A (FND-44–50). The next scheduled Vision & Coherence Audit is VCA-02 after Pass 6.
