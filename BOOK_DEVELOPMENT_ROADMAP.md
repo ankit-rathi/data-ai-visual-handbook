@@ -54,7 +54,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 - Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
 - Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
 - Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
-- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production remains gated by the unconfirmed Part 4 series label. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label remains unconfirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Pass 9 FND-76–84 is drafted and awaits author review; FND-85–110 remain to be authored.
+- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production remains gated by the unconfirmed Part 4 series label. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label remains unconfirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Pass 9 FND-76–83 remains under author review; FND-84 is individually author-approved. FND-85–110 remain to be authored.
 - FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
 - Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
 - The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
@@ -132,8 +132,8 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-1. Review Pass 9 (FND-76–84) as a connected sequence; drafts await author review.
-2. Confirm the Part 6 series label centrally in `PROJECT_BIBLE.md` before image generation. The Part 5 label also remains pending.
+1. Review FND-76–83 as a connected sequence; FND-84 has been individually author-approved, but Pass 9 remains open.
+2. Confirm the exact Part 4, Part 5 and Part 6 series labels centrally in `PROJECT_BIBLE.md` before generating the author-selected five-topic evaluation set (FND-44, FND-54, FND-64, FND-74 and FND-84). See [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md).
 3. After Pass 9 acceptance, proceed to Pass 10 (FND-85–93), then complete the Part 6 overview/recap and integrated ML lifecycle review.
 4. Continue the separate visual-system evaluation cadence only with author-approved topics and confirmed series labels.
 
