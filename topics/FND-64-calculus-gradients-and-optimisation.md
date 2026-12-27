@@ -51,10 +51,10 @@ Explain slope and derivative intuitively, partial change across multiple inputs,
 ## 6. Review and approval
 - Teaching text: Author-approved, including the clarified continuous-approximation example
 - Architecture and boundary review: Reviewed — mathematical foundation retained
-- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
+- Visual brief: Author-approved for editorial direction; Part 5 label `LEARNING FROM DATA • FND-XX` is author-confirmed
 - Image: Not generated
 - Reader page: Not created
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial content and visual direction are author-approved. Evaluation-pilot image generation remains blocked until the exact Part 5 series label is confirmed centrally in PROJECT_BIBLE.md. This approval does not release book-wide production.
+Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-64 is authorised for evaluation-only image generation; this does not release book-wide production.
