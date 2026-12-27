@@ -11,8 +11,8 @@ These are part-level learning pages, not additional concept pages. They do not r
 
 | Part | Overview | Recap | Current note |
 |---|---|---|---|
-| 1 — Understanding the world and data | Editorial draft | Editorial draft | Drafts prepared; FND-09–12 still require author review. |
-| 2 — Understanding computers and software | Planned | Planned | Draft after Part 2's teaching content is reconciled. |
+| 1 — Understanding the world and data | Author-approved | Author-approved | Author accepted the Pass 2 review and Part 1 overview/recap drafts. |
+| 2 — Understanding computers and software | Editorial draft | Editorial draft | Pass 3 drafts prepared; author review pending. |
 | 3 — Working with data | Planned | Planned | Draft after Part 3's teaching content is reconciled. |
 | 4 — Organising and managing data | Planned | Planned | Develop alongside the Part 4 blueprints. |
 | 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
@@ -27,7 +27,12 @@ Use [the Part Overview template](../templates/PART_OVERVIEW_TEMPLATE.md) and [th
 
 A Part's overview can be drafted when its scope and sequence are stable. Its recap should be written only after the Part's teaching content has passed review. Both remain editorial drafts until the author approves them.
 
-## Current Part 1 drafts
+## Current Part 1 pages
+
+- [Part 2 overview](part-02-overview.md)
+- [Part 2 recap](part-02-recap.md)
+
+## Current Part 1 pages
 
 - [Part 1 overview](part-01-overview.md)
 - [Part 1 recap](part-01-recap.md)
