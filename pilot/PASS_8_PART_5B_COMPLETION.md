@@ -1,7 +1,7 @@
 # Pass 8 — Part 5B: Statistical Reasoning, Evidence and Decisions
 
 **Date:** 27 December 2026  
-**Status:** Editorial drafts prepared; awaiting author review.  
+**Status:** Complete — FND-68–75 teaching text and visual direction, plus Part 5 overview/recap, author-approved on 27 December 2026.  
 **Scope:** FND-68–75, plus Part 5 overview and recap.  
 **Previous checkpoint:** Pass 7 Part 5A (FND-58–67) reviewed and editorially approved in this checkpoint.  
 **Architecture:** Canonical order and IDs preserved.
@@ -23,7 +23,7 @@ Part-level pages:
 - [Part 5 overview](../parts/part-05-overview.md)
 - [Part 5 recap](../parts/part-05-recap.md)
 
-All eight topic blueprints and both Part pages are editorial drafts. No images or reader pages were generated.
+All eight topic blueprints and both Part pages are author-approved for editorial content. No images or reader pages were generated.
 
 ## 2. Pass 7 review and approval
 
@@ -66,7 +66,7 @@ The overview introduces the learning journey in five stages: analytical question
 
 The recap reconstructs the complete reasoning path and gives the reader a practical evidence-check sequence. It is a synthesis, not a duplicate Table of Contents or a second teaching of every concept.
 
-Both Part pages remain drafts pending author review.
+Both Part pages are author-approved. The Part 5 series label remains unconfirmed, so visual production remains blocked.
 
 ## 6. Vision and quality review
 
@@ -81,12 +81,10 @@ The pass follows the book's enduring principles:
 
 ## 7. Open items and gates
 
-1. Author review of FND-68–75 and Part 5 overview/recap.
-2. Part 5 series label remains to be confirmed centrally in PROJECT_BIBLE.md; do not invent it.
-3. After author review, integrate requested changes and update approval statuses.
-4. No image generation or reader pages in this pass.
-5. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
+1. Part 5 series label remains to be confirmed centrally in PROJECT_BIBLE.md; do not invent it.
+2. No image generation or reader pages were created in this pass.
+3. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
 
 ## 8. Next step
 
-Review Pass 8 as a connected sequence, especially the interpretation of confidence intervals and p-values, the distinction between association and causation, sampling versus random assignment, bias versus confounding, and the hand-off from forecasting to decision analysis. After the author checkpoint, proceed to Pass 9 — Part 6A (FND-76–84). VCA-03 is scheduled at the Pass 9 boundary and will audit Parts 1–5 plus cumulative repository coherence.
+Pass 8 is accepted. Pass 9 — Part 6A (FND-76–84) is complete as an editorial draft. VCA-03 has been completed at the Pass 9 boundary and audits Parts 1–5 plus cumulative repository coherence.
