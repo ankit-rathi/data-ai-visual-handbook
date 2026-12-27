@@ -175,8 +175,8 @@ The previously approved FND-18, FND-111 and FND-112 teaching text and visual bri
 
 ## Immediate next work
 
-1. Continue sequential teaching-blueprint and reader-page authoring.
-2. Complete the remaining topic visual briefs as their teaching text is approved.
+1. Complete integrated author review of the prepared Part 3 batch (Pass 8, FND-27–FND-43), preserving the individual approvals already recorded for FND-28 and FND-37.
+2. Continue sequential teaching-blueprint and visual-brief authoring after each batch review.
 3. Confirm the complete shared visual identity and prompt versions.
 4. Conduct the cross-book readiness audit.
 5. Select and approve the three representative pilot topics.
@@ -204,5 +204,5 @@ For each batch:
 
 Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its review record is [PASS_7_PART_2_COMPLETION.md](pilot/PASS_7_PART_2_COMPLETION.md).
 
-The next batch begins at FND-27 only after the author has reviewed the Part 2 batch. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
+Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. The next editorial batch is Part 3, FND-27–FND-43, already prepared for integrated review in Pass 8. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
 
