@@ -111,12 +111,16 @@ A request from a device may be broken into smaller units for transmission and tr
 
 Explain local versus wide-area networks at a high level, the internet's network-of-networks character, protocol roles and the web/internet distinction. Give short examples of IP, TCP, HTTP and DNS without protocol internals. Link to FND-20, FND-22, FND-23 and FND-24.
 
-## Review and approval
+## Integrated review — Pass 7
 
-- Teaching text: Draft for integrated author review.
-- Architecture and boundary review: Initial review completed; author review pending.
-- Visual brief: Draft; author review pending.
-- Part 2 series label: Confirmed in Project Bible.
-- Image: Not generated; generation not authorised.
-- Reader page: Not created.
-- Author approval date: Not approved.
+- Teaching text: Author-approved after integrated Part 2 review.
+- Architecture, prerequisites, boundaries and sequence: Passed; no Part 2 topic additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-21`.
+- Image: Not generated; no production asset exists. Individual evaluation-pilot eligibility does not release book-wide production.
+- Reader page: To be created when an approved visual note is uploaded.
+- Editorial approval date: 27 December 2026.
+
+## Pass 7 integrated review notes
+
+The topic was reviewed as part of the complete FND-19–FND-26 sequence. Its teaching responsibility, prerequisite assumptions, adjacent-topic boundary, example and visual composition were found coherent with the Part 2 learning journey. No architecture change is required.
