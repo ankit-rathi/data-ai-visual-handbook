@@ -1,7 +1,7 @@
 # Pass 8 — Part 3 Editorial Completion Draft: FND-27 to FND-43
 
 **Date:** 27 December 2026  
-**Status:** Pass 8 integrated editorial review of all three Part 3 groups (FND-27–FND-43) is complete. Group A and Group B approvals are recorded below. Group C FND-39–FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-28 and FND-37 retain their previously approved v01 artwork and reader pages. Part 3 now awaits one final all-17-topic coherence review; book-wide production release remains pending.  
+**Status:** Pass 8 integrated editorial review of all three Part 3 groups (FND-27–FND-43) is complete. Group A and Group B approvals are recorded below. Group C FND-39–FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-28 and FND-37 retain their previously approved v01 artwork and reader pages. The final all-17-topic coherence review is complete and accepted; book-wide production release remains pending.  
 **Scope:** Part 3 — Working with Data; 17 concepts, in the canonical order in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Editorial intent
@@ -162,3 +162,38 @@ Generate only in EVALUATION PILOT mode using the current prompt and confirmed Pa
 ### Approval state
 
 FND-39, FND-40, FND-41, FND-42 and FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. Images are not yet generated; book-wide production release remains pending. Final all-17-topic Part 3 coherence review remains the next editorial gate.
+
+
+## Final all-17-topic coherence review — 27 December 2026
+
+**Decision: Part 3 editorial coherence gate passed.** The complete FND-27–FND-43 sequence was reviewed as one learning journey against the canonical architecture, Project Bible, Visual Production Plan, adjacent FND-26 hand-off and FND-44 transition. No concept additions, removals, renumbering or reordering are required.
+
+### Integrated findings
+
+- **Learning progression:** The sequence moves coherently from storage and database foundations (27–31), through querying and data movement (32–35), processing patterns and coordination (36–38), analytical storage and execution (39–41), then testing and production operation (42–43).
+- **Prerequisites and hand-offs:** All stated prerequisites point to earlier concepts. The FND-26 → FND-27 access-control hand-off is appropriate; FND-43 closes the implementation-focused part and opens the organisational architecture questions in FND-44.
+- **Boundaries:** The important distinctions remain intact: files/objects vs managed databases; domain modelling vs relational implementation; relational vs non-relational models; ingestion vs transformation vs ETL/ELT; bounded batch vs continuous event flow; CDC vs streaming; pipeline tasks vs orchestration; architecture pattern vs data layout vs execution; testing vs production operation.
+- **No material duplication:** Repeated retail, library and operational examples are used to clarify different responsibilities rather than repeat the same lesson. Companion pages remain the place for nuance beyond the central visual.
+- **Technical accuracy:** The reviewed explanations appropriately qualify system-dependent guarantees, ordering, retries, data correctness, scalability, compression and architectural overlap. No universal product or performance claims are introduced.
+- **Visual identity:** All Part 3 blueprints use the confirmed `WORKING WITH DATA • FND-XX` convention. The visual briefs remain concept-led and flexible; no density, word-count or composition quotas were added.
+- **Existing published work:** FND-28 and FND-37 author-approved artwork and reader pages remain preserved. No reader pages are created for unillustrated pilot topics.
+
+### Editorial watchpoints (non-blocking for this gate)
+
+1. FND-36 and FND-38 use concise process-led core explanations. During companion-page drafting, expand the bounded-batch lifecycle and the distinction between pipeline work and orchestration control with a little more explanatory connective tissue; do not add new scope.
+2. FND-43 mentions ownership, access and backup/recovery as operational responsibilities. Keep these as brief operational context; leave organisational ownership/stewardship to Part 4 and security/privacy treatment to Part 9.
+3. FND-39–FND-41 should retain the three-layer distinction when illustrated: analytical architecture pattern, physical/logical data layout, and execution engine. Avoid collapsing these into one generic “data platform” diagram.
+
+These are companion-page and visual-execution cautions, not reasons to reopen the approved teaching scopes or delay isolated evaluation pilots.
+
+### Cross-part status reconciliation
+
+The Pass 7 completion record confirms FND-26 teaching text and visual brief were author-approved. Its topic blueprint carried an outdated draft-status line. That metadata has been reconciled to the already-approved Pass 7 decision; no FND-26 teaching content or Part 2 architecture was changed.
+
+### Gate outcome
+
+- Part 3 editorial coherence: **Passed**.
+- FND-27–FND-43 topic-level isolated evaluation-pilot approvals: **preserved**.
+- FND-28 and FND-37 author-approved artwork and reader pages: **preserved**.
+- Book-wide visual identity freeze and production release: **not granted**; remain governed by the separate Visual Production Plan.
+- Next editorial gate: begin Part 4 (FND-44 onward), retaining the watchpoints above and continuing isolated visual pilots in parallel.
