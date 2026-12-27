@@ -1,0 +1,59 @@
+# FND-77 — ML Problem Framing, Labels and Features
+
+## 1. Identity and place in the book
+- **Part / position:** Part 6 — Machine Learning; second concept.
+- **Slug:** ml-problem-framing-labels-and-features
+- **Required visual header label:** Part 6 series label unconfirmed; do not invent.
+- **Prerequisites:** FND-58 Analytics; FND-59 Measurement, Metrics and KPIs; FND-67 Sampling; FND-76 Artificial Intelligence, Machine Learning and Deep Learning.
+- **Previous and next:** FND-76 → FND-77 → FND-78.
+
+## 2. Teaching responsibility
+- **Teaching shape:** Process / foundational.
+- **Why this concept needs its own page:** A learning algorithm cannot rescue a poorly framed question or unsuitable data. Readers need to understand what a model is being asked to learn and how examples are represented before comparing learning approaches.
+- **Central idea:** ML problem framing translates a real-world goal into a learnable task by defining the prediction or behaviour of interest, the available examples, the target (when one exists), and the input features.
+- **Beginner-friendly explanation:** Begin with the real-world question and the decision or action the result may support. Specify what one **example** represents (a customer, transaction, image or time period), what outcome is relevant, and when the prediction must be made. In supervised learning, the desired outcome for each example is recorded as a **label**—the answer the model is trained to predict. **Features** are the input attributes used by the model to make that prediction. For example, a delivery-delay model might use route distance, weather known at dispatch and parcel characteristics to predict whether a parcel will arrive late. The label is the later observed delivery outcome. Features must be available at the intended prediction time; using information that only becomes known afterwards creates leakage. Some learning tasks have no explicit label, so the framing must match the approach.
+- **Why it matters:** Clear framing determines what data is needed, what success means, which methods are appropriate and whether the model can be used safely in a real workflow.
+- **Example:** A bank asks whether a transaction should be flagged for review. It defines a transaction as one example, later-confirmed fraud status as the label, and only information available when the transaction is assessed as candidate features. It also decides what happens after a flag and what errors cost.
+- **Limits / common confusion:** A label is an operational definition, not necessarily ground truth; labels can be delayed, incomplete or biased. A feature is not automatically a cause. A model trained to predict an outcome does not decide what action should follow. Problem framing must consider who is affected, the prediction time, intended use and error consequences.
+- **Remember:** Define the real task first; then define examples, labels and features that are valid for that task and time.
+
+### Conceptual completeness check
+- Define the unit/example and the target question.
+- Distinguish label (target) from feature (input).
+- Explain prediction-time availability and leakage risk.
+- Connect task definition to evaluation and downstream decisions.
+- Recognise that some ML tasks do not use labels.
+
+## 3. Boundaries and coherence
+- **This page teaches:** Turning a real task into an ML problem; examples, targets/labels, features, prediction time and intended use.
+- **It does not teach:** Detailed feature engineering, feature selection algorithms, model families, evaluation metrics or data-leakage treatment in full.
+- **Earlier ideas:** Analytics questions, measurement, sampling and the AI/ML map.
+- **Later ideas:** FND-78–80 describe learning approaches; FND-81 covers data splits; FND-86 treats leakage in more detail.
+- **Related boundaries:** FND-59 defines metrics/KPIs for measuring outcomes; FND-92 covers model evaluation and calibration. FND-86 explains leakage across ML development. This page gives only the framing-level warning that future information cannot be used as a valid input.
+- **Sequence hand-off:** Once a task, examples and target are clear, the reader can compare how different learning approaches use examples and feedback.
+- **Architecture decision:** Keep as-is.
+
+## 4. Visual brief
+- **Central mental model:** A row of real-world examples becomes a learning table: features are the inputs; label is the target to learn.
+- **Main visual:** A simple delivery example with three parcels. Show only dispatch-time facts as feature columns and a separate later outcome column labelled TARGET / LABEL. Place a visible time boundary between prediction time and later outcome.
+- **Reading path:** Real-world goal → example/unit → features available now → label/outcome to learn → intended prediction/use.
+- **Essential labels:** TASK; EXAMPLE; FEATURES (INPUTS); LABEL (TARGET); PREDICTION TIME.
+- **Takeaway:** A model can only learn a useful task when its examples, inputs and target are clearly defined.
+- **Must show:** Features are inputs, label is the target in supervised learning, and future information is unavailable at prediction time.
+- **Must not imply:** All ML uses labels, labels are always correct, or features explain causes.
+- **Omit:** Feature-engineering catalogues, code, model diagrams and performance scores.
+- **Density:** One small tabular example and one clear time boundary; prioritise feature/label distinction.
+
+## 5. Companion reader page
+Explain target definition, unit of analysis, prediction horizon, feature availability, intended users and downstream actions. Discuss label delay, proxy labels and label quality briefly. Link FND-59, FND-67, FND-78, FND-81, FND-86 and FND-92.
+
+## 6. Review and approval
+- Teaching text: Draft for Pass 9 review.
+- Architecture and boundary review: Reviewed in VCA-03.
+- Visual brief: Draft; Part 6 series label remains unconfirmed.
+- Image: Not generated.
+- Reader page: Not created.
+- Author review date: Pending.
+
+## 7. Production record
+Editorial draft only. Confirm the Part 6 series label centrally before visual production.
