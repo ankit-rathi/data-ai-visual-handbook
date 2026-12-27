@@ -27,9 +27,13 @@ This is the final concept in Part 2. It should prepare readers to understand acc
 
 ### Identity: who or what is making the request?
 
-A digital **identity** represents a user, device, application or service in a system. The identity gives the system a way to distinguish one actor from another.
+A digital **identity** represents a user, device, application or service in a system. The identity gives the system a way to distinguish one actor from another. An **identifier** (such as an account name) is a value used to refer to that identity; it is not proof of the actor's identity.
 
 A person may use an account name; a service may use its own machine identity. An identity label alone does not prove that the person or service presenting it is genuine.
+
+### Identification: state the claimed identity
+
+**Identification** is the step in which a person or service states which identity it is claiming, often by presenting an account name or another identifier. An identifier points to an identity; by itself, it does not prove who is presenting it.
 
 ### Authentication: verify the claimed identity
 
@@ -42,8 +46,9 @@ Do not imply one method is foolproof or that a successful login proves every lat
 **Authorisation** determines which actions or resources an identity is permitted to access. Permissions may allow reading, creating, changing or deleting information, or invoking a service.
 
 Authentication and authorisation answer different questions:
-- **Authentication:** Who or what are you?
-- **Authorisation:** What are you allowed to do?
+- **Identification:** Which identity are you claiming?
+- **Authentication:** Can the system verify that claim?
+- **Authorisation:** What is that identity allowed to do?
 
 A successfully authenticated user may still be denied access to a particular file or action.
 
@@ -89,10 +94,12 @@ Permissions should be reviewed as roles and needs change. Keep this as a princip
 
 **Main visual:** A garden application user requests permission to edit a plant record. Show the identity claim, authentication check and separate authorisation decision. A second small actor (a read-only service identity) may be included only if it clarifies that non-human services also have identities; default to one human example for clarity.
 
-**Natural reading path:** actor claims identity → authentication verifies → request names an action/resource → authorisation checks permission → allow or deny.
+**Natural reading path:** actor identifies the claimed account → authentication verifies the claim → request names an action/resource → authorisation checks permission → allow or deny.
 
 **Essential labels:**
 - **IDENTITY — WHO / WHAT**
+- **IDENTIFIER — NAME / ACCOUNT**
+- **IDENTIFICATION — CLAIM IDENTITY**
 - **AUTHENTICATION — VERIFY**
 - **REQUESTED ACTION**
 - **AUTHORISATION — CHECK PERMISSION**
@@ -113,12 +120,16 @@ Permissions should be reviewed as roles and needs change. Keep this as a princip
 
 Explain identities for users and services, authentication factors at a high level, permission examples (read/edit/delete), least privilege and why access can be denied after successful login. Connect to later security, privacy and agent-permission topics without pre-teaching them. Link to FND-22, FND-27, FND-121, FND-123 and FND-124.
 
-## Review and approval
+## Integrated review — Pass 7
 
-- Teaching text: Draft for integrated author review.
-- Architecture and boundary review: Initial review completed; author review pending.
-- Visual brief: Draft; author review pending.
-- Part 2 series label: Confirmed in Project Bible.
-- Image: Not generated; generation not authorised.
-- Reader page: Not created.
-- Author approval date: Not approved.
+- Teaching text: Author-approved after integrated Part 2 review.
+- Architecture, prerequisites, boundaries and sequence: Passed; no Part 2 topic additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-26`.
+- Image: Not generated; no production asset exists. Individual evaluation-pilot eligibility does not release book-wide production.
+- Reader page: To be created when an approved visual note is uploaded.
+- Editorial approval date: 27 December 2026.
+
+## Pass 7 integrated review notes
+
+The topic was reviewed as part of the complete FND-19–FND-26 sequence. Its teaching responsibility, prerequisite assumptions, adjacent-topic boundary, example and visual composition were found coherent with the Part 2 learning journey. No architecture change is required.
