@@ -7,7 +7,7 @@
 **Next concept:** FND-28 — Databases and Database Management Systems  
 **Required visual header label:** `WORKING WITH DATA • FND-27`  
 **Planned image:** `assets/files-and-object-storage-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
