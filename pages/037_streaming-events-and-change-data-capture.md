@@ -43,4 +43,4 @@ An application can emit business events directly into a stream. A separate CDC p
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-36 — Batch Processing](../topics/FND-36-batch-processing.md) | [Next concept: FND-38 — Data Pipelines and Orchestration](../topics/FND-38-data-pipelines-and-orchestration.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-36 — Batch Processing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-38 — Data Pipelines and Orchestration](../KNOWLEDGE_ARCHITECTURE.md)
