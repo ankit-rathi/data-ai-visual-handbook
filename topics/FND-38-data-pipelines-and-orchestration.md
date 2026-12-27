@@ -5,7 +5,7 @@
 **Prerequisites:** FND-33 — Data Ingestion; FND-34 — Data Transformation; FND-36 — Batch Processing; FND-37 — Streaming, Events and Change Data Capture  
 **Previous concept:** FND-37 — Streaming, Events and Change Data Capture  
 **Next concept:** FND-39 — Warehouses, Data Lakes and Lakehouses  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-38`  
 **Planned image:** `assets/data-pipelines-and-orchestration-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
