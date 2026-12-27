@@ -36,3 +36,8 @@ A Part's overview can be drafted when its scope and sequence are stable. Its rec
 
 - [Part 1 overview](part-01-overview.md)
 - [Part 1 recap](part-01-recap.md)
+
+
+## Whole-book context
+
+These 18 Part-level pages are one component of the complete publication. Their purpose, approval and visual/layout treatment are governed by [BOOK_PAGE_PRODUCTION_SYSTEM.md](../BOOK_PAGE_PRODUCTION_SYSTEM.md). The wider inventory—including cover, preface, book overview, how-to-use, publication TOC and whole-book concluding recap—is tracked in [book-pages/README.md](../book-pages/README.md). Do not treat the Part index as the complete book page inventory.
