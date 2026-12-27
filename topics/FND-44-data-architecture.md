@@ -50,12 +50,12 @@
 Explain architectural viewpoints and decisions, how architecture balances business value with cost, reliability, security, interoperability and change, and why architecture is iterative rather than a one-time drawing. Include the retailer example in enough detail to trace one data journey. Link FND-29, FND-38, FND-43 and FND-45–49.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
-Not started. Part 4 series label must be confirmed before visual production.
+Editorial content and visual direction are author-approved. Evaluation-pilot image generation remains blocked until the exact Part 4 series label is confirmed centrally in PROJECT_BIBLE.md. This approval does not release book-wide production.
