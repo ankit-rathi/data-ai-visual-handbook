@@ -171,16 +171,15 @@ This production-method update does not:
 - Introduce rigid page layouts, fixed word counts, fixed annotation counts or visual-density quotas.
 - Authorise image generation before the production gates pass.
 
-The previously approved FND-18, FND-111 and FND-112 teaching text and visual briefs remain approved. Their author-approved artwork status does not release book-wide production. Continue sequential authoring with FND-19 and subsequent concepts in the existing architecture while evaluation pilots are generated and reviewed. Pilot generation is an isolated learning loop; it does not pause editorial work or release book-wide production.
+The teaching texts and visual briefs for FND-18, FND-111 and FND-112 remain approved, as do the approved images already published for FND-18 and FND-112. FND-111 has no approved image yet. Topic-level editorial approval and existing approved artwork do not release book-wide production. Passes 7 and 8 have since completed the Part 2 and Part 3 editorial batches; the next sequential editorial work begins with FND-44. Evaluation-pilot work is a separate learning loop and does not pause editorial authoring or release book-wide production.
 
 ## Immediate next work
 
-1. Complete the final all-17-topic Part 3 coherence review, preserving the individual approvals and uploaded artwork already recorded for FND-28 and FND-37 and the completed Group A, B and C editorial approvals.
-2. Continue sequential teaching-blueprint and visual-brief authoring after each batch review.
-3. Confirm the complete shared visual identity and prompt versions.
-4. Conduct the cross-book readiness audit.
-5. Select and approve the three representative pilot topics.
-6. Generate the pilot only after the author releases Gate 4; then refine, freeze and batch-produce.
+1. Continue sequential teaching-blueprint and visual-brief authoring with Part 4, beginning at FND-44, after reviewing the relevant architecture and neighbouring concepts.
+2. Conduct the book-wide cross-topic audit of teaching texts, visual briefs, terminology, sequence and hand-offs as the remaining blueprint set is developed.
+3. Complete the representative evaluation pilot under Stage 5 using independently approved topics and the provisional visual identity. The pilot is the evidence used to pass Gate 4; it must not be held until Gate 4 has already passed.
+4. After the author accepts the pilot, freeze and version the shared visual standard and prompt under Stage 6.
+5. Release controlled production batches only after the book-wide gates pass. Continue editorial work and isolated evaluation in parallel.
 
 **The governing principle:** do the expensive illustration only after the inexpensive thinking, writing and system-level review have made the brief and the visual language stable.
 
