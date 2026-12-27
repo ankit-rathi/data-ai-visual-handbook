@@ -72,7 +72,7 @@ Do not add decorative rules that do not improve clarity or coherence. Preserve t
 
 ### Stage 4 — Cross-book readiness audit
 
-Before any new production batch, review the complete set of teaching texts, visual briefs and shared identity rules together.
+Before releasing any production batch, review the complete set of teaching texts, visual briefs and shared identity rules together. This is a production-release gate, not a prerequisite for an isolated evaluation pilot. Evaluation pilots may run in parallel with sequential editorial groundwork when the individual topic's teaching text, visual brief and exact series label are approved. They must use EVALUATION PILOT mode, remain clearly identified as candidates, and must not be treated as evidence that the wider book is production-ready.
 
 Audit for:
 - Exact IDs, titles and confirmed part labels.
@@ -90,7 +90,7 @@ Record each finding as **global**, **series-level**, **concept-level** or **prod
 
 ### Stage 5 — Representative pilot
 
-Run the pilot sequentially so its first image can test the workflow without requiring the pilot to have already passed.
+Run the representative pilot as a controlled series of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its own teaching-text, visual-brief and series-label review. The first candidate tests the workflow; it does not require the pilot to have already passed.
 
 1. Start with one eligible, author-approved topic whose teaching text, visual brief and series label are confirmed. FND-18 Algorithms is an eligible first candidate. Generate it in **EVALUATION PILOT** mode using the provisional identity baseline.
 2. Inspect that candidate at full resolution, normal page size and thumbnail. Record issues and decisions; revise the provisional standards and prompt only after author review.
@@ -171,7 +171,7 @@ This production-method update does not:
 - Introduce rigid page layouts, fixed word counts, fixed annotation counts or visual-density quotas.
 - Authorise image generation before the production gates pass.
 
-The previously approved FND-18, FND-111 and FND-112 teaching text and visual briefs remain approved. Their individual image authorisation is held until the book-wide production release gate is passed. Continue sequential authoring with FND-19 and subsequent concepts in the existing architecture while this work proceeds.
+The previously approved FND-18, FND-111 and FND-112 teaching text and visual briefs remain approved. Their author-approved artwork status does not release book-wide production. Continue sequential authoring with FND-19 and subsequent concepts in the existing architecture while evaluation pilots are generated and reviewed. Pilot generation is an isolated learning loop; it does not pause editorial work or release book-wide production.
 
 ## Immediate next work
 
