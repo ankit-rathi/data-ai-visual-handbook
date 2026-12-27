@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 12  
 **Planned image:** `assets/schemas-semantics-and-vocabularies-v01.png`  
-**Status:** Text blueprint ready for author review; image generation not yet authorised.
+**Status:** Teaching text and visual brief author-approved following Pass 2; eligible for isolated visual evaluation. Book-wide image production remains gated.
 
 ## Purpose
 
