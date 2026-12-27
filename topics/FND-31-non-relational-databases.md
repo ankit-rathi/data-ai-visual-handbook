@@ -7,7 +7,7 @@
 **Next concept:** FND-32 — SQL and Queries  
 **Required visual header label:** `WORKING WITH DATA • FND-31`  
 **Planned image:** `assets/non-relational-databases-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
