@@ -47,7 +47,6 @@ Human review does not automatically make an AI system safe or correct. Sources d
 
 The application should support human judgement—not quietly transfer every responsibility for detecting system failures to the user.
 
-[Read the approved teaching blueprint](../topics/FND-112-human-centred-ai-applications-and-interaction.md).
 
 ---
 
