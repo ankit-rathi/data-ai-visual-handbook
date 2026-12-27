@@ -5,8 +5,6 @@ page_status: published
 visual_status: author-approved
 image: ../assets/algorithms-v01.png
 blueprint: ../topics/FND-18-algorithms.md
-teaching_status: author-approved
-visual_brief_status: author-approved
 ---
 
 # FND-18 — Algorithms
