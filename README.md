@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–4 overview/recap pairs are author-approved. Part 5 overview/recap will be developed after Pass 8.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–4 overview/recap pairs are author-approved. Part 5 overview/recap drafts have been prepared in Pass 8 and await author review.
 
 ### Published reader pages
 
