@@ -5,8 +5,6 @@ page_status: published
 visual_status: author-approved
 image: ../assets/containers-and-serverless-computing-v01.png
 blueprint: ../topics/FND-25-containers-and-serverless-computing.md
-teaching_status: author-approved
-visual_brief_status: author-approved
 ---
 
 # FND-25 — Containers and Serverless Computing
