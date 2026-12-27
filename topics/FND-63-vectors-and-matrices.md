@@ -48,12 +48,12 @@
 Explain vector addition and scaling, matrix shape, matrix-vector multiplication conceptually, and how matrices can represent datasets or transformations. Keep calculations small and avoid full linear-algebra course material. Link FND-61, FND-62, FND-64, FND-77, FND-82 and FND-91.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — FND-91 boundary explicitly protected
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
