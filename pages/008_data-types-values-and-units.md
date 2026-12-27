@@ -38,4 +38,4 @@ A value can be misread if we do not know what kind of thing it represents. A mea
 
 ---
 
-[← Previous: FND-07 — Knowledge](./007_knowledge.md) | [Next: FND-09 — Representation, Formats and Encoding](./009_representation-formats-and-encoding.md)
+[← Previous: FND-07 — Knowledge](./007_knowledge.md) | [Next concept: FND-09 — Representation, Formats and Encoding](../KNOWLEDGE_ARCHITECTURE.md)
