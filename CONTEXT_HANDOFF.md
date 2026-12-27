@@ -26,7 +26,7 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-The latest repository inventory contains **112 tracked files**:
+The latest repository inventory contains **113 tracked files**:
 
 | Area | Current inventory |
 |---|---:|
@@ -37,7 +37,7 @@ The latest repository inventory contains **112 tracked files**:
 | Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
 | Core project documents | 6 |
 | Templates | 2 |
-| Pilot/review records | 15 |
+| Pilot/review records | 16 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
@@ -70,6 +70,14 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 
 ## Active work and next review
 
-Repository-wide audit status: Passes 1–6 are complete. They cover inventory/governance, learning architecture, all 45 existing topic blueprints, all 22 reader-page files, the visual production system, and historical pilot/decision records. Pass 7 is the final cross-repository integration and release-readiness verification.
+Repository-wide audit status: **All seven passes are complete.** The final integration verified architecture coverage, all 45 existing topic blueprints, all 22 reader-page files, selected assets, internal links, production standards and historical decision records. The repository is coherent for continued editorial authoring and an isolated representative pilot, but book-wide production release remains pending.
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
+
+### Current next steps
+
+- Continue sequential blueprint authoring at FND-44, using the current Knowledge Architecture, Project Bible and topic template.
+- Confirm the proposed representative evaluation set FND-38, FND-19 and FND-111 before generating any pilot images.
+- Do not generate book-wide production images until the representative pilot and book-wide readiness gates pass.
+- Confirm visual-series labels for Parts 4, 5, 6 and 9 before approving their visual briefs.
+- Keep cover approval and final print-format decisions separate from topic visual-note production.
