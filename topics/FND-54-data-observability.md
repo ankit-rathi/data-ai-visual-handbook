@@ -57,4 +57,4 @@ Explain monitoring versus observability, baselines and thresholds, signal combin
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Not started. Part 4 series label must be confirmed before visual production.
+Not started. The Part 4 label is confirmed; FND-54 is authorised for evaluation-only image generation. Keep any candidate outside `assets/` until author acceptance. This does not release book-wide production.
