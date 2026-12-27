@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** FND-54 — Data Observability
 - **Part / position:** Part 4; eleventh concept.
 - **Slug:** data-observability
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • FND-54`.
 - **Prerequisites:** FND-36 Batch Processing; FND-37 Streaming, Events and Change Data Capture; FND-38 Data Pipelines and Orchestration; FND-43 Deploying and Operating Data Systems; FND-53 Data Quality and Validation.
 - **Previous and next concepts:** FND-53 → FND-54 → FND-55 Master Data and Reference Data.
 
