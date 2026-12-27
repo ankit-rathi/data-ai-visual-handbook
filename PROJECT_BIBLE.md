@@ -221,3 +221,20 @@ The standards in this Project Bible apply to the complete publication, not only 
 Do not force non-concept pages into the concept teaching-blueprint format. Apply the appropriate page-type brief and review criteria. The existing hand-drawn warm-paper identity is the distinctive learning-page language; the wider publication may use restrained editorial typography and layout, provided it remains recognisably coherent with the book. Optional elements must earn their place and may be deliberately omitted.
 
 The page register is maintained in [book-pages/README.md](book-pages/README.md). The reusable non-concept page record is [templates/BOOK_PAGE_TEMPLATE.md](templates/BOOK_PAGE_TEMPLATE.md). The canonical concept sequence remains KNOWLEDGE_ARCHITECTURE.md; the publication TOC must additionally include the approved front matter, Part pages and back matter.
+
+
+## Simplicity with sufficient depth
+
+**Simplicity is the ultimate sophistication.** Prefer the clearest explanation, the smallest effective structure and the most direct visual teaching path. Remove jargon, repetition, decorative complexity and process overhead when they do not improve understanding.
+
+Simplicity is not oversimplification. Retain every distinction, example, step, diagram, qualification and technical detail a beginner needs to form a correct mental model. Add complexity only when it earns its place by making the concept clearer or more accurate. Never shorten an explanation or strip a visual note merely to make it look simple. A simple concept should remain simple; a difficult concept must receive enough space and explanation to be understood.
+
+Apply this principle to both halves of each learning unit:
+- **Visual note:** make the central mental model quickly graspable, using one dominant teaching idea and only the supporting detail that clarifies it.
+- **Companion reader page:** deepen the visual note with the necessary reasoning, example, context, qualifications and limits. Do not merely repeat the image, and do not assume the image can carry every nuance.
+
+Apply the same discipline to the repository and production process: maintain one source of truth for each kind of information, avoid duplicate records and templates, and add governance only when it prevents a real quality or coordination failure.
+
+## Recurring vision and coherence audit
+
+Run a formal Vision & Coherence Audit at the checkpoints defined in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). The audit checks the actual repository and book against the full vision, including first-principles teaching, simplicity with sufficient depth, concept boundaries, visual-note/companion-page complementarity, identity coherence, whole-publication completeness and truthful statuses. Record verified alignment, issues, changes, decisions left unchanged and unresolved items. The audit must not become ceremonial process overhead.
