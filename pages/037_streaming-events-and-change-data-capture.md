@@ -39,7 +39,6 @@ An application can emit business events directly into a stream. A separate CDC p
 
 **Streaming is the ongoing handling of events; CDC is one possible source of those events.** They are related, not synonyms. Batch and streaming approaches can also coexist in one data environment.
 
-[Read the approved teaching blueprint](../topics/FND-37-streaming-events-and-change-data-capture.md).
 
 ---
 
