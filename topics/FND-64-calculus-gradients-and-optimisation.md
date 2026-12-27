@@ -1,9 +1,10 @@
 # FND-64 — Calculus, Gradients and Optimisation
 
 ## 1. Identity and place in the book
-- **Part / position:** Part 5; seventh concept.
+- **Part / position:** Part 5 — Learning from data; seventh concept.
+- **Required visual header label:** `LEARNING FROM DATA • FND-64`.
 - **Slug:** calculus-gradients-and-optimisation
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+
 - **Prerequisites:** FND-61 Mathematical Thinking, Algebra and Notation; FND-62 Functions, Graphs and Change; FND-63 Vectors and Matrices.
 - **Previous and next:** FND-63 → FND-64 → FND-65 Probability.
 
