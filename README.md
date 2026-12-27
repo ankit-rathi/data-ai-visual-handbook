@@ -95,7 +95,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
 - [Pass 5 — Part 4A blueprints (author-approved)](pilot/PASS_5_PART_4A_BLUEPRINTS.md)
 - [Pass 6 — Part 4B and closure (author-approved)](pilot/PASS_6_PART_4B_COMPLETION.md)
-- [Pass 7 — Part 5A blueprints (drafts)](pilot/PASS_7_PART_5A_COMPLETION.md)
+- [Pass 7 — Part 5A blueprints (author-approved)](pilot/PASS_7_PART_5A_COMPLETION.md)
+- [Pass 8 — Part 5B blueprints and Part 5 closure (drafts)](pilot/PASS_8_PART_5B_COMPLETION.md)
 - [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md)
 - [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
 - [Original Data/Information pilot record](pilot/FND-SP-01-data-vs-information.md)
@@ -114,7 +115,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
 - **FND-27–43:** Part 3 editorial completion and the final all-17-topic coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
 - **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 visual-series label remains unconfirmed, so image generation is blocked.
-- **FND-58–67:** Pass 7 teaching texts and visual briefs are drafted and awaiting author review; Part 5 series label remains unconfirmed.
+- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label remains unconfirmed, so image generation is blocked.
+- **FND-68–75:** Pass 8 topic blueprints are drafted and awaiting author review. Part 5 overview and recap are also drafts awaiting review.
 - **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - **FND-112:** teaching text and visual brief are author-approved. Its v01 image is uploaded and linked from its published reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
