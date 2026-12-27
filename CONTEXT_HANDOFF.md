@@ -34,9 +34,9 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 ## Current repository snapshot
 
-Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is prepared for author review. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is author-approved. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
-The latest repository inventory contains **123 tracked files**:
+The repository inventory count in this historical snapshot is stale; refresh it before using it as a current file count.
 
 | Area | Current inventory |
 |---|---:|
@@ -50,7 +50,7 @@ The latest repository inventory contains **123 tracked files**:
 | Part-level pages and index | 5 |
 | Pilot/review records | 16 |
 
-The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
+The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–50 are draft blueprints; FND-51–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
 ### Published reader pages and selected artwork
 
@@ -76,18 +76,18 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 - Part 2 FND-19–26 teaching texts and visual briefs are author-approved following Pass 7. FND-25 has a published page; the other concepts do not yet have approved visual assets/pages.
 - Part 3 FND-27–43 teaching texts and visual briefs are author-approved following Pass 8 and its all-17-topic coherence review. FND-28 and FND-37 have published pages and approved visuals.
 - FND-111 and FND-112 teaching texts and visual briefs are author-approved. FND-112 has approved artwork and a published page; FND-111 does not yet have an image/page.
-- FND-44–110 and FND-113–132 remain future editorial work.
+- FND-44–50 have Pass 5 draft blueprints; FND-51–110 and FND-113–132 remain future editorial work.
 - Book-wide production release remains **pending**. Evaluation-pilot eligibility is not permission for scaled production.
 
 ## Active work and next review
 
-The repository-wide audit is complete. The next active work is the book-development sequence in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). Passes 1 and 2 are complete. Pass 3 has prepared the Part 2 overview and recap for author review; Pass 4 is Part 3 reader synthesis.
+The repository-wide audit is complete. The next active work is the book-development sequence in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md). Passes 1–4 are complete and accepted by the author.
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
 
 ### Current next steps
 
-- Continue sequential blueprint authoring at FND-44, using the current Knowledge Architecture, Project Bible and topic template.
+- Review the Pass 5 blueprints FND-44–50, then continue sequential authoring at FND-51.
 - Confirm the proposed representative evaluation set FND-38, FND-19 and FND-111 before generating any pilot images.
 - Do not generate book-wide production images until the representative pilot and book-wide readiness gates pass.
 - Confirm visual-series labels for Parts 4, 5, 6 and 9 before approving their visual briefs.
@@ -103,6 +103,6 @@ Passes 2–14 must continue to include each Part's overview and recap and check 
 
 ## Latest accepted direction and current pass
 
-The author has accepted all work through Pass 3, including the Book-Wide Page Production System. Part 1 and Part 2 overview/recap pairs are author-approved. Pass 4 has prepared Part 3 overview/recap drafts; see [PASS_4_PART_3_READER_SYNTHESIS.md](pilot/PASS_4_PART_3_READER_SYNTHESIS.md). These two Part 3 pages await author review.
+The author has accepted all work through Pass 4, including the Book-Wide Page Production System. Part 1, Part 2 and Part 3 overview/recap pairs are author-approved. Pass 5 has prepared seven Part 4A blueprints (FND-44–50); see [PASS_5_PART_4A_BLUEPRINTS.md](pilot/PASS_5_PART_4A_BLUEPRINTS.md). They await author review.
 
 A recurring Vision & Coherence Audit is now part of the roadmap. VCA-01 is complete at [VISION_COHERENCE_AUDIT_01.md](pilot/VISION_COHERENCE_AUDIT_01.md). Future checkpoints are scheduled after Passes 6, 9, 12 and 14, before the full Pass 15 integration. The explicit governing principle is simplicity with sufficient depth: remove what does not help, but retain whatever a beginner needs to understand the concept accurately. The visual note establishes the central mental model; the companion explanation deepens it without redundant reteaching.
