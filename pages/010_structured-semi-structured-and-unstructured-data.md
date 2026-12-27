@@ -1,18 +1,19 @@
 ---
 topic_id: FND-10
 title: "Structured, Semi-Structured and Unstructured Data"
-visual_status: not-yet-uploaded
+page_status: editorial-placeholder
+visual_status: pending
 blueprint: ../topics/FND-10-structured-semi-structured-and-unstructured-data.md
 ---
 
 # FND-10 — Structured, Semi-Structured and Unstructured Data
 
-[↑ Table of Contents](../README.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-<small>Visual note pending author-approved upload.</small>
+<small>Editorial placeholder — not yet a published reader page.</small>
 
-The authoring blueprint for this concept is available at [FND-10 — Structured, Semi-Structured and Unstructured Data](../topics/FND-10-structured-semi-structured-and-unstructured-data.md). Once the final PNG is manually uploaded to `assets/structured-semi-structured-and-unstructured-data-v01.png`, this page will display it and its status will be updated to author-approved.
+This concept's teaching blueprint is available at [FND-10 — Structured, Semi-Structured and Unstructured Data](../topics/FND-10-structured-semi-structured-and-unstructured-data.md). The reader-facing explanation and approved visual note will be added after the teaching text and visual brief have passed their review gates and the author-approved image is available.
 
 ---
 
-[← Previous: FND-09 — Representation, Formats and Encoding](./009_representation-formats-and-encoding.md)  |  [Next: FND-11 — Metadata](./011_metadata.md)
+[← Previous: FND-09 — Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [Next: FND-11 — Metadata](./011_metadata.md)
