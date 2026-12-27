@@ -8,11 +8,11 @@ A first-principles visual journey from data to modern AI.
 
 The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete Table of Contents and learning map**. It defines all nine parts, the 132 candidate concepts, their intended order and their boundaries. Use it for the full reading sequence; this README is project orientation, not a second or partial contents list.
 
-Reader-facing concept pages live in `pages/`. Each page embeds its approved visual note from `assets/` and links to the Table of Contents, previous concept and next concept. Topic blueprints in `topics/` are the source of truth for teaching content.
+Published reader pages live in `pages/`. Each published page embeds its author-approved visual note, provides a companion explanation and links to the canonical learning map and adjacent concepts. Editorial placeholders are clearly marked and are not presented as finished book pages. Topic blueprints in `topics/` remain the source of truth for teaching scope and approval decisions.
 
-### Available reader pages
+### Published reader pages
 
-The following pages currently exist, listed in the same sequence as the learning architecture.
+These pages currently contain an approved visual note and its companion explanation, listed in learning-architecture order.
 
 1. [FND-01 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
 2. [FND-02 — Observation and Measurement](pages/002_observation-and-measurement.md)
@@ -22,29 +22,25 @@ The following pages currently exist, listed in the same sequence as the learning
 6. [FND-06 — Context and Meaning](pages/006_context-and-meaning.md)
 7. [FND-07 — Knowledge](pages/007_knowledge.md)
 8. [FND-08 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
-9. [FND-09 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
-10. [FND-10 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
-11. [FND-11 — Metadata](pages/011_metadata.md)
-12. [FND-12 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
-13. [FND-13 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
-14. [FND-14 — Computer Hardware](pages/014_computer-hardware.md)
-15. [FND-15 — Memory and Storage](pages/015_memory-and-storage.md)
-16. [FND-16 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
-17. [FND-17 — Programming Languages](pages/017_programming-languages.md)
-18. [FND-18 — Algorithms](pages/018_algorithms.md)
-19. [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-20. [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-21. [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+9. [FND-18 — Algorithms](pages/018_algorithms.md)
+10. [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+11. [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+12. [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+13. [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
-### Available visual notes
+### Editorial placeholders
 
-These concepts have uploaded, author-approved visual notes and reader-facing pages. Open the reader page to view the image with its explanation and learning-sequence navigation.
+These files reserve navigation positions but are **not yet published reader pages**. They will receive their companion explanations and approved visuals only after their editorial and illustration gates are complete.
 
-- [FND-18 — Algorithms](pages/018_algorithms.md)
-- [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-- [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-- [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-- [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+- [FND-09 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+- [FND-10 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+- [FND-11 — Metadata](pages/011_metadata.md)
+- [FND-12 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+- [FND-13 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+- [FND-14 — Computer Hardware](pages/014_computer-hardware.md)
+- [FND-15 — Memory and Storage](pages/015_memory-and-storage.md)
+- [FND-16 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
+- [FND-17 — Programming Languages](pages/017_programming-languages.md)
 
 ## How a topic becomes a book page
 
@@ -57,7 +53,7 @@ Editorial development and isolated visual evaluation can proceed in parallel. A 
 5. **Run isolated evaluation pilots when a topic is ready.** A topic with approved teaching text, visual brief and exact series label may be generated and reviewed while editorial work continues. Inspect the candidate at full resolution, normal page size and thumbnail, and compare it with relevant neighbouring concepts. A pilot does not release book-wide production.
 6. **Pass the book-wide production-readiness gate.** Audit teaching texts, briefs, labels and visual instructions together. Resolve global issues once and propagate corrections to all affected briefs before authorising production batches.
 7. **Produce in controlled batches.** After the shared standard and book-wide gate are accepted, use the approved [visual-note prompt](templates/VISUAL_NOTE_PROMPT.md) and versioned briefs. Continue sequential text authoring in parallel.
-8. **Publish and connect.** When the author uploads a correctly versioned PNG to `assets/`, treat it as author-approved artwork. Update the blueprint status, create or update its reader page in `pages/`, preserve earlier versions and verify TOC, previous and next links.
+8. **Publish and connect.** When the author uploads a correctly versioned PNG to `assets/`, treat it as author-approved artwork. Update the blueprint status, create or update its reader page in `pages/`, preserve earlier versions and verify the Table of Contents, previous and next navigation.
 
 The detailed gates and change-control rules are in [the Visual Production Plan](VISUAL_PRODUCTION_PLAN.md). Individual topic approval does not bypass the book-wide production gate.
 
@@ -72,7 +68,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
 - [Book-wide visual production plan and readiness gates](VISUAL_PRODUCTION_PLAN.md)
 - [Pass 7 — Part 2 completion batch](pilot/PASS_7_PART_2_COMPLETION.md)
-- [Pass 8 — Part 3 editorial completion draft](pilot/PASS_8_PART_3_COMPLETION.md)
+- [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
 - [Topic architecture](KNOWLEDGE_ARCHITECTURE.md)
 - [Pilot plan](PILOT_PLAN.md)
 - [Topic blueprint template](templates/TOPIC_TEMPLATE.md)
@@ -81,23 +77,20 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 ## Current status
 
-- FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
-- FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
-- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
-- FND-18: Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the incorrect series label `FOUNDATIONS • FND-18`; retain this version and correct the label in a future revision. The approved label is `COMPUTERS & SOFTWARE • FND-18`.
-- FND-19 to FND-24 and FND-26: teaching texts and visual briefs are author-approved after the integrated Pass 7 review. FND-19 and FND-23 are selected as the next isolated evaluation-pilot candidates; the remaining topics are approved for later representative selection.
-- FND-25: Teaching text and visual brief approved; v01 image uploaded and author-approved; reader page created. Book-wide production release remains pending.
-- FND-27 to FND-31: Pass 8 Group A integrated review complete. FND-27, FND-29, FND-30 and FND-31 teaching texts and visual briefs are approved for isolated evaluation pilots; FND-28 retains its approved v01 image and reader page. No images have yet been generated for FND-27, FND-29, FND-30 or FND-31.
-- FND-32 to FND-38: Pass 8 Group B integrated review is complete. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 teaching texts and visual briefs are approved for isolated evaluation pilots; FND-32 and FND-38 are selected as the next candidates. FND-37 retains its approved teaching/visual brief, uploaded v01 image and reader page.
-- FND-39 to FND-43: Pass 8 Group C integrated review is complete. All five teaching texts and visual briefs are approved for isolated evaluation pilots; FND-40 and FND-43 are selected as the next candidates. The Part 3 series label is confirmed as `WORKING WITH DATA • FND-XX` and is propagated across all 17 Part 3 blueprints. Final all-17-topic coherence review passed on 27 December 2026; Part 3 editorially closed. Part 4 (FND-44 onward) is the next editorial sequence. Book-wide production release remains pending.
-- FND-111: teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
-- FND-112: teaching text and visual brief are author-approved. `assets/human-centred-ai-applications-and-interaction-v01.png` is uploaded and linked from its reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
+- **FND-01–08:** all eight have author-approved visual notes and companion explanations. The pages now embed the latest approved versions available in `assets/`: FND-01 v03, FND-02 v01, FND-03 v02, FND-04 v01, FND-05 v02, FND-06 v02, FND-07 v02 and FND-08 v02. Earlier approved versions remain preserved.
+- **FND-09–17:** editorial placeholder files only; no published reader pages or approved visual notes yet. Their blueprints remain the source of truth for the next editorial and illustration gates.
+- **FND-18:** Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the earlier series label `FOUNDATIONS • FND-18`; retain this version and correct the label only in a future approved revision. The confirmed label is `COMPUTERS & SOFTWARE • FND-18`.
+- **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Pass 7 review. FND-19 and FND-23 are selected as isolated evaluation-pilot candidates.
+- **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
+- **FND-27–43:** Pass 8 and the final all-17-topic Part 3 coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
+- **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
+- **FND-112:** teaching text and visual brief are author-approved. Its v01 image is uploaded and linked from its published reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
 ## Repository layout
 
 ```text
 topics/       Teaching blueprints
-pages/        Reader-facing concept pages
+pages/        Published reader pages and clearly marked editorial placeholders
 assets/       Approved visual-note images
 pilot/        Pilot decisions and review history
 templates/    Reusable authoring templates
