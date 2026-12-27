@@ -2,7 +2,7 @@
 part_id: 1
 part_title: "Understanding the world and data"
 page_type: part-recap
-page_status: editorial-draft
+page_status: author-approved
 concept_range: FND-01–FND-12
 ---
 
