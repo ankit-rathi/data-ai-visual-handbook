@@ -36,7 +36,7 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is author-approved. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
-The repository inventory count in this historical snapshot is stale; refresh it before using it as a current file count.
+The inventory below was refreshed from the current main-branch tree on 27 December 2026.
 
 | Area | Current inventory |
 |---|---:|
@@ -45,10 +45,11 @@ The repository inventory count in this historical snapshot is stale; refresh it 
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
 | Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
-| Core project documents | 7 (including the development roadmap) |
-| Templates | 4 (including Part overview and recap templates) |
-| Part-level pages and index | 5 |
-| Pilot/review records | 16 |
+| Core project documents | 8 (including the development roadmap and book-page production system) |
+| Book-page register | 1 |
+| Templates | 5 (including Part overview and recap templates) |
+| Part-level pages and index | 11 (Parts 1–5 overview/recap pairs plus index) |
+| Pilot/review records | 25 |
 
 The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–57 and FND-58–67 are author-approved for editorial content and visual direction; FND-68–75 are Pass 8 drafts awaiting author review; FND-76–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
