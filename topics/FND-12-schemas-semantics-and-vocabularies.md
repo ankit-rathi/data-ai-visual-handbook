@@ -2,7 +2,7 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 12  
-**Planned image:** `assets/pages/schemas-semantics-and-vocabularies-v01.png`  
+**Planned image:** `assets/schemas-semantics-and-vocabularies-v01.png`  
 **Status:** Text blueprint ready for author review; image generation not yet authorised.
 
 ## Purpose
@@ -131,5 +131,5 @@ Schemas make expected structure explicit; semantics concerns what data means; vo
 Generate one image only after author approval.
 
 - **Filename:** schemas-semantics-and-vocabularies-v01.png
-- **Path:** `assets/pages/schemas-semantics-and-vocabularies-v01.png`
+- **Path:** `assets/schemas-semantics-and-vocabularies-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
