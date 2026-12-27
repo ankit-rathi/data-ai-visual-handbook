@@ -1,7 +1,7 @@
 # Pass 8 — Part 3 Editorial Completion Draft: FND-27 to FND-43
 
 **Date:** 27 December 2026  
-**Status:** Complete first-draft teaching and visual-brief set prepared for integrated author review. FND-28 and FND-37 were subsequently approved for isolated evaluation pilots; their v01 artwork has been uploaded and author-approved. All other FND-27–FND-43 topics remain pending integrated review.  
+**Status:** Part 3 draft set prepared. Group A (FND-27–FND-31) has completed integrated editorial review; FND-27, FND-29, FND-30 and FND-31 are author-approved for isolated evaluation pilots, and FND-28 retains its previously approved v01 artwork and reader page. FND-37 retains its previously approved v01 artwork and reader page. Groups B and C remain pending integrated review.  
 **Scope:** Part 3 — Working with Data; 17 concepts, in the canonical order in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Editorial intent
@@ -59,13 +59,11 @@ The draft sequence is coherent at a high level:
 
 FND-26 introduces identity, authentication and authorisation. FND-27 applies the need for controlled access to stored files and objects. FND-43 closes Part 3 with dependable operation and prepares for Part 4's broader data architecture, domains, ownership and platform organisation.
 
-**Important dependency:** FND-19–FND-26 remain an unapproved Part 2 draft batch. Part 3 is prepared as a downstream editorial draft only. Its prerequisites and the FND-26 → FND-27 hand-off must be revalidated after the author reviews and accepts Pass 7. This pass does not approve or bypass Part 2.
+**Upstream dependency resolved:** Pass 7 (FND-19–FND-26) has been completed and approved. The FND-26 → FND-27 hand-off has therefore been accepted: identity and access concepts precede applying access controls to stored files and objects.
 
-## Visual identity issue — blocking before image work
+## Visual identity and pilot status
 
-The Project Bible now confirms the Part 3 series label as `WORKING WITH DATA • FND-XX`. FND-28 and FND-37 use the exact labels in their approved briefs and uploaded artwork. The confirmed label has now been propagated to all 17 Part 3 blueprints; no topic should render a guessed or inconsistent label.
-
-FND-28 and FND-37 have individual evaluation-pilot approval and author-approved v01 artwork. This does not approve the remaining Part 3 topics or release book-wide production.
+The Project Bible confirms the Part 3 series label as `WORKING WITH DATA • FND-XX`, propagated to all 17 Part 3 blueprints. Group A's four newly approved visual briefs use their exact topic labels. FND-28 and FND-37 retain their uploaded, author-approved v01 artwork and reader pages. Group A approvals authorise isolated evaluation pilots only; they do not release book-wide production.
 
 ## Book-wide consistency and production considerations
 
@@ -78,21 +76,21 @@ FND-28 and FND-37 have individual evaluation-pilot approval and author-approved 
 
 ## Approval state
 
-- FND-28 and FND-37 teaching texts and visual briefs: approved for isolated evaluation pilots; v01 artwork uploaded and author-approved; reader pages created.
-- FND-27, FND-29–FND-36 and FND-38–FND-43: draft; author approval pending.
+- **Group A — FND-27–FND-31:** integrated editorial review complete. FND-27, FND-29, FND-30 and FND-31 teaching texts and visual briefs author-approved for isolated evaluation pilots. FND-28 retains its previously approved teaching/visual brief, uploaded v01 image and reader page.
+- **Group B — FND-32–FND-38:** pending integrated review, except FND-37 which retains its previously approved teaching/visual brief, uploaded v01 image and reader page.
+- **Group C — FND-39–FND-43:** draft; author approval pending.
 - Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX` and propagated to all 17 Part 3 blueprints.
-- Architecture changes: none proposed in this pass.
-- Images: FND-28 and FND-37 v01 uploaded and author-approved; no other images authorised.
-- Reader pages: created for FND-28 and FND-37 only; others remain pending individual approval.
-- Part 2 Pass 7: still awaiting integrated author review; it remains the immediate upstream dependency.
+- Architecture changes: none proposed; canonical sequence and numbering unchanged.
+- Images: FND-28 and FND-37 v01 uploaded and author-approved. FND-27, FND-29, FND-30 and FND-31 are authorised for evaluation-pilot generation; no candidate image is yet authorised as an uploaded asset.
+- Reader pages: created for FND-28 and FND-37 only. Create the other pages after their images are uploaded and author-approved.
+- Part 2 Pass 7: complete; upstream dependency resolved.
 
-## Recommended review order
+## Integrated review order and next action
 
-1. Review Pass 7 (FND-19–FND-26) and confirm the Part 2 → Part 3 hand-off.
-2. Review Part 3 group A, FND-27–FND-31 (storage and database foundations).
-3. Review group B, FND-32–FND-38 (query, movement and processing).
-4. Review group C, FND-39–FND-43 (analytical platforms, testing and operations).
-5. Review all 17 together for depth, redundancy, missing prerequisites, example continuity and sequence.
-6. Confirm the Part 3 series label before approving any visual briefs.
+1. ~~Pass 7 — Part 2 hand-off~~ Complete.
+2. ~~Pass 8 Group A — FND-27–FND-31~~ Complete.
+3. **Pass 8 Group B — FND-32–FND-38:** review SQL, ingestion, transformation, ETL/ELT, batch, streaming and orchestration as a connected sequence, preserving FND-37's existing approval.
+4. **Pass 8 Group C — FND-39–FND-43:** review analytical platforms, data layout, distributed execution, testing and operations.
+5. Review all 17 Part 3 topics together for depth, redundancy, prerequisites, examples and sequence.
 
-**Next action:** author review of this draft batch. Do not begin Part 4 blueprints until Part 3's teaching sequence and hand-off have been accepted.
+**Next action:** begin the integrated review of Group B. Do not begin Part 4 blueprints until Part 3's teaching sequence and hand-off have been accepted.
