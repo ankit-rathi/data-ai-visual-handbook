@@ -1,0 +1,33 @@
+# Part-level overview and recap pages
+
+Each of the book's nine Parts will have two dedicated reader-facing pages:
+
+1. **Overview** — appears before the Part's concepts and gives the reader a map of the territory.
+2. **Recap** — appears after the Part's concepts and synthesises what the reader has learned.
+
+These are part-level learning pages, not additional concept pages. They do not receive FND identifiers and do not replace the canonical Table of Contents in `KNOWLEDGE_ARCHITECTURE.md`.
+
+## Editorial status
+
+| Part | Overview | Recap | Current note |
+|---|---|---|---|
+| 1 — Understanding the world and data | Editorial draft | Editorial draft | Drafts prepared; FND-09–12 still require author review. |
+| 2 — Understanding computers and software | Planned | Planned | Draft after Part 2's teaching content is reconciled. |
+| 3 — Working with data | Planned | Planned | Draft after Part 3's teaching content is reconciled. |
+| 4 — Organising and managing data | Planned | Planned | Develop alongside the Part 4 blueprints. |
+| 5 — Learning from data and making decisions | Planned | Planned | Develop alongside the Part 5 blueprints. |
+| 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
+| 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
+| 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
+| 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 blueprints. |
+
+## Authoring standards
+
+Use [the Part Overview template](../templates/PART_OVERVIEW_TEMPLATE.md) and [the Part Recap template](../templates/PART_RECAP_TEMPLATE.md). The overview and recap must serve different learning purposes. Neither should become a decorative filler page or a second Table of Contents.
+
+A Part's overview can be drafted when its scope and sequence are stable. Its recap should be written only after the Part's teaching content has passed review. Both remain editorial drafts until the author approves them.
+
+## Current Part 1 drafts
+
+- [Part 1 overview](part-01-overview.md)
+- [Part 1 recap](part-01-recap.md)
