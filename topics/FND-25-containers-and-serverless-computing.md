@@ -7,7 +7,7 @@
 **Next concept:** FND-26 — Identity, Authentication and Authorisation  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-25`  
 **Planned image:** `assets/containers-and-serverless-computing-v01.png`  
-**Status:** Teaching text and visual brief approved for an evaluation pilot. Book-wide production release remains pending.
+**Status:** Teaching text and visual brief author-approved; `containers-and-serverless-computing-v01.png` uploaded and author-approved. Book-wide production release remains pending.
 
 ## Purpose
 
@@ -115,6 +115,6 @@ Expand container image/runtime/host at a conceptual level; compare containers wi
 - Architecture and boundary review: Reviewed against FND-16, FND-20, FND-23, FND-24 and FND-26; scope and hand-off accepted.
 - Visual brief: Approved for evaluation pilot; composition refined to distinguish packaging from infrastructure abstraction without implying mutual exclusivity.
 - Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-25`.
-- Image: Evaluation pilot authorised; not a production asset until separately reviewed and accepted by the author.
-- Reader page: To be prepared after visual evaluation and before publication.
+- Image: v01 uploaded to `assets/` by the author; treated as author-approved artwork under the repository approval rule.
+- Reader page: Created at `pages/025_containers-and-serverless-computing.md` and linked to the visual note.
 - Author approval: Editorial approval recorded 27 December 2026.
