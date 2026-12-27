@@ -31,6 +31,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 12. Schemas, semantics and vocabularies
 
 ### Part 2 — Understanding computers and software
+[Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(editorial drafts)*
 13. Bits, bytes and binary
 14. Computer hardware
 15. Memory and storage
