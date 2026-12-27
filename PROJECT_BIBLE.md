@@ -184,6 +184,21 @@ Reader-facing Markdown pages use the architecture's three-digit position followe
 
 Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
 
+## Part-level overview and recap pages
+
+Every Part has two additional reader-facing learning pages, separate from the concept pages:
+
+- **Overview:** appears before the Part's concepts. It explains why the Part matters, the questions it addresses, the route through its concepts, what the reader should be able to understand by the end, and why the next Part follows.
+- **Recap:** appears after the Part's concepts. It reconstructs the Part's central mental model, connects important ideas, clarifies distinctions and limits, and identifies what the reader can now explain or do.
+
+These pages are not additional concepts. They do not receive FND identifiers, do not change the canonical concept count, and do not require a separate concept PNG in `assets/`. They may use a small map or visual motif if it improves orientation or synthesis, but must not become decorative filler or a duplicate concept illustration.
+
+The overview must orient without teaching every concept in advance. The recap must synthesise rather than repeat the overview or list every topic as a glossary. Both should fit one landscape book page without imposing a rigid word count or identical layout.
+
+Store them in `parts/part-NN-overview.md` and `parts/part-NN-recap.md`. Keep them marked as editorial drafts until the relevant Part's scope and teaching content have passed review and the author approves them. Draft an overview once the Part's scope and sequence are stable; finalise its recap only after the Part's teaching content is coherent and approved.
+
+The templates are `templates/PART_OVERVIEW_TEMPLATE.md` and `templates/PART_RECAP_TEMPLATE.md`; current status is tracked in `parts/README.md`.
+
 ## Reader-facing concept pages
 
 - Every concept with an author-approved visual note has a published reader-facing Markdown page under `pages/`.
