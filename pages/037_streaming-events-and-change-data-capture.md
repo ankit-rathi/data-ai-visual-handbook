@@ -5,8 +5,6 @@ page_status: published
 visual_status: author-approved
 image: ../assets/streaming-events-and-change-data-capture-v01.png
 blueprint: ../topics/FND-37-streaming-events-and-change-data-capture.md
-teaching_status: author-approved
-visual_brief_status: author-approved
 ---
 
 # FND-37 — Streaming, Events and Change Data Capture
