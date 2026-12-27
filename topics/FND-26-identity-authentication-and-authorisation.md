@@ -88,7 +88,7 @@ Permissions should be reviewed as roles and needs change. Keep this as a princip
 
 **Sequence check:** Part 2 ends by establishing the identity and permission concepts that data systems in Part 3 will rely on. The transition is from computing and software foundations to the storage and management of data.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** A system verifies who is making a request, then separately checks whether that identity may perform the requested action.
 
