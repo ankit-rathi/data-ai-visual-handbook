@@ -22,12 +22,15 @@ Confirmed series labels:
 | Part 1 — Foundations | `FOUNDATIONS • FND-XX` |
 | Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` |
 | Part 3 — Working with data | `WORKING WITH DATA • FND-XX` |
+| Part 4 — Organising data | `ORGANISING DATA • FND-XX` |
+| Part 5 — Learning from data | `LEARNING FROM DATA • FND-XX` |
+| Part 6 — Machine learning | `MACHINE LEARNING • FND-XX` |
 | Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
 | Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
 
 Use the exact topic identifier after the separator, such as `COMPUTERS & SOFTWARE • FND-18`. These labels establish a shared visual identity; they do not change topic titles, IDs or architecture.
 
-Series labels for Parts 4, 5, 6 and 9 have not yet been confirmed. Do not invent labels in future topic briefs or images. Confirm each part's label centrally in this Project Bible before approving its visual briefs or generating its images.
+The series labels for Parts 4, 5 and 6 are author-confirmed and listed above. Part 9 remains unconfirmed; do not invent its label in topic briefs or images. Confirm it centrally in this Project Bible before approving its visual briefs or generating its images.
 2. **Concept title:** the full, exact topic title from the blueprint, clearly the largest text on the page.
 3. **Teaching visual:** the main illustration or diagram that explains the concept.
 4. **Supporting labels:** concise annotations placed close to what they explain.
