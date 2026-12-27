@@ -10,7 +10,7 @@
 
 - The canonical sequence and exact titles in [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md) were preserved.
 - Pass 5 (FND-44–50) was accepted by the author before this pass.
-- The Part 4 series label remains unconfirmed in PROJECT_BIBLE.md. All seven visual briefs therefore retain a pending label; no image generation is released.
+- The Part 4 series label is now author-confirmed in PROJECT_BIBLE.md as `ORGANISING DATA • FND-XX`. This resolves the label dependency; only the selected FND-44 and FND-54 topics are authorised for evaluation-only image generation. Other topics remain subject to the separate production gates.
 - Existing approved teaching, artwork and published pages were not changed.
 
 ## 2. Deliverables
@@ -82,10 +82,10 @@ Both pages are author-approved as editorial content. No artwork or final publica
 
 ## 6. Open items
 
-1. Confirm Part 4 series label in PROJECT_BIBLE.md before releasing FND-51–57 visual briefs for image generation.
+1. Use the confirmed Part 4 label in affected briefs. This does not authorise image generation for FND-51–57 as a batch; follow the evaluation and book-wide production gates.
 2. VCA-02 is complete; its status/navigation corrections are integrated.
 3. Pass 7 — Part 5A (FND-58–67) has now been completed; see [Pass 7 record](PASS_7_PART_5A_COMPLETION.md).
 
 ## 7. Next step
 
-The author-approved Part 4 content is integrated. Visual production remains gated by confirmation of the Part 4 series label and the separate book-wide readiness process.
+The author-approved Part 4 content is integrated. The Part 4 label is confirmed; selected evaluation topics FND-44 and FND-54 are eligible for evaluation-only generation. Book-wide production remains separately gated.
