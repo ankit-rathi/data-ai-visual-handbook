@@ -67,7 +67,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 42. Testing data systems
 43. Deploying and operating data systems
 
-### Part 4 — Organising and managing data
+### Part 4 — Organising data
 44. Data architecture
 45. Data domains and ownership
 46. Data products
@@ -83,7 +83,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 56. Data lifecycle, retention and archival
 57. Data stewardship and governance
 
-### Part 5 — Learning from data and making decisions
+### Part 5 — Learning from data
 58. Descriptive, diagnostic, predictive and prescriptive analytics
 59. Measurement, metrics and KPIs
 60. Data visualisation
