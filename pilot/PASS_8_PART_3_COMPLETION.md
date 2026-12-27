@@ -1,4 +1,4 @@
-# Pass 8 — Part 3 Editorial Completion Draft: FND-27 to FND-43
+# Pass 8 — Part 3 Editorial Completion: FND-27 to FND-43
 
 **Date:** 27 December 2026  
 **Status:** Pass 8 integrated editorial review of all three Part 3 groups (FND-27–FND-43) is complete. Group A and Group B approvals are recorded below. Group C FND-39–FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-28 and FND-37 retain their previously approved v01 artwork and reader pages. The final all-17-topic coherence review is complete and accepted; book-wide production release remains pending.  
@@ -12,7 +12,7 @@ The sequence should help a beginner see data work as a connected system rather t
 
 ## Work prepared
 
-All 17 topic blueprints are in `topics/`. Each includes a purpose, teaching responsibility, core explanation, example, limits, boundaries, draft visual brief, companion-page intent and explicit approval status.
+All 17 topic blueprints are in `topics/`. Each includes a purpose, teaching responsibility, core explanation, example, limits, boundaries, approved visual brief, companion-page intent and explicit approval status.
 
 | ID | Concept | Primary teaching responsibility |
 |---|---|---|
@@ -36,7 +36,7 @@ All 17 topic blueprints are in `topics/`. Each includes a purpose, teaching resp
 
 ## Integrated sequence and boundary audit
 
-The draft sequence is coherent at a high level:
+The sequence is coherent at a high level:
 
 1. **Storage and database foundations (FND-27–31):** files/objects → DBMS → domain modelling → relational structures → non-relational alternatives.
 2. **Query and data movement (FND-32–35):** SQL → ingestion → transformation → ETL/ELT.
@@ -78,7 +78,7 @@ The Project Bible confirms the Part 3 series label as `WORKING WITH DATA • FND
 
 - **Group A — FND-27–FND-31:** integrated editorial review complete. FND-27, FND-29, FND-30 and FND-31 teaching texts and visual briefs author-approved for isolated evaluation pilots. FND-28 retains its previously approved teaching/visual brief, uploaded v01 image and reader page.
 - **Group B — FND-32–FND-38:** integrated editorial review complete. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-37 retains its previously approved teaching/visual brief, uploaded v01 image and reader page. FND-36's erroneous forward prerequisite on FND-38 was removed; batch processing does not depend on orchestration.
-- **Group C — FND-39–FND-43:** integrated editorial review complete. All five teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-40 and FND-43 are selected as the next visual-evaluation candidates.
+- **Group C — FND-39–FND-43:** integrated editorial review complete. All five teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-40 and FND-43 were selected as Group C visual-evaluation candidates at the time of Pass 8; the current book-wide representative pilot proposal is maintained in `VISUAL_PRODUCTION_PLAN.md`.
 - Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX` and propagated to all 17 Part 3 blueprints.
 - Architecture changes: none proposed; canonical sequence and numbering unchanged.
 - Images: FND-28 and FND-37 v01 uploaded and author-approved. FND-27, FND-29, FND-30 and FND-31 are authorised for evaluation-pilot generation. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 are also authorised; FND-32 and FND-38 were selected as the Group B candidates. FND-39, FND-40, FND-41, FND-42 and FND-43 are now authorised for isolated evaluation-pilot generation; FND-40 and FND-43 are selected as the Group C candidates. Candidate images remain outside assets until author review and acceptance.
@@ -91,7 +91,7 @@ The Project Bible confirms the Part 3 series label as `WORKING WITH DATA • FND
 2. ~~Pass 8 Group A — FND-27–FND-31~~ Complete.
 3. ~~Pass 8 Group B — FND-32–FND-38~~ Complete. FND-32 and FND-38 selected as the next visual-evaluation candidates.
 4. ~~Pass 8 Group C — FND-39–FND-43~~ Complete.
-5. **Final Part 3 coherence review:** review all 17 topics together for depth, redundancy, prerequisites, examples and sequence before beginning Part 4.
+5. ~~Final Part 3 coherence review~~ Complete; the final all-17-topic review and accepted outcome are recorded below.
 
 
 ## Pass 8 Group B — integrated review completion
@@ -118,12 +118,12 @@ The Group B learning progression is accepted:
 - Pipeline tasks perform work; orchestration coordinates their execution. Production deployment and ongoing system operation remain FND-43.
 - FND-36's prerequisite list was corrected to remove FND-38. Batch processing can be scheduled or triggered without requiring the orchestration concept to have been taught first.
 
-### Visual evaluation candidates
+### Visual evaluation candidates selected at the time of this group review
 
 - **FND-32 — SQL and Queries:** query/result visual over two related tables; tests legible relational structure and concise annotated flow.
 - **FND-38 — Data Pipelines and Orchestration:** dependency graph with a controlled failure/retry path; tests a system/process composition distinct from FND-32.
 
-The two candidates test different visual demands. Generate them only in EVALUATION PILOT mode using the current prompt and confirmed Part 3 identity. Candidate images remain outside assets until author review and acceptance. No reader pages are created before approved artwork is uploaded.
+The two candidates were selected to test different visual demands at the time of the Group B review. This group-level selection is historical; the current proposed representative pilot set is FND-38, FND-19 and FND-111 as recorded in `VISUAL_PRODUCTION_PLAN.md`. Do not generate candidates or upload them to `assets/` without following the current plan and author release.
 
 ### Approval state
 
@@ -157,11 +157,11 @@ The Group C learning progression is accepted:
 - **FND-40 — Data Formats, Partitioning and Compression:** tests whether three related but distinct layout choices can be taught without falsely turning them into a single pipeline.
 - **FND-43 — Deploying and Operating Data Systems:** tests a lifecycle composition with separate service-health and data-outcome signals.
 
-Generate only in EVALUATION PILOT mode using the current prompt and confirmed Part 3 identity. Candidate images remain outside assets until author review and acceptance. No reader pages are created before approved artwork is uploaded.
+The two candidates were selected to test different visual demands at the time of the Group C review. This group-level selection is historical; the current proposed representative pilot set is FND-38, FND-19 and FND-111 as recorded in `VISUAL_PRODUCTION_PLAN.md`. Do not generate candidates or upload them to `assets/` without following the current plan and author release.
 
 ### Approval state
 
-FND-39, FND-40, FND-41, FND-42 and FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. Images are not yet generated; book-wide production release remains pending. Final all-17-topic Part 3 coherence review remains the next editorial gate.
+FND-39, FND-40, FND-41, FND-42 and FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. Images are not yet generated; book-wide production release remains pending. The final all-17-topic Part 3 coherence review was subsequently completed and passed in the section below.
 
 
 ## Final all-17-topic coherence review — 27 December 2026
