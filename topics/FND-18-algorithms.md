@@ -7,7 +7,7 @@
 **Next concept:** FND-19 — Data Structures  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-18` (confirmed).  
 **Planned image:** `assets/algorithms-v01.png`  
-**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after teaching approval. Image generation authorised; no image has yet been generated.
+**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after teaching approval. Image uploaded and treated as author-approved under the repository's manual-upload rule. The uploaded v01 image has a series-label defect: it displays `FOUNDATIONS • FND-18` instead of the confirmed `COMPUTERS & SOFTWARE • FND-18`. Preserve v01; correct the label in a future revision and retain this version.
 
 ## Purpose
 
@@ -154,7 +154,7 @@ The image should carry the central procedure; the reader page should explain why
 - **Architecture and boundary review:** Approved; no architecture change required.
 - **Visual brief:** Approved 27 December 2026, after teaching-text approval.
 - **Part 2 series label:** Confirmed as `COMPUTERS & SOFTWARE • FND-18`.
-- **Image:** Not generated; generation is authorised.
+- **Image:** `assets/algorithms-v01.png` uploaded and treated as author-approved; series-label correction required in a future revision.
 - **Reader page:** Companion explanation updated to reflect the approved teaching text.
 - **Author approval date:** 27 December 2026.
 
@@ -178,5 +178,5 @@ The image should carry the central procedure; the reader page should explain why
 The teaching text, visual brief and Part 2 series label are approved. Image generation is authorised. Generate from this approved brief; do not add code, flowchart conventions or complexity theory.
 
 - **Filename:** `algorithms-v01.png`
-- **Path:** `assets/algorithms-v01.png`
+- **Path:** `assets/algorithms-v01.png` (uploaded v01; preserve)
 - **Format:** PNG, landscape, exactly 16:9.
