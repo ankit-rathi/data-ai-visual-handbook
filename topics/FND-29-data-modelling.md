@@ -11,9 +11,7 @@
 
 ## Purpose
 
-Data modelling describes the important things in a domain, their properties and relationships, so data can be represented consistently for a purpose.
-
-This concept should give a beginner a usable mental model of the subject, show why it matters in a working data system and establish its boundaries with neighbouring concepts.
+Data modelling is the purposeful description of the important things in a domain, their properties, relationships and rules so that a system can represent information consistently for a particular use.
 
 ## Teaching responsibility
 
@@ -25,15 +23,25 @@ This concept should give a beginner a usable mental model of the subject, show w
 
 ## Core teaching
 
-Move from a real-world domain to entities/concepts, attributes, relationships, rules and then a representation suitable for a use. Distinguish conceptual, logical and physical models at a high level: what matters, how it is structured, and how a technology implements it. A model is a purposeful simplification, not a complete copy of reality.
+A **data model** is a simplified representation of a domain. It identifies which things matter for a purpose, what properties describe them, how they relate and which rules should hold. It is not a complete copy of reality: it selects details that support a particular question or activity.
+
+A useful modelling journey moves from the domain to a representation:
+- **Conceptual model:** identifies the important concepts and their relationships in language people in the domain can discuss.
+- **Logical model:** makes the structure more precise by defining entities, attributes, relationships, identifiers and relevant rules, without committing to a particular database technology.
+- **Physical model:** describes how a chosen technology will implement the structure, such as tables, columns, data types, keys and indexes.
+
+These are levels of detail, not necessarily three separate documents or a rigid one-way process. Teams may move between them as they learn more. The right model depends on the purpose and intended users.
 
 ### Worked example
 
-For a library, model Member, Book and Loan; a loan connects one member with one book and has dates and a return status.
+For a library, a conceptual model identifies Member, Book and Loan and the fact that a loan connects a member to a book. A logical model adds useful properties such as MemberID, BookID, LoanDate and ReturnDate, plus relationship rules. A physical relational design may later implement these as tables and keys.
 
 ### What to understand beyond the definition
 
-Do not conflate a model with a database schema or diagram. Different purposes can justify different models; one model rarely captures every business perspective.
+- A data model is not the same thing as a diagram, database schema or physical database; a diagram is one way to communicate a model.
+- Modelling decisions depend on purpose, scope and business meaning. Different uses may need different models of the same domain.
+- Do not imply conceptual, logical and physical modelling must always be completed in a strict waterfall sequence.
+- Keep relational table design and key mechanics for FND-30.
 
 ## Essential limits and common confusion
 
@@ -66,23 +74,23 @@ Do not conflate a model with a database schema or diagram. Different purposes ca
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
-**One idea the image should teach:** Data modelling describes the important things in a domain, their properties and relationships, so data can be represented consistently for a purpose.
+**One idea the image must teach:** Modelling turns a real-world domain into a purposeful representation by selecting concepts, properties, relationships and rules before choosing a database implementation.
 
-**Main visual:** Transform a small library domain into entity/relationship concepts, then a simplified logical structure; keep the stages visibly distinct.
+**Main visual:** Use the library example across three visibly distinct levels. First show the real-world situation (member borrows a book). Next show a conceptual model with Member, Book and Loan and their relationships. Then show a technology-neutral logical model with selected attributes and a simple relationship rule. A small, clearly subordinate note may say that a physical design later maps the model to a chosen technology; do not turn this page into a table/key lesson.
 
-**Natural reading path:** Transform a small library domain into entity/relationship concepts, then a simplified logical structure; keep the stages visibly distinct.
+**Natural reading path:** Domain and purpose → important concepts and relationships → precise logical structure → later implementation.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** PURPOSE, DOMAIN, CONCEPTUAL MODEL, MEMBER, BOOK, LOAN, ATTRIBUTES, RELATIONSHIPS, LOGICAL MODEL, PHYSICAL IMPLEMENTATION (later).
 
-**Takeaway:** Data modelling describes the important things in a domain, their properties and relationships, so data can be represented consistently for a purpose.
+**Takeaway:** A data model is a purposeful simplification of a domain—not a copy of reality or a database product.
 
-**What must not be implied:** Do not conflate a model with a database schema or diagram. Different purposes can justify different models; one model rarely captures every business perspective.
+**Must not imply:** Every model is a relational schema; a diagram is the model itself; conceptual/logical/physical work always follows a rigid waterfall; one model serves every purpose.
 
-**What to omit:** Full ER notation, normalisation theory, UML catalogues and physical index design.
+**Omit:** Full ER notation, normalisation, SQL, indexes, vendor-specific schema tools and exhaustive modelling methodology.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** One left-to-right progression with enough contrast to distinguish the model levels.
 
 ## Companion reader page
 
@@ -97,14 +105,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved after integrated Pass 8 Group A review.
+- Architecture and boundary review: Passed against FND-27 through FND-31 as a connected sequence; no concept additions, removals or reordering required.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-29`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: To be created after the author uploads and approves the visual note.
+- Editorial approval date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+**Evaluation pilot authorised.** Generate only in `EVALUATION PILOT` mode using the approved teaching text, visual brief, current Project Bible and reusable prompt. Keep the candidate outside `assets/` until the author reviews and accepts it. This topic-level approval does not release book-wide production.
