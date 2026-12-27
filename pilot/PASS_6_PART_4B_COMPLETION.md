@@ -1,7 +1,7 @@
 # Pass 6 — Part 4B and Part 4 Closure
 
 **Date:** 27 December 2026  
-**Status:** Drafts prepared; awaiting author review.  
+**Status:** Complete — teaching blueprints and Part 4 overview/recap author-approved on 27 December 2026.  
 **Scope:** FND-51–57; Part 4 overview and recap; end-to-end Part 4 sequence review.  
 **Author checkpoint:** Passes 1–5 accepted by the author.  
 **Vision & Coherence Audit:** VCA-02 completed; see [VISION_COHERENCE_AUDIT_02.md](VISION_COHERENCE_AUDIT_02.md).
@@ -67,7 +67,7 @@ The overview introduces the Part's progression from architecture and ownership t
 
 The recap reconstructs the whole system, highlights the distinctions that are easiest to confuse, and prepares the reader for Part 5's shift from managing data to learning from it.
 
-Both are editorial drafts. No artwork or publication approval is implied.
+Both pages are author-approved as editorial content. No artwork or final publication-layout approval is implied.
 
 ## 5. Vision and quality checks
 
@@ -82,11 +82,10 @@ Both are editorial drafts. No artwork or publication approval is implied.
 
 ## 6. Open items
 
-1. Author review and approval of FND-51–57 and Part 4 overview/recap.
-2. Confirm Part 4 series label in PROJECT_BIBLE.md before approving visual briefs for image generation.
-3. VCA-02 has been completed and its status/navigation corrections integrated.
-4. After author acceptance, proceed to Pass 7 — Part 5A (FND-58–67).
+1. Confirm Part 4 series label in PROJECT_BIBLE.md before releasing FND-51–57 visual briefs for image generation.
+2. VCA-02 is complete; its status/navigation corrections are integrated.
+3. Pass 7 — Part 5A (FND-58–67) has now been completed; see [Pass 7 record](PASS_7_PART_5A_COMPLETION.md).
 
 ## 7. Next step
 
-Review the seven topic blueprints as a connected sequence, together with the Part 4 overview and recap. VCA-02 is complete. After author acceptance, proceed to Part 5A.
+The author-approved Part 4 content is integrated. Visual production remains gated by confirmation of the Part 4 series label and the separate book-wide readiness process.
