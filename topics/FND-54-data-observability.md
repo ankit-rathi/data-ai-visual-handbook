@@ -49,12 +49,12 @@
 Explain monitoring versus observability, baselines and thresholds, signal combinations, alert quality, impact analysis and response ownership. Include examples where a signal is unusual but not necessarily wrong, and where several weak signals together reveal a problem. Link FND-38, FND-43, FND-52, FND-53, FND-55 and FND-87.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
