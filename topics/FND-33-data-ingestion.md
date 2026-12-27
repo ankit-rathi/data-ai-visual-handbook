@@ -7,7 +7,7 @@
 **Next concept:** FND-34 — Data Transformation  
 **Required visual header label:** `WORKING WITH DATA • FND-33`  
 **Planned image:** `assets/data-ingestion-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,23 @@ Successful arrival does not prove completeness, correctness or freshness. Ingest
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Data ingestion brings data from one or more sources into a target system, while preserving enough context and control to make it usable.
+**One idea the image should teach:** Ingestion brings data from sources into a target system with enough context to know what arrived.
 
-**Main visual:** Multiple source types flow into a landing zone with receipt metadata and basic validation; separate a 'arrived' signal from 'trusted'.
+**Main visual:** Two distinct sources (a store sales file and online-shop API records) flow through receive/extract and transfer into one landing area. Show source and arrival metadata plus a basic intake check. Separate ‘received’ from ‘complete, correct or ready to use’. Do not depict ingestion as transformation, ETL/ELT, or inherently batch/stream.
 
-**Natural reading path:** Multiple source types flow into a landing zone with receipt metadata and basic validation; separate a 'arrived' signal from 'trusted'.
+**Natural reading path:** One dominant concept-led flow/comparison; use arrows and labels to make the relationship unambiguous.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Include the exact topic ID, full title and Part 3 label: WORKING WITH DATA • FND-33. Use only labels needed to explain the example.
 
-**Takeaway:** Data ingestion brings data from one or more sources into a target system, while preserving enough context and control to make it usable.
+**Takeaway:** Arrival is not the same as trust or readiness.
 
-**What must not be implied:** Successful arrival does not prove completeness, correctness or freshness. Ingestion can preserve raw data and still require validation, reconciliation and security.
+**What must not be implied:** Basic intake checks do not establish full data quality; sources can deliver files, APIs or events.
 
-**What to omit:** ETL/ELT, orchestration tools, streaming internals and detailed data quality framework.
+**What to omit:** Vendor-specific products, advanced implementation internals and neighbouring concepts' central lessons.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** Keep the main relationship readable at normal page size. The companion page carries qualifications and secondary examples.
 
 ## Companion reader page
 
@@ -97,14 +97,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group B; boundaries with adjacent topics are explicit.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — WORKING WITH DATA • FND-33.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
