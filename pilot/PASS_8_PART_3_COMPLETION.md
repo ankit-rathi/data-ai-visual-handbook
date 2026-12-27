@@ -1,7 +1,7 @@
 # Pass 8 — Part 3 Editorial Completion Draft: FND-27 to FND-43
 
 **Date:** 27 December 2026  
-**Status:** Part 3 draft set prepared. Groups A (FND-27–FND-31) and B (FND-32–FND-38) have completed integrated editorial review. Group B FND-32–FND-36 and FND-38 are author-approved for isolated evaluation pilots; FND-37 retains its previously approved teaching/visual brief, v01 artwork and reader page. Group C remains pending integrated review.  
+**Status:** Pass 8 integrated editorial review of all three Part 3 groups (FND-27–FND-43) is complete. Group A and Group B approvals are recorded below. Group C FND-39–FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-28 and FND-37 retain their previously approved v01 artwork and reader pages. Part 3 now awaits one final all-17-topic coherence review; book-wide production release remains pending.  
 **Scope:** Part 3 — Working with Data; 17 concepts, in the canonical order in `KNOWLEDGE_ARCHITECTURE.md`.
 
 ## Editorial intent
@@ -78,10 +78,10 @@ The Project Bible confirms the Part 3 series label as `WORKING WITH DATA • FND
 
 - **Group A — FND-27–FND-31:** integrated editorial review complete. FND-27, FND-29, FND-30 and FND-31 teaching texts and visual briefs author-approved for isolated evaluation pilots. FND-28 retains its previously approved teaching/visual brief, uploaded v01 image and reader page.
 - **Group B — FND-32–FND-38:** integrated editorial review complete. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-37 retains its previously approved teaching/visual brief, uploaded v01 image and reader page. FND-36's erroneous forward prerequisite on FND-38 was removed; batch processing does not depend on orchestration.
-- **Group C — FND-39–FND-43:** draft; author approval pending.
+- **Group C — FND-39–FND-43:** integrated editorial review complete. All five teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-40 and FND-43 are selected as the next visual-evaluation candidates.
 - Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX` and propagated to all 17 Part 3 blueprints.
 - Architecture changes: none proposed; canonical sequence and numbering unchanged.
-- Images: FND-28 and FND-37 v01 uploaded and author-approved. FND-27, FND-29, FND-30 and FND-31 are authorised for evaluation-pilot generation; no candidate image is yet authorised as an uploaded asset. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 are also authorised for isolated evaluation-pilot generation; FND-32 and FND-38 are the selected next candidates.
+- Images: FND-28 and FND-37 v01 uploaded and author-approved. FND-27, FND-29, FND-30 and FND-31 are authorised for evaluation-pilot generation. FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 are also authorised; FND-32 and FND-38 were selected as the Group B candidates. FND-39, FND-40, FND-41, FND-42 and FND-43 are now authorised for isolated evaluation-pilot generation; FND-40 and FND-43 are selected as the Group C candidates. Candidate images remain outside assets until author review and acceptance.
 - Reader pages: created for FND-28 and FND-37 only. Create the other pages after their images are uploaded and author-approved.
 - Part 2 Pass 7: complete; upstream dependency resolved.
 
@@ -90,10 +90,8 @@ The Project Bible confirms the Part 3 series label as `WORKING WITH DATA • FND
 1. ~~Pass 7 — Part 2 hand-off~~ Complete.
 2. ~~Pass 8 Group A — FND-27–FND-31~~ Complete.
 3. ~~Pass 8 Group B — FND-32–FND-38~~ Complete. FND-32 and FND-38 selected as the next visual-evaluation candidates.
-4. **Pass 8 Group C — FND-39–FND-43:** review analytical platforms, data layout, distributed execution, testing and operations.
-5. Review all 17 Part 3 topics together for depth, redundancy, prerequisites, examples and sequence.
-
-**Next action:** complete Pass 8 Group C — FND-39–FND-43. Do not begin Part 4 blueprints until Part 3's teaching sequence and hand-off have been accepted.
+4. ~~Pass 8 Group C — FND-39–FND-43~~ Complete.
+5. **Final Part 3 coherence review:** review all 17 topics together for depth, redundancy, prerequisites, examples and sequence before beginning Part 4.
 
 
 ## Pass 8 Group B — integrated review completion
@@ -130,3 +128,37 @@ The two candidates test different visual demands. Generate them only in EVALUATI
 ### Approval state
 
 FND-32, FND-33, FND-34, FND-35, FND-36 and FND-38 teaching texts and visual briefs are author-approved for isolated evaluation pilots. FND-37's existing approval, v01 image and reader page remain intact. Book-wide production release remains pending.
+
+
+## Pass 8 Group C — integrated review completion
+
+**Review date:** 27 December 2026  
+**Decision:** Approved for isolated visual-evaluation pilots; no architecture or numbering change.
+
+The Group C learning progression is accepted:
+
+- **FND-39 — Warehouses, Data Lakes and Lakehouses:** analytical storage/management patterns with overlapping capabilities and different emphases.
+- **FND-40 — Data Formats, Partitioning and Compression:** three distinct but interacting choices affecting representation, access and storage/transfer size.
+- **FND-41 — Distributed Processing and Query Engines:** query planning and parallel execution across workers, including coordination and data-movement costs.
+- **FND-42 — Testing Data Systems:** evidence that explicit expectations hold for defined cases at data, transformation and pipeline levels.
+- **FND-43 — Deploying and Operating Data Systems:** release of a tested version and continuing responsibility for dependable live service, incident response and controlled change.
+
+### Integrated boundary decisions
+
+- FND-39 concerns analytical storage/management patterns; FND-40 concerns representation and physical layout; FND-41 concerns execution. These are related layers, not competing definitions of a data platform.
+- Format, partitioning and compression are distinct choices, not sequential mandatory stages. Row/column orientation is not the same distinction as text/binary.
+- SQL (FND-32) expresses a request; the query engine plans and executes it. Not every query engine is distributed, and distributed processing is broader than query engines.
+- FND-42 tests explicit expectations and cases. FND-43 releases and operates the live service. Passing tests and green job status are not proof of all data correctness.
+- FND-43 distinguishes system-health signals from data/service outcomes and prepares for Part 4's quality, observability, ownership and architecture topics without duplicating them.
+- No changes to the canonical concept order, numbering or Part 3 scope were warranted.
+
+### Visual evaluation candidates
+
+- **FND-40 — Data Formats, Partitioning and Compression:** tests whether three related but distinct layout choices can be taught without falsely turning them into a single pipeline.
+- **FND-43 — Deploying and Operating Data Systems:** tests a lifecycle composition with separate service-health and data-outcome signals.
+
+Generate only in EVALUATION PILOT mode using the current prompt and confirmed Part 3 identity. Candidate images remain outside assets until author review and acceptance. No reader pages are created before approved artwork is uploaded.
+
+### Approval state
+
+FND-39, FND-40, FND-41, FND-42 and FND-43 teaching texts and visual briefs are author-approved for isolated evaluation pilots. Images are not yet generated; book-wide production release remains pending. Final all-17-topic Part 3 coherence review remains the next editorial gate.
