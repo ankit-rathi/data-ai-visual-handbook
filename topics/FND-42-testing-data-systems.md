@@ -5,7 +5,7 @@
 **Prerequisites:** FND-29 — Data Modelling; FND-30 — Relational Data, Tables, Keys and Constraints; FND-34 — Data Transformation; FND-38 — Data Pipelines and Orchestration  
 **Previous concept:** FND-41 — Distributed Processing and Query Engines  
 **Next concept:** FND-43 — Deploying and Operating Data Systems  
-**Required visual header label:** PENDING AUTHOR CONFIRMATION — Part 3 series label is not yet defined in PROJECT_BIBLE.md. Do not render an invented label.  
+**Required visual header label:** `WORKING WITH DATA • FND-42`  
 **Planned image:** `assets/testing-data-systems-v01.png`  
 **Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
 
