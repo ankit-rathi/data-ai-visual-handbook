@@ -129,3 +129,8 @@ The [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) defines the editoria
 ## Whole-book page production
 
 The project now governs every publication page—not only concept notes—through the [Book-Wide Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md). The [Book Page Register](book-pages/README.md) tracks cover and publication identity, opening matter, the complete main body and back matter. Use the [non-concept page blueprint template](templates/BOOK_PAGE_TEMPLATE.md) for preface, book overview, how-to-use, TOC, concluding recap, glossary, references, author and cover-related pages. Optional elements are included only when they earn their place.
+
+
+### Vision and coherence checkpoints
+
+The first [Vision & Coherence Audit](pilot/VISION_COHERENCE_AUDIT_01.md) is complete. It formalises the recurring check that the whole repository and book remain aligned with the first-principles, simplicity-with-sufficient-depth and visual-note/companion-page principles. See the [Pass 4 Part 3 synthesis record](pilot/PASS_4_PART_3_READER_SYNTHESIS.md) for the latest work.
