@@ -48,12 +48,12 @@
 Explain order of operations, substitution, inverse operations and preserving equality with carefully chosen simple examples. Introduce notation conventions used later, while avoiding a broad school-algebra syllabus. Link FND-08, FND-59, FND-62, FND-63 and FND-65.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — mathematical bridge retained
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
