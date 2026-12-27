@@ -49,12 +49,12 @@
 Explain dimensions with short examples, how to select checks from intended use and risk, validation layers, thresholds, exceptions and remediation. Discuss why accuracy may require comparison with an authoritative source and why quality is continuous. Link FND-42, FND-46, FND-50, FND-54, FND-57, FND-86 and FND-87.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
