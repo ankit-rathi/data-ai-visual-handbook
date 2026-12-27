@@ -170,7 +170,7 @@ The core test is **simplicity with sufficient depth**: remove unnecessary comple
 
 Audit cadence:
 - **VCA-01:** after Pass 3 — completed; see [Vision & Coherence Audit 01](pilot/VISION_COHERENCE_AUDIT_01.md).
-- **VCA-02:** after Pass 6 — Parts 1–4 and cumulative repository.
+- **VCA-02:** after Pass 6 — completed; see [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md).
 - **VCA-03:** after Pass 9 — Parts 1–5 and cumulative repository.
 - **VCA-04:** after Pass 12 — Parts 1–7, including AI concept boundaries.
 - **VCA-05:** after Pass 14 — all nine Parts before final integration.
