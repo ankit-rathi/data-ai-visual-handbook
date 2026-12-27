@@ -9,7 +9,7 @@
 
 VCA-02 applies the principles in [Project Bible](../PROJECT_BIBLE.md) and the criteria established by [VCA-01](VISION_COHERENCE_AUDIT_01.md). The governing test remains **simplicity with sufficient depth**: remove complexity that does not help, but preserve distinctions, examples and qualifications required for accurate beginner understanding.
 
-The audit considered the canonical 132-concept learning map, accepted Part 1–3 teaching work and reader pages, the newly accepted-by-author Pass 5 FND-44–50 blueprints, and the Pass 6 FND-51–57 drafts and Part 4 reader-page drafts. It also checked the Project Bible's series-label table and project status/navigation documents.
+The audit considered the canonical 132-concept learning map, accepted Part 1–3 teaching work and reader pages, the newly accepted-by-author Pass 5 FND-44–50 blueprints, and the now author-approved Pass 6 FND-51–57 blueprints and Part 4 reader pages. It also checked the Project Bible's series-label table and project status/navigation documents.
 
 ## 2. Verified alignment
 
@@ -46,7 +46,7 @@ The audit considered the canonical 132-concept learning map, accepted Part 1–3
 
 1. **Pass 5 approval status:** the author approved FND-44–50 before Pass 6. The Pass 5 record and current project status are updated to reflect this.
 2. **Part 3 reader-page status drift:** some orientation text still described Part 3 overview/recap as drafts awaiting review. The author had accepted them after Pass 4. README and relevant handoff/status text are corrected.
-3. **Part 4 status:** the seven FND-51–57 blueprints and Part 4 overview/recap have been created as drafts. They are explicitly marked as awaiting author review; no editorial or visual approval is inferred.
+3. **Part 4 status:** FND-51–57 and the Part 4 overview/recap were drafts at the time of the audit. The author subsequently approved their editorial content; repository statuses and the Pass 6 record now reflect that decision. Visual production remains separately gated.
 4. **Stale inventory/handoff text:** the context handoff contained an obsolete blueprint count and described FND-44–50 as drafts awaiting review. It is updated to distinguish the accepted Pass 5 work from the Pass 6 drafts.
 5. **Visual identity dependency:** the Project Bible confirms labels for Parts 1–3, 7 and 8, but not Part 4. The seven Part 4 briefs correctly retain a pending label. No new label is invented and image generation remains blocked for these topics until the label is confirmed.
 
@@ -61,14 +61,12 @@ The audit considered the canonical 132-concept learning map, accepted Part 1–3
 
 ## 5. Unresolved items
 
-1. Author review of Pass 6 teaching blueprints FND-51–57.
-2. Author review of Part 4 overview and recap.
-3. Confirm the Part 4 series label centrally in PROJECT_BIBLE.md before approving visual briefs for image generation.
-4. Complete the separate visual-system pilot and book-wide production-readiness gates; editorial completion does not release scaled image production.
-5. Continue to monitor the Part 4-to-Part 5 transition when Pass 7 drafts the analytics and measurement concepts.
+1. Confirm the Part 4 series label centrally in PROJECT_BIBLE.md before releasing visual briefs for image generation.
+2. Complete the separate visual-system pilot and book-wide production-readiness gates; editorial approval does not release scaled image production.
+3. Continue to monitor the Part 4-to-Part 5 transition during Pass 7; the first analytics and measurement blueprints now make that hand-off explicit.
 
 ## 6. Outcome
 
 **No learning-architecture change is recommended.** The Part 4 sequence is coherent and the new boundaries are sufficiently distinct for the intended beginner journey. The main corrections were status and navigation accuracy, plus explicit confirmation that Part 4 visual production remains gated by the missing series label.
 
-**Next author checkpoint:** review Pass 6 (FND-51–57 and Part 4 overview/recap). After acceptance, proceed to Pass 7 — Part 5A (FND-58–67).
+**Outcome after author checkpoint:** Pass 6 is now author-approved. The audit's learning-architecture conclusion remains unchanged: no reorder, split, merge or additional concept is warranted.
