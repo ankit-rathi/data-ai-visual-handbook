@@ -1,10 +1,10 @@
 # FND-74 — Forecasting and Time Series
 
 ## 1. Identity and place in the book
-- **Part / position:** Part 5 — Learning from Data and Making Decisions; seventeenth concept.
+- **Part / position:** Part 5 — Learning from data; seventeenth concept.
 - **Prerequisites:** FND-58 Analytics; FND-62 Functions, Graphs and Change; FND-65 Probability; FND-66 Distributions; FND-68 Descriptive Statistics; FND-69 Estimation and Uncertainty; FND-71 Correlation, Regression and Causation.
 - **Previous and next:** FND-73 → FND-74 → FND-75 Decision Analysis.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • FND-74`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Process / explanatory.
