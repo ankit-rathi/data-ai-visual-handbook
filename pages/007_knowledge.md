@@ -33,7 +33,6 @@ Information can tell us something; knowledge helps us understand how ideas and r
 
 **Remember:** Knowledge is not just having information; it is understanding how it fits and when it applies.
 
-[Read the topic blueprint](../topics/FND-07-knowledge.md).
 
 ---
 
