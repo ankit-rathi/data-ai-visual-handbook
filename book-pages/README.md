@@ -38,7 +38,7 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 
 | Page family | Inventory source | Current status |
 |---|---|---|
-| Part overview and recap pages | [parts/README.md](../parts/README.md) | Part 1 author-approved; Part 2 drafts prepared; remaining Parts planned. |
+| Part overview and recap pages | [parts/README.md](../parts/README.md) | Part 1 and Part 2 author-approved; Part 3 overview/recap drafts prepared; remaining Parts planned. |
 | Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | In progress; 132 concepts in architecture, not all blueprints/pages complete. |
 | Section dividers / transitions | To be identified only if needed | Not yet justified; no filler pages planned. |
 
