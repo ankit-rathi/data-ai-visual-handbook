@@ -50,6 +50,7 @@ Each blueprint includes teaching responsibility, beginner explanation, example, 
 - Simplicity is balanced with sufficient depth; no essential distinction is removed for brevity.
 - FND-46 explicitly includes consumer usefulness and adoption without becoming generic product management.
 - All seven teaching texts and visual briefs are author-approved. No artwork, reader page or production approval is implied.
+- On 27 December 2026, the author explicitly reconfirmed FND-44 teaching text and visual brief for inclusion in the five-topic evaluation-pilot set. Its image-generation gate remains subject to the centrally confirmed Part 4 series label.
 
 ## 5. Open items and dependencies
 
