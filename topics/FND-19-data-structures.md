@@ -7,7 +7,7 @@
 **Next concept:** FND-20 — Software, Applications and Services  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-19`  
 **Planned image:** `assets/data-structures-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -84,7 +84,7 @@ Do not imply that every algorithm has one prescribed structure or that a structu
 
 **Sequence check:** FND-17 explains how instructions are expressed; FND-18 explains the procedure; FND-19 explains how the data used by procedures can be organised. FND-20 then moves from these building blocks to complete software and services.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** The same information can be organised in different structures, and the structure should suit the operations we need.
 
