@@ -34,3 +34,18 @@ The audit of the uploaded first-eight concept notes established that the visual 
 Preferred existing versions and revisions are recorded in `pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md`. FND-04 v01 is the primary benchmark. FND-02 v01 is a strong example of teaching a distinction. FND-05 v02 is a strong example of a clear question-to-interpretation sequence.
 
 Do not regenerate strong pages for cosmetic reasons. Preserve uploaded approved assets and use a new version number for any newly approved revision.
+
+
+## Book-wide production strategy — supersedes earlier immediate-next-step wording
+
+The original Data/Information pilot and the first-eight visual audit remain valid historical work. Their approved assets and decisions are preserved. They do not remove the need for a fresh, representative pilot of the consolidated production standard before scaling the remaining image work.
+
+The current production sequence is governed by [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md):
+1. Complete and approve the teaching blueprints across the learning architecture.
+2. Complete all topic visual briefs and confirmed series identities.
+3. Conduct a cross-book audit of content, briefs, terminology, sequence and visual consistency.
+4. Freeze a versioned shared visual identity and reusable prompt.
+5. Generate a small representative pilot spanning different kinds of concepts.
+6. Refine and author-approve the standard; then generate in controlled batches.
+
+Previously approved topic briefs (including FND-18, FND-111 and FND-112) remain approved at the topic level. Their earlier image-generation authorisation is subject to this book-wide release gate and should not be interpreted as an instruction to generate immediately. Continue sequential text authoring while the visual system is prepared. Do not alter the nine-part learning architecture, topic IDs, existing TOC links or approved assets as part of this production-method change.
