@@ -75,6 +75,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 4A — Published reader-page audit](pilot/PASS_4A_PUBLISHED_READER_PAGE_AUDIT.md)
 - [Pass 4B — Placeholder and navigation audit](pilot/PASS_4B_PLACEHOLDER_AND_NAVIGATION_AUDIT.md)
 - [Pass 5 — Visual production system audit](pilot/PASS_5_VISUAL_PRODUCTION_SYSTEM_AUDIT.md)
+- [Pass 6 — Pilot and decision-record audit](pilot/PASS_6_PILOT_AND_DECISION_RECORD_AUDIT.md)
 - [Pass 6 — Paired review and author approval checkpoint](pilot/PASS_6_PAIRED_REVIEW_AND_SEQUENTIAL_AUTHORING.md)
 
 - [Project rules and shared visual standards](PROJECT_BIBLE.md)
