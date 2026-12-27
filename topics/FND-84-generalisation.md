@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 6 — Machine Learning; ninth concept.
 - **Slug:** generalisation
-- **Required visual header label:** Part 6 series label unconfirmed; do not invent.
+- **Required visual header label:** `MACHINE LEARNING • FND-84`.
 - **Prerequisites:** FND-78 Supervised Learning; FND-81 Training, Validation and Test Data; FND-82 Models, Parameters, Loss and Objectives; FND-83 Model Training and Optimisation.
 - **Previous and next:** FND-83 → FND-84 → FND-85.
 
