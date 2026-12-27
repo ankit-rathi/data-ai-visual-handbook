@@ -60,8 +60,8 @@ The nine blueprints apply the project's governing principles:
 ## 5. Open items and production gates
 
 1. Author review of FND-76–83 as a connected sequence. FND-84 has been individually approved by the author; this does not constitute acceptance of the complete Pass 9 batch.
-2. Part 6 series label remains unconfirmed in PROJECT_BIBLE.md. Do not invent one.
-3. No image generation or reader-page creation in this pass.
+2. Part 6 series label has since been author-confirmed in PROJECT_BIBLE.md as `MACHINE LEARNING • FND-XX`. Only FND-84 is authorised for evaluation-only generation; FND-76–83 remain under author review.
+3. No image generation or reader-page creation in this pass. The later author-selected FND-84 evaluation is authorised separately.
 4. Part 6 overview/recap are deferred to Pass 10 after FND-85–93.
 5. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
 
