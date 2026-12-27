@@ -2,7 +2,7 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 11  
-**Planned image:** `assets/pages/metadata-v01.png`  
+**Planned image:** `assets/metadata-v01.png`  
 **Status:** Text blueprint ready for author review; image generation not yet authorised.
 
 ## Purpose
@@ -102,5 +102,5 @@ Metadata is descriptive information about data or a resource. It gives useful de
 Generate one image only after author approval.
 
 - **Filename:** metadata-v01.png
-- **Path:** `assets/pages/metadata-v01.png`
+- **Path:** `assets/metadata-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
