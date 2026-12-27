@@ -58,4 +58,4 @@ Explain architectural viewpoints and decisions, how architecture balances busine
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial content and visual direction are author-approved. Evaluation-pilot image generation remains blocked until the exact Part 4 series label is confirmed centrally in PROJECT_BIBLE.md. This approval does not release book-wide production.
+Editorial content and visual direction are author-approved. The author-confirmed Part 4 label is `ORGANISING DATA • FND-XX`. FND-44 is authorised for evaluation-only image generation; this does not release book-wide production.
