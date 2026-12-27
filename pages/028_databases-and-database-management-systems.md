@@ -45,4 +45,4 @@ The next concepts build on this foundation: data modelling explains how to repre
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-27 — Files and Object Storage](../topics/FND-27-files-and-object-storage.md) | [Next concept: FND-29 — Data Modelling](../topics/FND-29-data-modelling.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-27 — Files and Object Storage](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-29 — Data Modelling](../KNOWLEDGE_ARCHITECTURE.md)
