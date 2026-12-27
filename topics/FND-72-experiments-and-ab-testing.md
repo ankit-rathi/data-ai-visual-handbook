@@ -47,12 +47,12 @@
 Explain control and treatment groups, random assignment, primary outcomes, guardrail metrics, practical significance, sample selection, non-compliance, attrition and ethical constraints. Include a simple A/B example and clarify when observational or quasi-experimental evidence may be necessary. Link FND-67, FND-69–71 and FND-73.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 8 review.
-- Architecture and boundary review: Included in the Part 5 sequence review.
-- Visual brief: Draft; exact series label is still pending.
+- Teaching text: Author-approved for editorial content.
+- Architecture and boundary review: Author-approved as part of the integrated Part 5 sequence.
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 27 December 2026.
 
 ## 7. Production record
-Editorial draft only. Part 5 series label must be confirmed centrally before visual production.
+Editorial content and visual direction author-approved. Part 5 series label remains unconfirmed; visual production is not released.
