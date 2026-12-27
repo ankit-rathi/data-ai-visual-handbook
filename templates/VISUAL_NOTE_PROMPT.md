@@ -65,7 +65,8 @@ If any production gate is incomplete, stop before generation and report the miss
 
 - **New topic:** create the first candidate using only the approved blueprint and visual brief. Do not introduce material merely because it appears elsewhere in the book.
 - **Revision:** use the specified previous approved image as the composition reference. Preserve what already works; make only the changes authorised by the revised brief. Do not redesign the page from scratch unless the brief explicitly calls for it.
-- Use the exact next version number supplied above. Never overwrite or delete an earlier approved image.
+- **EVALUATION PILOT:** use an evaluation-only filename and do not consume or reserve a production asset version number.
+- **PRODUCTION revision:** use the exact next approved version number supplied above. Never overwrite or delete an earlier approved image.
 
 ## Page identity
 
