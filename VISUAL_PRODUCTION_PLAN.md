@@ -175,7 +175,7 @@ The previously approved FND-18, FND-111 and FND-112 teaching text and visual bri
 
 ## Immediate next work
 
-1. Complete Pass 8 Group C (FND-39–FND-43), preserving the individual approvals already recorded for FND-28 and FND-37 and the completed Group A and Group B editorial approvals.
+1. Complete the final all-17-topic Part 3 coherence review, preserving the individual approvals and uploaded artwork already recorded for FND-28 and FND-37 and the completed Group A, B and C editorial approvals.
 2. Continue sequential teaching-blueprint and visual-brief authoring after each batch review.
 3. Confirm the complete shared visual identity and prompt versions.
 4. Conduct the cross-book readiness audit.
@@ -204,5 +204,5 @@ For each batch:
 
 Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its review record is [PASS_7_PART_2_COMPLETION.md](pilot/PASS_7_PART_2_COMPLETION.md).
 
-Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. The next editorial batch is Part 3, FND-27–FND-43, already prepared for integrated review in Pass 8. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
+Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. Pass 8 integrated editorial review of Part 3, FND-27–FND-43, is complete across Groups A, B and C. The remaining Part 3 editorial gate is the final all-17-topic coherence review. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
 
