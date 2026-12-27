@@ -1,6 +1,6 @@
 # Approved visual notes
 
-This folder contains author-approved visual-note images and retained earlier approved versions. A correctly named PNG manually uploaded here is treated as author-approved; no separate approval message is required.
+This folder contains author-approved topic visual-note images and retained earlier approved versions. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
 
 Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
 
