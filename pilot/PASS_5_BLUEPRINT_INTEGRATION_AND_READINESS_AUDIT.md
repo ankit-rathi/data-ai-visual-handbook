@@ -1,8 +1,10 @@
-# Pass 5 — Blueprint Integration and Readiness Audit
+# Historical editorial Pass 5 — Blueprint Integration and Readiness Audit
 
 **Date:** 27 December 2026  
 **Branch:** `main`  
 **Scope:** Integrate Pass 4 coverage decisions into the authoring system, draft the two newly added concept blueprints, and assess readiness for visual-note generation.
+
+> **Historical workstream note:** This was Pass 5 in the earlier editorial-authoring sequence, not Pass 5 of the later repository-wide audit. Its FND-111/112 draft-status statements were superseded by the author approval checkpoint in [Pass 6](PASS_6_PAIRED_REVIEW_AND_SEQUENTIAL_AUTHORING.md). The current repository-wide Pass 5 is [the Visual Production System Audit](PASS_5_VISUAL_PRODUCTION_SYSTEM_AUDIT.md). Preserve this file as historical decision evidence; do not use its old next-action instructions as current status.
 
 ## Outcome
 
