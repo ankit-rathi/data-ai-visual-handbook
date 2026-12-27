@@ -7,7 +7,7 @@
 **Next concept:** FND-25 — Containers and Serverless Computing  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-24`  
 **Planned image:** `assets/cloud-computing-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved after integrated Pass 7 review. Eligible for isolated evaluation-pilot generation; image not generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -79,7 +79,7 @@ A system can be distributed without being cloud-based. Cloud services can suppor
 
 **Sequence check:** distributed systems explain multi-computer cooperation; cloud computing explains a common resource model; containers/serverless then introduce two ways software can be packaged or run within such environments.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** Cloud computing lets an organisation request and adjust computing capabilities from a provider instead of managing every physical machine itself.
 
