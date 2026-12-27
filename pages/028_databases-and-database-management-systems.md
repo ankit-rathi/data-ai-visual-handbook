@@ -41,7 +41,6 @@ Database systems also use files and other storage mechanisms underneath. Files a
 
 The next concepts build on this foundation: data modelling explains how to represent the information a system needs; relational and non-relational database topics explore different ways of organising it; SQL and queries explain how to request data.
 
-[Read the approved teaching blueprint](../topics/FND-28-databases-and-database-management-systems.md).
 
 ---
 
