@@ -99,3 +99,10 @@ Read the relevant pass record and current canonical files before continuing. Old
 Read [BOOK_PAGE_PRODUCTION_SYSTEM.md](BOOK_PAGE_PRODUCTION_SYSTEM.md) and [book-pages/README.md](book-pages/README.md) before creating or revising any non-concept publication page. The system covers cover/spine/back cover, title and copyright matter, preface, book overview, how-to-use, publication TOC, all Part and concept pages, whole-book concluding recap and justified back matter. Use [templates/BOOK_PAGE_TEMPLATE.md](templates/BOOK_PAGE_TEMPLATE.md) for non-concept page records. Every page needs purpose, content blueprint, visual/layout brief, identity treatment, relevant production specification and explicit approval/readiness state. Do not force cover or editorial pages into the concept-note template.
 
 Passes 2–14 must continue to include each Part's overview and recap and check book-level implications. Pass 15 now includes the full publication inventory and front/back matter, final TOC, whole-book synthesis, cover package and final proof integration. Draft publication-level material earlier only when its dependencies are stable; reconcile it against the completed book before final approval.
+
+
+## Latest accepted direction and current pass
+
+The author has accepted all work through Pass 3, including the Book-Wide Page Production System. Part 1 and Part 2 overview/recap pairs are author-approved. Pass 4 has prepared Part 3 overview/recap drafts; see [PASS_4_PART_3_READER_SYNTHESIS.md](pilot/PASS_4_PART_3_READER_SYNTHESIS.md). These two Part 3 pages await author review.
+
+A recurring Vision & Coherence Audit is now part of the roadmap. VCA-01 is complete at [VISION_COHERENCE_AUDIT_01.md](pilot/VISION_COHERENCE_AUDIT_01.md). Future checkpoints are scheduled after Passes 6, 9, 12 and 14, before the full Pass 15 integration. The explicit governing principle is simplicity with sufficient depth: remove what does not help, but retain whatever a beginner needs to understand the concept accurately. The visual note establishes the central mental model; the companion explanation deepens it without redundant reteaching.
