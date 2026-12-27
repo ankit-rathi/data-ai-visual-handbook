@@ -1,7 +1,9 @@
 ---
 topic_id: FND-25
 title: "Containers and Serverless Computing"
-visual_status: uploaded-author-approved
+page_status: published
+visual_status: author-approved
+image: ../assets/containers-and-serverless-computing-v01.png
 blueprint: ../topics/FND-25-containers-and-serverless-computing.md
 teaching_status: author-approved
 visual_brief_status: author-approved
@@ -11,7 +13,7 @@ visual_brief_status: author-approved
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-25 — Containers and Serverless Computing](../assets/containers-and-serverless-computing-v01.png)
+![Containers and Serverless Computing — approved visual note](../assets/containers-and-serverless-computing-v01.png)
 
 Containers and serverless computing are two ways to change how software is packaged and run. They address different questions: a container packages an application with the dependencies it needs; a serverless platform manages much of the infrastructure used to execute code.
 
@@ -25,7 +27,7 @@ The package helps reduce differences between development, testing and production
 
 With **serverless computing**, a provider manages much of the server provisioning and capacity management. Developers focus on code or application logic, while the platform provides the execution environment in response to requests, schedules or events.
 
-"Serverless" does not mean there are no servers. Physical infrastructure still exists; the difference is that users do not manage it in the traditional way. Services vary: some run short-lived functions, while others support broader application or container-based workloads.
+“Serverless” does not mean there are no servers. Physical infrastructure still exists; the difference is that users do not manage it in the traditional way. Services vary: some run short-lived functions, while others support broader application or container-based workloads.
 
 ## Two different questions, not competing opposites
 
@@ -40,4 +42,4 @@ Neither approach guarantees security, portability, lower cost or unlimited scali
 
 ---
 
-[← Previous: FND-24 — Cloud Computing](../topics/FND-24-cloud-computing.md) | [Next: FND-26 — Identity, Authentication and Authorisation](../topics/FND-26-identity-authentication-and-authorisation.md) | [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-24 — Cloud Computing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-26 — Identity, Authentication and Authorisation](../KNOWLEDGE_ARCHITECTURE.md)
