@@ -46,6 +46,36 @@ Aim for a balanced, purposeful page—not the fullest page and not the emptiest 
 - Avoid dense clusters, long paragraphs, tiny handwriting, repeated definitions, decorative labels and multiple competing focal points. Simplify before shrinking text.
 - Keep all text comfortably readable at normal page view, with clear contrast and safe margins.
 
+## Consolidated visual identity baseline
+
+This section consolidates the identity decisions already established across the project. It is a shared system, not a fixed page template. The Project Bible remains the canonical source; topic blueprints and the reusable prompt apply it without creating competing identity rules.
+
+### Confirmed identity invariants
+
+- **Format:** one landscape 16:9 visual note per concept.
+- **Surface and craft:** warm off-white paper feel; original hand-drawn educator's notebook; pencil and fineliner marks with natural variation.
+- **Colour:** restrained pastel colour, used purposefully to separate or clarify ideas rather than decorate.
+- **Lettering:** approachable hand-lettered character with a clear hierarchy and comfortable legibility.
+- **Identity hierarchy:** exact series/part label and topic ID; full exact concept title; dominant teaching visual; nearby supporting labels; one concise takeaway.
+- **Composition:** concept-led and flexible. One dominant idea and a natural reading path; no forced panel count, identical grid or repeated composition.
+- **Density:** purposeful whitespace and only supporting elements that improve understanding. Never add filler or shrink text to fit.
+- **Tone:** adult, approachable, technically accurate and visually welcoming; not a corporate infographic, dashboard or generic presentation slide.
+- **Teaching fidelity:** accuracy and the approved blueprint take precedence over stylistic flourish. The image introduces the central mental model; the companion page carries fuller nuance.
+
+### Identity decisions to validate before production freeze
+
+The existing direction does not yet specify every production parameter. Do not invent arbitrary values in individual topic prompts. Validate the following across representative pilot images, then record the accepted decisions centrally:
+
+- exact pastel colour palette and whether any colours have consistent semantic roles;
+- title and annotation lettering styles and relative size hierarchy at final print size;
+- line weight/contrast range and the acceptable degree of hand-drawn irregularity;
+- paper texture strength and whether it interferes with text or diagrams;
+- safe margins and practical text-size/legibility threshold at normal page size;
+- consistent treatment of arrows, connectors, labels, callouts and takeaway;
+- how series labels appear consistently while allowing concept-specific composition.
+
+The pilot should test the identity across different visual demands, not merely confirm that one attractive image can be produced. Once accepted, version the Project Bible identity baseline and reusable prompt together. Global changes must be propagated to affected briefs; local concept changes must not silently redefine the book-wide style.
+
 ## The visual note and its companion page
 
 The two formats have complementary responsibilities:
