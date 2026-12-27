@@ -2,9 +2,9 @@
 
 ## 1. Identity and place in the book
 - **Topic ID and exact title:** FND-44 — Data Architecture
-- **Part / position:** Part 4 — Organising and Managing Data; first concept.
+- **Part / position:** Part 4 — Organising data; first concept.
 - **Slug:** data-architecture
-- **Required visual header label:** Pending confirmation of Part 4 series label. Do not invent or generate an image until confirmed in PROJECT_BIBLE.md.
+- **Required visual header label:** `ORGANISING DATA • FND-44`.
 - **Prerequisites:** FND-29 Data Modelling; FND-38 Data Pipelines and Orchestration; FND-39 Warehouses, Data Lakes and Lakehouses; FND-43 Deploying and Operating Data Systems.
 - **Previous and next concepts:** FND-43 → FND-44 → FND-45 Data Domains and Ownership.
 
