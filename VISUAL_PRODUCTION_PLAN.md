@@ -49,9 +49,9 @@ Review each brief beside the previous and next concepts and against related conc
 
 **Gate 2 passes when:** every planned visual brief is approved against approved teaching text, and all known cross-topic conflicts have been resolved in text.
 
-### Stage 3 — Freeze the shared visual identity
+### Stage 3 — Establish the provisional shared visual identity
 
-Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy.
+Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy. Before the pilot, the confirmed invariants form a provisional baseline. Parameters explicitly listed for validation remain open and must not be presented as frozen.
 
 The frozen identity must make the following explicit:
 - Page format and safe margins.
@@ -68,7 +68,7 @@ The frozen identity must make the following explicit:
 
 Do not add decorative rules that do not improve clarity or coherence. Preserve the existing principles: simplicity without oversimplification, accuracy before style, no filler, flexible concept-led composition and no quotas for word count or visual elements.
 
-**Versioning:** assign an identity-guide/Project Bible version and a reusable-prompt version when the standard is frozen (initial release can be v1.0). Record the versions in the pilot decision and production records. A substantive global change creates a new version; a local correction to one concept does not automatically change the global identity.
+**Versioning:** do not declare a production identity/prompt release yet. Record the repository commit or working revision used for evaluation candidates. Assign explicit identity-guide and reusable-prompt versions only after the pilot findings have been incorporated and the author accepts the standard. A substantive global change creates a new version; a local correction to one concept does not automatically change the global identity.
 
 ### Stage 4 — Cross-book readiness audit
 
@@ -90,14 +90,20 @@ Record each finding as **global**, **series-level**, **concept-level** or **prod
 
 ### Stage 5 — Representative pilot
 
-Use a small pilot of three concepts, selected for different visual demands rather than convenience:
+Run the pilot sequentially so its first image can test the workflow without requiring the pilot to have already passed.
+
+1. Start with one eligible, author-approved topic whose teaching text, visual brief and series label are confirmed. FND-18 Algorithms is an eligible first candidate. Generate it in **EVALUATION PILOT** mode using the provisional identity baseline.
+2. Inspect that candidate at full resolution, normal page size and thumbnail. Record issues and decisions; revise the provisional standards and prompt only after author review.
+3. Once the first candidate is satisfactory enough to test the wider identity, select two further approved concepts with different visual demands and generate them under the same revised provisional baseline.
+
+The three-concept set should include:
 1. A process/decision concept with sequence, branches or repetition (FND-18 Algorithms is a suitable candidate).
 2. An abstract, relational or structural concept (choose from the completed blueprints; FND-19 Data Structures may be suitable if its teaching and brief are approved).
 3. A human-centred, generative-AI or system concept that tests a different part-series identity (FND-112 may be suitable).
 
 The candidates are examples, not automatic approvals. Choose only concepts whose teaching and visual briefs are approved and whose exact series identities are confirmed. Avoid choosing three concepts that all test the same composition.
 
-Generate one candidate per selected concept using the same frozen identity and prompt versions. Do not create exploratory variations or use the pilot to reopen already-settled teaching unless the image exposes a genuine conceptual ambiguity.
+Use the same provisional identity and prompt revision for the three candidates in the final comparison set. These are evaluation candidates, not production assets. Do not create exploratory variations or use the pilot to reopen already-settled teaching unless an image exposes a genuine conceptual ambiguity.
 
 Inspect each at:
 - **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text and technical details.
@@ -107,18 +113,18 @@ Inspect each at:
 
 Also verify the companion reader page and navigation remain complementary and intact.
 
-**Gate 4 passes when:** all pilot candidates satisfy the Project Bible's quality gates, the set demonstrates a coherent identity across different concept types, corrections are incorporated into the canonical standards, and the author explicitly accepts the pilot.
+**Gate 4 passes when:** all three evaluation candidates satisfy the Project Bible's quality gates, the set demonstrates a coherent identity across different concept types, corrections are incorporated into the canonical standards, and the author explicitly accepts the pilot. The first candidate may be generated before Gate 4 passes because it is part of the evaluation process, not production.
 
 ### Stage 6 — Freeze and release the production standard
 
-After pilot review:
+Only after the representative pilot has passed and the author has accepted it:
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.
 - Record the author decision and the scope of the first production batch.
 - Keep the current version stable during that batch unless a material accuracy or usability defect requires a controlled stop.
 
-**No scale-up before this gate.** Topic-level image authorisation recorded earlier (including FND-18, FND-111 and FND-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
+**No production scale-up before this gate.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including FND-18, FND-111 and FND-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
 
 ### Stage 7 — Controlled batch production
 
