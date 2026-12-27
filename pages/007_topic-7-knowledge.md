@@ -15,4 +15,4 @@ image: ../assets/knowledge-v01.png
 
 ---
 
-[← Previous: FND-06 — Context and Meaning](./context-and-meaning.md)  |  [Next: FND-08 — Data Types, Values and Units](./data-types-values-and-units.md)
+[← Previous: FND-06 — Context and Meaning](./006_topic-6-context-and-meaning.md)  |  [Next: FND-08 — Data Types, Values and Units](./008_topic-8-data-types-values-and-units.md)

@@ -15,4 +15,4 @@ The authoring blueprint for this concept is available at [FND-10 — Structured,
 
 ---
 
-[← Previous: FND-09 — Representation, Formats and Encoding](./representation-formats-and-encoding.md)  |  [Next: FND-11 — Metadata](./metadata.md)
+[← Previous: FND-09 — Representation, Formats and Encoding](./009_topic-9-representation-formats-and-encoding.md)  |  [Next: FND-11 — Metadata](./011_topic-11-metadata.md)

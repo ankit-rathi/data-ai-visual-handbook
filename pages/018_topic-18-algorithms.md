@@ -7,7 +7,7 @@ blueprint: ../topics/FND-18-algorithms.md
 
 # FND-18 — Algorithms
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[↑ Table of Contents](../README.md)
 
 <small>Visual note pending author-approved upload.</small>
 
@@ -17,4 +17,4 @@ The authoring blueprint is available at [FND-18 — Algorithms](../topics/FND-18
 
 ---
 
-[← Previous: FND-17 — Programming Languages](./programming-languages.md)  |  [Next: FND-19 — Data Structures](./data-structures.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+[← Previous: FND-17 — Programming Languages](./017_topic-17-programming-languages.md)  |  [Next: FND-19 — Data Structures](./019_topic-19-data-structures.md)  |  [Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)

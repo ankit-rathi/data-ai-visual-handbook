@@ -15,4 +15,4 @@ The authoring blueprint is available at [FND-14 — Computer Hardware](../topics
 
 ---
 
-[← Previous: FND-13 — Bits, Bytes and Binary](./bits-bytes-and-binary.md)  |  [Next: FND-15 — Memory and Storage](./memory-and-storage.md)
+[← Previous: FND-13 — Bits, Bytes and Binary](./013_topic-13-bits-bytes-and-binary.md)  |  [Next: FND-15 — Memory and Storage](./015_topic-15-memory-and-storage.md)

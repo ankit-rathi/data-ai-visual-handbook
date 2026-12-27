@@ -15,4 +15,4 @@ The authoring blueprint for this concept is available at [FND-12 — Schemas, Se
 
 ---
 
-[← Previous: FND-11 — Metadata](./metadata.md)  |  [Next: FND-13 — Bits, Bytes and Binary](./bits-bytes-and-binary.md)
+[← Previous: FND-11 — Metadata](./011_topic-11-metadata.md)  |  [Next: FND-13 — Bits, Bytes and Binary](./013_topic-13-bits-bytes-and-binary.md)

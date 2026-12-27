@@ -15,4 +15,4 @@ image: ../assets/reality-events-and-observations-v01.png
 
 ---
 
-[← Table of Contents](../README.md)  |  [Next: FND-02 — Observation and Measurement](./observation-and-measurement.md)
+[← Table of Contents](../README.md)  |  [Next: FND-02 — Observation and Measurement](./002_topic-2-observation-and-measurement.md)

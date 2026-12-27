@@ -15,4 +15,4 @@ The authoring blueprint for this concept is available at [FND-09 — Representat
 
 ---
 
-[← Previous: FND-08 — Data Types, Values and Units](./data-types-values-and-units.md)  |  [Next: FND-10 — Structured, Semi-Structured and Unstructured Data](./structured-semi-structured-and-unstructured-data.md)
+[← Previous: FND-08 — Data Types, Values and Units](./008_topic-8-data-types-values-and-units.md)  |  [Next: FND-10 — Structured, Semi-Structured and Unstructured Data](./010_topic-10-structured-semi-structured-and-unstructured-data.md)

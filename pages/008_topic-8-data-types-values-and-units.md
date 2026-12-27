@@ -15,4 +15,4 @@ image: ../assets/data-types-values-and-units-v01.png
 
 ---
 
-[← Previous: FND-07 — Knowledge](./knowledge.md)  |  [Next: FND-09 — Representation, Formats and Encoding](./representation-formats-and-encoding.md)
+[← Previous: FND-07 — Knowledge](./007_topic-7-knowledge.md)  |  [Next: FND-09 — Representation, Formats and Encoding](./009_topic-9-representation-formats-and-encoding.md)

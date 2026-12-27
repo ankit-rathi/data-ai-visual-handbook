@@ -15,4 +15,4 @@ The authoring blueprint is available at [FND-15 — Memory and Storage](../topic
 
 ---
 
-[← Previous: FND-14 — Computer Hardware](./computer-hardware.md)  |  [Next: FND-16 — Operating Systems and Processes](./operating-systems-and-processes.md)
+[← Previous: FND-14 — Computer Hardware](./014_topic-14-computer-hardware.md)  |  [Next: FND-16 — Operating Systems and Processes](./016_topic-16-operating-systems-and-processes.md)

@@ -10,6 +10,29 @@ The [learning architecture](KNOWLEDGE_ARCHITECTURE.md) is the **single complete 
 
 Reader-facing concept pages live in `pages/`. Each page embeds its approved visual note from `assets/` and links to the Table of Contents, previous concept and next concept. Topic blueprints in `topics/` are the source of truth for teaching content.
 
+### Available reader pages
+
+The following pages currently exist, listed in the same sequence as the learning architecture.
+
+1. [FND-01 — Reality, Events and Observations](pages/001_topic-1-reality-events-and-observations.md)
+2. [FND-02 — Observation and Measurement](pages/002_topic-2-observation-and-measurement.md)
+3. [FND-03 — Entities, Attributes and Relationships](pages/003_topic-3-entities-attributes-and-relationships.md)
+4. [FND-04 — Data](pages/004_topic-4-data.md)
+5. [FND-05 — Information](pages/005_topic-5-information.md)
+6. [FND-06 — Context and Meaning](pages/006_topic-6-context-and-meaning.md)
+7. [FND-07 — Knowledge](pages/007_topic-7-knowledge.md)
+8. [FND-08 — Data Types, Values and Units](pages/008_topic-8-data-types-values-and-units.md)
+9. [FND-09 — Representation, Formats and Encoding](pages/009_topic-9-representation-formats-and-encoding.md)
+10. [FND-10 — Structured, Semi-Structured and Unstructured Data](pages/010_topic-10-structured-semi-structured-and-unstructured-data.md)
+11. [FND-11 — Metadata](pages/011_topic-11-metadata.md)
+12. [FND-12 — Schemas, Semantics and Vocabularies](pages/012_topic-12-schemas-semantics-and-vocabularies.md)
+13. [FND-13 — Bits, Bytes and Binary](pages/013_topic-13-bits-bytes-and-binary.md)
+14. [FND-14 — Computer Hardware](pages/014_topic-14-computer-hardware.md)
+15. [FND-15 — Memory and Storage](pages/015_topic-15-memory-and-storage.md)
+16. [FND-16 — Operating Systems and Processes](pages/016_topic-16-operating-systems-and-processes.md)
+17. [FND-17 — Programming Languages](pages/017_topic-17-programming-languages.md)
+18. [FND-18 — Algorithms](pages/018_topic-18-algorithms.md)
+
 ## How a topic becomes a book page
 
 Work in this order. **Do the thinking and review in text before generating an image.**
