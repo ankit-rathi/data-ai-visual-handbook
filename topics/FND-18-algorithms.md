@@ -2,7 +2,7 @@
 
 **Part:** 2 — Understanding computers and software  
 **Position:** Concept 18  
-**Prerequisites:** FND-13 — Bits, Bytes and Binary; FND-16 — Operating Systems and Processes; FND-17 — Programming Languages  
+**Prerequisites:** No formal technical prerequisite. FND-17 provides useful sequence context, but an algorithm can be understood and described without a programming language or computer.
 **Previous concept:** FND-17 — Programming Languages  
 **Next concept:** FND-19 — Data Structures  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-18` (confirmed).  
