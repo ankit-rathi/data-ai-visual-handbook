@@ -212,3 +212,12 @@ The templates are `templates/PART_OVERVIEW_TEMPLATE.md` and `templates/PART_RECA
 - `KNOWLEDGE_ARCHITECTURE.md` is the single complete Table of Contents and learning map. The README is project orientation and links to the architecture and concept Markdown pages, not directly to PNGs.
 
 Print size, paper and binding can be decided after the pilot.
+
+
+## Book-wide page system
+
+The standards in this Project Bible apply to the complete publication, not only concept visual notes. Use [BOOK_PAGE_PRODUCTION_SYSTEM.md](BOOK_PAGE_PRODUCTION_SYSTEM.md) as the governing inventory, page-type framework and universal lifecycle. Every included page—from cover, title and copyright pages through preface, book overview, TOC, Part pages, concept pages, whole-book concluding recap and back matter—must have a defined reader purpose, content blueprint, visual/layout brief, identity treatment and explicit readiness decision.
+
+Do not force non-concept pages into the concept teaching-blueprint format. Apply the appropriate page-type brief and review criteria. The existing hand-drawn warm-paper identity is the distinctive learning-page language; the wider publication may use restrained editorial typography and layout, provided it remains recognisably coherent with the book. Optional elements must earn their place and may be deliberately omitted.
+
+The page register is maintained in [book-pages/README.md](book-pages/README.md). The reusable non-concept page record is [templates/BOOK_PAGE_TEMPLATE.md](templates/BOOK_PAGE_TEMPLATE.md). The canonical concept sequence remains KNOWLEDGE_ARCHITECTURE.md; the publication TOC must additionally include the approved front matter, Part pages and back matter.
