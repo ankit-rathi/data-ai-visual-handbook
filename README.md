@@ -114,10 +114,11 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 ```text
 topics/       Teaching blueprints
-pages/        Published reader pages and clearly marked editorial placeholders
+pages/        Published concept reader pages and clearly marked placeholders
+parts/        Part-level overview and recap pages
 assets/       Approved visual-note images
 pilot/        Pilot decisions and review history
 templates/    Reusable authoring templates
 ```
 
-Keep the root focused on the book map and essential project guidance. Commit directly to `main`.
+The [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) defines the editorial passes and interleaved visual sampling. Keep the root focused on the book map and essential project guidance. Commit directly to `main`.
