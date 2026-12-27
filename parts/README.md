@@ -27,7 +27,7 @@ Use [the Part Overview template](../templates/PART_OVERVIEW_TEMPLATE.md) and [th
 
 A Part's overview can be drafted when its scope and sequence are stable. Its recap should be written only after the Part's teaching content has passed review. Both remain editorial drafts until the author approves them.
 
-## Current Part 1 pages
+## Current Part 2 drafts
 
 - [Part 2 overview](part-02-overview.md)
 - [Part 2 recap](part-02-recap.md)
