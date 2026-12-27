@@ -7,7 +7,7 @@
 **Next concept:** FND-26 — Identity, Authentication and Authorisation  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-25`  
 **Planned image:** `assets/containers-and-serverless-computing-v01.png`  
-**Status:** Teaching and visual brief drafted for integrated author review. Not approved; image generation not authorised.
+**Status:** Teaching text and visual brief approved for an evaluation pilot. Book-wide production release remains pending.
 
 ## Purpose
 
@@ -78,21 +78,21 @@ They can coexist. A platform may run containerised workloads while managing much
 
 **Sequence check:** cloud computing establishes the resource environment; containers and serverless explain different ways software is packaged or run within managed environments; identity and access control then explain how access to those resources is governed.
 
-## Visual brief — draft
+## Approved visual brief — evaluation pilot
 
 **One idea the image must teach:** Containers package the application environment; serverless platforms manage much of the underlying execution infrastructure.
 
-**Main visual:** A balanced side-by-side comparison using the same small application. On the container side, show the app plus dependencies inside a container boundary, running on a host. On the serverless side, show the developer supplying a function or service while the platform manages the execution environment and capacity. Include a small bridge note that serverless platforms can also run container-based workloads, so the two are not opposites.
+**Main visual:** Use one familiar application workload as the anchor, then show two different questions it raises. On the left, show an application and its required libraries/dependencies packaged together inside a clearly bounded container, running through a container runtime on a host operating system. On the right, show a developer supplying code or a service while a cloud platform provisions and manages the execution environment and capacity in response to a request or event. Keep the two sides visually comparable without implying they are rival products or mutually exclusive deployment choices. Add a small, accurate bridge showing that a managed/serverless platform may run containerised workloads; do not imply every serverless service is container-based or expose its internal implementation.
 
-**Natural reading path:** same application need → container packaging → serverless managed execution → what each abstracts → possible coexistence.
+**Natural reading path:** Workload → container packaging → serverless execution abstraction → what each manages → possible coexistence.
 
 **Essential labels:**
 - **CONTAINER**
 - **APPLICATION + DEPENDENCIES**
-- **HOST / CONTAINER RUNTIME**
+- **CONTAINER RUNTIME / HOST**
 - **SERVERLESS**
 - **DEVELOPER SUPPLIES CODE**
-- **PLATFORM MANAGES SERVER CAPACITY**
+- **PLATFORM MANAGES EXECUTION INFRASTRUCTURE**
 - **THEY CAN COEXIST**
 
 **Takeaway:** **Containers package the environment; serverless shifts more infrastructure work to the platform.**
@@ -111,10 +111,10 @@ Expand container image/runtime/host at a conceptual level; compare containers wi
 
 ## Review and approval
 
-- Teaching text: Draft for integrated author review.
-- Architecture and boundary review: Initial review completed; author review pending.
-- Visual brief: Draft; author review pending.
-- Part 2 series label: Confirmed in Project Bible.
-- Image: Not generated; generation not authorised.
-- Reader page: Not created.
-- Author approval date: Not approved.
+- Teaching text: Approved for evaluation pilot.
+- Architecture and boundary review: Reviewed against FND-16, FND-20, FND-23, FND-24 and FND-26; scope and hand-off accepted.
+- Visual brief: Approved for evaluation pilot; composition refined to distinguish packaging from infrastructure abstraction without implying mutual exclusivity.
+- Part 2 series label: Confirmed — `COMPUTERS & SOFTWARE • FND-25`.
+- Image: Evaluation pilot authorised; not a production asset until separately reviewed and accepted by the author.
+- Reader page: To be prepared after visual evaluation and before publication.
+- Author approval: Editorial approval recorded 27 December 2026.
