@@ -120,17 +120,23 @@ A page passes only when identity, teaching accuracy, composition, legibility, sh
 The practical guidance of two to four supporting annotations and roughly 40–70 meaningful words is flexible, not a quota. Use fewer when the concept is simple; exceed the guide only when the blueprint genuinely needs it. Clarity and accuracy outrank word count.
 
 ## Production method
-1. Choose the next concept in the book map.
-2. Review the blueprint and confirm its teaching content and boundaries.
-3. Write a compact page plan: title, central teaching idea, visual metaphor/example, essential labels, takeaway and intended reading path.
-4. Check the page plan against the previous and next concepts for gaps, overlap and repetition.
-5. Check the shared visual identity and density standards in this document.
-6. Finalise the image prompt and generate one image.
-7. Inspect the image at full size and as a small thumbnail; check content, title, ID, hierarchy, balance, spelling and legibility.
-8. Inspect at full resolution, normal page size and thumbnail; compare beside the previous and next concepts. Fix meaningful issues; do not polish endlessly.
-9. Update the topic blueprint, reader page and project status to reflect the selected approved asset. Preserve older approved versions.
 
-Do all thinking and reviews in text. Do not spend image generations brainstorming or testing layouts. Use editable text or diagrams when exact wording matters.
+The project uses two deliberately separate readiness tracks: **editorial readiness** and **illustration readiness**. A topic may be fully taught, reviewed and approved without being released for image generation. Image generation is a costly production step, not a method for discovering what a concept should teach or what the book should look like.
+
+Follow the staged, book-wide workflow in [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md). Its gates apply across the project and take precedence over an individual topic's image-generation authorisation.
+
+1. **Complete the editorial work first.** Draft and review the teaching blueprints across the learning architecture. Check each against prerequisites, neighbouring concepts, related topics, boundaries and the five teaching responsibilities. Approve teaching text before approving its visual brief.
+2. **Prepare all visual briefs.** Each brief must be grounded in approved teaching, identify the central mental model, primary example, essential wording, reading path and deliberate omissions, and be checked against adjacent topics. Do not generate images to resolve an editorial uncertainty.
+3. **Freeze the shared visual identity.** Confirm the book-wide craft and identity rules, the exact part/series labels, typography and lettering approach, palette, paper and line treatment, hierarchy, margins, legibility and flexible composition principles. Record a version for the identity and reusable prompt.
+4. **Run a cross-book readiness audit.** Check the complete set of teaching texts, visual briefs and labels for contradictions, terminology drift, repeated compositions, missing hand-offs and inconsistent instructions. Resolve global issues centrally and update affected briefs before generating.
+5. **Validate with a small, representative pilot.** Select concepts that stress different visual demands (for example, a process/decision diagram, an abstract or relational concept, and a human-centred or AI concept). Generate only these pilot candidates after the editorial and identity gates pass. Inspect at full resolution, normal page size and thumbnail, and compare them with one another and neighbouring approved assets.
+6. **Freeze the production standard.** Incorporate pilot findings into the Project Bible and reusable prompt; assign the next version. Re-audit affected briefs. Do not scale production until the author accepts the pilot and the standard.
+7. **Generate in controlled batches.** Use only the frozen identity/prompt versions and approved topic briefs. Keep batches small enough to inspect and correct before proceeding. Record the versions used for each candidate.
+8. **Inspect, approve and publish.** Check accuracy, exact identity text, spelling, legibility, composition, sequence and companion-page integration. Only author-approved PNGs enter the assets folder; preserve earlier approved versions and use the next version number for revisions. Update topic status, reader page and project status without changing the canonical TOC unless a genuine learning-architecture issue is found.
+
+Continue sequential text authoring while visual work is underway. Do not make the completion of image generation a dependency for drafting the next concept.
+
+The operational gates, readiness definitions, pilot criteria and change-control rules are maintained in [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md). Keep this plan aligned with the standards here; it does not replace the canonical learning map.
 
 ## Ownership
 AI can help research, explain, challenge and illustrate. The author decides what belongs in the book and approves the final pages.
