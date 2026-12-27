@@ -34,7 +34,6 @@ Observation helps us notice. Measurement gives us a defined way to describe sele
 
 **Remember:** Measurement is one way to make an observation more specific—not a replacement for every kind of observation.
 
-[Read the topic blueprint](../topics/FND-02-observation-and-measurement.md).
 
 ---
 
