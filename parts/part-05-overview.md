@@ -2,7 +2,7 @@
 
 **Page type:** Part overview  
 **Part:** 5 — Concepts 58–75  
-**Status:** Editorial draft prepared in Pass 8; awaiting author review  
+**Status:** Author-approved on 27 December 2026  
 **Visual identity:** Part 5 series label remains unconfirmed. Do not invent a label or begin visual production.
 
 ## Why this Part matters
