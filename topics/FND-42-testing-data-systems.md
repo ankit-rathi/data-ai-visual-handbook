@@ -7,7 +7,7 @@
 **Next concept:** FND-43 — Deploying and Operating Data Systems  
 **Required visual header label:** `WORKING WITH DATA • FND-42`  
 **Planned image:** `assets/testing-data-systems-v01.png`  
-**Status:** Teaching text and visual brief drafted for integrated Part 3 review. Not author-approved; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved for isolated evaluation pilot. Image not yet generated; book-wide production release remains pending.
 
 ## Purpose
 
@@ -66,23 +66,28 @@ Passing tests show that checked expectations held for tested cases; they do not 
 
 **Sequence check:** The Part 3 progression moves from data storage and database foundations into modelling, query and movement, processing patterns, platform architectures, testing and operation. Confirm the local hand-off during the integrated batch review.
 
-## Visual brief — draft
+## Visual brief — approved for evaluation pilot
 
-**One idea the image should teach:** Testing data systems checks that data, transformations and pipelines behave as intended under defined conditions; different tests catch different classes of defects.
+**One idea the image should teach:** Tests compare a data system's observed behaviour with explicit expectations at different points, catching different kinds of defects.
 
-**Main visual:** A pipeline with checkpoints at schema, values, relationships, transformation and end-to-end output; one failed check routes to investigation.
+**Main visual:** A simple data pipeline with three test layers/checkpoints:
+- Input/data checks: required fields, allowed ranges, uniqueness and relationships.
+- Transformation checks: known input produces expected output; include one small example such as line items summing to an order total.
+- Pipeline/integration check: expected records arrive at the final destination and reconcile with the input under stated rules.
+Show one failed expectation stopping or flagging the run for investigation. Distinguish tests of transformation logic from checks on actual data.
 
-**Natural reading path:** A pipeline with checkpoints at schema, values, relationships, transformation and end-to-end output; one failed check routes to investigation.
+**Natural reading path:** Define expectation → test data/rule/flow → pass or fail → investigate and correct.
 
-**Essential labels:** Use only labels that clarify the main visual. Include the exact topic ID and full title. The Part 3 series label is pending author confirmation; do not invent or render one.
+**Essential labels:** Expectation, test, observed result, pass/fail. Include the exact title and `WORKING WITH DATA • FND-42`.
 
-**Takeaway:** Testing data systems checks that data, transformations and pipelines behave as intended under defined conditions; different tests catch different classes of defects.
+**Takeaway:** A test provides evidence about a defined expectation and tested cases; it does not prove every possible outcome is correct.
 
-**What must not be implied:** Passing tests show that checked expectations held for tested cases; they do not prove all data is correct. Weak tests can encode wrong assumptions. Data quality monitoring complements but does not replace tests.
+**What must not be implied:** Passing tests do not prove all data is correct; tests can encode incorrect assumptions. Tests differ from ongoing production observability and monitoring (FND-43 and Part 4). A test suite is not a guarantee of zero defects.
 
-**What to omit:** Testing frameworks, exhaustive test taxonomy, observability dashboard and ML evaluation.
+**What to omit:** Testing-framework syntax, exhaustive software-testing taxonomy, observability dashboards and ML model evaluation.
 
-**Density intention:** One dominant visual and a clear reading path. Use supporting annotations only where they improve understanding; do not force a panel count, word count or fixed composition.
+**Density intention:** One pipeline with a few distinct checkpoints and one visible failure. Avoid a checklist wall; the companion page can explain test levels and examples.
+
 
 ## Companion reader page
 
@@ -97,14 +102,14 @@ The reader page should deepen the visual with:
 
 ## Review and approval
 
-- Teaching text: Draft; author approval pending.
-- Architecture and boundary review: Pending integrated Part 3 review.
-- Visual brief: Draft; author approval pending.
-- Part 3 series label: Pending author confirmation; no label may be invented.
-- Image: Not generated; image generation not authorised.
-- Reader page: Not created; create after teaching approval.
-- Author review date: Pending.
+- Teaching text: Author-approved for an isolated evaluation pilot.
+- Architecture and boundary review: Passed as part of Pass 8 Group C. Tests check explicit expectations before or during change; FND-43 covers production release and ongoing operation. Data quality/validation and observability in Part 4 extend related responsibilities but are not substitutes for a defined test.
+- Visual brief: Author-approved for an isolated evaluation pilot.
+- Part 3 series label: Confirmed — `WORKING WITH DATA • FND-42`.
+- Image: Not generated; evaluation-pilot generation is authorised. Book-wide production release remains pending.
+- Reader page: Not created; create after the author uploads and approves the image.
+- Author review date: 27 December 2026.
 
 ## Image generation
 
-Do not generate an image until the teaching text and visual brief are author-approved, the Part 3 series label is confirmed, and the book-wide visual production release permits production. An evaluation pilot is permitted only after the topic's own teaching text, visual brief and exact series label are approved.
+The teaching text and visual brief are approved for an isolated EVALUATION PILOT using the confirmed Part 3 identity. This does not release book-wide production.
