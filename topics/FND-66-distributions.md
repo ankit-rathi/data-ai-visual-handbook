@@ -48,12 +48,12 @@
 Explain discrete and continuous variables, probability mass versus density conceptually, histograms, empirical distributions, skew and tails. Include why averages can hide important structure. Link FND-65, FND-67–70 and FND-74.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved for editorial content
 - Architecture and boundary review: Reviewed — no change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending
 - Image: Not generated
 - Reader page: Not created
 - Author review date: Pending
 
 ## 7. Production record
-Not started. Part 5 series label must be confirmed before visual production.
+Editorial content and visual direction approved. Image production remains blocked until the Part 5 series label is confirmed centrally.
