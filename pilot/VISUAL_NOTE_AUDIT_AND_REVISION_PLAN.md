@@ -5,6 +5,26 @@
 **Decision date:** 26 December 2026  
 **Purpose:** Convert the visual review into a repeatable production and revision workflow.
 
+> **Historical audit record.** The recommendations below describe the state and decisions on 26 December 2026. The first-eight image revisions and reader pages have since been completed. Use the current selected-asset table below, `assets/README.md`, the Project Bible and the Visual Production Plan for current instructions. Do not treat the original four-image batch as still pending.
+
+## Current state reconciliation — 27 December 2026
+
+All eight opening concepts now have author-approved visual notes and published companion pages. The selected assets are:
+
+| Topic | Current selected asset | Current state |
+|---|---|---|
+| FND-01 | `reality-events-and-observations-v03.png` | Uploaded and author-approved; earlier versions preserved |
+| FND-02 | `observation-and-measurement-v01.png` | Retained unchanged; author-approved |
+| FND-03 | `entities-attributes-and-relationships-v02.png` | Uploaded and author-approved; v01 preserved |
+| FND-04 | `data-v01.png` | Retained unchanged; author-approved |
+| FND-05 | `information-v02.png` | Selected and author-approved; v01 preserved |
+| FND-06 | `context-and-meaning-v02.png` | Selected and author-approved; v01 preserved |
+| FND-07 | `knowledge-v02.png` | Uploaded and author-approved; v01 preserved |
+| FND-08 | `data-types-values-and-units-v02.png` | Uploaded and author-approved; v01 preserved |
+
+The corresponding published pages embed these versions. The four revised visual notes originally identified for FND-01, FND-03, FND-07 and FND-08 have been uploaded and selected. No further image generation for the opening eight is pending under this audit.
+
+
 ## 1. Executive decisions
 
 The book's learning architecture, concept order, one-concept-per-page model, hand-drawn educator's-notebook identity, landscape format and separation between topic blueprints, reader pages and approved assets remain unchanged.
@@ -140,17 +160,13 @@ A visual note passes only when all essential gates pass:
 - The root-level separation of `topics/`, `pages/` and `assets/`.
 - Direct commits to `main`; avoid unnecessary branches, folders and process documents.
 
-## 5. Open decision before Part 2 image production
+## 5. Historical open decision — resolved
 
-The current standards prescribe `FOUNDATIONS • FND-XX` for Part 1. The Part 2 label convention is not yet explicitly resolved in `PROJECT_BIBLE.md`. Do not invent or assume a new Part 2 label. Resolve it in the project standards before generating FND-13 or later Part 2 images.
+At the time of this audit, the Part 2 label convention had not yet been confirmed. The author subsequently confirmed `COMPUTERS & SOFTWARE • FND-XX` in Pass 6, and it is now recorded in `PROJECT_BIBLE.md`. This is a historical decision trace, not an open blocker.
 
-## 6. Immediate next actions
+## 6. Immediate next actions at the time of the original audit (historical; completed)
 
-1. Treat FND-02, FND-04, FND-05 v02 and FND-06 v02 as the current strong reference set.
-2. Write and approve the revised text composition briefs for FND-03, FND-07 and FND-08.
-3. The FND-01 v03 annotation brief is approved; v02 remains the composition base.
-4. The revised briefs for FND-03, FND-07 and FND-08 are approved for image generation.
-5. The FND-01–08 text sequence has been reviewed as a whole. Generate only the four revised notes (FND-01, FND-03, FND-07 and FND-08); retain the existing selected notes for FND-02, FND-04, FND-05 and FND-06.
+The original next actions were to finish the revised briefs, generate the four selected revisions and then review the opening sequence together. Those actions have since been completed. The current selected versions are listed in the reconciliation table above and in `assets/README.md`.
 
 
 ## 7. Opening sequence text approval — FND-01 to FND-08
@@ -180,17 +196,17 @@ The current standards prescribe `FOUNDATIONS • FND-XX` for Part 1. The Part 2 
 - **Type, value and unit are formalised after their earlier use.** FND-02 may use attribute/value/unit as a simple measurement example; FND-08 owns the explicit distinction. Reusing 24 cm creates continuity rather than a duplicate lesson.
 - **Companion pages carry qualifications.** Keep nuanced limitations and secondary examples in reader-facing text rather than crowding the visual notes.
 
-### Image-production disposition
+### Final selected-asset disposition
 
-| Concept | Text / asset decision |
+| Concept | Current selected image |
 |---|---|
-| FND-01 | v03 brief approved; use v02 as base; add one observer annotation. |
-| FND-02 | Keep existing v01; no new image. |
-| FND-03 | Revised v02 brief approved; generate one image. |
-| FND-04 | Keep existing v01; visual benchmark; no new image. |
-| FND-05 | Prefer existing v02; no new image. |
-| FND-06 | Prefer existing v02; no new image. |
-| FND-07 | Revised v02 brief approved; generate one image. |
-| FND-08 | Revised v02 brief approved; generate one image. |
+| FND-01 | `reality-events-and-observations-v03.png` |
+| FND-02 | `observation-and-measurement-v01.png` |
+| FND-03 | `entities-attributes-and-relationships-v02.png` |
+| FND-04 | `data-v01.png` |
+| FND-05 | `information-v02.png` |
+| FND-06 | `context-and-meaning-v02.png` |
+| FND-07 | `knowledge-v02.png` |
+| FND-08 | `data-types-values-and-units-v02.png` |
 
-The next image-generation batch is therefore **four images only: FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02**. Preserve every existing asset. After generation, inspect each at full resolution, normal page size and thumbnail, then review the complete FND-01–08 sequence before embedding the new versions in reader pages.
+All eight are author-approved and embedded in their published reader pages. Earlier versions remain preserved.
