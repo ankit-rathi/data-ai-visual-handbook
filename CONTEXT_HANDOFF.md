@@ -40,7 +40,7 @@ The repository inventory count in this historical snapshot is stale; refresh it 
 
 | Area | Current inventory |
 |---|---:|
-| Topic blueprints | 69 (FND-01–67, FND-111, FND-112) |
+| Topic blueprints | 77 (FND-01–67, FND-68–75, FND-111, FND-112; FND-44–57 included within FND-01–75) |
 | Reader-page Markdown files | 22 |
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
@@ -50,7 +50,7 @@ The repository inventory count in this historical snapshot is stale; refresh it 
 | Part-level pages and index | 5 |
 | Pilot/review records | 16 |
 
-The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–57 are author-approved; FND-58–67 are Pass 7 drafts awaiting author review; FND-68–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
+The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-44–57 and FND-58–67 are author-approved for editorial content and visual direction; FND-68–75 are Pass 8 drafts awaiting author review; FND-76–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
 ### Published reader pages and selected artwork
 
@@ -82,13 +82,13 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 
 ## Active work and next review
 
-VCA-02 is complete. Passes 1–6 are complete and accepted by the author; Pass 7 is prepared and awaits author review. The next active work is recorded in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+VCA-02 is complete. Passes 1–7 are complete and accepted by the author. Pass 8 is prepared and awaits author review. The next active work is recorded in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
 
 ### Current next steps
 
-- Review Pass 7 (FND-58–67) as a connected sequence; Pass 6 and the Part 4 overview/recap are author-approved.
+- Review Pass 8 (FND-68–75) and the Part 5 overview/recap as a connected sequence; Pass 7 is author-approved.
 - Confirm the proposed representative evaluation set FND-38, FND-19 and FND-111 before generating any pilot images.
 - Do not generate book-wide production images until the representative pilot and book-wide readiness gates pass.
 - Confirm visual-series labels for Parts 4, 5, 6 and 9 before approving their visual briefs.
@@ -104,6 +104,6 @@ Passes 2–14 must continue to include each Part's overview and recap and check 
 
 ## Latest accepted direction and current pass
 
-The author has accepted all work through Pass 6, including the Book-Wide Page Production System. Part 1–4 overview/recap pairs are author-approved. Pass 5 FND-44–50 and Pass 6 FND-51–57 are author-approved. Pass 7 has prepared FND-58–67 as drafts; see [PASS_7_PART_5A_COMPLETION.md](pilot/PASS_7_PART_5A_COMPLETION.md). VCA-02 is complete at [VISION_COHERENCE_AUDIT_02.md](pilot/VISION_COHERENCE_AUDIT_02.md).
+The author has accepted all work through Pass 6, including the Book-Wide Page Production System. Part 1–4 overview/recap pairs are author-approved. Pass 5 FND-44–50 and Pass 6 FND-51–57 are author-approved. Pass 7 FND-58–67 is author-approved for editorial content and visual direction; see [PASS_7_PART_5A_COMPLETION.md](pilot/PASS_7_PART_5A_COMPLETION.md). Pass 8 FND-68–75 and the Part 5 overview/recap are drafts awaiting review; see [PASS_8_PART_5B_COMPLETION.md](pilot/PASS_8_PART_5B_COMPLETION.md). VCA-02 is complete at [VISION_COHERENCE_AUDIT_02.md](pilot/VISION_COHERENCE_AUDIT_02.md).
 
 A recurring Vision & Coherence Audit is part of the roadmap. VCA-01 and VCA-02 are complete at [VISION_COHERENCE_AUDIT_01.md](pilot/VISION_COHERENCE_AUDIT_01.md) and [VISION_COHERENCE_AUDIT_02.md](pilot/VISION_COHERENCE_AUDIT_02.md). Future checkpoints are scheduled after Passes 9, 12 and 14, before the full Pass 15 integration. The explicit governing principle is simplicity with sufficient depth: remove what does not help, but retain whatever a beginner needs to understand the concept accurately. The visual note establishes the central mental model; the companion explanation deepens it without redundant reteaching.
