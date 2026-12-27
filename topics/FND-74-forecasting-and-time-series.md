@@ -49,10 +49,10 @@ Explain trend, seasonality, cycles and irregular variation; describe forecast ho
 ## 6. Review and approval
 - Teaching text: Author-approved for editorial content.
 - Architecture and boundary review: Author-approved as part of the integrated Part 5 sequence.
-- Visual brief: Author-approved for editorial direction; Part 5 series label remains pending.
+- Visual brief: Author-approved for editorial direction; Part 5 label `LEARNING FROM DATA • FND-XX` is author-confirmed.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: 27 December 2026.
 
 ## 7. Production record
-Editorial content and visual direction author-approved. Part 5 series label remains unconfirmed; visual production is not released.
+Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-74 is authorised for evaluation-only image generation; this does not release book-wide production.
