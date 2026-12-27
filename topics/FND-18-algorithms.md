@@ -5,9 +5,9 @@
 **Prerequisites:** FND-13 — Bits, Bytes and Binary; FND-16 — Operating Systems and Processes; FND-17 — Programming Languages  
 **Previous concept:** FND-17 — Programming Languages  
 **Next concept:** FND-19 — Data Structures  
-**Required visual header label:** Proposed: `COMPUTERS & SOFTWARE • FND-018` (Part 2 series-label convention awaits author confirmation).  
+**Required visual header label:** `COMPUTERS & SOFTWARE • FND-18` (confirmed).  
 **Planned image:** `assets/algorithms-v01.png`  
-**Status:** Text blueprint drafted and editorially reviewed; author approval pending. Visual brief is a proposal, not approved. Image generation is not authorised.
+**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after teaching approval. Image generation authorised; no image has yet been generated.
 
 ## Purpose
 
@@ -101,25 +101,27 @@ Do not introduce formal complexity analysis here. The reader only needs the intu
 
 **Sequence check:** FND-17 → FND-18 → FND-19 is a coherent progression from expressing instructions, to designing a procedure, to organising the data those procedures use.
 
-## Suggested visual brief — draft only
+## Approved visual brief — 27 December 2026
 
 **One idea the image should teach:** An algorithm turns a clearly defined task and its input into an output through precise, finite steps.
 
 **Main visual:** A single left-to-right or gently looping visual story showing the tallest-plant procedure. Show a small group of plants with simple height markers; one plant is initially remembered as tallest; each next plant is compared; the remembered tallest changes only when a taller plant is found; the process ends after the final plant and identifies the tallest.
 
-**Natural reading path:** task and input → initialise current tallest → compare next plant → update or keep → repeat until all checked → output.
+**Natural reading path:** task and input → initialise current tallest → compare the next plant → update only if taller, otherwise keep the current plant → continue while plants remain → report the tallest.
+
+Make the loop's two outcomes unambiguous: **taller → update**; **not taller → keep**. Then move to the next plant. The stopping point is reached only when no unchecked plants remain.
 
 **Essential labels:**
 - **INPUT: plant heights**
 - **COMPARE**
 - **IF TALLER → UPDATE**
 - **CHECK NEXT**
-- **ALL CHECKED?**
+- **MORE PLANTS?** (yes → compare next; no → report result)
 - **OUTPUT: tallest plant**
 
 Use a small loop/return arrow only if it makes repetition clear. The stopping condition must be visible.
 
-**Takeaway proposal:**
+**Approved takeaway:**
 
 **An algorithm is a clear set of steps that turns input into a result—and knows when it is done.**
 
@@ -148,12 +150,13 @@ The image should carry the central procedure; the reader page should explain why
 
 ## Review and approval
 
-- **Teaching text:** Draft; editorial review completed; author approval pending.
-- **Architecture and boundary review:** Reviewed; no architecture change proposed.
-- **Visual brief:** Draft proposal; author approval pending.
-- **Image:** Not generated; generation not authorised.
-- **Reader page:** Draft navigation/companion page to be checked after text approval.
-- **Author review date:** Pending.
+- **Teaching text:** Approved 27 December 2026.
+- **Architecture and boundary review:** Approved; no architecture change required.
+- **Visual brief:** Approved 27 December 2026, after teaching-text approval.
+- **Part 2 series label:** Confirmed as `COMPUTERS & SOFTWARE • FND-18`.
+- **Image:** Not generated; generation is authorised.
+- **Reader page:** Companion explanation updated to reflect the approved teaching text.
+- **Author approval date:** 27 December 2026.
 
 ## Review gates before image generation
 
@@ -166,12 +169,13 @@ The image should carry the central procedure; the reader page should explain why
 - [ ] No code tutorial or algorithm catalogue is introduced.
 - [ ] The page is understandable to a complete beginner.
 - [ ] The visual brief has one dominant idea and a natural reading path.
-- [ ] The Part 2 series label is confirmed by the author.
-- [ ] Author approves the teaching text and visual brief separately.
+- [x] The Part 2 series label is confirmed by the author.
+- [x] Teaching text approved before visual brief approval.
+- [x] Visual brief approved separately.
 
 ## Image generation
 
-Do not generate an image until the teaching text, visual brief and Part 2 series label are author-approved.
+The teaching text, visual brief and Part 2 series label are approved. Image generation is authorised. Generate from this approved brief; do not add code, flowchart conventions or complexity theory.
 
 - **Filename:** `algorithms-v01.png`
 - **Path:** `assets/algorithms-v01.png`

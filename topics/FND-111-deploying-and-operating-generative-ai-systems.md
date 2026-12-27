@@ -6,8 +6,8 @@
 **Previous concept:** FND-110 — Inference and Cost  
 **Next concept:** FND-112 — Human-Centred AI Applications and Interaction  
 **Planned image:** `assets/deploying-and-operating-generative-ai-systems-v01.png`  
-**Required visual header label:** Part 7 series-label convention to be confirmed; do not invent a label.  
-**Status:** Text blueprint drafted for author review. Visual brief is a proposal, not approved. Image generation is not authorised.
+**Required visual header label:** `GENERATIVE AI • FND-111` (confirmed).  
+**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after paired review and teaching approval. Image generation authorised; no image has yet been generated.
 
 ## Purpose
 
@@ -106,7 +106,7 @@ Do not imply that every response must be stored, that user content can be logged
 - FND-110: the generation process and its runtime resource trade-offs.
 - FND-112: how people interact with AI applications; this page concerns operating the underlying service.
 
-## Suggested visual brief — draft only
+## Approved visual brief — 27 December 2026
 
 **One idea the image should teach:** Production operation is a continuous loop: release a known configuration, serve real requests, observe health and quality, respond to problems, and improve safely.
 
@@ -114,10 +114,11 @@ Do not imply that every response must be stored, that user content can be logged
 
 **Essential supporting labels:**
 - A small release tag showing that model + instructions + application configuration form a versioned release.
-- Two distinct observation streams: **service signals** (availability, errors, latency, usage/cost) and **quality signals** (review, feedback, task outcomes).
+- Two distinct observation streams: **service signals** (availability, errors, latency, usage/cost) and **quality evidence** (sampled human review, user feedback and task outcomes). Do not imply that quality is captured by one continuous metric or that feedback alone proves quality.
+- Make the distinction unmistakable: **SERVICE HEALTH ≠ OUTPUT QUALITY**. Both matter, and they answer different questions.
 - A small incident/rollback cue returning to a known-good release.
 
-**Takeaway proposal:**
+**Approved takeaway:**
 
 **Deployment makes a generative AI system available; operations keep it useful, observable and safe to change.**
 
@@ -155,12 +156,13 @@ The image should carry the lifecycle and the distinction between operational hea
 - [ ] Privacy and safe logging are acknowledged without attempting to teach Part 9.
 - [ ] Boundaries with FND-93, FND-109 and FND-110 are clear.
 - [ ] The next concept hand-off to human-centred interaction is natural.
-- [ ] Part 7 visual header convention is confirmed before visual brief approval.
-- [ ] Author approves the teaching text and visual brief separately.
+- [x] Part 7 visual header convention is confirmed as `GENERATIVE AI • FND-111`.
+- [x] Teaching text approved before visual brief approval.
+- [x] Visual brief approved separately.
 
 ## Image generation
 
-Do not generate an image until the teaching text, visual brief and Part 7 series label are author-approved.
+The teaching text, visual brief and Part 7 series label are approved. Image generation is authorised. Preserve the distinction between service health and output quality; monitoring is evidence for investigation, not proof.
 
 - **Filename:** `deploying-and-operating-generative-ai-systems-v01.png`
 - **Path:** `assets/deploying-and-operating-generative-ai-systems-v01.png`

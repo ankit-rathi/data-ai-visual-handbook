@@ -129,3 +129,38 @@ Conduct one focused author-approval checkpoint:
 4. Review each visual brief separately only after its teaching text is approved.
 
 After that checkpoint, update the Project Bible and blueprints with the confirmed labels and approvals. Then move the first approved concept into visual production using the reusable visual-note prompt. In parallel, continue sequential drafting with **FND-19 — Data Structures**; do not wait for image generation to complete before continuing the text-first authoring pipeline.
+
+
+## Author approval checkpoint — 27 December 2026
+
+The author has completed the approval checkpoint. Decisions are recorded in the topic blueprints and Project Bible.
+
+### Confirmed visual-series labels
+
+| Part | Confirmed label |
+|---|---|
+| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` |
+| Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
+| Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
+
+Use each concept's exact topic ID after the separator (for example, `FND-18`, `FND-111`, `FND-112`). The Project Bible is updated as the canonical source for these confirmed labels.
+
+### Teaching-text decisions
+
+- **FND-18 — Algorithms:** Approved. The input–steps/decisions–output–stopping-condition model, tallest-plant example, correctness/practicality discussion and boundary with FND-17/FND-19 are retained. No architecture change is needed.
+- **FND-111 — Deploying and Operating Generative AI Systems:** Approved as part of the FND-111/FND-112 pair. Preserve the recurring release–serve–observe–respond–improve lifecycle, version the consequential system configuration, and distinguish service health from output quality.
+- **FND-112 — Human-Centred AI Applications and Interaction:** Approved as part of the pair. Preserve task-first design, understandable AI contribution, correction/recovery, meaningful agency, accessibility and calibrated trust. A human approval click alone is not meaningful control.
+
+The paired sequence remains **FND-110 → FND-111 → FND-112 → FND-113**. No topic reordering or architecture change is required.
+
+### Visual-brief decisions
+
+Visual briefs were reviewed and approved only after their corresponding teaching texts were approved.
+
+- **FND-18:** Approved with the comparison loop made explicit: update the remembered plant only when the next plant is taller; otherwise keep the current one; stop when no plants remain.
+- **FND-111:** Approved with service signals and sampled quality evidence shown as distinct observation streams. Make **service health ≠ output quality** unmistakable; monitoring is evidence for investigation, not proof.
+- **FND-112:** Approved with the AI contribution clearly labelled as a suggestion and the person's deliberate decision to use/send it visibly separate. Do not imply that a review step guarantees safety or correctness.
+
+### Production status
+
+Image generation is now authorised for FND-18, FND-111 and FND-112. No images were generated in this approval pass. Each image must follow the confirmed series label, exact topic title, shared visual identity and the approved brief. Inspect each candidate at full resolution, normal page size and thumbnail, and compare it with adjacent concepts before publication.

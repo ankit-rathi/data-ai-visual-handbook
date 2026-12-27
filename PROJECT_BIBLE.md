@@ -13,7 +13,18 @@ Every page must look like part of the same book, even when its illustration and 
 
 ### Required page identity
 Use this exact hierarchy on every visual note:
-1. **Series/part label:** `FOUNDATIONS • FND-XX` for Part 1. Keep the word FOUNDATIONS, separator, zero-padded ID and uppercase styling consistent.
+1. **Series/part label:** use the confirmed label for the concept's part, preserving the exact topic ID from `KNOWLEDGE_ARCHITECTURE.md` (for example, `FND-18` or `FND-111`). Do not add or remove zeroes from the topic ID.
+
+Confirmed series labels:
+
+| Part | Series label |
+|---|---|
+| Part 1 — Foundations | `FOUNDATIONS • FND-XX` |
+| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` |
+| Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
+| Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
+
+Use the exact topic identifier after the separator, such as `COMPUTERS & SOFTWARE • FND-18`. These labels establish a shared visual identity; they do not change topic titles, IDs or architecture.
 2. **Concept title:** the full, exact topic title from the blueprint, clearly the largest text on the page.
 3. **Teaching visual:** the main illustration or diagram that explains the concept.
 4. **Supporting labels:** concise annotations placed close to what they explain.

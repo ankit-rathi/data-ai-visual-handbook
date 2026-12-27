@@ -64,10 +64,10 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 
 - FND-01 to FND-08: approved original visual notes are preserved. Text briefs for FND-01 v03, FND-03 v02, FND-07 v02 and FND-08 v02 are approved for image generation.
 - FND-09 to FND-12: topic blueprints and reader pages exist; visual notes await text/visual-plan approval and generation.
-- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await author review and generation. The proposed Part 2 series label is `COMPUTERS & SOFTWARE • FND-XX`; author confirmation is still required.
-- FND-18: the Algorithms teaching blueprint and companion reader page have been drafted and editorially reviewed. Author approval is pending; the visual brief and image generation are not approved.
+- FND-13 to FND-17: topic blueprints and reader pages exist; visual notes await their individual teaching and visual-brief approval gates. The Part 2 series label is confirmed as `COMPUTERS & SOFTWARE • FND-XX`.
+- FND-18: Algorithms teaching text and visual brief are author-approved. The confirmed visual label is `COMPUTERS & SOFTWARE • FND-18`; image generation is authorised but the image has not yet been generated.
 - FND-19 onward: remaining concepts are listed in the learning architecture; continue blueprint and reader-page authoring in sequence after checking prerequisites, depth, boundaries and adjacent topics.
-- FND-111 and FND-112: paired editorial review is complete; no blocking architecture or teaching-boundary issue was found. Text and visual briefs remain subject to author approval. Proposed series labels are `GENERATIVE AI • FND-XX` (Part 7) and `AGENTS & AI APPLICATIONS • FND-XX` (Part 8); author confirmation is still required. Image generation is not authorised.
+- FND-111 and FND-112: paired teaching text and their visual briefs are author-approved. Confirmed labels are `GENERATIVE AI • FND-111` (Part 7) and `AGENTS & AI APPLICATIONS • FND-112` (Part 8). Image generation is authorised for both; neither image has yet been generated.
 
 ## Repository layout
 

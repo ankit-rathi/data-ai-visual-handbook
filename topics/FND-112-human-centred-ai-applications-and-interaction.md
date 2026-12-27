@@ -6,8 +6,8 @@
 **Previous concept:** FND-111 — Deploying and Operating Generative AI Systems  
 **Next concept:** FND-113 — AI Agents and Agentic Systems  
 **Planned image:** `assets/human-centred-ai-applications-and-interaction-v01.png`  
-**Required visual header label:** Part 8 series-label convention to be confirmed; do not invent a label.  
-**Status:** Text blueprint drafted for author review. Visual brief is a proposal, not approved. Image generation is not authorised.
+**Required visual header label:** `AGENTS & AI APPLICATIONS • FND-112` (confirmed).  
+**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after paired review and teaching approval. Image generation authorised; no image has yet been generated.
 
 ## Purpose
 
@@ -102,7 +102,7 @@ This example illustrates assistance and human control. Do not turn it into a ful
 - FND-111 covers operating the service; this page covers the interaction experienced by the person.
 - FND-121 (Permissions, Sandboxes and Human Approval) covers controls around agent permissions and consequential actions; this page introduces user agency at the application interaction level without teaching the security/control architecture.
 
-## Suggested visual brief — draft only
+## Approved visual brief — 27 December 2026
 
 **One idea the image should teach:** An AI application should support a person's goal while keeping the AI's role visible and the person able to review, correct and choose.
 
@@ -114,10 +114,10 @@ This example illustrates assistance and human control. Do not turn it into a ful
 - **PERSON'S GOAL**
 - **AI SUGGESTION — REVIEW**
 - **CHECK CONTEXT**
-- **EDIT / ACCEPT / REJECT**
-- **PERSON CHOOSES**
+- **EDIT / REJECT / USE**
+- **PERSON CHOOSES — SENDS DELIBERATELY**
 
-**Takeaway proposal:**
+**Approved takeaway:**
 
 **Good AI applications help people act with understanding and control—not just receive generated answers.**
 
@@ -156,12 +156,13 @@ The image should establish the human-AI relationship; the reader page should dee
 - [ ] The example remains an assistive interaction, not an agent/tool-use lesson.
 - [ ] Boundaries with FND-20, FND-22, FND-108, FND-109 and FND-111 are clear.
 - [ ] The hand-off to FND-113 (AI Agents) is natural.
-- [ ] Part 8 visual header convention is confirmed before visual brief approval.
-- [ ] Author approves the teaching text and visual brief separately.
+- [x] Part 8 visual header convention is confirmed as `AGENTS & AI APPLICATIONS • FND-112`.
+- [x] Teaching text approved before visual brief approval.
+- [x] Visual brief approved separately.
 
 ## Image generation
 
-Do not generate an image until the teaching text, visual brief and Part 8 series label are author-approved.
+The teaching text, visual brief and Part 8 series label are approved. Image generation is authorised. Keep the AI output visibly a suggestion; the person's deliberate choice remains distinct from sending or taking a consequential action.
 
 - **Filename:** `human-centred-ai-applications-and-interaction-v01.png`
 - **Path:** `assets/human-centred-ai-applications-and-interaction-v01.png`
