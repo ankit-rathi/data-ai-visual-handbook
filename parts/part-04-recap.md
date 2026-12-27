@@ -1,6 +1,6 @@
 # Part 4 Recap — Organising and Managing Data
 
-> **Editorial status:** Draft — awaiting author review.  
+> **Editorial status:** Author-approved — 27 December 2026.  
 > **Scope:** FND-44–57.
 
 Part 4 began with a system-wide question: how should an organisation arrange its data capabilities so that information can be created, moved, understood, governed and used coherently? It ends with a practical answer: architecture and technology matter, but dependable data also needs clear accountability, shared meaning and ongoing care.
