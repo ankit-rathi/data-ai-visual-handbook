@@ -187,13 +187,25 @@ The teaching texts and visual briefs for FND-18, FND-111 and FND-112 remain appr
 
 ## Immediate next work
 
-1. Continue sequential teaching-blueprint and visual-brief authoring with Part 4, beginning at FND-44, after reviewing the relevant architecture and neighbouring concepts.
-2. Conduct the book-wide cross-topic audit of teaching texts, visual briefs, terminology, sequence and hand-offs as the remaining blueprint set is developed.
-3. Complete the representative evaluation pilot under Stage 5 using independently approved topics and the provisional visual identity. The pilot is the evidence used to pass Gate 4; it must not be held until Gate 4 has already passed.
-4. After the author accepts the pilot, freeze and version the shared visual standard and prompt under Stage 6.
-5. Release controlled production batches only after the book-wide gates pass. Continue editorial work and isolated evaluation in parallel.
+1. Complete Pass 2 of the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md): review FND-01–12, resolve FND-09–12 with the author, and finalise Part 1's overview and recap after approval.
+2. Write Part 2 and Part 3 overview and recap pages from their already approved teaching sequences.
+3. Continue sequential blueprint authoring with Part 4, beginning at FND-44.
+4. At suitable pass boundaries, randomly sample one or two eligible topics for evaluation images and review them against the shared quality gates.
+5. Keep the editorial and evaluation tracks parallel. Do not release book-wide production until the separate production gates pass.
 
-**The governing principle:** do the expensive illustration only after the inexpensive thinking, writing and system-level review have made the brief and the visual language stable.
+**The governing principle:** do the inexpensive thinking, writing and sequence review first; use occasional visual samples to test the framework while the book is being developed.
+
+## Part-level overview and recap pages
+
+Every Part will have one opening overview and one closing recap. These are separate reader-facing learning pages, not additional concepts or concept visual notes. Their purpose, templates and status are defined in `PROJECT_BIBLE.md` and tracked in `parts/README.md`.
+
+The overview is drafted once the Part's scope and sequence are stable. The recap is written after the Part's teaching content has passed its cross-topic review. Neither should be treated as final while relevant teaching content remains unapproved.
+
+## Interleaved visual evaluation sampling
+
+The author has requested one or two randomly selected evaluation images between suitable editorial passes. Follow the eligibility rules and quality gates in [the Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). Random selection is made only from topics with author-approved teaching text, an author-approved visual brief and a confirmed series label. It never overrides those gates.
+
+Evaluation candidates remain outside `assets/` until the author accepts and uploads a correctly named PNG. Existing approved images are never regenerated just to fill a sample. This sampling cadence tests the framework during editorial development; it does not freeze the identity or release book-wide production.
 
 ## Sequential editorial batch sizing and review cadence
 
