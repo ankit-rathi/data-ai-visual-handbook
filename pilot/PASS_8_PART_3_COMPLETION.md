@@ -63,7 +63,7 @@ FND-26 introduces identity, authentication and authorisation. FND-27 applies the
 
 ## Visual identity issue — blocking before image work
 
-The Project Bible now confirms the Part 3 series label as `WORKING WITH DATA • FND-XX`. FND-28 and FND-37 use the exact labels in their approved briefs and uploaded artwork. The confirmed label must be propagated to the remaining Part 3 blueprints as they are reviewed; no topic should render a guessed or inconsistent label.
+The Project Bible now confirms the Part 3 series label as `WORKING WITH DATA • FND-XX`. FND-28 and FND-37 use the exact labels in their approved briefs and uploaded artwork. The confirmed label has now been propagated to all 17 Part 3 blueprints; no topic should render a guessed or inconsistent label.
 
 FND-28 and FND-37 have individual evaluation-pilot approval and author-approved v01 artwork. This does not approve the remaining Part 3 topics or release book-wide production.
 
@@ -80,7 +80,7 @@ FND-28 and FND-37 have individual evaluation-pilot approval and author-approved 
 
 - FND-28 and FND-37 teaching texts and visual briefs: approved for isolated evaluation pilots; v01 artwork uploaded and author-approved; reader pages created.
 - FND-27, FND-29–FND-36 and FND-38–FND-43: draft; author approval pending.
-- Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX`; propagate and verify it in remaining blueprints during review.
+- Part 3 series label: confirmed in Project Bible as `WORKING WITH DATA • FND-XX` and propagated to all 17 Part 3 blueprints.
 - Architecture changes: none proposed in this pass.
 - Images: FND-28 and FND-37 v01 uploaded and author-approved; no other images authorised.
 - Reader pages: created for FND-28 and FND-37 only; others remain pending individual approval.
