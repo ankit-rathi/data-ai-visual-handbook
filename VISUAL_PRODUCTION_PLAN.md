@@ -204,5 +204,5 @@ For each batch:
 
 Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its review record is [PASS_7_PART_2_COMPLETION.md](pilot/PASS_7_PART_2_COMPLETION.md).
 
-Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. Pass 8 integrated editorial review of Part 3, FND-27–FND-43, is complete across Groups A, B and C. The remaining Part 3 editorial gate is the final all-17-topic coherence review. Continue the same editorial-first sequence through later parts. Do not block teaching and visual-brief authoring on image generation; do not let image-generation readiness be confused with editorial approval.
+Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. Pass 8 integrated review and the final all-17-topic coherence review of Part 3, FND-27–FND-43, are complete; Part 3 is editorially closed. The next editorial sequence is Part 4, beginning at FND-44. Continue the editorial-first workflow and run isolated visual evaluation pilots in parallel. Do not block teaching and visual-brief authoring on image generation; do not confuse topic-level pilot approval with book-wide production release.
 
