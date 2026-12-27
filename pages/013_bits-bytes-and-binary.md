@@ -1,18 +1,19 @@
 ---
 topic_id: FND-13
 title: "Bits, Bytes and Binary"
-visual_status: not-yet-uploaded
+page_status: editorial-placeholder
+visual_status: pending
 blueprint: ../topics/FND-13-bits-bytes-and-binary.md
 ---
 
 # FND-13 — Bits, Bytes and Binary
 
-[↑ Table of Contents](../README.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-<small>Visual note pending author-approved upload.</small>
+<small>Editorial placeholder — not yet a published reader page.</small>
 
-The authoring blueprint is available at [FND-13 — Bits, Bytes and Binary](../topics/FND-13-bits-bytes-and-binary.md). Once the final PNG is manually uploaded to `assets/bits-bytes-and-binary-v01.png`, this page will display it and its status will be updated to author-approved.
+This concept's teaching blueprint is available at [FND-13 — Bits, Bytes and Binary](../topics/FND-13-bits-bytes-and-binary.md). The reader-facing explanation and approved visual note will be added after the teaching text and visual brief have passed their review gates and the author-approved image is available.
 
 ---
 
-[← Previous: FND-12 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md)  |  [Next: FND-14 — Computer Hardware](./014_computer-hardware.md)
+[← Previous: FND-12 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md) | [Next: FND-14 — Computer Hardware](./014_computer-hardware.md)
