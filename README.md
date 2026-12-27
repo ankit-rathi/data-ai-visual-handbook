@@ -95,6 +95,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 8 — Part 3 editorial completion](pilot/PASS_8_PART_3_COMPLETION.md)
 - [Pass 5 — Part 4A blueprints (author-approved)](pilot/PASS_5_PART_4A_BLUEPRINTS.md)
 - [Pass 6 — Part 4B and closure (author-approved)](pilot/PASS_6_PART_4B_COMPLETION.md)
+- [Pass 7 — Part 5A blueprints (drafts)](pilot/PASS_7_PART_5A_COMPLETION.md)
 - [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md)
 - [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
 - [Original Data/Information pilot record](pilot/FND-SP-01-data-vs-information.md)
