@@ -8,7 +8,7 @@
 
 FND-19 through FND-26 form the remainder of Part 2. Treating them as one review batch is more useful than an arbitrary topic count: it lets the author inspect the transition from algorithms and data structures through software, networks, APIs, distributed systems, cloud execution and access control as one connected learning experience.
 
-The batch closes Part 2 at FND-26. Do not begin Part 3 blueprints until this batch has been reviewed and its boundaries and hand-off have been accepted.
+The batch closes Part 2 at FND-26. The integrated review has now accepted its boundaries and hand-off; Part 3 editorial review can proceed.
 
 ## Work prepared
 
