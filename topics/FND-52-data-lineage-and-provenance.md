@@ -49,12 +49,12 @@
 Explain lineage granularity, upstream/downstream dependencies, impact analysis, provenance evidence and common gaps. Include a short example of tracing a changed source field to affected reports. Distinguish traceability from validation and reproducibility. Link FND-38, FND-43, FND-51, FND-53, FND-54 and FND-128.
 
 ## 6. Review and approval
-- Teaching text: Draft
+- Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
-- Visual brief: Draft
+- Visual brief: Author-approved
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 27 December 2026
 
 ## 7. Production record
 Not started. Part 4 series label must be confirmed before visual production.
