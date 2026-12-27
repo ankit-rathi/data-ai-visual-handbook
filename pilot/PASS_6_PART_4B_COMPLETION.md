@@ -4,7 +4,7 @@
 **Status:** Drafts prepared; awaiting author review.  
 **Scope:** FND-51–57; Part 4 overview and recap; end-to-end Part 4 sequence review.  
 **Author checkpoint:** Passes 1–5 accepted by the author.  
-**Next scheduled Vision & Coherence Audit:** VCA-02 — Parts 1–4 and cumulative repository.
+**Vision & Coherence Audit:** VCA-02 completed; see [VISION_COHERENCE_AUDIT_02.md](VISION_COHERENCE_AUDIT_02.md).
 
 ## 1. Inputs and preserved decisions
 
@@ -84,9 +84,9 @@ Both are editorial drafts. No artwork or publication approval is implied.
 
 1. Author review and approval of FND-51–57 and Part 4 overview/recap.
 2. Confirm Part 4 series label in PROJECT_BIBLE.md before approving visual briefs for image generation.
-3. Run VCA-02 across Parts 1–4 and cumulative repository; record any systemic corrections.
+3. VCA-02 has been completed and its status/navigation corrections integrated.
 4. After author acceptance, proceed to Pass 7 — Part 5A (FND-58–67).
 
 ## 7. Next step
 
-Review the seven topic blueprints as a connected sequence, together with the Part 4 overview and recap. After approval, run the VCA-02 checkpoint and proceed to Part 5A.
+Review the seven topic blueprints as a connected sequence, together with the Part 4 overview and recap. VCA-02 is complete. After author acceptance, proceed to Part 5A.
