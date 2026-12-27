@@ -1,9 +1,9 @@
-# Part 5 — Learning from Data and Making Decisions
+# Part 5 — Learning from data
 
 **Page type:** Part overview  
 **Part:** 5 — Concepts 58–75  
 **Status:** Author-approved on 27 December 2026  
-**Visual identity:** Part 5 series label remains unconfirmed. Do not invent a label or begin visual production.
+**Visual identity:** `LEARNING FROM DATA • FND-XX` is the author-confirmed Part 5 series label. Use the exact topic ID in each concept header.
 
 ## Why this Part matters
 
