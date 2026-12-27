@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1, Part 2 and Part 3 overview/recap pairs are author-approved. Part 4 overview/recap drafts are prepared and await author review.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–4 overview/recap pairs are author-approved. Part 5 overview/recap will be developed after Pass 8.
 
 ### Published reader pages
 
@@ -106,9 +106,11 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-01–08:** all eight have author-approved visual notes and companion explanations. The pages now embed the latest approved versions available in `assets/`: FND-01 v03, FND-02 v01, FND-03 v02, FND-04 v01, FND-05 v02, FND-06 v02, FND-07 v02 and FND-08 v02. Earlier approved versions remain preserved.
 - **FND-09–17:** editorial placeholder files only; no published reader pages or approved visual notes yet. Their blueprints remain the source of truth for the next editorial and illustration gates.
 - **FND-18:** Algorithms teaching text and visual brief are author-approved. `assets/algorithms-v01.png` is uploaded and linked from its reader page. The image currently carries the earlier series label `FOUNDATIONS • FND-18`; retain this version and correct the label only in a future approved revision. The confirmed label is `COMPUTERS & SOFTWARE • FND-18`.
-- **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Pass 7 review. The current proposed fresh representative pilot set is FND-38, FND-19 and FND-111; author confirmation and release are still required before image generation.
+- **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Part 2 review. The current proposed fresh representative pilot set is FND-38, FND-19 and FND-111; author confirmation and release are still required before image generation.
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
-- **FND-27–43:** Pass 8 and the final all-17-topic Part 3 coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
+- **FND-27–43:** Part 3 editorial completion and the final all-17-topic coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
+- **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 visual-series label remains unconfirmed, so image generation is blocked.
+- **FND-58–67:** Pass 7 teaching texts and visual briefs are drafted and awaiting author review; Part 5 series label remains unconfirmed.
 - **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - **FND-112:** teaching text and visual brief are author-approved. Its v01 image is uploaded and linked from its published reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
