@@ -1,4 +1,4 @@
-# Part 5 Recap — From Evidence to Decisions
+# Part 5 Recap — Learning from data
 
 **Page type:** Part recap  
 **Part:** 5 — Concepts 58–75  
