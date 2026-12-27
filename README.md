@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The [Part 1 overview](parts/part-01-overview.md) and [Part 1 recap](parts/part-01-recap.md) are currently editorial drafts, not published pages.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1 and Part 2 overview/recap pairs are author-approved. Part 3 overview/recap drafts are prepared and await author review.
 
 ### Published reader pages
 
@@ -48,7 +48,7 @@ These files reserve navigation positions but are **not yet published reader page
 
 ## Development roadmap
 
-The book is being developed in controlled editorial passes, with one or two randomly sampled evaluation images between suitable passes. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the sequence, author checkpoints and image quality gates.
+The book is being developed in controlled editorial passes, with intermittent visual validation and recurring Vision & Coherence Audits. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the sequence, author checkpoints, audit cadence and image quality gates.
 
 ## How a topic becomes a book page
 
