@@ -81,6 +81,18 @@ The image should make the topic's central idea understandable at a glance. Use t
 
 Do not try to fit the entire blueprint onto the image. Supporting explanation, secondary examples, nuance and exceptions belong on the companion reader page when the image remains accurate without them. Do not remove a qualification if doing so would make the image misleading.
 
+## Preserve the meaning of visual relationships
+
+Before drawing, check that the visual form preserves the meaning in the approved blueprint and brief. Arrows, direction, signs, axes, boundaries, grouping, containment, sequence, feedback and spatial placement are not decoration; they can make claims.
+
+Pay particular attention to:
+- **Direction and polarity:** an arrow must point in the mathematically or logically correct direction; do not confuse a gradient with its opposite descent direction.
+- **Role and category:** distinguish an operational measurement/signal from metadata or context used to investigate it.
+- **Structure and behaviour:** distinguish a linear sequence from an interconnected system with feedback.
+- **Evidence and causation:** a comparison, alert or association must not be drawn or worded as proof of cause.
+
+Do not resolve a meaning-changing ambiguity by guessing. Flag it for clarification in the blueprint or visual brief before generation.
+
 ## Composition and simplicity
 
 - Use one dominant visual or visual story and one natural reading path.
@@ -116,6 +128,7 @@ Before presenting it, check:
 - [ ] Central idea is immediately understandable to a beginner.
 - [ ] Main visual teaches the concept rather than decorating it.
 - [ ] All wording, examples, values and claims match the approved brief.
+- [ ] Arrows, directions, signs, axes, groupings and relationships preserve the intended meaning.
 - [ ] Essential qualifications remain; no unsupported claims are added.
 - [ ] No unnecessary detail, repeated teaching or premature content.
 - [ ] Clear reading path, balanced whitespace and legible text.
