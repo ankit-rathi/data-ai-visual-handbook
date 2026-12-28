@@ -53,9 +53,9 @@ Explain architectural viewpoints and decisions, how architecture balances busine
 - Teaching text: Author-approved
 - Architecture and boundary review: Reviewed — no architecture change proposed
 - Visual brief: Author-approved
-- Image: Not generated
-- Reader page: Not created
+- Image: Author-approved — `../assets/data-architecture-v01.png` (v01)
+- Reader page: Not yet created — planned path `../pages/044_data-architecture.md`
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial content and visual direction are author-approved. The author-confirmed Part 4 label is `ORGANISING DATA • FND-XX`. FND-44 is authorised for evaluation-only image generation; this does not release book-wide production.
+Editorial content and visual direction are author-approved. The author-confirmed Part 4 label is `ORGANISING DATA • FND-XX`. FND-44 v01 has been manually uploaded and is author-approved. The v01 image is preserved; v01 is retained. Optional v02 only if a restrained feedback relationship improves clarity; see the RCA register. This evaluation artwork does not release book-wide production.
