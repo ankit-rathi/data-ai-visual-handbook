@@ -41,8 +41,8 @@ The inventory below was refreshed from the current main-branch tree on 28 Decemb
 | Area | Current inventory |
 |---|---:|
 | Topic blueprints | 95 (FND-01–93, plus FND-111 and FND-112) |
-| Reader-page Markdown files | 22 |
-| Published reader pages | 13 |
+| Reader-page Markdown files | 23 |
+| Published reader pages | 14 |
 | Editorial placeholders | 9 (FND-09–17) |
 | Assets folder | 25 files: 24 PNGs, including the three newly uploaded FND-44/FND-54/FND-64 v01 evaluation images, earlier topic versions and a separate cover exploration, plus this index |
 | Core project documents | 8 (including the development roadmap and book-page production system) |
@@ -67,6 +67,7 @@ The architecture contains **132 candidate concepts**. The current topic-blueprin
 - FND-25 — Containers and Serverless Computing: `containers-and-serverless-computing-v01.png`
 - FND-28 — Databases and Database Management Systems: `databases-and-database-management-systems-v01.png`
 - FND-37 — Streaming, Events and Change Data Capture: `streaming-events-and-change-data-capture-v01.png`
+- FND-44 — Data Architecture: `data-architecture-v01.png`
 - FND-112 — Human-Centred AI Applications and Interaction: `human-centred-ai-applications-and-interaction-v01.png`
 
 Earlier approved image versions remain in `assets/` as history. The nine FND-09–17 page files are editorial placeholders, not published pages.
@@ -77,8 +78,8 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 - Part 2 FND-19–26 teaching texts and visual briefs are author-approved following Pass 7. FND-25 has a published page; the other concepts do not yet have approved visual assets/pages.
 - Part 3 FND-27–43 teaching texts and visual briefs are author-approved following Pass 8 and its all-17-topic coherence review. FND-28 and FND-37 have published pages and approved visuals.
 - FND-111 and FND-112 teaching texts and visual briefs are author-approved. FND-112 has approved artwork and a published page; FND-111 does not yet have an image/page.
-- FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label is author-confirmed as `ORGANISING DATA • FND-XX`.
-- FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is author-confirmed as `LEARNING FROM DATA • FND-XX`.
+- FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label is author-confirmed as `ORGANISING DATA • FND-XX`. FND-44 v01 is author-approved and its reader page is published; FND-54 v01 is author-approved but its reader page is deferred pending the targeted v02 correction.
+- FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is author-confirmed as `LEARNING FROM DATA • FND-XX`. FND-64 v01 is author-approved; its reader page is deferred until the gradient/descent direction is corrected in v02.
 - FND-68–75 and the Part 5 overview/recap are Pass 8 author-approved.
 - FND-76–83 remain Pass 9 Part 6A editorial drafts awaiting author review. FND-84 has been individually author-approved; Pass 9 as a whole remains open. The Part 6 series label is author-confirmed as `MACHINE LEARNING • FND-XX` and has been propagated to the FND-76–83 topic headers.
 - Pass 10 FND-85–93 and the Part 6 overview/recap are drafted and await author review. Pass 10 was prepared against the current Pass 9 drafts at the author's direction; final Part 6 integration must reconcile the two batches after review.
