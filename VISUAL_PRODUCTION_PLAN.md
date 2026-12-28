@@ -99,6 +99,12 @@ The original Data/Information pilot, first-eight image revisions and already-pub
 - FND-112 Human-Centred AI Applications and Interaction already has author-approved v01 artwork; do not regenerate it merely to fill a pilot role.
 - FND-25, FND-28 and FND-37 are also existing approved evaluation examples, not new evaluation candidates.
 
+#### Separate author-selected five-topic evaluation set
+
+The author separately selected FND-44, FND-54, FND-64, FND-74 and FND-84 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md). As of 28 December 2026, FND-44, FND-54 and FND-64 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; FND-74 and FND-84 have not yet been generated.
+
+The FND-54 and FND-64 v02 corrections, optional FND-44 refinement and shared-identity findings are recorded in [the Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all uploaded v01 artwork. This five-topic set is a separate evaluation batch: it does not by itself freeze the consolidated visual identity or release book-wide production.
+
 #### Proposed three-topic evaluation set
 
 The following set is recommended because all three topics have author-approved teaching text and visual briefs, their series labels are confirmed, no image has yet been generated for them, and together they test different visual demands and part identities:
