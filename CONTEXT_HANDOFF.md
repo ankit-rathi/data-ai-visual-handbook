@@ -90,12 +90,12 @@ Historical editorial authoring passes and Readiness Programme passes are differe
 
 - Historical Passes 1–11 are recorded as author-approved.
 - Historical Pass 12 drafted FND-103–110, preserved previously approved FND-111, prepared Part 7 overview/recap drafts and completed VCA-04. At the last recorded state FND-103–110 and Part 7 synthesis drafts awaited author review. Check current files and Roadmap before changing their statuses.
-- FND-111 and FND-112 have approved teaching text and visual briefs; FND-112 artwork was manually uploaded and is author-approved. Preserve these approvals.
+- FND-111 and FND-112 have approved teaching text and visual briefs; FND-112's named v01 image file was found to display FND-18 Algorithms artwork. Preserve the file, but exclude it from FND-112 publication until a correct visual is reviewed.
 - Part 6 FND-76–93 and its overview/recap were author-approved after integrated review; key clarifications included gradient vs parameter update, dimensionality reduction not always unsupervised, and validation vs final test.
 - Part 7 FND-94–102 was approved after integrated review; attention causal restrictions, transformer wording and absence of a universal LLM size threshold were clarified.
 - Part 1 FND-01–08 has approved visual artwork; preserve all versions. FND-09–12 teaching text/visual briefs were approved and eligible for isolated visual evaluation, not book-wide production.
 - Part 2 FND-13–26, Part 3 FND-27–43, Part 4 FND-44–57, Part 5 FND-58–75 and Part 6 FND-76–93 have historical approvals as recorded in the Roadmap and individual files.
-- Existing approved assets include FND-18, FND-25, FND-28, FND-37, FND-44 v01, FND-54 v01, FND-64 v01 and FND-112, among others. The live assets register is authoritative; never infer the complete list from this snapshot.
+- Existing approved assets include FND-18, FND-25, FND-28, FND-37, FND-44 v01, FND-54 v01 and FND-64 v01, among others. FND-112's named asset is a wrong-topic image and is not valid FND-112 artwork. The live assets register and Pass 4 record are authoritative; never infer the complete list from this snapshot.
 
 ## 7. Visual-note RCA and required rework
 
