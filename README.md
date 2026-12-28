@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–5 overview/recap pairs are author-approved. Part 6 overview/recap will be developed after Pass 10.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–5 overview/recap pairs are author-approved. Draft Part 6 overview/recap pages were prepared in Pass 10 and await author review.
 
 ### Published reader pages
 
@@ -69,7 +69,7 @@ The detailed gates and change-control rules are in [the Visual Production Plan](
 
 ## Visual production standards
 
-The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual standards. The [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md) turns an approved blueprint into an image-generation instruction. The [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md) preserves the completed first-eight audit and revision history.
+The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual standards. The [Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md) turns an approved blueprint into an image-generation instruction. The [Visual Note RCA and Deferred Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md) records the FND-44/54/64 review and the targeted fixes to resume when image generation is available. The [Visual Note Audit and Revision Plan](pilot/VISUAL_NOTE_AUDIT_AND_REVISION_PLAN.md) preserves the completed first-eight audit and revision history.
 
 ## Project guide
 
@@ -98,6 +98,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 7 — Part 5A blueprints (author-approved)](pilot/PASS_7_PART_5A_COMPLETION.md)
 - [Pass 8 — Part 5B blueprints and Part 5 closure (author-approved)](pilot/PASS_8_PART_5B_COMPLETION.md)
 - [Pass 9 — Part 6A Machine Learning blueprints (drafts)](pilot/PASS_9_PART_6A_COMPLETION.md)
+- [Pass 10 — Part 6B Machine Learning blueprints (drafts)](pilot/PASS_10_PART_6B_COMPLETION.md)
+- [Visual Note RCA and deferred rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md)
 - [VCA-03 — Vision & Coherence Audit](pilot/VISION_COHERENCE_AUDIT_03.md)
 - [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md)
 - [Historical editorial Pass 5 — Blueprint integration and readiness](pilot/PASS_5_BLUEPRINT_INTEGRATION_AND_READINESS_AUDIT.md)
@@ -116,10 +118,11 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Part 2 review. The current proposed fresh representative pilot set is FND-38, FND-19 and FND-111; author confirmation and release are still required before image generation.
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
 - **FND-27–43:** Part 3 editorial completion and the final all-17-topic coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
-- **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 visual-series label remains unconfirmed, so image generation is blocked.
-- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label remains unconfirmed, so image generation is blocked.
+- **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 label `ORGANISING DATA • FND-XX` is confirmed. FND-44 and FND-54 have uploaded, author-approved v01 images; targeted v02 rework is recorded for FND-54, while FND-44 refinement remains optional.
+- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed.
 - **FND-68–75:** Pass 8 topic blueprints and Part 5 overview/recap are author-approved.
-- **FND-76–84:** Pass 9 topic blueprints are drafted and awaiting author review; Part 6 series label remains unconfirmed, so image production is blocked.
+- **FND-76–84:** Pass 9 blueprints are drafted; FND-84 is individually author-approved and FND-76–83 await review. Part 6 label `MACHINE LEARNING • FND-XX` is confirmed.
+- **FND-85–93:** Pass 10 blueprints are drafted and awaiting author review. Part 6 overview/recap drafts are also prepared; Part 6 remains open pending author review of both Pass 9 and Pass 10.
 - **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - **FND-112:** teaching text and visual brief are author-approved. Its v01 image is uploaded and linked from its published reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
