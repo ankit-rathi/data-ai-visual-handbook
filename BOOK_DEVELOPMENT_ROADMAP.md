@@ -202,3 +202,24 @@ Repository quality is audited alongside every major editorial, visual-production
 - Prefer a small targeted correction over a repository redesign. Do not add a folder, template, register or process step unless it solves a demonstrated recurring problem.
 
 This audit applies to every pass, not only formal repository-focused passes. Its findings are recorded in the active pass record; the Roadmap remains the single live status source.
+
+
+## 12. World-Class Book Readiness Programme
+
+The readiness programme runs alongside the historical editorial authoring passes. Its pass numbers are explicitly labelled **Readiness Programme Passes** to avoid collisions with the earlier Pass 1–15 editorial records.
+
+- **Pass 0 — Repository and Production Baseline:** complete; see [Pass 0 record](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
+- **Pass 1 — Editorial Architecture Audit:** complete; nine-Part, 132-concept architecture retained; two documentation clarifications integrated. See [Pass 1 record](pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md).
+- **Pass 2 — Concept-Level Teaching Quality Audit:** next. Inspect existing topic blueprints in coherent batches for first-principles accuracy, beginner comprehension, depth, examples, limitations, prerequisites and boundaries. Apply the same standard to future FND-113–132 drafts as they are authored.
+- **Pass 3 — Visual Independence and Storytelling Audit:** planned.
+- **Pass 4 — Visual Identity and Production Pilot:** planned.
+- **Passes 5–7 — Controlled visual production by Part groups:** planned and separately gated by author approval.
+- **Pass 8 — Companion-text alignment:** planned.
+- **Pass 9 — Cross-concept visual consistency:** planned.
+- **Pass 10 — Reader journey and navigation:** planned.
+- **Pass 11 — Technical accuracy and sources:** planned.
+- **Pass 12 — Publication design and physical prototype:** planned.
+- **Pass 13 — Complete book integration:** planned.
+- **Pass 14 — Final independent quality audit:** planned.
+
+Every readiness-programme pass includes the recurring repository usability and structure audit in Section 11. The programme does not renumber or invalidate the historical editorial pass records above.
