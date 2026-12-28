@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 6 — Machine Learning; first concept.
 - **Slug:** artificial-intelligence-machine-learning-and-deep-learning
-- **Required visual header label:** Part 6 series label is unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `MACHINE LEARNING • FND-76`.
 - **Prerequisites:** FND-04 Data; FND-07 Knowledge; FND-18 Algorithms; FND-58 Analytics; FND-61 Mathematical Thinking; FND-65 Probability; FND-67 Sampling; FND-75 Decision Analysis.
 - **Previous and next:** FND-75 → FND-76 → FND-77.
 
@@ -50,10 +50,10 @@ Explain the nested relationship, rule-based versus learned systems, hybrid syste
 ## 6. Review and approval
 - Teaching text: Draft for Pass 9 review.
 - Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 series label remains unconfirmed.
+- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
 
 ## 7. Production record
-Editorial draft only. Confirm the Part 6 series label centrally in PROJECT_BIBLE.md before visual production.
+Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
