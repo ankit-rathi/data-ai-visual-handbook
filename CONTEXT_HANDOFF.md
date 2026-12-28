@@ -44,7 +44,7 @@ The inventory below was refreshed from the current main-branch tree on 28 Decemb
 | Reader-page Markdown files | 22 |
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
-| Assets folder | 22 files: 21 PNGs, including earlier topic versions and a separate cover exploration, plus this index |
+| Assets folder | 25 files: 24 PNGs, including the three newly uploaded FND-44/FND-54/FND-64 v01 evaluation images, earlier topic versions and a separate cover exploration, plus this index |
 | Core project documents | 8 (including the development roadmap and book-page production system) |
 | Book-page register | 1 |
 | Templates | 5 (including Part overview and recap templates) |
