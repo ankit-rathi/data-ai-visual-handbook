@@ -96,7 +96,7 @@ Run a fresh representative pilot as a controlled set of evaluation candidates. I
 
 The original Data/Information pilot, first-eight image revisions and already-published images remain useful historical examples. They do **not** constitute the fresh representative pilot of the consolidated visual identity and prompt. In particular:
 - FND-18 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its known series-label defect must remain visible in any comparison.
-- The file named for FND-112 was found in Pass 4 to depict FND-18 Algorithms; it is preserved but is not valid FND-112 artwork. The FND-112 reader page is publication-blocked until a correct visual is reviewed.
+- The file named for FND-112 was found in Pass 4 to depict FND-18 Algorithms; it is preserved but is not valid FND-112 artwork. The FND-112 reader page is publication-blocked until a correct v02 visual is reviewed; preserve the mismatched v01 file.
 - FND-25, FND-28 and FND-37 are also existing approved evaluation examples, not new evaluation candidates.
 
 #### Separate author-selected five-topic evaluation set
