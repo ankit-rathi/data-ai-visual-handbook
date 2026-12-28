@@ -28,7 +28,10 @@ The following is the currently selected image for each published page. Earlier v
 | FND-25 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
 | FND-28 — Databases and Database Management Systems | [databases-and-database-management-systems-v01.png](databases-and-database-management-systems-v01.png) |
 | FND-37 — Streaming, Events and Change Data Capture | [streaming-events-and-change-data-capture-v01.png](streaming-events-and-change-data-capture-v01.png) |
-| FND-112 — Human-Centred AI Applications and Interaction | [human-centred-ai-applications-and-interaction-v01.png](human-centred-ai-applications-and-interaction-v01.png) |
+
+## Asset-integrity exception — not valid artwork for the named topic
+
+`human-centred-ai-applications-and-interaction-v01.png` is preserved in this folder, but inspection on 28 December 2026 found that its visible content is labelled `FOUNDATIONS • FND-18` and depicts Algorithms. It is therefore not a valid FND-112 visual and must not be embedded or treated as selected artwork for FND-112. The FND-112 reader page is publication-blocked until a correct image is reviewed. Do not delete or overwrite this file; retain it for traceability and resolve the mismatch through a separately reviewed correction.
 
 ## Approved evaluation artwork not yet selected for published pages
 
