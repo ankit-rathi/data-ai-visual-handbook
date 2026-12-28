@@ -16,7 +16,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
 | 4 — Organising data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author; visual label `ORGANISING DATA • FND-XX` confirmed. |
 | 5 — Learning from data | Author-approved | Author-approved | Pass 8 FND-68–75 and overview/recap accepted by the author; visual label `LEARNING FROM DATA • FND-XX` confirmed. |
-| 6 — Machine learning | Draft | Draft | Pass 10 has prepared the overview and recap; both await review alongside the complete Part 6 sequence. |
+| 6 — Machine learning | Author-approved | Author-approved | Passes 9–10 (FND-76–93) and both Part 6 reader pages were approved after integrated review on 28 December 2026. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
 | 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 blueprints. |
@@ -67,14 +67,22 @@ Pass 5 FND-44–50 and Pass 6 FND-51–57 teaching blueprints and visual briefs 
 
 The Part 5 label is confirmed centrally in PROJECT_BIBLE.md; selected topics FND-64/FND-74 are eligible for evaluation-only generation.
 
-## Part 6 — editorial drafts
+## Part 6 — author-approved editorial content
 
-- [Pass 9 — Part 6A blueprints](../pilot/PASS_9_PART_6A_COMPLETION.md) — FND-76–84 drafts awaiting author review
+- [Part 6 overview](part-06-overview.md) — author-approved
+- [Part 6 recap](part-06-recap.md) — author-approved
+- [Pass 9 — Part 6A blueprints](../pilot/PASS_9_PART_6A_COMPLETION.md) — author-approved
+- [Pass 10 — Part 6B blueprints](../pilot/PASS_10_PART_6B_COMPLETION.md) — author-approved
+- [Integrated Part 6 review and approval](../pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md)
 - [VCA-03 — Vision & Coherence Audit](../pilot/VISION_COHERENCE_AUDIT_03.md)
 
-The Part 6 label is confirmed centrally in PROJECT_BIBLE.md. FND-84 is eligible for evaluation-only generation; Pass 9 editorial review remains a separate approval gate.
+All FND-76–93 teaching texts and visual briefs are author-approved. The Part 6 label is confirmed centrally in PROJECT_BIBLE.md. Image generation remains subject to the separate book-wide production gates.
 
-- [Part 6 overview](part-06-overview.md) — draft
-- [Part 6 recap](part-06-recap.md) — draft
-- [Pass 10 — Part 6B blueprints](../pilot/PASS_10_PART_6B_COMPLETION.md) — FND-85–93 drafts awaiting author review
 - [Visual Note RCA and deferred rework register](../pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md) — cross-cutting visual-system learning
+
+
+## Part 7 — editorial drafts
+
+- [Pass 11 — Part 7A blueprints](../pilot/PASS_11_PART_7A_COMPLETION.md) — FND-94–102 drafts awaiting author review
+
+The Part 7 series label is confirmed centrally as `GENERATIVE AI • FND-XX`. Part 7 overview and recap are scheduled after Pass 12 completes FND-103–111.
