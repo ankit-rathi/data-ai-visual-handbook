@@ -1,7 +1,7 @@
 # Visual Production Plan
 
 **Project:** The Visual Handbook of Data & AI  
-**Status:** Editorial and visual-brief preparation; book-wide image-production release not yet granted  
+**Status:** Readiness Pass 4 pilot completed; provisional visual identity awaits explicit author acceptance; book-wide image-production release not granted  
 **Applies to:** All concepts and all new or revised visual-note images  
 **Canonical companions:** [Project Bible](PROJECT_BIBLE.md), [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md), [Reusable Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md)
 
@@ -115,9 +115,23 @@ The following set is recommended because all three topics have author-approved t
 | **FND-19 — Data Structures** | Abstract/relational comparison | Tests whether an abstract concept can be made concrete without a catalogue or code tutorial |
 | **FND-111 — Deploying and Operating Generative AI Systems** | Generative-AI system lifecycle; Part 7 identity | Tests a system lifecycle and a different confirmed part-series label |
 
-This was a **proposed evaluation set**, not an author-authorised image-generation release. An FND-111 evaluation candidate has since been generated and seen; it is not approved artwork. Do not regenerate it merely to complete a three-image set. FND-19 has not yet been generated. Recheck current eligibility and obtain explicit author release before any further evaluation generation.
+This was a **proposed evaluation set**, not a production release. Readiness Pass 4 has since reviewed the existing FND-111 evaluation candidate from the Library and generated an FND-19 evaluation candidate. Neither is approved artwork or stored in `assets/`. FND-111 was reused rather than regenerated. FND-38 has not been generated; FND-37 was used as the approved process exemplar for the six-type identity assessment. A focused FND-38 dependency/failure-handling candidate may be considered later if the author or a subsequent audit finds it necessary.
 
-#### Evaluation sequence
+#
+
+#### Readiness Pass 4 outcome — 28 December 2026
+
+The six representative visual demands (simple foundation, comparison, mathematics, system architecture, process and generative AI) have been assessed. Evidence and a provisional identity recommendation are recorded in [Readiness Pass 4](pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md).
+
+- FND-19 evaluation candidate: generated in Pass 4; remains unapproved and outside `assets/`.
+- FND-111 evaluation candidate: existing Library candidate re-opened and inspected; remains unapproved and was not regenerated.
+- FND-04, FND-37 and FND-44: existing approved exemplars used without alteration.
+- FND-64: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
+- FND-38: no image generated; FND-37 supplied the process exemplar for this identity comparison.
+
+Pass 4 recommends a consistent header zone, title hierarchy and takeaway treatment while retaining concept-led layouts. **Do not freeze/version the identity or start scaled production until the author explicitly accepts the recommendation.** The FND-112 named asset mismatch found in Pass 4 is documented in the pass record and assets register; the FND-112 page is publication-blocked until a correct visual is supplied.
+
+### Evaluation sequence
 
 1. Generate one selected candidate in **EVALUATION PILOT** mode using the provisional identity baseline. Do not use an existing approved asset as a reason to regenerate that topic.
 2. Inspect the candidate at full resolution, normal page size and thumbnail. Record issues and proposed identity refinements; do not unilaterally change the Project Bible.
