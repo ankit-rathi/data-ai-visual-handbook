@@ -54,7 +54,7 @@ Explain architectural viewpoints and decisions, how architecture balances busine
 - Architecture and boundary review: Reviewed — no architecture change proposed
 - Visual brief: Author-approved
 - Image: Author-approved — `../assets/data-architecture-v01.png` (v01)
-- Reader page: Not yet created — planned path `../pages/044_data-architecture.md`
+- Reader page: Published — `../pages/044_data-architecture.md`
 - Author review date: 27 December 2026
 
 ## 7. Production record
