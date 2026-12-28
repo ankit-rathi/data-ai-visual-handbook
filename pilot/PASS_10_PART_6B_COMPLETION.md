@@ -77,4 +77,4 @@ The Part 6 overview and recap treat the Part as an end-to-end learning journey: 
 
 ## 7. Next step
 
-Review Pass 9 and Pass 10 as one connected Part 6 learning sequence, while keeping their author-approval records distinct. Resolve any cross-batch feedback, then approve the Part 6 overview and recap only after the complete sequence is coherent. VCA-04 remains scheduled after Pass 12; it will review Parts 1–7 cumulatively.
+Pass 10 is complete and author-approved together with Pass 9. Proceed to [Pass 11 — Part 7A (FND-94–102)](PASS_11_PART_7A_COMPLETION.md). VCA-04 remains scheduled after Pass 12 and will review Parts 1–7 cumulatively.
