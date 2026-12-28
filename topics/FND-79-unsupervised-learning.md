@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 6 — Machine Learning; fourth concept.
 - **Slug:** unsupervised-learning
-- **Required visual header label:** Part 6 series label unconfirmed; do not invent.
+- **Required visual header label:** `MACHINE LEARNING • FND-79`.
 - **Prerequisites:** FND-76 Artificial Intelligence, Machine Learning and Deep Learning; FND-77 ML Problem Framing, Labels and Features.
 - **Previous and next:** FND-78 → FND-79 → FND-80.
 
@@ -50,10 +50,10 @@ Explain how feature representation and similarity affect grouping, why clusters 
 ## 6. Review and approval
 - Teaching text: Draft for Pass 9 review.
 - Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 series label remains unconfirmed.
+- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
 
 ## 7. Production record
-Editorial draft only. Part 6 series label remains unconfirmed; no visual production.
+Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
