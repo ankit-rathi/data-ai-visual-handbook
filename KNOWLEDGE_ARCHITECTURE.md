@@ -246,7 +246,7 @@ The audit does **not** recommend standalone pages for data ethics or data-produc
 
 ### Pass 5 — Blueprint integration requirements
 
-The repository currently contains detailed topic blueprints through FND-17. The following concepts were therefore not available as individual files to revise during this pass. These are explicit requirements for their future blueprint drafts, not claims that those drafts have already been updated.
+At the time of the original Pass 5 coverage audit, detailed topic blueprints were available only through FND-17. The requirements below were recorded for later blueprint drafting; they are retained as historical integration guidance. The current blueprint inventory and approval status are maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) and the relevant topic files.
 
 | Future blueprint | Required integration from Pass 4 | Boundary to preserve |
 |---|---|---|
@@ -314,4 +314,4 @@ The original Data/Information pilot established the visual-note and companion-pa
 
 ## Status
 
-This is a **working contents list and learning map**, not a claim that every subject has been exhaustively audited. Continue in this order, one concept at a time. Revisit the sequence only when prerequisite, depth or coverage evidence justifies a change. Keep this file as the single contents list.
+This is the **canonical contents list and learning map**. The nine-Part, 132-concept architecture has passed a structural review in the Readiness Programme Pass 1 audit. Individual teaching blueprints, visual notes and reader pages remain subject to their own detailed quality reviews. Continue in this order, one concept at a time; revisit the sequence only when prerequisite, depth or coverage evidence justifies a change. Keep this file as the single contents list.
