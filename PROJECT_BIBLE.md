@@ -54,33 +54,41 @@ Aim for a balanced, purposeful page—not the fullest page and not the emptiest 
 
 ## Consolidated visual identity baseline
 
-This section consolidates the identity decisions already established across the project. It is a shared system, not a fixed page template. The Project Bible remains the canonical source; topic blueprints and the reusable prompt apply it without creating competing identity rules.
+**Released standard:** VISUAL-IDENTITY v1.0  
+**Author acceptance:** 28 December 2026, following Readiness Pass 4.
 
-### Confirmed identity invariants
+This is the canonical shared identity. It defines recognisable book-wide invariants, not a fixed page template. The concept and approved visual brief determine composition and teaching density.
 
-- **Format:** one landscape 16:9 visual note per concept.
-- **Surface and craft:** warm off-white paper feel; original hand-drawn educator's notebook; pencil and fineliner marks with natural variation.
-- **Colour:** restrained pastel colour, used purposefully to separate or clarify ideas rather than decorate.
-- **Lettering:** approachable hand-lettered character with a clear hierarchy and comfortable legibility.
-- **Identity hierarchy:** exact series/part label and topic ID; full exact concept title; dominant teaching visual; nearby supporting labels; one concise takeaway.
-- **Composition:** concept-led and flexible. One dominant idea and a natural reading path; no forced panel count, identical grid or repeated composition.
-- **Density:** purposeful whitespace and only supporting elements that improve understanding. Never add filler or shrink text to fit.
-- **Tone:** adult, approachable, technically accurate and visually welcoming; not a corporate infographic, dashboard or generic presentation slide.
-- **Teaching fidelity:** accuracy and the approved blueprint take precedence over stylistic flourish. The image introduces the central mental model; the companion page carries fuller nuance.
+### Required identity
 
-### Identity decisions to validate before production freeze
+- **Canvas:** landscape, exactly 16:9 for every new final PNG. Keep all essential content within a visible safe inset; exact print-trim margins remain subject to the physical prototype.
+- **Paper:** warm off-white/cream with subtle, natural paper texture. Texture must never interfere with text, symbols or fine diagram lines.
+- **Linework:** dark charcoal/navy pencil and fineliner character; organic but controlled. Use clear visual-weight hierarchy between primary structures and secondary annotations.
+- **Palette:** restrained pastel blue, green, warm yellow/orange and violet. Red is reserved for a genuine warning, contrast or negative branch when the concept calls for it. Colours have no universal fixed semantic meanings; do not force a colour legend.
+- **Header zone:** one small, consistently treated series-label capsule or band, anchored in the upper-left header zone. It must contain the exact confirmed series label and exact zero-padded FND identifier. Do not invent or abbreviate labels.
+- **Title:** full exact concept title, largest text on the page, dark and clearly legible hand-lettering. It sits directly below or alongside the header zone. No invented subtitle.
+- **Teaching visual:** one dominant concept-led visual or visual story with a natural reading path. It must teach the central mental model, not decorate the page.
+- **Annotations:** concise, legible hand-lettered labels placed close to the elements they explain. Use all-caps selectively for short technical labels, not whole sentences.
+- **Takeaway:** one concise, approved takeaway near the natural end of the reading path. Use a recognisable treatment family (restrained highlight, ribbon or bordered strip); exact shape and placement may vary with composition.
+- **Whitespace:** provide breathing room between ideas and around the page edge. Simplify secondary content before reducing text size. Do not fill empty space with decoration.
+- **Tone:** adult, approachable, technically accurate educator's notebook—not a corporate infographic, dashboard, generic slide or childish worksheet.
 
-The existing direction does not yet specify every production parameter. Do not invent arbitrary values in individual topic prompts. Validate the following across representative pilot images, then record the accepted decisions centrally:
+### Flexible by design
 
-- exact pastel colour palette and whether any colours have consistent semantic roles;
-- title and annotation lettering styles and relative size hierarchy at final print size;
-- line weight/contrast range and the acceptable degree of hand-drawn irregularity;
-- paper texture strength and whether it interferes with text or diagrams;
-- safe margins and practical text-size/legibility threshold at normal page size;
-- consistent treatment of arrows, connectors, labels, callouts and takeaway;
-- how series labels appear consistently while allowing concept-specific composition.
+The following remain concept-led: composition, reading direction, diagram type, number of panels, callouts, examples and annotations, relative use of palette colours, visual metaphor, character use and exact takeaway shape. There is no fixed word count, panel count, annotation count, text/artwork ratio or density quota.
 
-The pilot should test the identity across different visual demands, not merely confirm that one attractive image can be produced. Once accepted, version the Project Bible identity baseline and reusable prompt together. Global changes must be propagated to affected briefs; local concept changes must not silently redefine the book-wide style.
+### Legibility and technical fidelity
+
+- Proofread exact wording, spelling, values, units, symbols and labels.
+- Inspect at full resolution, normal page size and thumbnail.
+- Keep text comfortably readable at normal page size; if generated lettering is unreliable, correct it with editable typesetting/overlay rather than accepting pseudo-text.
+- Check that arrows, direction, signs, axes, grouping, boundaries, containment, sequence, feedback and spatial relationships preserve the approved teaching. These visual relationships make claims.
+- Never trade conceptual accuracy for style, visual neatness or brevity.
+- Do not imply that exact print margins or minimum type sizes have been validated before the physical print prototype.
+
+### Identity version control
+
+The Project Bible is the canonical identity source. The reusable prompt operationalises it and must carry a matching version reference; it must not create competing policy. A global identity change requires a new identity version and matching prompt revision, plus an impact review of affected briefs and existing assets. A local concept correction does not change the global version.
 
 ## The visual note and its companion page
 
@@ -169,7 +177,7 @@ Follow the staged, book-wide workflow in [VISUAL_PRODUCTION_PLAN.md](VISUAL_PROD
 
 1. **Complete the editorial work first.** Draft and review the teaching blueprints across the learning architecture. Check each against prerequisites, neighbouring concepts, related topics, boundaries and the five teaching responsibilities. Approve teaching text before approving its visual brief.
 2. **Prepare all visual briefs.** Each brief must be grounded in approved teaching, identify the central mental model, primary example, essential wording, reading path and deliberate omissions, and be checked against adjacent topics. Do not generate images to resolve an editorial uncertainty.
-3. **Freeze the shared visual identity.** Confirm the book-wide craft and identity rules, the exact part/series labels, typography and lettering approach, palette, paper and line treatment, hierarchy, margins, legibility and flexible composition principles. Record a version for the identity and reusable prompt.
+3. **Apply the released shared visual identity.** Use VISUAL-IDENTITY v1.0 and the matching reusable prompt revision. Reopen the identity only if a material cross-concept defect or physical-production finding justifies a new version.
 4. **Run a cross-book readiness audit.** Check the complete set of teaching texts, visual briefs and labels for contradictions, terminology drift, repeated compositions, missing hand-offs and inconsistent instructions. Resolve global issues centrally and update affected briefs before generating.
 5. **Validate with a small, representative pilot.** Begin with one evaluation-only image from an author-approved topic whose teaching text, visual brief and series label are confirmed. This first candidate tests the workflow and provisional identity; it does not require the pilot to have already passed. Review it, refine the provisional standards with the author, then generate two further approved concepts with different visual demands. Inspect all three at full resolution, normal page size and thumbnail, and compare them with one another and neighbouring concepts. Evaluation candidates are not production assets and must not be uploaded to `assets/`.
 6. **Freeze the production standard.** After all representative pilot candidates have been reviewed and the author accepts the pilot, incorporate justified findings into the Project Bible and reusable prompt; assign explicit versions. Re-audit affected briefs. Do not begin production until the author accepts the pilot and the standard.
