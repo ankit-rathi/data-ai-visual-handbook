@@ -17,6 +17,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 
 ### Part 1 — Understanding the world and data
 [Part 1 overview](parts/part-01-overview.md) · [Part 1 recap](parts/part-01-recap.md) *(author-approved)*
+
 1. Reality, events and observations
 2. Observation and measurement
 3. Entities, attributes and relationships
@@ -32,6 +33,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 
 ### Part 2 — Understanding computers and software
 [Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(author-approved)*
+
 13. Bits, bytes and binary
 14. Computer hardware
 15. Memory and storage
@@ -49,6 +51,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 
 ### Part 3 — Working with data
 [Part 3 overview](parts/part-03-overview.md) · [Part 3 recap](parts/part-03-recap.md) *(author-approved)*
+
 27. Files and object storage
 28. Databases and database management systems
 29. Data modelling
