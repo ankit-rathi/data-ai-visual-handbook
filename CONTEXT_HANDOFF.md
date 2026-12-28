@@ -36,11 +36,11 @@ This repository is the working source of truth for **The Visual Handbook of Data
 
 Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is author-approved. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
-The inventory below was refreshed from the current main-branch tree on 27 December 2026.
+The inventory below was refreshed from the current main-branch tree on 28 December 2026.
 
 | Area | Current inventory |
 |---|---:|
-| Topic blueprints | 86 (FND-01–84, plus FND-111 and FND-112) |
+| Topic blueprints | 95 (FND-01–93, plus FND-111 and FND-112) |
 | Reader-page Markdown files | 22 |
 | Published reader pages | 13 |
 | Editorial placeholders | 9 (FND-09–17) |
@@ -48,10 +48,10 @@ The inventory below was refreshed from the current main-branch tree on 27 Decemb
 | Core project documents | 8 (including the development roadmap and book-page production system) |
 | Book-page register | 1 |
 | Templates | 5 (including Part overview and recap templates) |
-| Part-level pages and index | 11 (Parts 1–5 overview/recap pairs plus index) |
-| Pilot/review records | 27 |
+| Part-level pages and index | 13 (Parts 1–6 overview/recap pairs plus index) |
+| Pilot/review records | 29 |
 
-The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–84, FND-111 and FND-112 have blueprints; Pass 8 FND-68–75 and Part 5 overview/recap are author-approved; Pass 9 FND-76–83 are drafts awaiting author review; FND-84 is individually author-approved. FND-85–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
+The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–93, FND-111 and FND-112 have blueprints. Pass 8 FND-68–75 and the Part 5 overview/recap are author-approved. Pass 9 FND-76–83 remain drafts awaiting author review; FND-84 is individually author-approved. Pass 10 FND-85–93 and the Part 6 overview/recap are drafts awaiting author review. FND-94–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
 
 ### Published reader pages and selected artwork
 
@@ -80,21 +80,22 @@ Earlier approved image versions remain in `assets/` as history. The nine FND-09�
 - FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label is author-confirmed as `ORGANISING DATA • FND-XX`.
 - FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is author-confirmed as `LEARNING FROM DATA • FND-XX`.
 - FND-68–75 and the Part 5 overview/recap are Pass 8 author-approved.
-- FND-76–83 remain Pass 9 Part 6A editorial drafts awaiting author review. FND-84 has been individually author-approved; Pass 9 as a whole remains open. The Part 6 series label is author-confirmed as `MACHINE LEARNING • FND-XX`.
+- FND-76–83 remain Pass 9 Part 6A editorial drafts awaiting author review. FND-84 has been individually author-approved; Pass 9 as a whole remains open. The Part 6 series label is author-confirmed as `MACHINE LEARNING • FND-XX` and has been propagated to the FND-76–83 topic headers.
+- Pass 10 FND-85–93 and the Part 6 overview/recap are drafted and await author review. Pass 10 was prepared against the current Pass 9 drafts at the author's direction; final Part 6 integration must reconcile the two batches after review.
 - Book-wide production release remains **pending**. Evaluation-pilot eligibility is not permission for scaled production.
 
 ## Active work and next review
 
-VCA-03 is complete. Passes 1–8 are accepted by the author; Pass 9 is prepared and awaits author review. The next active work is recorded in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+VCA-03 is complete. Passes 1–8 are accepted by the author; Pass 9 and Pass 10 are prepared and await their respective author reviews. The visual-note RCA and deferred v02 rework are recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). The next active work is recorded in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
 
 Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
 
 ### Current next steps
 
-- Review Pass 9 (FND-76–84) as a connected sequence; Pass 8 is author-approved.
-- Confirm the proposed representative evaluation set FND-38, FND-19 and FND-111 before generating any pilot images.
-- Do not generate book-wide production images until the representative pilot and book-wide readiness gates pass.
-- Use the confirmed Part 4–6 labels for the five-topic evaluation pilot; Part 9's label remains unconfirmed.
+- Review Pass 9 (FND-76–84) and Pass 10 (FND-85–93) as a connected Part 6 sequence, keeping their author approvals distinct.
+- Review the draft Part 6 overview and recap after the full concept sequence is coherent.
+- When image generation is available, resume FND-54 and FND-64 v02 revisions; FND-44 v02 remains optional. Follow the [RCA/rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+- Continue evaluation-only image sampling only from author-approved topics with confirmed labels; book-wide production remains blocked. Part 9's label remains unconfirmed.
 - Keep cover approval and final print-format decisions separate from topic visual-note production.
 
 
