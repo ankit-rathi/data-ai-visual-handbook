@@ -1,8 +1,8 @@
 ---
 topic_id: FND-112
 title: "Human-Centred AI Applications and Interaction"
-page_status: published
-visual_status: author-approved
+page_status: blocked
+visual_status: asset-mismatch
 image: ../assets/human-centred-ai-applications-and-interaction-v01.png
 blueprint: ../topics/FND-112-human-centred-ai-applications-and-interaction.md
 ---
@@ -11,7 +11,7 @@ blueprint: ../topics/FND-112-human-centred-ai-applications-and-interaction.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Human-Centred AI Applications and Interaction — approved visual note](../assets/human-centred-ai-applications-and-interaction-v01.png)
+> **Publication blocked — visual asset mismatch identified 28 December 2026.** The file currently stored under the FND-112 image filename displays FND-18 — Algorithms artwork. It is preserved unchanged for traceability, but is not used as the FND-112 visual. The approved teaching text below remains available for editorial reference; restore publication only after a correct FND-112 visual has been reviewed and selected.
 
 A useful AI application is not successful simply because a model can produce an answer. It must help a person accomplish a real task through an interaction that is understandable, useful, accessible and appropriately controlled.
 
