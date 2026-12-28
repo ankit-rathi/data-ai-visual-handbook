@@ -153,6 +153,12 @@ Also compare it with the previous and next concepts. A page can pass on its own 
 
 A page passes only when identity, teaching accuracy, composition, legibility, shared style, sequence and reader-page integration are satisfactory. A beautiful image with garbled text or a confusing reading path is not publishable.
 
+### Semantic fidelity of diagrams and visual relationships
+
+Check the meaning carried by the drawing, not only the words printed on it. Arrows, direction, signs, axes, boundaries, grouping, containment, sequence, feedback and spatial relationships can make factual claims. They must preserve the approved teaching text and visual brief. In particular, verify direction and polarity (for example, a gradient versus its opposite descent direction), and distinguish a measured/operational signal from supporting diagnostic context. The same applies to cause-and-effect and one-way-versus-feedback relationships.
+
+If the brief leaves a relationship ambiguous in a way that could change the meaning, resolve it in the brief before image generation. Do not ask the image generator to infer technical semantics. Use the existing “must show” and “must not imply” lines to record only the distinctions that materially affect the concept; do not add a new mandatory form or checklist for every simple page.
+
 The practical guidance of two to four supporting annotations and roughly 40–70 meaningful words is flexible, not a quota. Use fewer when the concept is simple; exceed the guide only when the blueprint genuinely needs it. Clarity and accuracy outrank word count.
 
 ## Production method
