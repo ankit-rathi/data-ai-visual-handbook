@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 6 — Machine Learning; second concept.
 - **Slug:** ml-problem-framing-labels-and-features
-- **Required visual header label:** Part 6 series label unconfirmed; do not invent.
+- **Required visual header label:** `MACHINE LEARNING • FND-77`.
 - **Prerequisites:** FND-58 Analytics; FND-59 Measurement, Metrics and KPIs; FND-67 Sampling; FND-76 Artificial Intelligence, Machine Learning and Deep Learning.
 - **Previous and next:** FND-76 → FND-77 → FND-78.
 
@@ -50,10 +50,10 @@ Explain target definition, unit of analysis, prediction horizon, feature availab
 ## 6. Review and approval
 - Teaching text: Draft for Pass 9 review.
 - Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 series label remains unconfirmed.
+- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
 
 ## 7. Production record
-Editorial draft only. Confirm the Part 6 series label centrally before visual production.
+Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
