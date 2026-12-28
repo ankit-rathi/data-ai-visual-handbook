@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** FND-87 — Distribution Shift and Model Drift
 - **Part / position:** Part 6 — Machine learning; twelfth concept.
 - **Required visual header label:** `MACHINE LEARNING • FND-87`.
-- **Prerequisites:** FND-67 Sampling; FND-74 Forecasting and Time Series; FND-84 Generalisation; FND-92 Model Evaluation and Calibration.
+- **Prerequisites:** FND-67 Sampling; FND-74 Forecasting and Time Series; FND-84 Generalisation.
 - **Previous and next:** FND-86 → FND-87 → FND-88.
 
 ## 2. Teaching responsibility
