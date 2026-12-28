@@ -1,7 +1,7 @@
 # Part 6 — Machine Learning
 
 **Page type:** Part overview  
-**Editorial status:** Draft for author review  
+**Editorial status:** Author-approved — 28 December 2026  
 **Related concepts:** FND-76–93
 
 ## Why this Part matters
@@ -30,4 +30,4 @@ Part 7 moves deeper into neural networks and sequence models, then builds toward
 
 ---
 
-*This overview is an editorial draft. Its wording and final visual/layout treatment remain subject to author review.*
+*Author-approved editorial content — 28 December 2026. Visual/layout production remains subject to the book-page production process.*
