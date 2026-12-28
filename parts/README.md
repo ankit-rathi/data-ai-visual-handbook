@@ -16,7 +16,7 @@ These are part-level learning pages, not additional concept pages. They do not r
 | 3 — Working with data | Author-approved | Author-approved | Pass 4 overview and recap accepted by the author. |
 | 4 — Organising data | Author-approved | Author-approved | Pass 6 overview and recap accepted by the author; visual label `ORGANISING DATA • FND-XX` confirmed. |
 | 5 — Learning from data | Author-approved | Author-approved | Pass 8 FND-68–75 and overview/recap accepted by the author; visual label `LEARNING FROM DATA • FND-XX` confirmed. |
-| 6 — Machine learning | Planned | Planned | Develop alongside the Part 6 blueprints. |
+| 6 — Machine learning | Draft | Draft | Pass 10 has prepared the overview and recap; both await review alongside the complete Part 6 sequence. |
 | 7 — Generative AI | Planned | Planned | Develop alongside the Part 7 blueprints. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 blueprints. |
 | 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 blueprints. |
@@ -73,3 +73,8 @@ The Part 5 label is confirmed centrally in PROJECT_BIBLE.md; selected topics FND
 - [VCA-03 — Vision & Coherence Audit](../pilot/VISION_COHERENCE_AUDIT_03.md)
 
 The Part 6 label is confirmed centrally in PROJECT_BIBLE.md. FND-84 is eligible for evaluation-only generation; Pass 9 editorial review remains a separate approval gate.
+
+- [Part 6 overview](part-06-overview.md) — draft
+- [Part 6 recap](part-06-recap.md) — draft
+- [Pass 10 — Part 6B blueprints](../pilot/PASS_10_PART_6B_COMPLETION.md) — FND-85–93 drafts awaiting author review
+- [Visual Note RCA and deferred rework register](../pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md) — cross-cutting visual-system learning
