@@ -176,7 +176,7 @@ This is a material content-to-filename mismatch. The FND-112 reader page was the
 | FND-44 Data Architecture | v01 retained and approved; optional feedback refinement only |
 | FND-54 Data Observability | Required v02 still open: signals versus lineage/dependency diagnostic context |
 | FND-64 Calculus, Gradients and Optimisation | Required v02 still open: gradient versus negative-gradient/descent direction |
-| FND-112 Human-Centred AI Applications | Existing named asset is a wrong-topic image; preserved but excluded from publication. Correct FND-112 artwork remains outstanding. |
+| FND-112 Human-Centred AI Applications | Existing named asset is a wrong-topic image; preserved but excluded from publication. Correct FND-112 artwork remains outstanding; use v02 as the next valid image so the mismatched v01 file remains preserved. |
 | FND-18 Algorithms | Existing known series-label defect remains; do not overwrite v01. |
 
 Two unrelated image-generation outputs produced during this session were excluded from the pilot; neither is committed to the repository or treated as a project candidate.
