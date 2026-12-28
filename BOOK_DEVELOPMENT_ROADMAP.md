@@ -2,12 +2,18 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial roadmap — updated 28 December 2026  
+**Status:** Active editorial and production roadmap — updated 28 December 2026  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
-This is the single current source for editorial progress, next actions and the Vision & Coherence Audit schedule. Pass records preserve decisions and evidence; they do not replace this live roadmap.
+This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
 
 ## 1. Development principle
+
+### Repository quality is part of every pass
+
+Every major pass includes a proportionate repository audit: findability, source-of-truth clarity, structural simplicity, inventory completeness, status integrity, navigation, production traceability, maintainability and reader usability. Preserve the current folder structure unless evidence demonstrates a real problem. Keep the Roadmap as the single live status source and `pilot/` as the historical evidence archive. Correct the canonical document that owns an issue; do not create duplicate dashboards or unnecessary governance files. Record substantial findings in the active pass record and update the relevant canonical files.
+
+
 
 The remaining work is divided into coherent editorial passes. The main production stream is intellectual: establish what each concept teaches, why it belongs, how it depends on neighbouring concepts, and what it deliberately leaves for later. Visual production is a separate validation stream that periodically tests whether the approved intellectual content can be translated into clear, coherent visual notes.
 
@@ -63,6 +69,9 @@ If the image service/account is unavailable or rate-limited, record the deferred
 - Existing approved images and earlier versions must be preserved. Do not regenerate approved images to fill a pilot sample.
 
 ## 4. Remaining editorial passes
+
+The World-Class Book Readiness Programme begins with Pass 0 (repository and production baseline, complete). The following editorial pass numbers remain the established editorial sequence; the broader programme's later visual-production, reader-experience and publication-design checkpoints will be tracked in this roadmap without renumbering or invalidating historical editorial records.
+
 
 | Pass | Scope | Main deliverable | Current state |
 |---|---|---|---|
@@ -179,3 +188,17 @@ Audit cadence:
 - **Pass 15:** full book-wide integration and publication-readiness audit, informed by prior checkpoints.
 
 Trigger another audit only after a material architecture, identity, publishing-format or production-workflow change. Record evidence, findings, changes, unchanged decisions and unresolved items. Do not create process for its own sake.
+
+
+## 11. Recurring repository usability and structure audit
+
+Repository quality is audited alongside every major editorial, visual-production and publication pass. Pass 0 established the baseline and the ten recurring checks in [its completion record](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md). At each checkpoint:
+
+- Verify that the README still gives a clear starting point and that the next action is discoverable.
+- Confirm that the canonical architecture, Project Bible, Roadmap, Visual Production Plan and publication registers retain distinct responsibilities.
+- Reconcile counts and statuses across inventories; do not copy full status tables into multiple documents.
+- Check links, image references, reader navigation and placeholder labels affected by the pass.
+- Remove duplication or obsolete instructions only when the canonical replacement is clear; preserve historical decision evidence.
+- Prefer a small targeted correction over a repository redesign. Do not add a folder, template, register or process step unless it solves a demonstrated recurring problem.
+
+This audit applies to every pass, not only formal repository-focused passes. Its findings are recorded in the active pass record; the Roadmap remains the single live status source.
