@@ -81,6 +81,8 @@ Audit for:
 - Duplicate explanations, repeated visual metaphors and unnecessary composition repetition.
 - Prerequisites, previous/next hand-offs and premature teaching.
 - Claims or qualifications lost when moving from reader page to image.
+- Meaning of arrows, direction, polarity, axes, grouping, feedback and other diagram relationships preserved from the approved teaching text.
+- Distinction between operational signals and diagnostic context, where relevant.
 - Appropriate division between image and companion explanation.
 - Any global prompt instruction that conflicts with the Project Bible or a topic-specific brief.
 
@@ -119,7 +121,7 @@ This is a **proposed evaluation set**, not a claim that the author has already r
 These are evaluation candidates, not production assets. Keep them outside `assets/` until the author has reviewed and accepted them. Use evaluation-only filenames; do not consume or reserve production asset version numbers.
 
 Inspect each candidate at:
-- **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text and technical details.
+- **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text, technical details and the semantic meaning of every important arrow, sign, direction, axis or relationship.
 - **Normal page size:** comfortable legibility, contrast, spacing and reading flow.
 - **Thumbnail:** immediate central idea, title hierarchy and dominant visual.
 - **Sequence view:** beside previous/next concepts and as a three-image set, checking coherence without forced sameness.
