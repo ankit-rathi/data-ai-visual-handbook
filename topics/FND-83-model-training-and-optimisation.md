@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 6 — Machine Learning; eighth concept.
 - **Slug:** model-training-and-optimisation
-- **Required visual header label:** Part 6 series label unconfirmed; do not invent.
+- **Required visual header label:** `MACHINE LEARNING • FND-83`.
 - **Prerequisites:** FND-64 Calculus, Gradients and Optimisation; FND-81 Training, Validation and Test Data; FND-82 Models, Parameters, Loss and Objectives.
 - **Previous and next:** FND-82 → FND-83 → FND-84.
 
@@ -50,10 +50,10 @@ Explain batches and repeated passes at a beginner level, how gradients guide upd
 ## 6. Review and approval
 - Teaching text: Draft for Pass 9 review.
 - Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 series label remains unconfirmed.
+- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
 
 ## 7. Production record
-Editorial draft only. Part 6 series label remains unconfirmed; no visual production.
+Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
