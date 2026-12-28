@@ -56,7 +56,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 - Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
 - Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
 - Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
-- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Passes 9–10 (FND-76–93) and the Part 6 overview/recap were author-approved after integrated review on 28 December 2026; see [the Part 6 integrated review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 11 has drafted FND-94–102 for author review. FND-103–110 remain to be authored.
+- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Passes 9–10 (FND-76–93) and the Part 6 overview/recap were author-approved after integrated review on 28 December 2026; see [the Part 6 integrated review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 11 (FND-94–102) is author-approved after integrated review on 28 December 2026; see [the Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 12 has drafted FND-103–110 for author review, preserved the approved FND-111 blueprint, prepared the Part 7 overview/recap as drafts, and completed VCA-04. FND-113–122 and FND-123–132 remain to be authored.
 - FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
 - Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
 - The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
@@ -76,8 +76,8 @@ If the image service/account is unavailable or rate-limited, record the deferred
 | **8 — Part 5B and closure** | FND-68–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Complete — author-approved; Part 5 series label confirmed — see [Pass 8 record](pilot/PASS_8_PART_5B_COMPLETION.md) |
 | **9 — Part 6A** | FND-76–84 | Topic blueprints and visual briefs | Complete — author-approved after integrated Part 6 review — see [Pass 9 record](pilot/PASS_9_PART_6A_COMPLETION.md) |
 | **10 — Part 6B and closure** | FND-85–93 | Topic blueprints; ML lifecycle review, overview and recap | Complete — author-approved after integrated Part 6 review — see [Pass 10 record](pilot/PASS_10_PART_6B_COMPLETION.md) |
-| **11 — Part 7A** | FND-94–102 | Topic blueprints and visual briefs | Drafts prepared 28 Dec 2026 — author review pending; see [Pass 11 record](pilot/PASS_11_PART_7A_COMPLETION.md) |
-| **12 — Part 7B and closure** | FND-103–111 | New blueprints plus integration of approved FND-111; overview and recap | Pending |
+| **11 — Part 7A** | FND-94–102 | Topic blueprints and visual briefs | Complete — author-approved after integrated review on 28 Dec 2026; see [Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md) |
+| **12 — Part 7B and closure** | FND-103–111 | FND-103–110 blueprints; preserve approved FND-111; Part 7 overview/recap | Drafts prepared 28 Dec 2026 — author review pending; VCA-04 complete |
 | **13 — Part 8 completion** | FND-112–122 | Preserve/integrate approved FND-112; author FND-113–122; overview and recap | Pending |
 | **14 — Part 9 completion** | FND-123–132 | Topic blueprints; trust/governance coherence review, overview and recap | Pending |
 | **15 — Book-wide integration** | All nine Parts and all 132 concepts | Full learning-journey audit, all 18 Part pages, editorial and visual-readiness review | Pending |
@@ -137,12 +137,10 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-1. Review FND-94–102 as one connected Part 7A sequence, checking the boundaries between neural networks, tokens, language modelling, attention, transformers, model categories, pre-training, adaptation and context.
-2. After Pass 11 acceptance, proceed to Pass 12 — Part 7B (FND-103–111), integrating the already approved FND-111 blueprint and protecting its boundaries with FND-93, FND-109 and FND-110.
-3. Complete the Part 7 overview and recap after FND-103–111 are reviewed; then run VCA-04 across Parts 1–7.
+1. Review Pass 12 FND-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of FND-111.
+2. After Pass 12 acceptance, proceed to Pass 13 — Part 8 (FND-112–122), integrating the already approved FND-112 blueprint and authoring FND-113–122.
+3. Complete the Part 8 overview and recap after its concept sequence is reviewed. VCA-04 is complete; VCA-05 follows Pass 14.
 4. Resume FND-54/FND-64 image revisions when the separate image-generation account is available; FND-44 refinement remains optional. See the [RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
-
-**Governing principle:** build a complete, coherent body of knowledge; test the visual translation periodically; scale production only after the system has demonstrated that it works.
 
 
 ## 9. Whole-book page production is part of every pass
@@ -168,16 +166,16 @@ Page elements may be drafted earlier when dependencies are stable, but final app
 
 ## 10. Recurring Vision & Coherence Audit
 
-A separate, intermittent audit is now a required cross-cutting control. It does not replace, renumber or delay the content passes. It checks the actual repository and the developing book against the enduring vision and principles recorded in PROJECT_BIBLE.md and BOOK_PAGE_PRODUCTION_SYSTEM.md.
+A separate, intermittent audit checks the complete developing book against the enduring vision in the Project Bible. It complements content passes and does not replace or delay them.
 
-The core test is **simplicity with sufficient depth**: remove unnecessary complexity, but retain the explanation, examples, distinctions, visual detail and qualifications needed for accurate beginner understanding. In particular, verify that each visual note makes its central mental model clear and its companion page deepens rather than duplicates it.
+The core test is **simplicity with sufficient depth**: remove unnecessary complexity while retaining the explanation, examples, distinctions, visual detail and qualifications required for accurate beginner understanding. Check each visual note and companion explanation as one learning unit.
 
 Audit cadence:
 - **VCA-01:** after Pass 3 — completed; see [Vision & Coherence Audit 01](pilot/VISION_COHERENCE_AUDIT_01.md).
 - **VCA-02:** after Pass 6 — completed; see [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md).
-- **VCA-03:** after Pass 9 — completed; see [VISION_COHERENCE_AUDIT_03.md](pilot/VISION_COHERENCE_AUDIT_03.md).
-- **VCA-04:** after Pass 12 — Parts 1–7 and the cumulative repository, including generative-AI concept boundaries.
+- **VCA-03:** after Pass 9 — completed; see [Vision & Coherence Audit 03](pilot/VISION_COHERENCE_AUDIT_03.md).
+- **VCA-04:** after Pass 12 — completed; Parts 1–7 and cumulative repository reviewed; see [Vision & Coherence Audit 04](pilot/VISION_COHERENCE_AUDIT_04.md).
 - **VCA-05:** after Pass 14 — all nine Parts before final integration.
-- **Pass 15:** full book-wide integration and publication-readiness audit, informed by all prior checkpoints.
+- **Pass 15:** full book-wide integration and publication-readiness audit, informed by prior checkpoints.
 
-Trigger an additional audit after a major architecture, identity, publishing-format or production-workflow change. Keep audits evidence-led; record alignment, issues, changes, unchanged decisions and unresolved work. Do not create process for its own sake.
+Trigger another audit only after a material architecture, identity, publishing-format or production-workflow change. Record evidence, findings, changes, unchanged decisions and unresolved items. Do not create process for its own sake.

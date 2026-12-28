@@ -11,7 +11,7 @@
 - **Teaching shape:** Foundational / system.
 - **Why this concept needs its own page:** Attention is a mechanism, not a complete model architecture. Readers need to understand how transformer models organise attention and other computations into a network that processes sequences.
 - **Central idea:** A transformer is a neural-network architecture that builds sequence representations using attention together with feed-forward transformations and supporting mechanisms.
-- **Beginner-friendly explanation:** A **transformer** is a neural-network architecture designed to process sequences using attention as a central mechanism. It represents the input as a sequence of elements, lets positions exchange information through self-attention, and transforms those representations through feed-forward layers. These components are arranged in repeated blocks so the model can build increasingly rich representations.
+- **Beginner-friendly explanation:** A **transformer** is a neural-network architecture designed to process sequences using attention as a central mechanism. It represents the input as a sequence of elements, lets each position use information from other positions according to the model's attention pattern, and transforms those representations through feed-forward layers. These components are arranged in repeated blocks so the model can build increasingly rich representations.
 
 Common transformer designs also use residual connections and normalisation to support the flow and training of information through the network. The architecture must represent sequence order as well as content; the different ways models provide positional information are treated in FND-102. Transformer designs can be arranged in different ways depending on whether a model is mainly interpreting input, generating output or doing both.
 - **Why it matters:** Transformer architectures made it practical to train powerful models on large sequence datasets and are used in many language and multimodal systems. They provide the architectural foundation for many modern generative models.
@@ -50,12 +50,12 @@ Common transformer designs also use residual connections and normalisation to su
 Explain the roles of attention, feed-forward layers, residual connections and normalisation at a beginner level. Introduce encoder-style, decoder-style and encoder–decoder arrangements only as needed to show that transformer configurations differ. Link FND-94, FND-97, FND-99 and FND-102.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

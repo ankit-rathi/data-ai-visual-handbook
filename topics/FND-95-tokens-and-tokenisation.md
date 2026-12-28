@@ -50,12 +50,12 @@ Different models can use different tokenizers and vocabularies, so the same sent
 Explain vocabularies, token IDs, subword units, why rare or multilingual text can use more tokens, and why token counts influence context capacity and usage. Briefly note that multimodal models may have modality-specific representations. Link FND-09, FND-94, FND-96 and FND-102.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

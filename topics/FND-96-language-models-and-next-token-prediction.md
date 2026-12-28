@@ -50,12 +50,12 @@ For example, after “Please close the…”, several next tokens may be plausib
 Explain probability over candidate tokens, autoregressive conditioning, why the context changes after each generated token and how generation differs from a fixed lookup. Briefly distinguish prediction from sampling/decoding, which is developed in FND-104. Link FND-95, FND-97, FND-100 and FND-104.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

@@ -13,7 +13,7 @@
 - **Central idea:** “Foundation model” describes a broad model role and training pattern; “large language model” describes a model focused on language; “multimodal model” describes a model that works across more than one modality. These categories can overlap.
 - **Beginner-friendly explanation:** A **foundation model** is a model trained on broad data at scale so that it can serve as a starting point for many later tasks or applications. It may be adapted through prompting, fine-tuning or other methods. The term is widely used but does not have one universally fixed technical definition.
 
-A **large language model (LLM)** is a language-focused model with a large learned capacity, commonly trained to process or generate text. A **multimodal model** can work with more than one type of information, such as text and images, or text and audio. It may accept multiple modalities as input, generate more than one kind of output, or connect information across them.
+A **large language model (LLM)** is a language-focused model with substantial learned capacity, commonly trained to process or generate text. “Large” is a broad term; there is no single universal size threshold that defines it. A **multimodal model** can work with more than one type of information, such as text and images, or text and audio. It may accept multiple modalities as input, generate more than one kind of output, or connect information across them.
 
 These labels describe different aspects of a model. A language model can be a foundation model; a foundation model can be multimodal; and a multimodal model may also have language capabilities. They are overlapping categories, not three mutually exclusive boxes.
 - **Why it matters:** These terms help readers understand what a model is designed to work with and how broadly it may be adapted. They also prevent confusion between a model's architecture, the data it was trained on and the tasks it can support.
@@ -52,12 +52,12 @@ These labels describe different aspects of a model. A language model can be a fo
 Explain the idea of broad pre-training and adaptation, give examples of text-only and multimodal inputs/outputs, and discuss why capability needs task-specific evaluation. Clarify that terminology is evolving and no single model label guarantees performance. Link FND-96, FND-98, FND-100, FND-101 and FND-109.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

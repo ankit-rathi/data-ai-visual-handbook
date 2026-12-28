@@ -50,12 +50,12 @@ A sequence model also needs information about **position**. The same words in a 
 Explain token budgeting with a simple example, why long conversations may need selection or summarisation, how positional information helps models distinguish order and why context windows differ from persistent application memory. Link FND-95, FND-97, FND-98, FND-103, FND-107 and FND-117.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

@@ -50,12 +50,12 @@ A **sequence** is data in which order matters. Examples include words in a sente
 Explain a simple artificial neuron as a weighted combination followed by a transformation, the role of layers and non-linearity, and why ordered examples differ from unordered collections. Mention that different sequence architectures preserve or combine context in different ways. Link FND-76, FND-82, FND-83, FND-95 and FND-98.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against the canonical Part 6 → Part 7 hand-off; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

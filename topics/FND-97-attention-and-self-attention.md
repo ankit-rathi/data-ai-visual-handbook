@@ -13,7 +13,7 @@
 - **Central idea:** Attention lets a model weigh information from different positions when building a representation; self-attention does this by relating positions within the same sequence.
 - **Beginner-friendly explanation:** In a sequence, not every other element is equally useful for interpreting a particular element. An **attention mechanism** lets a model calculate how strongly information from different positions should contribute to a current representation. The model creates a set of scores based on learned relationships, turns them into weights and combines information accordingly.
 
-In **self-attention**, the positions being related belong to the same sequence. For example, in “The dog chased the ball across the yard. It rolled under the bench”, a model may need to connect “It” with “the ball” to build a useful representation. Self-attention allows each position to draw information from other positions in the sequence, based on the learned compatibility between them.
+In **self-attention**, the positions being related belong to the same sequence. For example, in “The dog chased the ball across the yard. It rolled under the bench”, a model may need to connect “It” with “the ball” to build a useful representation. Each position can combine information from other positions that its attention pattern permits, based on learned relationships. In a left-to-right language model, a position cannot use future tokens when predicting the next one.
 - **Why it matters:** Attention helps models connect information that may be separated in a sequence, rather than relying only on a simple left-to-right transfer from one element to the next. It is a central building block of transformer architectures.
 - **Example:** In “Aisha borrowed the novel from the library. She returned it the next day”, interpreting “it” depends on connecting it to “the novel”. Self-attention lets a representation at one position incorporate information from other positions that may help interpret the sequence.
 - **Limits / common confusion:** Attention weights are internal computational signals, not reliable explanations of a model's reasoning. High attention to a word does not prove that the word caused an output or fully determined it. Attention also does not guarantee correct reasoning or remove context limits.
@@ -36,13 +36,13 @@ In **self-attention**, the positions being related belong to the same sequence. 
 - **Architecture decision:** Keep as-is.
 
 ## 4. Visual brief
-- **Central mental model:** A selected token position gathers weighted information from other positions in the same sequence to build a context-aware representation.
-- **Main visual:** A short sentence represented as token positions, with one target position connected to several other positions by lines of different visual emphasis. Show that the target representation combines information from the sequence; keep the weights qualitative, not pseudo-precise.
+- **Central mental model:** A selected token position gathers weighted information from permitted positions in the same sequence to build a context-aware representation.
+- **Main visual:** A short sentence represented as token positions, with one target position connected to several other positions by lines of different visual emphasis. Show that the target representation combines information from permitted positions; for a left-to-right language model, do not draw connections from future tokens. Keep weights qualitative, not pseudo-precise.
 - **Reading path:** Token sequence → focus on one position → connect to relevant positions → weighted information combined → updated representation.
 - **Essential labels:** SEQUENCE; POSITION; SELF-ATTENTION; WEIGHTED INFORMATION; CONTEXT-AWARE REPRESENTATION.
 - **Takeaway:** Self-attention lets sequence positions use information from one another.
-- **Must show:** Relationships are computed within the same sequence and depend on context.
-- **Must not imply:** Attention is conscious focus; the strongest weight is a complete explanation; attention guarantees truth or causal understanding.
+- **Must show:** Relationships are computed within the same sequence and depend on context; the model's attention pattern determines which positions are accessible.
+- **Must not imply:** Attention is conscious focus; all positions can always attend to every other position; the strongest weight is a complete explanation; attention guarantees truth or causal understanding.
 - **Omit:** Q/K/V equations, multi-head diagrams, transformer stacks and heatmap dashboards.
 - **Density intention:** One short sequence and a few clear connections; avoid a dense all-to-all web.
 
@@ -50,12 +50,12 @@ In **self-attention**, the positions being related belong to the same sequence. 
 Explain queries, keys and values with a simple analogy if useful, how compatibility scores become weights, and why multiple positions can contribute to a representation. Qualify what attention weights can and cannot tell us. Link FND-94, FND-96, FND-98 and FND-127.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 11 author review.
-- Architecture and boundary review: Reviewed against adjacent concepts; integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved following integrated Pass 11 review — 28 December 2026.
+- Architecture and boundary review: Reviewed — integrated Pass 11 review complete; canonical architecture retained.
+- Visual brief: Author-approved for editorial direction; image-generation release remains separately gated.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • FND-XX`. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved following the integrated Pass 11 review. No image has been generated and no image-generation authorisation is implied.

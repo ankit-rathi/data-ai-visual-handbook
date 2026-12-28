@@ -45,7 +45,7 @@ The following files reserve their positions in the reading sequence. They are no
 
 ## Current development
 
-As of 28 December 2026, Passes 1–10 are author-approved. Pass 11 (FND-94–102, Part 7A) is prepared and awaiting author review. The next editorial step is Pass 12 (FND-103–111), followed by the Part 7 overview and recap and VCA-04. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
+As of 28 December 2026, Passes 1–11 are author-approved. Pass 12 (FND-103–110, with previously approved FND-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
 
 Book-wide visual production has **not** been released. The targeted FND-54 and FND-64 image corrections, and the optional FND-44 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 

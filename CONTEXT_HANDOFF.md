@@ -46,12 +46,12 @@ This file is a concise operating handoff, not a second learning map or status da
 The following is a dated snapshot. For any later changes, the Roadmap and current files take precedence.
 
 - **Architecture:** 132 candidate concepts across nine Parts.
-- **Topic blueprints:** 104 exist for FND-01–102, FND-111 and FND-112. FND-103–110 and FND-113–132 remain to be authored.
-- **Editorial approval:** Passes 1–10 are author-approved. Pass 11 (FND-94–102) is drafted and awaiting author review. Pass 12 covers FND-103–111 and must integrate the already approved FND-111 blueprint without weakening its status.
-- **Part pages:** Parts 1–6 overview/recap pairs are author-approved. Parts 7–9 remain to be completed.
+- **Topic blueprints:** 112 exist for FND-01–112. FND-113–132 remain to be authored.
+- **Editorial approval:** Passes 1–11 are author-approved. Pass 12 has FND-103–110 drafts awaiting author review and integrates the previously approved FND-111 without changing its status.
+- **Part pages:** Parts 1–6 overview/recap pairs are author-approved. Part 7 overview/recap are drafts awaiting review; Parts 8–9 remain to be completed.
 - **Reader pages:** 23 Markdown files exist: 14 published pages and nine editorial placeholders (FND-09–17).
 - **Visual production:** Book-wide production release remains pending. FND-54 v02 and FND-64 v02 are required corrections; FND-44 v02 is optional. Preserve the uploaded v01 images.
 
 ## Next editorial checkpoint
 
-Review Pass 11 (FND-94–102) as one connected Part 7A learning sequence. Once accepted, proceed to Pass 12 (FND-103–111), complete the Part 7 overview and recap, and run VCA-04 across Parts 1–7. The [Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) contains the detailed acceptance and sequencing requirements.
+Review Pass 12 (FND-103–110) together with the Part 7 overview and recap. FND-111 is already approved and must remain so. VCA-04 across Parts 1–7 is complete. Once Pass 12 is accepted, proceed to Pass 13 (FND-112–122), preserving the previously approved FND-112 blueprint. The [Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) contains the detailed acceptance and sequencing requirements.
