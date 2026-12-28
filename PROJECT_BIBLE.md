@@ -186,7 +186,7 @@ AI can help research, explain, challenge and illustrate. The author decides what
 ## Format and file naming
 The working digital format is one 16:9 landscape PNG per page.
 
-A manually uploaded PNG in `assets/` using the correct topic filename is, by definition, author-approved.
+A manually uploaded PNG in `assets/` using the correct topic filename is treated as author-approved **when the visible content actually matches that topic**. Filename and upload convention do not override a demonstrable wrong-topic, corrupted or mismatched image. If an integrity check finds such a mismatch, preserve the original file unchanged for traceability, exclude it from the reader page, mark the affected page as publication-blocked, and record the correction needed. Do not delete or overwrite the mismatched file.
 
 Reader-facing Markdown pages use the architecture's three-digit position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the exact `FND-XX` identifier. Do not use an unnumbered `pages/[slug].md` path. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
 `<topic-slug>-v01.png`
