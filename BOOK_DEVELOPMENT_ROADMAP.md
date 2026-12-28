@@ -210,8 +210,9 @@ The readiness programme runs alongside the historical editorial authoring passes
 
 - **Pass 0 — Repository and Production Baseline:** complete; see [Pass 0 record](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
 - **Pass 1 — Editorial Architecture Audit:** complete; nine-Part, 132-concept architecture retained; two documentation clarifications integrated. See [Pass 1 record](pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md).
-- **Pass 2 — Concept-Level Teaching Quality Audit:** next. Inspect existing topic blueprints in coherent batches for first-principles accuracy, beginner comprehension, depth, examples, limitations, prerequisites and boundaries. Apply the same standard to future FND-113–132 drafts as they are authored.
-- **Pass 3 — Visual Independence and Storytelling Audit:** planned.
+- **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of all 112 existing blueprints. Scope and limits are explicit; no blanket sentence-level technical approval or new author approvals were inferred. See [Pass 2 record](pilot/READINESS_PASS_2_TEACHING_QUALITY_AUDIT.md).
+- **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of FND-01–112; see the linked record. Detailed sentence-level technical/source checks remain in the relevant later audits.
+- **Pass 3 — Visual Independence and Storytelling Audit:** next. Audit what each visual note must teach independently and what the companion text should add.
 - **Pass 4 — Visual Identity and Production Pilot:** planned.
 - **Passes 5–7 — Controlled visual production by Part groups:** planned and separately gated by author approval.
 - **Pass 8 — Companion-text alignment:** planned.
