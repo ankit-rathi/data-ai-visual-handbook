@@ -2,7 +2,7 @@
 
 **Date:** 28 December 2026  
 **Status:** Author-approved on 28 December 2026 after integrated review with Pass 9.  
-**Scope:** FND-85–93, plus draft Part 6 overview and recap.  
+**Scope:** FND-85–93, plus the Part 6 overview and recap (both author-approved after integrated review).  
 **Architecture:** Canonical order and IDs preserved.  
 **Series label:** Author-confirmed as `MACHINE LEARNING • FND-XX`.
 
@@ -20,9 +20,9 @@
 | [FND-92 — Model Evaluation and Calibration](../topics/FND-92-model-evaluation-and-calibration.md) | Connect task-aligned performance measures with the reliability of predicted probabilities. |
 | [FND-93 — Model Deployment and Monitoring](../topics/FND-93-model-deployment-and-monitoring.md) | Explain production use, service versus model monitoring, feedback and controlled updates. |
 
-Part-level reader drafts:
-- [Part 6 overview](../parts/part-06-overview.md) — draft.
-- [Part 6 recap](../parts/part-06-recap.md) — draft, to be reviewed after the concept sequence is accepted.
+Part-level reader pages:
+- [Part 6 overview](../parts/part-06-overview.md) — author-approved 28 December 2026.
+- [Part 6 recap](../parts/part-06-recap.md) — author-approved 28 December 2026.
 
 No concept images or published concept reader pages were created in this pass.
 
@@ -55,14 +55,12 @@ No concept images or published concept reader pages were created in this pass.
 
 ## 4. Part 6 synthesis
 
-The overview and recap drafts treat Part 6 as an end-to-end learning journey: frame a task, prepare valid examples, choose a learning approach, train and assess a model, understand failure modes, select suitable evaluation, deploy and monitor. They avoid turning the Part into a catalogue of algorithms or repeating the Part 7 neural-network lessons.
-
-The Part 6 overview/recap remain drafts because Part 9's FND-76–83 sequence has not yet received its author checkpoint. Reconcile both Part 6 drafts after the upstream and current concept batches are reviewed.
+The Part 6 overview and recap treat the Part as an end-to-end learning journey: frame a task, prepare valid examples, choose a learning approach, train and assess a model, understand failure modes, select suitable evaluation, deploy and monitor. They avoid turning the Part into a catalogue of algorithms or repeating the Part 7 neural-network lessons. Both pages were reviewed against the complete FND-76–93 sequence and author-approved on 28 December 2026.
 
 ## 5. Vision, accuracy and framework integration
 
 - First-principles explanations, one primary teaching responsibility, explicit boundaries and concept-led visual direction have been maintained.
-- The confirmed Part 6 series label has been propagated to FND-76–83; this corrects stale “label unconfirmed” statements without changing their draft or approval status.
+- The confirmed Part 6 series label has been propagated to FND-76–83; all FND-76–93 topic headers now use the canonical label and their teaching texts/visual briefs are author-approved.
 - The visual-note RCA from the three uploaded evaluation images is recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Its minimal semantic-fidelity control has been added to the Project Bible, reusable prompt and Visual Production Plan.
 - Deferred image rework for FND-54 and FND-64, optional FND-44 refinement, and shared-identity comparison remain tracked separately. Image generation availability does not block Pass 10 or later editorial work.
 
@@ -71,9 +69,9 @@ The Part 6 overview/recap remain drafts because Part 9's FND-76–83 sequence ha
 - FND-85–93 teaching text: Author-approved.
 - FND-85–93 visual briefs: Author-approved.
 - Part 6 overview and recap: Author-approved.
-- Images: Not generated.
-- Published reader pages: Not created.
-- Part 6 as a whole: Not yet editorially closed.
+- Images for FND-76–93: Not generated in Passes 9–10.
+- Published reader pages for FND-76–93: Not created.
+- Part 6 editorial sequence: Complete and author-approved; the visual-production release remains separate.
 
 **Upstream dependency note:** Pass 9 still awaits author review of FND-76–83. FND-84 is individually author-approved, but that does not approve the complete Pass 9 batch. Pass 10 has been prepared against the current Pass 9 drafts at the author's instruction; final Part 6 integration and closure must reconcile any changes made when Pass 9 is reviewed.
 
