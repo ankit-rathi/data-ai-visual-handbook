@@ -5,6 +5,8 @@
 **Status:** Active editorial roadmap — updated 28 December 2026  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
+This is the single current source for editorial progress, next actions and the Vision & Coherence Audit schedule. Pass records preserve decisions and evidence; they do not replace this live roadmap.
+
 ## 1. Development principle
 
 The remaining work is divided into coherent editorial passes. The main production stream is intellectual: establish what each concept teaches, why it belongs, how it depends on neighbouring concepts, and what it deliberately leaves for later. Visual production is a separate validation stream that periodically tests whether the approved intellectual content can be translated into clear, coherent visual notes.
@@ -164,7 +166,7 @@ Page elements may be drafted earlier when dependencies are stable, but final app
 7. Run a page-by-page editorial, visual, navigation, technical and proof audit; verify final print/digital exports against actual production specifications.
 
 
-## 6. Recurring Vision & Coherence Audit
+## 10. Recurring Vision & Coherence Audit
 
 A separate, intermittent audit is now a required cross-cutting control. It does not replace, renumber or delay the content passes. It checks the actual repository and the developing book against the enduring vision and principles recorded in PROJECT_BIBLE.md and BOOK_PAGE_PRODUCTION_SYSTEM.md.
 
@@ -174,8 +176,7 @@ Audit cadence:
 - **VCA-01:** after Pass 3 — completed; see [Vision & Coherence Audit 01](pilot/VISION_COHERENCE_AUDIT_01.md).
 - **VCA-02:** after Pass 6 — completed; see [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md).
 - **VCA-03:** after Pass 9 — completed; see [VISION_COHERENCE_AUDIT_03.md](pilot/VISION_COHERENCE_AUDIT_03.md).
-- **VCA-04:** after Pass 12 — Parts 1–7 and cumulative repository.
-- **VCA-04:** after Pass 12 — Parts 1–7, including AI concept boundaries.
+- **VCA-04:** after Pass 12 — Parts 1–7 and the cumulative repository, including generative-AI concept boundaries.
 - **VCA-05:** after Pass 14 — all nine Parts before final integration.
 - **Pass 15:** full book-wide integration and publication-readiness audit, informed by all prior checkpoints.
 

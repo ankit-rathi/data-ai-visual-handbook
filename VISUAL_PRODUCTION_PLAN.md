@@ -115,7 +115,7 @@ The following set is recommended because all three topics have author-approved t
 | **FND-19 — Data Structures** | Abstract/relational comparison | Tests whether an abstract concept can be made concrete without a catalogue or code tutorial |
 | **FND-111 — Deploying and Operating Generative AI Systems** | Generative-AI system lifecycle; Part 7 identity | Tests a system lifecycle and a different confirmed part-series label |
 
-This is a **proposed evaluation set**, not a claim that the author has already released image generation. Confirm the set and authorise the evaluation run before generating. If a candidate's approval status or series label changes, re-check it against the current blueprint first.
+This was a **proposed evaluation set**, not an author-authorised image-generation release. An FND-111 evaluation candidate has since been generated and seen; it is not approved artwork. Do not regenerate it merely to complete a three-image set. FND-19 has not yet been generated. Recheck current eligibility and obtain explicit author release before any further evaluation generation.
 
 #### Evaluation sequence
 
@@ -191,65 +191,15 @@ This production-method update does not:
 - Introduce rigid page layouts, fixed word counts, fixed annotation counts or visual-density quotas.
 - Authorise image generation before the production gates pass.
 
-The teaching texts and visual briefs for FND-18, FND-111 and FND-112 remain approved, as do the approved images already published for FND-18 and FND-112. FND-111 has no approved image yet. Topic-level editorial approval and existing approved artwork do not release book-wide production. Passes 7 and 8 have since completed the Part 2 and Part 3 editorial batches; the next sequential editorial work begins with FND-44. Evaluation-pilot work is a separate learning loop and does not pause editorial authoring or release book-wide production.
+Preserve all author-approved images and earlier versions. FND-54 v02 (operational signals versus lineage/dependency context) and FND-64 v02 (gradient versus descent direction) are required targeted corrections; FND-44 v02 remains optional. The current status of these items is recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). FND-74 and FND-84 from the earlier five-topic evaluation set have not yet been generated. These image tasks do not block editorial work or release book-wide production.
 
-## Immediate next work
+## Relationship to the other project documents
 
-1. Complete Pass 2 of the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md): review FND-01–12, resolve FND-09–12 with the author, and finalise Part 1's overview and recap after approval.
-2. Write Part 2 and Part 3 overview and recap pages from their already approved teaching sequences.
-3. Continue sequential blueprint authoring with Part 4, beginning at FND-44.
-4. At suitable pass boundaries, randomly sample one or two eligible topics for evaluation images and review them against the shared quality gates.
-5. Keep the editorial and evaluation tracks parallel. Do not release book-wide production until the separate production gates pass.
+This plan governs **visual-note evaluation and production only**.
 
-**The governing principle:** do the inexpensive thinking, writing and sequence review first; use occasional visual samples to test the framework while the book is being developed.
+- Use the [Project Bible](PROJECT_BIBLE.md) for enduring teaching principles and shared visual identity.
+- Use the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for editorial passes, Part-page timing, current progress and recurring audits.
+- Use the [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md) for the canonical learning sequence and concept boundaries.
+- Use the [Book-Wide Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) and [Book Page Register](book-pages/README.md) for covers and other non-concept publication pages.
 
-## Part-level overview and recap pages
-
-Every Part will have one opening overview and one closing recap. These are separate reader-facing learning pages, not additional concepts or concept visual notes. Their purpose, templates and status are defined in `PROJECT_BIBLE.md` and tracked in `parts/README.md`.
-
-The overview is drafted once the Part's scope and sequence are stable. The recap is written after the Part's teaching content has passed its cross-topic review. Neither should be treated as final while relevant teaching content remains unapproved.
-
-## Interleaved visual evaluation sampling
-
-The author has requested one or two randomly selected evaluation images between suitable editorial passes. Follow the eligibility rules and quality gates in [the Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). Random selection is made only from topics with author-approved teaching text, an author-approved visual brief and a confirmed series label. It never overrides those gates.
-
-Evaluation candidates remain outside `assets/` until the author accepts and uploads a correctly named PNG. Existing approved images are never regenerated just to fill a sample. This sampling cadence tests the framework during editorial development; it does not freeze the identity or release book-wide production.
-
-## Sequential editorial batch sizing and review cadence
-
-The editorial pipeline should also be batched deliberately. Do not attempt to draft all 132 concepts in one uninterrupted pass: the risk of hidden overlap, terminology drift and weak hand-offs grows when the review window becomes too large.
-
-Use a **coherent batch of approximately 6–10 consecutive concepts**, preferably finishing a complete Part or a natural sub-section. The batch size is a planning range, not a quota. Reduce it when concepts are unusually dense or interdependent; expand it only when the topics form a tightly connected unit and quality remains reviewable.
-
-For each batch:
-1. Fetch the current architecture, relevant neighbouring blueprints and canonical templates before drafting.
-2. Draft the teaching text for the whole batch before treating any individual visual brief as final.
-3. Check the batch internally and against the preceding/following concepts for duplication, missing prerequisites, premature teaching and terminology consistency.
-4. Prepare a complete concept-specific visual brief for every drafted concept, grounded in its teaching text.
-5. Review the visual briefs together for composition variety and shared identity; do not make every topic use the same metaphor or layout.
-6. Record unresolved questions and any proposed architecture changes separately. Do not silently change the canonical TOC.
-7. Present the entire batch for author review. Until reviewed, mark teaching and visual briefs as drafts; do not create approval claims or generate images.
-8. Apply the author's feedback at the narrowest correct scope and re-check the entire batch after changes.
-
-### Current editorial batch — Part 2 completion
-
-Pass 7 prepares FND-19 through FND-26 as one coherent batch, closing Part 2. Its review record is [PASS_7_PART_2_COMPLETION.md](pilot/PASS_7_PART_2_COMPLETION.md).
-
-Pass 7's integrated review of FND-19–FND-26 is complete; all eight teaching texts and visual briefs are author-approved. Pass 8 integrated review and the final all-17-topic coherence review of Part 3, FND-27–FND-43, are complete; Part 3 is editorially closed. The next editorial sequence is Part 4, beginning at FND-44. Continue the editorial-first workflow and run isolated visual evaluation pilots in parallel. Do not block teaching and visual-brief authoring on image generation; do not confuse topic-level pilot approval with book-wide production release.
-
-
-
-## Whole-publication page production
-
-This plan applies beyond concept illustrations. Every reader-facing page and designed publication surface must be registered and pass the relevant stages of the [Book-Wide Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md). Concept pages continue to use teaching blueprints, visual briefs, visual identity and the existing illustration gates. Non-concept pages use fit-for-purpose content blueprints and visual/layout briefs.
-
-For every page family, the production record must cover purpose, content, dependencies, visual hierarchy/layout, identity treatment, technical requirements, approval and proof status. Cover/spine/back-cover work additionally requires verified publication metadata and actual print specifications. Preface, book overview and how-to-use pages must be checked against the book that is actually being produced. The publication TOC and whole-book concluding recap remain provisional until the complete page inventory and content are stable.
-
-The existing visual-note pilot and production-release gates remain in force for concept artwork. They do not automatically authorise cover or other publication design. Each page family has its own readiness and proof requirements; no print-ready claim is made before final publisher specifications and proof review.
-
-
-## Simplicity and recurring vision audit
-
-Visual validation must test **simplicity with sufficient depth**, not minimalism for its own sake. A beginner should recognise the central mental model quickly, but no essential relationship, step, example or qualification may be removed merely to make the image sparse. Check the visual note and companion explanation as one learning unit: the note introduces the core idea; the companion page deepens it without repeating the image or leaving necessary nuance unexplained.
-
-At the recurring Vision & Coherence Audit checkpoints in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md), inspect the actual repository and the book's visual/editorial system for unnecessary complexity, concept duplication, visual monotony, identity drift, unclear page boundaries, stale statuses and competing sources of truth. The first audit is [VCA-01](pilot/VISION_COHERENCE_AUDIT_01.md). Audit findings must be evidence-led; do not change a global standard based on a single stylistic preference or add process without a quality benefit.
+Do not duplicate editorial scheduling or publication-page governance here. Keep this plan focused on image modes, eligibility, visual fidelity, quality gates, versioning and production release.

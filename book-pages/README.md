@@ -38,8 +38,8 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 
 | Page family | Inventory source | Current status |
 |---|---|---|
-| Part overview and recap pages | [parts/README.md](../parts/README.md) | Part 1 and Part 2 author-approved; Part 3 overview/recap drafts prepared; remaining Parts planned. |
-| Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | In progress; 132 concepts in architecture, not all blueprints/pages complete. |
+| Part overview and recap pages | [parts/README.md](../parts/README.md) | Parts 1–6 overview/recap pairs are author-approved (12 pages present); Parts 7–9 are planned. |
+| Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | The architecture contains 132 candidate concepts; 104 teaching blueprints currently exist. Reader-page publication is in progress. |
 | Section dividers / transitions | To be identified only if needed | Not yet justified; no filler pages planned. |
 
 ## Back matter
@@ -59,4 +59,4 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 - No final page count or pagination is fixed yet.
 - Optional elements must be explicitly included or marked omitted with rationale.
 - Final TOC, page numbers, cover/spine specifications and print metadata depend on final format and publisher inputs.
-- Next: maintain Part overview/recap completion within Passes 3–14; complete publication-level pages and full integration in Pass 15.
+- Current Part-page status is maintained in [parts/README.md](../parts/README.md). The [Book Development Roadmap](../BOOK_DEVELOPMENT_ROADMAP.md) governs when the remaining Part pages and full publication integration are completed.

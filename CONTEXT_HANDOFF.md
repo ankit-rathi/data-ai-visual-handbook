@@ -1,114 +1,57 @@
-# Project handoff
+# Working Context Handoff
 
-This repository is the working source of truth for **The Visual Handbook of Data & AI** by Ankit Rathi, under **From Data To Decisions**.
+**Project:** The Visual Handbook of Data & AI  
+**Author:** Ankit Rathi  
+**Last reconciled:** 28 December 2026
 
-## Read in this order
+This file is a concise operating handoff, not a second learning map or status dashboard. Use the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative current editorial state and next actions.
 
-1. [README.md](README.md) — project orientation and current published-page index.
-2. [KNOWLEDGE_ARCHITECTURE.md](KNOWLEDGE_ARCHITECTURE.md) — the only canonical Table of Contents and learning map.
-3. [PROJECT_BIBLE.md](PROJECT_BIBLE.md) — teaching principles and shared visual identity.
-4. [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md) — editorial/illustration tracks and book-wide release gates.
-5. The relevant approved or draft blueprint in `topics/`.
-6. [Reusable visual-note prompt](templates/VISUAL_NOTE_PROMPT.md), only when the relevant topic and production gates permit image work.
+## Read only what the task needs
 
-## Part-level pages and development cadence
+1. [README.md](README.md) — repository orientation and entry points.
+2. [KNOWLEDGE_ARCHITECTURE.md](KNOWLEDGE_ARCHITECTURE.md) — the sole canonical Table of Contents and learning sequence.
+3. [PROJECT_BIBLE.md](PROJECT_BIBLE.md) — enduring teaching principles and visual identity.
+4. [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md) — current editorial progress, passes and audit cadence.
+5. [VISUAL_PRODUCTION_PLAN.md](VISUAL_PRODUCTION_PLAN.md) — read when evaluating or creating visual-note images.
+6. The relevant topic blueprint, neighbouring concepts and reader page.
+7. The relevant template or [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) only when creating a publication page other than a concept page.
 
-- Every Part has an opening overview and a closing recap. These are separate from concept pages and do not receive FND IDs or concept PNGs.
-- Use `templates/PART_OVERVIEW_TEMPLATE.md` and `templates/PART_RECAP_TEMPLATE.md`; track progress in `parts/README.md`.
-- Follow [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md) for editorial passes and interleaved image evaluation.
-- At suitable pass boundaries, randomly sample one or two topics only from the author-approved evaluation pool. Never generate from unapproved teaching text, visual briefs or series labels.
-- Evaluation images remain outside `assets/` until the author accepts and uploads them.
+## Source-of-truth boundaries
 
-## Non-negotiable project rules
+- `KNOWLEDGE_ARCHITECTURE.md` owns the complete concept sequence, IDs, Part labels/titles and learning boundaries.
+- `topics/` owns each concept's teaching responsibility, examples, prerequisites, boundaries, visual brief and editorial status.
+- `PROJECT_BIBLE.md` owns enduring teaching and shared visual-identity principles.
+- `BOOK_DEVELOPMENT_ROADMAP.md` owns current editorial status, next passes and recurring vision audits.
+- `VISUAL_PRODUCTION_PLAN.md` owns image-generation modes, evaluation and book-wide visual-production gates.
+- `pages/` owns reader-facing concept pages; `assets/` owns author-approved images.
+- `parts/README.md` tracks Part overviews and recaps; `book-pages/README.md` tracks non-concept publication-page inventory.
+- `pilot/` preserves historical evidence and decisions. Consult a record when relevant; do not use old records as current instructions when a later canonical document supersedes them.
 
-- Preserve the nine-part learning architecture, exact topic IDs and canonical sequence unless a genuine learning problem justifies a documented change.
-- One worthwhile concept receives one concept-led 16:9 visual note and one companion reader page. The visual note teaches the central mental model; the companion page adds necessary explanation, nuance and qualifications.
-- `topics/` contains editorial blueprints; `pages/` contains reader-facing pages and clearly marked placeholders; `assets/` contains author-approved visual-note PNGs. Keep these responsibilities distinct.
-- Follow the Project Bible for the warm-paper, hand-drawn pencil/fineliner, restrained-pastel identity. Composition varies with the concept; do not force a template, quota or filler.
-- The approved topic blueprint is the source of truth for teaching scope, examples, boundaries and visual intent. Do not invent missing content.
-- A correctly named PNG manually uploaded to `assets/` is author-approved. Preserve earlier versions; never overwrite approved artwork.
-- Do not create a published reader page until its approved artwork is present. Existing editorial placeholders must remain clearly labelled as unpublished.
-- Keep `KNOWLEDGE_ARCHITECTURE.md` as the sole complete TOC. README is project orientation and a concise index of published pages.
-- Editorial authoring and isolated visual evaluation can proceed in parallel. Topic-level approval does not release book-wide image production; follow the gates in `VISUAL_PRODUCTION_PLAN.md`.
-- Commit directly to `main`. Fetch current content before editing and verify the resulting commit and branch head.
+## Non-negotiable working rules
 
-## Current repository snapshot
+- Preserve the first-principles learning journey and all necessary conceptual bridges. Simplicity is not permission to oversimplify.
+- One worthwhile concept has one clear teaching responsibility. Check prerequisites, neighbouring topics, boundaries and hand-offs before adding, splitting, merging or reordering concepts.
+- The visual note establishes the central mental model; its companion reader page adds necessary explanation, examples, qualifications and limits without redundant reteaching.
+- Do not impose fixed word counts, image density, annotation counts or layouts. Let the concept determine the space it needs.
+- The approved topic blueprint is the authority for teaching scope and visual intent. Resolve meaning-changing ambiguity in text before image generation.
+- Do not claim author approval without explicit approval. Drafts remain drafts.
+- A correctly named PNG manually uploaded to `assets/` is author-approved. Preserve every approved image and earlier version; never overwrite or regenerate an approved asset merely to fill a sample.
+- Do not publish a concept reader page until its approved image is present. Keep placeholders clearly marked as unpublished.
+- Topic-level approval and evaluation pilots do not release book-wide visual production.
+- Use the exact confirmed series label from the Project Bible. Part 9's label must not be invented.
+- Commit directly to `main`. Fetch the current file and branch head before editing; verify the final commit and the affected links afterwards.
 
-Pass 2 — Part 1 completion review has been accepted by the author. FND-09–12 are now author-approved for teaching text and visual briefs; image generation remains subject to the separate visual-validation cadence. Pass 3 — [Part 2 reader synthesis](pilot/PASS_3_PART_2_READER_SYNTHESIS.md) is author-approved. The forward-looking pass sequence is maintained in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
+## Current handoff snapshot
 
-The inventory below was refreshed from the current main-branch tree on 28 December 2026.
+The following is a dated snapshot. For any later changes, the Roadmap and current files take precedence.
 
-| Area | Current inventory |
-|---|---:|
-| Topic blueprints | 104 (FND-01–102, plus FND-111 and FND-112) |
-| Reader-page Markdown files | 23 |
-| Published reader pages | 14 |
-| Editorial placeholders | 9 (FND-09–17) |
-| Assets folder | 25 files: 24 PNGs, including the three newly uploaded FND-44/FND-54/FND-64 v01 evaluation images, earlier topic versions and a separate cover exploration, plus this index |
-| Core project documents | 8 (including the development roadmap and book-page production system) |
-| Book-page register | 1 |
-| Templates | 5 (including Part overview and recap templates) |
-| Part-level pages and index | 13 (Parts 1–6 overview/recap pairs plus index) |
-| Pilot/review records | 32 |
+- **Architecture:** 132 candidate concepts across nine Parts.
+- **Topic blueprints:** 104 exist for FND-01–102, FND-111 and FND-112. FND-103–110 and FND-113–132 remain to be authored.
+- **Editorial approval:** Passes 1–10 are author-approved. Pass 11 (FND-94–102) is drafted and awaiting author review. Pass 12 covers FND-103–111 and must integrate the already approved FND-111 blueprint without weakening its status.
+- **Part pages:** Parts 1–6 overview/recap pairs are author-approved. Parts 7–9 remain to be completed.
+- **Reader pages:** 23 Markdown files exist: 14 published pages and nine editorial placeholders (FND-09–17).
+- **Visual production:** Book-wide production release remains pending. FND-54 v02 and FND-64 v02 are required corrections; FND-44 v02 is optional. Preserve the uploaded v01 images.
 
-The architecture contains **132 candidate concepts**. The current topic-blueprint set is not yet complete: FND-01–102, FND-111 and FND-112 have blueprints. Passes 9–10 (FND-76–93) and the Part 6 overview/recap are author-approved following integrated review on 28 December 2026. Pass 11 FND-94–102 is drafted and awaits author review. FND-103–110 and FND-113–132 remain to be authored. Do not mistake the 132-concept architecture for 132 completed blueprints or pages.
+## Next editorial checkpoint
 
-### Published reader pages and selected artwork
-
-- FND-01 — Reality, Events and Observations: `reality-events-and-observations-v03.png`
-- FND-02 — Observation and Measurement: `observation-and-measurement-v01.png`
-- FND-03 — Entities, Attributes and Relationships: `entities-attributes-and-relationships-v02.png`
-- FND-04 — Data: `data-v01.png`
-- FND-05 — Information: `information-v02.png`
-- FND-06 — Context and Meaning: `context-and-meaning-v02.png`
-- FND-07 — Knowledge: `knowledge-v02.png`
-- FND-08 — Data Types, Values and Units: `data-types-values-and-units-v02.png`
-- FND-18 — Algorithms: `algorithms-v01.png`
-- FND-25 — Containers and Serverless Computing: `containers-and-serverless-computing-v01.png`
-- FND-28 — Databases and Database Management Systems: `databases-and-database-management-systems-v01.png`
-- FND-37 — Streaming, Events and Change Data Capture: `streaming-events-and-change-data-capture-v01.png`
-- FND-44 — Data Architecture: `data-architecture-v01.png`
-- FND-112 — Human-Centred AI Applications and Interaction: `human-centred-ai-applications-and-interaction-v01.png`
-
-Earlier approved image versions remain in `assets/` as history. The nine FND-09–17 page files are editorial placeholders, not published pages.
-
-### Editorial and production status
-
-- Part 1 blueprints FND-01–18 exist. The opening eight have published pages; FND-09–17 remain placeholders; FND-18 has an approved visual and published page.
-- Part 2 FND-19–26 teaching texts and visual briefs are author-approved following Pass 7. FND-25 has a published page; the other concepts do not yet have approved visual assets/pages.
-- Part 3 FND-27–43 teaching texts and visual briefs are author-approved following Pass 8 and its all-17-topic coherence review. FND-28 and FND-37 have published pages and approved visuals.
-- FND-111 and FND-112 teaching texts and visual briefs are author-approved. FND-112 has approved artwork and a published page; FND-111 does not yet have an image/page.
-- FND-44–57 teaching texts and visual briefs are author-approved following Passes 5–6. Part 4 overview/recap are author-approved. The Part 4 series label is author-confirmed as `ORGANISING DATA • FND-XX`. FND-44 v01 is author-approved and its reader page is published; FND-54 v01 is author-approved but its reader page is deferred pending the targeted v02 correction.
-- FND-58–67 are Pass 7 Part 5A author-approved for editorial content and visual direction; the Part 5 series label is author-confirmed as `LEARNING FROM DATA • FND-XX`. FND-64 v01 is author-approved; its reader page is deferred until the gradient/descent direction is corrected in v02.
-- FND-68–75 and the Part 5 overview/recap are Pass 8 author-approved.
-- Passes 9–10 (FND-76–93) are author-approved after integrated review. FND-83's gradient/update distinction, FND-89's dimensionality-reduction qualification and FND-92's validation/test distinction were clarified. Part 6 overview/recap are author-approved; see [the integrated approval record](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). The Part 6 label is author-confirmed as `MACHINE LEARNING • FND-XX`.
-- Pass 11 FND-94–102 is drafted and awaits author review. The Part 7 label is author-confirmed as `GENERATIVE AI • FND-XX`.
-- Book-wide production release remains **pending**. Evaluation-pilot eligibility is not permission for scaled production.
-
-## Active work and next review
-
-VCA-03 is complete. Passes 1–10 are author-approved; Pass 11 is prepared and awaits author review. The visual-note RCA and deferred v02 rework are recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). The next active work is recorded in [BOOK_DEVELOPMENT_ROADMAP.md](BOOK_DEVELOPMENT_ROADMAP.md).
-
-Read the relevant pass record and current canonical files before continuing. Older pilot documents are historical unless explicitly identified as current by the Visual Production Plan and later pass records.
-
-### Current next steps
-
-- Review Pass 11 (FND-94–102) as one connected Part 7A sequence.
-- After Pass 11 acceptance, proceed to Pass 12 (FND-103–111) and complete the Part 7 overview/recap.
-- When image generation is available, resume FND-54 and FND-64 v02 revisions; FND-44 v02 remains optional. Follow the [RCA/rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
-- Continue evaluation-only image sampling only from author-approved topics with confirmed labels; book-wide production remains blocked. Part 9's label remains unconfirmed.
-- Keep cover approval and final print-format decisions separate from topic visual-note production.
-
-
-## Whole-publication page system
-
-Read [BOOK_PAGE_PRODUCTION_SYSTEM.md](BOOK_PAGE_PRODUCTION_SYSTEM.md) and [book-pages/README.md](book-pages/README.md) before creating or revising any non-concept publication page. The system covers cover/spine/back cover, title and copyright matter, preface, book overview, how-to-use, publication TOC, all Part and concept pages, whole-book concluding recap and justified back matter. Use [templates/BOOK_PAGE_TEMPLATE.md](templates/BOOK_PAGE_TEMPLATE.md) for non-concept page records. Every page needs purpose, content blueprint, visual/layout brief, identity treatment, relevant production specification and explicit approval/readiness state. Do not force cover or editorial pages into the concept-note template.
-
-Passes 2–14 must continue to include each Part's overview and recap and check book-level implications. Pass 15 now includes the full publication inventory and front/back matter, final TOC, whole-book synthesis, cover package and final proof integration. Draft publication-level material earlier only when its dependencies are stable; reconcile it against the completed book before final approval.
-
-
-## Latest accepted direction and current pass
-
-The author has accepted work through Pass 8. Part 1–5 overview/recap pairs are author-approved. Pass 5 FND-44–50 and Pass 6 FND-51–57 are author-approved. Pass 7 FND-58–67 is author-approved for editorial content and visual direction; see [PASS_7_PART_5A_COMPLETION.md](pilot/PASS_7_PART_5A_COMPLETION.md). Pass 8 FND-68–75 and the Part 5 overview/recap are author-approved; see [PASS_8_PART_5B_COMPLETION.md](pilot/PASS_8_PART_5B_COMPLETION.md). Pass 9 FND-76–83 remains under author review; FND-84 is individually approved. See [PASS_9_PART_6A_COMPLETION.md](pilot/PASS_9_PART_6A_COMPLETION.md). The author-selected five-topic evaluation set is recorded in [EVALUATION_PILOT_FND-44-54-64-74-84.md](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md); editorial approvals and exact Part 4–6 series labels are complete for those five; evaluation-only image generation is authorised. Book-wide production remains blocked. VCA-03 is complete at [VISION_COHERENCE_AUDIT_03.md](pilot/VISION_COHERENCE_AUDIT_03.md).
-
-A recurring Vision & Coherence Audit is part of the roadmap. VCA-01 and VCA-02 are complete at [VISION_COHERENCE_AUDIT_01.md](pilot/VISION_COHERENCE_AUDIT_01.md) and [VISION_COHERENCE_AUDIT_02.md](pilot/VISION_COHERENCE_AUDIT_02.md). Future checkpoints are scheduled after Passes 9, 12 and 14, before the full Pass 15 integration. The explicit governing principle is simplicity with sufficient depth: remove what does not help, but retain whatever a beginner needs to understand the concept accurately. The visual note establishes the central mental model; the companion explanation deepens it without redundant reteaching.
+Review Pass 11 (FND-94–102) as one connected Part 7A learning sequence. Once accepted, proceed to Pass 12 (FND-103–111), complete the Part 7 overview and recap, and run VCA-04 across Parts 1–7. The [Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) contains the detailed acceptance and sequencing requirements.
