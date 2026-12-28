@@ -11,14 +11,14 @@
 - **Teaching shape:** Comparative / foundational.
 - **Why this concept needs its own page:** A model's apparent quality depends on how it is evaluated. Readers need to connect metrics to the task and consequences, and distinguish ranking/correctness from the reliability of predicted probabilities.
 - **Central idea:** Model evaluation compares predictions with relevant outcomes using measures suited to the task; calibration asks whether predicted probabilities correspond to observed frequencies.
-- **Beginner-friendly explanation:** **Model evaluation** examines how well predictions match outcomes on data that was not used to fit or repeatedly tune the model. The right measure depends on the task and the cost of different errors. For classification, accuracy may be useful in some settings, but precision and recall can matter more when false alarms and missed cases have different consequences. For regression, measures of numerical error show how far estimates are from observed values. No single score describes every aspect of performance. A model that outputs probabilities raises a further question: are those probabilities reliable? **Calibration** compares predicted probabilities with what happens across cases receiving similar predictions. If a group of cases receives a predicted probability around 0.8, a well-calibrated model should see the event occur roughly 80% of the time in that group over an appropriate sample. This is a statement about groups of cases, not a guarantee for one individual prediction.
+- **Beginner-friendly explanation:** **Model evaluation** examines how well predictions match outcomes on data kept separate from parameter fitting. During development, a **validation set** is often checked repeatedly to compare models and tune choices; this repeated use means its result is part of development evidence, not a final independent estimate. After major choices are settled, a separate **test set** can provide a final estimate. The right measure depends on the task and the cost of different errors. For classification, accuracy may be useful in some settings, but precision and recall can matter more when false alarms and missed cases have different consequences. For regression, measures of numerical error show how far estimates are from observed values. No single score describes every aspect of performance. A model that outputs probabilities raises a further question: are those probabilities reliable? **Calibration** compares predicted probabilities with what happens across cases receiving similar predictions. If a group of cases receives a predicted probability around 0.8, a well-calibrated model should see the event occur roughly 80% of the time in that group over an appropriate sample. This is a statement about groups of cases, not a guarantee for one individual prediction.
 - **Why it matters:** Evaluation provides evidence about whether a model is useful for its intended decision. Calibration matters when people or systems rely on predicted probabilities to compare risk, set thresholds or plan action.
 - **Example:** A model estimates whether a delivery will be late. The company examines missed late deliveries and unnecessary alerts, not only the percentage of correct classifications. It also checks whether deliveries assigned a 70% chance of being late are late about 70% of the time across a sufficiently large group.
 - **Limits / common confusion:** A high overall score can hide poor performance on important cases or groups. Metrics depend on data quality, sample size, representativeness and the decision threshold. Calibration does not guarantee strong ranking or good decisions; a model can be calibrated but not very discriminating, or rank cases well while its probabilities are poorly calibrated.
 - **What the reader should remember:** Choose evaluation measures for the task and its error costs; check probability calibration when predicted confidence is used.
 
 ### Conceptual completeness check
-- Explain why evaluation must use appropriately held-out data.
+- Explain the distinct roles of validation evidence during development and a final held-out test estimate.
 - Connect metrics to the target task and consequences of errors.
 - Distinguish classification and regression evaluation at a conceptual level.
 - Explain calibration as agreement between predicted probabilities and observed frequencies across groups.
@@ -39,7 +39,7 @@
 - **Reading path:** Prediction → compare with outcome → task-specific performance → probability group → predicted versus observed frequency → calibration.
 - **Essential labels:** PREDICTED PROBABILITY; OBSERVED FREQUENCY; EVALUATION; CALIBRATION.
 - **Takeaway:** Evaluation asks how well predictions work; calibration asks whether predicted probabilities match observed frequencies.
-- **Must show:** Calibration is assessed across groups, not as a guarantee for an individual case; metrics depend on the task and error consequences.
+- **Must show:** Calibration is assessed across groups, not as a guarantee for an individual case; validation supports development while the final test remains held out; metrics depend on the task and error consequences.
 - **Must not imply:** A high score proves usefulness; calibration is the same as accuracy; one metric suits every problem.
 - **Omit:** Dense formulae, metric leaderboards and threshold-optimisation procedures.
 - **Density intention:** One clear reliability comparison with a small number of probability groups; keep the visual distinction between evaluation and calibration explicit.
@@ -48,12 +48,12 @@
 Explain precision/recall and numerical error with small examples, decision thresholds, calibration plots, sample-size limitations and the distinction between ranking and probability reliability. Link FND-69, FND-70, FND-73, FND-81, FND-84, FND-87, FND-88 and FND-93.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 10 author review.
-- Architecture and boundary review: Drafted against the canonical sequence; final integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved after integrated Part 6 review, including the validation/test distinction.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit.
+- Visual brief: Author-approved after integrated Part 6 review.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 6 series label is confirmed centrally as `MACHINE LEARNING • FND-XX`; the exact topic header is provided above. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`. Image generation remains subject to the separate book-wide production gates.
