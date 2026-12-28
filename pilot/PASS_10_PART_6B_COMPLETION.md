@@ -1,7 +1,7 @@
 # Pass 10 — Part 6B: Reliable Machine Learning
 
 **Date:** 28 December 2026  
-**Status:** Editorial drafts prepared; author review pending. Pass 9 remains open for the separate review of FND-76–83.  
+**Status:** Author-approved on 28 December 2026 after integrated review with Pass 9.  
 **Scope:** FND-85–93, plus draft Part 6 overview and recap.  
 **Architecture:** Canonical order and IDs preserved.  
 **Series label:** Author-confirmed as `MACHINE LEARNING • FND-XX`.
@@ -68,9 +68,9 @@ The Part 6 overview/recap remain drafts because Part 9's FND-76–83 sequence ha
 
 ## 6. Review and approval status
 
-- FND-85–93 teaching text: Draft; author review pending.
-- FND-85–93 visual briefs: Draft; author review pending.
-- Part 6 overview and recap: Draft; author review pending.
+- FND-85–93 teaching text: Author-approved.
+- FND-85–93 visual briefs: Author-approved.
+- Part 6 overview and recap: Author-approved.
 - Images: Not generated.
 - Published reader pages: Not created.
 - Part 6 as a whole: Not yet editorially closed.
