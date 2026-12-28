@@ -1,11 +1,11 @@
-# Reusable prompt: create one aligned visual sketch note
+# Reusable prompt: create one aligned visual sketch note\n\n**Prompt version:** VISUAL-PROMPT v1.0  \n**Required identity standard:** VISUAL-IDENTITY v1.0 (author-accepted 28 December 2026)
 
 Create one finished visual sketch-note page for **The Visual Handbook of Data & AI**.
 
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Concept/topic:** [EXACT TOPIC ID AND TITLE]  
 **Production type:** [NEW TOPIC / REVISION]  
-**Execution mode:** [EVALUATION PILOT / PRODUCTION]
+**Execution mode:** [EVALUATION PILOT / PRODUCTION]\n**Identity standard:** VISUAL-IDENTITY v1.0\n**Prompt version:** VISUAL-PROMPT v1.0
 **Output filename:** [PILOT CANDIDATE NAME OR EXACT APPROVED PRODUCTION FILENAME]  
 **Required part/series label:** [EXACT LABEL FROM APPROVED BLUEPRINT]
 
@@ -32,7 +32,7 @@ Required gates:
 1. The selected topic's teaching text is author-approved.
 2. The selected topic's visual brief is author-approved.
 3. Its exact series label and topic ID are confirmed.
-4. The Project Bible's confirmed visual identity invariants are followed.
+4. The complete released VISUAL-IDENTITY v1.0 standard in PROJECT_BIBLE.md is followed.
 5. Previous/next and related topics are inspected for sequence and boundaries, even if those neighbouring topics are still drafts.
 
 An evaluation pilot does **not** require the complete book-wide audit, frozen palette/lettering/print parameters, a previously passed pilot, or a production-batch release. Those are the things the pilot is intended to help validate.
@@ -55,7 +55,7 @@ Before generating, verify:
 1. The teaching text and topic-specific visual brief are author-approved.
 2. The exact series label is confirmed in the Project Bible and topic blueprint.
 3. The book-wide editorial and visual-brief audit is complete for the current production release.
-4. The shared visual identity and this prompt have explicitly approved, versioned releases.
+4. The author-accepted VISUAL-IDENTITY v1.0 and matching VISUAL-PROMPT v1.0 are used.
 5. The representative pilot has passed and the author has released the relevant production batch.
 6. The requested image records the identity-guide and prompt versions used.
 
@@ -121,7 +121,7 @@ Avoid corporate infographics, PowerPoint layouts, rigid card grids, dashboards, 
 
 ## Output and inspection
 
-Create one high-resolution PNG, landscape, exactly 16:9, with all important content inside safe margins. Generate one final candidate, not exploratory variations.
+Create one high-resolution PNG, landscape, exactly 16:9, applying VISUAL-IDENTITY v1.0 and keeping all important content inside a visible safe inset. Generate one final candidate, not exploratory variations.
 
 Before presenting it, check:
 - [ ] Exact filename, part label, ID and full title.
@@ -133,7 +133,7 @@ Before presenting it, check:
 - [ ] No unnecessary detail, repeated teaching or premature content.
 - [ ] Clear reading path, balanced whitespace and legible text.
 - [ ] No spelling errors, pseudo-text or malformed labels.
-- [ ] Shared visual identity is consistent without forcing a repeated layout.
+- [ ] VISUAL-IDENTITY v1.0 is followed: cream paper, charcoal/navy linework, restrained pastel family, upper-left series-label treatment, exact full title, dominant visual and takeaway.\n- [ ] Shared visual identity is consistent without forcing a repeated layout.\n- [ ] Identity version VISUAL-IDENTITY v1.0 and prompt version VISUAL-PROMPT v1.0 are recorded.
 - [ ] Image is exactly 16:9 landscape.
 
 Inspect at full resolution, normal page size and thumbnail. Compare it beside the previous and next concepts and check the companion reader page. Report any wording that needs precise editable typesetting. Do not upload the image to `assets/` until the author approves it. A correctly named manual upload to `assets/` is author approval.
