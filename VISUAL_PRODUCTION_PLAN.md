@@ -1,7 +1,7 @@
 # Visual Production Plan
 
 **Project:** The Visual Handbook of Data & AI  
-**Status:** Readiness Pass 4 pilot completed; provisional visual identity awaits explicit author acceptance; book-wide image-production release not granted  
+**Status:** Readiness Pass 4 accepted; VISUAL-IDENTITY v1.0 and VISUAL-PROMPT v1.0 released; Readiness Pass 5 controlled Part 1 batch in progress  
 **Applies to:** All concepts and all new or revised visual-note images  
 **Canonical companions:** [Project Bible](PROJECT_BIBLE.md), [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md), [Reusable Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md)
 
@@ -129,7 +129,7 @@ The six representative visual demands (simple foundation, comparison, mathematic
 - FND-64: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
 - FND-38: no image generated; FND-37 supplied the process exemplar for this identity comparison.
 
-Pass 4 recommends a consistent header zone, title hierarchy and takeaway treatment while retaining concept-led layouts. **Do not freeze/version the identity or start scaled production until the author explicitly accepts the recommendation.** The FND-112 named asset mismatch found in Pass 4 is documented in the pass record and assets register; the FND-112 page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the provisional identity recommendation on 28 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. This author decision authorises the first controlled production batch only; it is not blanket approval of generated artwork or an unrestricted book-wide scale-up. The FND-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Evaluation sequence
 
@@ -158,7 +158,7 @@ Only after the representative pilot has passed and the author has accepted it:
 - Record the author decision and the scope of the first production batch.
 - Keep the current version stable during that batch unless a material accuracy or usability defect requires a controlled stop.
 
-**No production scale-up before this gate.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including FND-18, FND-111 and FND-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
+**No production scale-up beyond the named controlled batch before its review and author checkpoint.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including FND-18, FND-111 and FND-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
 
 ### Stage 7 — Controlled batch production
 
