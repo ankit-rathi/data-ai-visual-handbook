@@ -60,11 +60,11 @@ The nine blueprints apply the project's governing principles:
 ## 5. Open items and production gates
 
 1. Author review of FND-76–83 as a connected sequence. FND-84 has been individually approved by the author; this does not constitute acceptance of the complete Pass 9 batch.
-2. Part 6 series label has since been author-confirmed in PROJECT_BIBLE.md as `MACHINE LEARNING • FND-XX`. Only FND-84 is authorised for evaluation-only generation; FND-76–83 remain under author review.
+2. The Part 6 series label is author-confirmed in PROJECT_BIBLE.md as `MACHINE LEARNING • FND-XX` and was propagated to the FND-76–83 topic headers on 28 December 2026. This corrects stale label-gate wording only; FND-76–83 remain drafts awaiting author review. Only FND-84 is individually authorised for evaluation-only generation.
 3. No image generation or reader-page creation in this pass. The later author-selected FND-84 evaluation is authorised separately.
 4. Part 6 overview/recap are deferred to Pass 10 after FND-85–93.
 5. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
 
 ## 6. Next step
 
-Review FND-76–83, especially the distinction between supervised, unsupervised and reinforcement learning; the roles of train/validation/test data; the model–loss–training progression; and the distinction between generalisation, overfitting and distribution shift. After the author checkpoint, proceed to Pass 10 — Part 6B (FND-85–93), then complete the Part 6 overview and recap.
+Review FND-76–83 as a connected sequence, including learning approaches, data splits and the model–loss–training progression. Pass 10 (FND-85–93) has now been prepared at the author's direction against the current Pass 9 drafts; see [Pass 10](PASS_10_PART_6B_COMPLETION.md). Review both passes as one connected Part 6 journey while keeping their author-approval decisions distinct.
