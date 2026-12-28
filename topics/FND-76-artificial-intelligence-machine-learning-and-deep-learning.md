@@ -48,12 +48,12 @@
 Explain the nested relationship, rule-based versus learned systems, hybrid systems and the limits of the terms. Use a simple example to show why task performance does not imply human-like understanding. Link FND-18, FND-77–80 and FND-94. The image should not be forced to carry the history or taxonomy of AI.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 9 review.
-- Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
+- Teaching text: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit on 28 December 2026.
+- Visual brief: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
+Teaching text and visual brief are author-approved after integrated Part 6 review. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; image generation remains subject to the separate book-wide production gates.
