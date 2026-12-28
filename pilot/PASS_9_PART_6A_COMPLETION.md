@@ -1,7 +1,7 @@
 # Pass 9 — Part 6A: Machine Learning Foundations
 
 **Date:** 27 December 2026  
-**Status:** Editorial drafts prepared; FND-84 individually author-approved; FND-76–83 still await author review.  
+**Status:** Author-approved on 28 December 2026 after integrated review with Pass 10. FND-84's prior individual approval is reaffirmed.  
 **Scope:** FND-76–84.  
 **Author checkpoint:** Pass 8 accepted; its topic blueprints and Part 5 overview/recap are now author-approved.  
 **Architecture:** Canonical order and IDs preserved.
@@ -57,14 +57,14 @@ The nine blueprints apply the project's governing principles:
 - Companion-page briefs reserve explanation and qualifications without duplicating the visual note.
 - Part 5 → Part 6 and Part 6 → Part 7 hand-offs remain coherent.
 
-## 5. Open items and production gates
+## 5. Approval and production gates
 
-1. Author review of FND-76–83 as a connected sequence. FND-84 has been individually approved by the author; this does not constitute acceptance of the complete Pass 9 batch.
-2. The Part 6 series label is author-confirmed in PROJECT_BIBLE.md as `MACHINE LEARNING • FND-XX` and was propagated to the FND-76–83 topic headers on 28 December 2026. This corrects stale label-gate wording only; FND-76–83 remain drafts awaiting author review. Only FND-84 is individually authorised for evaluation-only generation.
-3. No image generation or reader-page creation in this pass. The later author-selected FND-84 evaluation is authorised separately.
-4. Part 6 overview/recap are deferred to Pass 10 after FND-85–93.
+1. FND-76–83 teaching texts and visual briefs are author-approved after the integrated Part 6 review; FND-84's prior individual approval is reaffirmed.
+2. The Part 6 label `MACHINE LEARNING • FND-XX` is author-confirmed and has been propagated to all FND-76–83 topic headers.
+3. The integrated review is recorded in [PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md](PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). The Part 6 overview and recap are now author-approved.
+4. No images or reader pages were created in Pass 9. Topic-level editorial approval does not release image generation.
 5. Book-wide visual production remains separately gated by VISUAL_PRODUCTION_PLAN.md.
 
-## 6. Next step
+## 6. Completion and next step
 
-Review FND-76–83 as a connected sequence, including learning approaches, data splits and the model–loss–training progression. Pass 10 (FND-85–93) has now been prepared at the author's direction against the current Pass 9 drafts; see [Pass 10](PASS_10_PART_6B_COMPLETION.md). Review both passes as one connected Part 6 journey while keeping their author-approval decisions distinct.
+Pass 9 is complete and author-approved as part of the integrated FND-76–93 review. Continue with Pass 11 — Part 7A (FND-94–102), using [the integrated Part 6 approval record](PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md) as the accepted hand-off.
