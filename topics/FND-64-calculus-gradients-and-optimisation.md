@@ -57,4 +57,4 @@ Explain slope and derivative intuitively, partial change across multiple inputs,
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-64 v01 has been manually uploaded and is author-approved. The v01 image is preserved; v01 is retained. Targeted v02 is required to correct the gradient/descent direction; see the RCA register. This evaluation artwork does not release book-wide production.
+Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-64 v01 has been manually uploaded and is author-approved. Targeted v02 is required to correct the gradient/descent direction; see the RCA register. This evaluation artwork does not release book-wide production.
