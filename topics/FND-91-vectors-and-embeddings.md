@@ -48,12 +48,12 @@
 Explain how embeddings are created at a high level, what similarity measures mean, why relationships depend on training and task, and how embeddings are later used in semantic retrieval. Link FND-63, FND-89, FND-105 and FND-106.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 10 author review.
-- Architecture and boundary review: Drafted against the canonical sequence; final integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit on 28 December 2026.
+- Visual brief: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 6 series label is confirmed centrally as `MACHINE LEARNING • FND-XX`; the exact topic header is provided above. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved after integrated Part 6 review. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; image generation remains subject to the separate book-wide production gates.
