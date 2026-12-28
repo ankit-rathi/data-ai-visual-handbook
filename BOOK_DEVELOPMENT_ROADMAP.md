@@ -135,10 +135,10 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-1. Review FND-76–83 as a connected sequence; FND-84 has been individually author-approved, but Pass 9 remains open.
-2. Run the author-authorised evaluation-only image pilot for FND-44, FND-54, FND-64, FND-74 and FND-84 using the confirmed Part 4–6 labels. Keep candidates outside `assets/` until author acceptance; see [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md).
-3. After Pass 9 acceptance, proceed to Pass 10 (FND-85–93), then complete the Part 6 overview/recap and integrated ML lifecycle review.
-4. Continue the separate visual-system evaluation cadence only with author-approved topics and confirmed series labels. The five-topic set is now eligible for evaluation-only generation; this does not release book-wide production.
+1. Review Pass 9 (FND-76–83; FND-84 is individually approved) and Pass 10 (FND-85–93) as one connected Part 6 sequence, while keeping each pass's author-approval decision distinct.
+2. Review the draft Part 6 overview and recap after the full concept sequence is coherent. Do not close Part 6 until the relevant teaching content and both Part pages are author-approved.
+3. Resume the deferred FND-54 and FND-64 v02 image revisions when the separate image-generation account is available. FND-44 refinement is optional; see [the RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+4. Continue the separate visual-system evaluation cadence only with author-approved topics and confirmed series labels. The five-topic set remains authorised for evaluation-only generation; this does not release book-wide production.
 
 **Governing principle:** build a complete, coherent body of knowledge; test the visual translation periodically; scale production only after the system has demonstrated that it works.
 
