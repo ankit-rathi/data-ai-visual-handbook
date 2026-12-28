@@ -12,7 +12,7 @@ Published reader pages live in `pages/`. Each published page embeds its author-a
 
 ### Part-level learning pages
 
-Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–5 overview/recap pairs are author-approved. Draft Part 6 overview/recap pages were prepared in Pass 10 and await author review.
+Each Part will have an opening overview and a closing recap. These pages orient and synthesise the learning journey; they are separate from the one-page-per-concept visual notes. See the [Part-page index](parts/README.md). The Part 1–6 overview/recap pairs are author-approved. Part 6 was approved after an integrated review of FND-76–93 on 28 December 2026.
 
 ### Published reader pages
 
@@ -99,7 +99,9 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - [Pass 7 — Part 5A blueprints (author-approved)](pilot/PASS_7_PART_5A_COMPLETION.md)
 - [Pass 8 — Part 5B blueprints and Part 5 closure (author-approved)](pilot/PASS_8_PART_5B_COMPLETION.md)
 - [Pass 9 — Part 6A Machine Learning blueprints (drafts)](pilot/PASS_9_PART_6A_COMPLETION.md)
-- [Pass 10 — Part 6B Machine Learning blueprints (drafts)](pilot/PASS_10_PART_6B_COMPLETION.md)
+- [Pass 10 — Part 6B Machine Learning blueprints (author-approved)](pilot/PASS_10_PART_6B_COMPLETION.md)
+- [Part 6 integrated review and approval](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md)
+- [Pass 11 — Part 7A Generative AI blueprints (drafts)](pilot/PASS_11_PART_7A_COMPLETION.md)
 - [Visual Note RCA and deferred rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md)
 - [VCA-03 — Vision & Coherence Audit](pilot/VISION_COHERENCE_AUDIT_03.md)
 - [Vision & Coherence Audit 02](pilot/VISION_COHERENCE_AUDIT_02.md)
@@ -122,8 +124,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 label `ORGANISING DATA • FND-XX` is confirmed. FND-44 v01 is author-approved and its companion page is published. FND-54 v01 is author-approved, but its reader page is deferred until the targeted v02 clarifies signals versus lineage context.
 - **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed. FND-64 v01 is author-approved, but its reader page is deferred until a targeted v02 corrects the gradient/descent direction.
 - **FND-68–75:** Pass 8 topic blueprints and Part 5 overview/recap are author-approved.
-- **FND-76–84:** Pass 9 blueprints are drafted; FND-84 is individually author-approved and FND-76–83 await review. Part 6 label `MACHINE LEARNING • FND-XX` is confirmed.
-- **FND-85–93:** Pass 10 blueprints are drafted and awaiting author review. Part 6 overview/recap drafts are also prepared; Part 6 remains open pending author review of both Pass 9 and Pass 10.
+- **FND-76–93:** Passes 9–10 teaching texts and visual briefs are author-approved after integrated review; Part 6 overview/recap are author-approved. See the [integrated Part 6 review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). The Part 6 label `MACHINE LEARNING • FND-XX` is confirmed.
+- **FND-94–102:** Pass 11 Part 7A topic blueprints and visual briefs are drafts awaiting author review. The Part 7 label `GENERATIVE AI • FND-XX` is confirmed.
 - **FND-111:** teaching text and visual brief are author-approved. Its confirmed label is `GENERATIVE AI • FND-111`; no image has been uploaded yet.
 - **FND-112:** teaching text and visual brief are author-approved. Its v01 image is uploaded and linked from its published reader page. Its confirmed label is `AGENTS & AI APPLICATIONS • FND-112`.
 
