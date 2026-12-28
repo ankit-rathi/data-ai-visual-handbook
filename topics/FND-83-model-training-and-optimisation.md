@@ -11,15 +11,15 @@
 - **Teaching shape:** Process / system.
 - **Why this concept needs its own page:** Readers have met parameters and loss, but need to understand the repeated process that changes parameters in order to reduce an objective.
 - **Central idea:** Model training repeatedly uses examples, computes a loss and updates model parameters through an optimisation procedure until a stopping condition is reached.
-- **Beginner-friendly explanation:** During training, a model makes predictions on training examples. The loss function measures how those predictions compare with the targets. An optimiser uses information about how the loss changes when parameters change—often gradients—to calculate an update. The model then tries again with updated parameters. This cycle repeats across examples and batches, often for multiple passes through the training data. Training stops according to a chosen rule, such as a limit on passes, a lack of useful improvement or validation evidence that further training is no longer helping. The training process is iterative; it is not a single act of loading data into a model.
+- **Beginner-friendly explanation:** During training, a model makes predictions on training examples. The loss function measures how those predictions compare with the targets. A gradient describes the direction in parameter space where the loss increases most steeply locally. When minimising a loss, a gradient-based optimiser generally updates parameters in the opposite direction, with a step size and possibly other adjustments. The model then tries again with updated parameters. This cycle repeats across examples and batches, often for multiple passes through the training data. Training stops according to a chosen rule, such as a limit on passes, a lack of useful improvement or validation evidence that further training is no longer helping. The training process is iterative; it is not a single act of loading data into a model.
 - **Why it matters:** Understanding the loop makes later topics such as overfitting, regularisation and training stability easier to grasp.
-- **Example:** A house-price model begins with rough parameter values. It predicts prices for a batch of houses, calculates the loss, uses gradients to adjust the weights and repeats. The predictions may improve on training examples, but validation data is needed to help assess whether the changes are useful beyond those examples.
+- **Example:** A house-price model begins with rough parameter values. It predicts prices for a batch of houses, calculates the loss, uses the gradient information to update weights in a direction that reduces the loss, then repeats. The predictions may improve on training examples, but validation data is needed to help assess whether the changes are useful beyond those examples.
 - **Limits / common confusion:** Training can fail to converge, become unstable or optimise the wrong objective. A decreasing training loss does not guarantee generalisation. Results depend on data, model structure, objective, optimiser settings and stopping choices. Training is not the same as validation, testing or deployment.
 - **Remember:** Training is a repeated predict–measure–update cycle that adjusts model parameters against a chosen objective.
 
 ### Conceptual completeness check
 - Explain the predict → loss → update → repeat loop.
-- Connect gradients from FND-64 to parameter updates.
+- Connect gradients from FND-64 to parameter updates, distinguishing the gradient from the update direction used to minimise loss.
 - Distinguish training data from validation evidence.
 - Understand that stopping is part of the procedure.
 - Recognise that minimising training loss does not prove real-world usefulness.
@@ -37,9 +37,9 @@
 - **Central mental model:** Training repeats a loop: predict → calculate loss → update parameters → predict again.
 - **Main visual:** A model with adjustable sliders/weights, a prediction compared to a target, and a curved feedback arrow returning an update to the parameters.
 - **Reading path:** Training examples → prediction → loss → optimiser/update → revised model → repeat.
-- **Essential labels:** TRAINING DATA; PREDICTION; LOSS; GRADIENT / UPDATE; PARAMETERS; REPEAT.
+- **Essential labels:** TRAINING DATA; PREDICTION; LOSS; GRADIENT (LOCAL INCREASE); PARAMETER UPDATE (OPPOSITE DIRECTION FOR LOSS MINIMISATION); PARAMETERS; REPEAT.
 - **Takeaway:** Training changes model parameters through repeated feedback from a chosen objective.
-- **Must show:** Repetition and parameter update; validation is separate.
+- **Must show:** Repetition and parameter update; when illustrating gradient-based loss minimisation, distinguish the gradient direction from the opposite parameter-update direction; validation is separate.
 - **Must not imply:** Training is one pass, a gradient guarantees the global best solution, or lower training loss guarantees generalisation.
 - **Omit:** Detailed calculus, backpropagation derivations and a list of optimiser algorithms.
 - **Density:** One loop with a clear update arrow; keep technical labels minimal.
@@ -48,12 +48,12 @@
 Explain batches and repeated passes at a beginner level, how gradients guide updates, why stopping matters and how validation can inform development without becoming training data. Link FND-64, FND-81, FND-82, FND-84 and FND-85.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 9 review.
-- Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
+- Teaching text: Author-approved after integrated Part 6 review, including the gradient/update-direction clarification.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit.
+- Visual brief: Author-approved after integrated Part 6 review; the gradient direction and loss-minimising update are explicitly distinguished.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
+Teaching text and visual brief are author-approved. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`. Image generation remains subject to the separate book-wide production gates.
