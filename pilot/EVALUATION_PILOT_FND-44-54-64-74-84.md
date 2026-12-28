@@ -57,7 +57,15 @@ For each image, replace `FND-XX` with the exact topic identifier. The five topic
 
 The three uploaded v01 images are author-approved under the Project Bible's manual-upload convention. FND-74 and FND-84 remain eligible for evaluation-only generation. Targeted FND-54 and FND-64 v02 revisions, optional FND-44 refinement and the shared-identity findings are tracked in [the Visual Note RCA and Rework Register](VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all existing v01 assets.
 
-## 5. Non-authorisations and safeguards
+## 5. Reader-page integration
+
+- FND-44 v01 has an associated published companion page: `pages/044_data-architecture.md`.
+- FND-54 and FND-64 remain approved v01 assets, but their companion pages are deferred until the targeted v02 corrections are completed and inspected. This prevents the published learning unit from presenting a known confusing or mathematically incorrect diagram.
+- FND-74 and FND-84 have no images yet; no reader pages are created for them.
+
+See the [RCA and deferred rework register](VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+
+## 6. Non-authorisations and safeguards
 
 - This record does not release book-wide image production.
 - It does not freeze or version the shared visual identity or reusable prompt.
