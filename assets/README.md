@@ -32,7 +32,7 @@ The following is the currently selected image for each published page. Earlier v
 
 ## Approved evaluation artwork not yet selected for published pages
 
-The following manually uploaded v01 files are author-approved under the Project Bible convention. They are retained as evaluation artwork; companion reader-page integration remains pending.
+The following manually uploaded v01 files are author-approved under the Project Bible convention. FND-44 now has a published companion page; FND-54 and FND-64 reader-page publication is deferred until their targeted v02 corrections are complete. All v01 files remain preserved.
 
 | Topic | Approved image | Follow-up |
 |---|---|---|
