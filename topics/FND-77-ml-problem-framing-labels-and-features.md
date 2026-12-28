@@ -48,12 +48,12 @@
 Explain target definition, unit of analysis, prediction horizon, feature availability, intended users and downstream actions. Discuss label delay, proxy labels and label quality briefly. Link FND-59, FND-67, FND-78, FND-81, FND-86 and FND-92.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 9 review.
-- Architecture and boundary review: Reviewed in VCA-03.
-- Visual brief: Draft; Part 6 label is confirmed centrally; editorial approval remains pending.
+- Teaching text: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit on 28 December 2026.
+- Visual brief: Author-approved after integrated Pass 9–10 Part 6 review on 28 December 2026.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; visual generation remains subject to editorial approval and separate production gates.
+Teaching text and visual brief are author-approved after integrated Part 6 review. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`; image generation remains subject to the separate book-wide production gates.
