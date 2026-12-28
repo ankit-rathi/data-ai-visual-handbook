@@ -154,14 +154,14 @@ At the start of the next account/session:
 1. Open this handover and `BOOK_DEVELOPMENT_ROADMAP.md`.
 2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
 3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
-4. Read the Pass 0, Pass 1, Pass 2 and Pass 3 records before continuing.
+4. Read the Pass 0, Pass 1, Pass 2, Pass 3 and Pass 4 records before continuing.
 5. Review the provisional visual identity recommendation in `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md` and record explicit acceptance or requested revisions. Do not begin Passes 5–7 or scale image production until the Project Bible and reusable prompt are updated/versioned after acceptance. Do not restart Pass 0–4.
 6. Preserve existing approvals and earlier versions. The FND-112 asset mismatch and required FND-54/FND-64 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
 7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
 
 Suggested continuation instruction for a new account:
 
-> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. First verify the current main branch and read the completed Readiness Pass 0, Pass 1 and Pass 2 records. Do not restart or redesign the project. Start and complete Readiness Programme Pass 3 — Visual Independence and Storytelling Audit. Preserve all existing author approvals and artwork, use the canonical source-of-truth boundaries, commit directly to main, and include the recurring repository usability/structure audit. The visual sketch note must independently teach its concept; the companion text deepens it.
+> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. First verify the current main branch and read the completed Readiness Pass 0–4 records. Do not restart or redesign the project. Obtain the author's explicit decision on the provisional visual identity recommendation in Pass 4. Only after acceptance, update/version PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md together, then begin controlled visual production. Preserve all existing approved artwork and versions, including the FND-112 wrong-topic file (do not delete or overwrite it); keep the FND-112 page publication-blocked until a correct visual is reviewed. Keep FND-54 and FND-64 v02 revisions open. Commit directly to main and include the recurring repository usability/structure audit.
 
 ## 12. Core quality question
 
