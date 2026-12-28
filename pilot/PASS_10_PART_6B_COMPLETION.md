@@ -73,7 +73,7 @@ The Part 6 overview and recap treat the Part as an end-to-end learning journey: 
 - Published reader pages for FND-76–93: Not created.
 - Part 6 editorial sequence: Complete and author-approved; the visual-production release remains separate.
 
-**Upstream dependency note:** Pass 9 still awaits author review of FND-76–83. FND-84 is individually author-approved, but that does not approve the complete Pass 9 batch. Pass 10 has been prepared against the current Pass 9 drafts at the author's instruction; final Part 6 integration and closure must reconcile any changes made when Pass 9 is reviewed.
+**Integrated review note:** Passes 9 and 10 were reviewed together as FND-76–93. Both are author-approved, with FND-84's prior individual approval reaffirmed. Three clarifications were made: FND-83 distinguishes the gradient from the parameter-update direction when minimising loss; FND-89 notes that dimensionality reduction is not always unsupervised; and FND-92 distinguishes repeated validation evidence from a final held-out test estimate. See [the integrated Part 6 review and approval record](PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md).
 
 ## 7. Next step
 
