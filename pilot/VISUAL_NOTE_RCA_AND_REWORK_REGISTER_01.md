@@ -84,7 +84,13 @@ All current v01 images remain in `assets/` and retain their author-approved stat
 
 **Deferred work does not block editorial authoring.** Track the outstanding tasks at the next suitable visual-evaluation boundary and do not mark them complete until revised images have been inspected.
 
-## 7. Decisions preserved
+## 7. Reader-page integration
+
+- FND-44 v01 remains author-approved and now has a published companion page at `pages/044_data-architecture.md`.
+- FND-54 and FND-64 v01 remain preserved as author-approved assets, but their companion reader pages are deliberately deferred until the targeted v02 corrections are completed and inspected. This is a page-publication safeguard, not a revocation of the uploaded v01 assets' author-approved status.
+- FND-74 and FND-84 remain without generated images or reader pages.
+
+## 8. Decisions preserved
 
 - No existing image, blueprint approval or reader-page status is revoked by this analysis.
 - FND-44 v01 remains an acceptable approved image; its possible v02 is optional.
