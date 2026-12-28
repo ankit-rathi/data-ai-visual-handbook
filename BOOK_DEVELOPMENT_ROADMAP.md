@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial roadmap — updated 27 December 2026  
+**Status:** Active editorial roadmap — updated 28 December 2026  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 ## 1. Development principle
@@ -54,7 +54,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 - Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
 - Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
 - Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
-- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Pass 9 FND-76–83 remains under author review; FND-84 is individually author-approved. FND-85–110 remain to be authored.
+- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Pass 9 FND-76–83 remains under author review; FND-84 is individually author-approved. Pass 10 FND-85–93 has now been drafted, with the Part 6 overview/recap also prepared as drafts; both Pass 9 and Pass 10 await author review. FND-94–110 remain to be authored.
 - FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
 - Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
 - The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
@@ -73,7 +73,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 | **7 — Part 5A** | FND-58–67 | Topic blueprints and visual briefs | Complete — author-approved for editorial content and visual direction; Part 5 series label confirmed — see [Pass 7 record](pilot/PASS_7_PART_5A_COMPLETION.md) |
 | **8 — Part 5B and closure** | FND-68–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Complete — author-approved; Part 5 series label confirmed — see [Pass 8 record](pilot/PASS_8_PART_5B_COMPLETION.md) |
 | **9 — Part 6A** | FND-76–84 | Topic blueprints and visual briefs | Complete — editorial drafts prepared; author review pending — see [Pass 9 record](pilot/PASS_9_PART_6A_COMPLETION.md) and [VCA-03](pilot/VISION_COHERENCE_AUDIT_03.md) |
-| **10 — Part 6B and closure** | FND-85–93 | Topic blueprints; ML lifecycle review, overview and recap | Pending |
+| **10 — Part 6B and closure** | FND-85–93 | Topic blueprints; ML lifecycle review, overview and recap | Drafts prepared 28 Dec 2026 — author review pending; Pass 9 remains open |
 | **11 — Part 7A** | FND-94–102 | Topic blueprints and visual briefs | Pending |
 | **12 — Part 7B and closure** | FND-103–111 | New blueprints plus integration of approved FND-111; overview and recap | Pending |
 | **13 — Part 8 completion** | FND-112–122 | Preserve/integrate approved FND-112; author FND-113–122; overview and recap | Pending |
@@ -95,6 +95,8 @@ At the next suitable boundary:
 
 The sample is an independent validation loop, not a substitute for the user's separate agent/account and not a release of book-wide production.
 
+The 28 December 2026 visual RCA is recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Carry FND-64 v02 (gradient/descent direction) and FND-54 v02 (signals versus lineage context) into the next available image-generation window. FND-44 v02 is optional; preserve its current approved v01 unless a feedback cue is shown to improve understanding. Compare shared identity choices only after additional representative candidates are available. This rework is tracked independently and does not block editorial passes.
+
 ## 6. Quality gates
 
 ### Intellectual quality
@@ -111,6 +113,7 @@ The sample is an independent validation loop, not a substitute for the user's se
 - Exact topic title, ID and series label.
 - Correct spelling, labels, values and symbols.
 - Legible at intended page size as well as full resolution and thumbnail.
+- Diagram directions, signs, axes, groupings and feedback relationships preserve the approved meaning.
 - Concept-led composition with coherent shared identity, not identical layouts.
 - No filler or duplication of the companion explanation.
 - Candidate is compared with relevant neighbouring concepts.
