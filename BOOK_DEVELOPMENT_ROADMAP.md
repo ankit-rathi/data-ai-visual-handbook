@@ -95,7 +95,7 @@ The World-Class Book Readiness Programme begins with Pass 0 (repository and prod
 
 ## 5. Visual-system validation cadence
 
-The initial proposed representative topics remain FND-19, FND-38 and FND-111, subject to fresh eligibility checks. A candidate generated for FND-111 has already been seen as an evaluation candidate; it is not an approved asset. FND-19 has not yet been generated. Do not treat the accidental non-topic image from the earlier generation attempt as a sample.
+The proposed representative topics were FND-19, FND-38 and FND-111. Pass 4 generated an FND-19 evaluation candidate and re-opened the existing FND-111 Library candidate; neither is approved artwork. FND-38 remains ungenerated. The six-type identity assessment used FND-37 as its approved process exemplar. See `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`; no scaled production release was granted.
 
 At the next suitable boundary:
 - Resume with a fresh eligibility check.
