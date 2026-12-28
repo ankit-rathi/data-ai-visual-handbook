@@ -30,6 +30,18 @@ The following is the currently selected image for each published page. Earlier v
 | FND-37 — Streaming, Events and Change Data Capture | [streaming-events-and-change-data-capture-v01.png](streaming-events-and-change-data-capture-v01.png) |
 | FND-112 — Human-Centred AI Applications and Interaction | [human-centred-ai-applications-and-interaction-v01.png](human-centred-ai-applications-and-interaction-v01.png) |
 
+## Approved evaluation artwork not yet selected for published pages
+
+The following manually uploaded v01 files are author-approved under the Project Bible convention. They are retained as evaluation artwork; companion reader-page integration remains pending.
+
+| Topic | Approved image | Follow-up |
+|---|---|---|
+| FND-44 — Data Architecture | [data-architecture-v01.png](data-architecture-v01.png) | v01 retained; optional feedback/iteration refinement only if it materially improves clarity. |
+| FND-54 — Data Observability | [data-observability-v01.png](data-observability-v01.png) | Targeted v02 to distinguish behavioural signals from lineage/dependency investigation context. |
+| FND-64 — Calculus, Gradients and Optimisation | [calculus-gradients-and-optimisation-v01.png](calculus-gradients-and-optimisation-v01.png) | Targeted v02 to correct the gradient versus negative-gradient/descent direction. |
+
+See the [Visual Note RCA and Deferred Rework Register](../pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all v01 files; an accepted revision receives the next version number.
+
 ## Display and navigation
 
 Every selected visual note must be embedded in its reader-facing Markdown page under `pages/`. Published pages link to the canonical Table of Contents and provide previous/next navigation within the published reading experience. Do not link readers directly to raw PNGs from the Table of Contents.
