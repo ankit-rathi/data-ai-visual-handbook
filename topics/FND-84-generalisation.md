@@ -53,7 +53,7 @@ Explain why training performance alone is insufficient, how held-out evaluation 
 - Visual brief: Author-approved; Part 6 label `MACHINE LEARNING • FND-XX` is author-confirmed
 - Image: Not generated
 - Reader page: Not created
-- Author review date: 27 December 2026
+- Author review date: 27 December 2026; reaffirmed in integrated Part 6 review on 28 December 2026
 
 ## 7. Production record
-FND-84 is individually author-approved for teaching text and visual direction. Pass 9 as a whole remains open pending review of FND-76–83. The author-confirmed Part 6 label is `MACHINE LEARNING • FND-XX`; FND-84 is authorised for evaluation-only image generation. This does not release book-wide production.
+FND-84 was individually author-approved on 27 December 2026 and reaffirmed in the integrated Part 6 review on 28 December 2026. Pass 9 is now author-approved as part of the integrated FND-76–93 review. The author-confirmed Part 6 label is `MACHINE LEARNING • FND-XX`; FND-84 is authorised for evaluation-only image generation. This does not release book-wide production.
