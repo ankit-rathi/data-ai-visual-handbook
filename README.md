@@ -30,7 +30,8 @@ These pages currently contain an approved visual note and its companion explanat
 10. [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
 11. [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
 12. [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-13. [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+13. [FND-44 — Data Architecture](pages/044_data-architecture.md)
+14. [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
 ### Editorial placeholders
 
@@ -118,8 +119,8 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-19–24 and FND-26:** teaching texts and visual briefs are author-approved after the integrated Part 2 review. The current proposed fresh representative pilot set is FND-38, FND-19 and FND-111; author confirmation and release are still required before image generation.
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
 - **FND-27–43:** Part 3 editorial completion and the final all-17-topic coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
-- **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 label `ORGANISING DATA • FND-XX` is confirmed. FND-44 and FND-54 have uploaded, author-approved v01 images; targeted v02 rework is recorded for FND-54, while FND-44 refinement remains optional.
-- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed. FND-64 has an uploaded, author-approved v01 image; its gradient/descent direction needs a targeted v02 correction recorded in the RCA register.
+- **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 label `ORGANISING DATA • FND-XX` is confirmed. FND-44 v01 is author-approved and its companion page is published. FND-54 v01 is author-approved, but its reader page is deferred until the targeted v02 clarifies signals versus lineage context.
+- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed. FND-64 v01 is author-approved, but its reader page is deferred until a targeted v02 corrects the gradient/descent direction.
 - **FND-68–75:** Pass 8 topic blueprints and Part 5 overview/recap are author-approved.
 - **FND-76–84:** Pass 9 blueprints are drafted; FND-84 is individually author-approved and FND-76–83 await review. Part 6 label `MACHINE LEARNING • FND-XX` is confirmed.
 - **FND-85–93:** Pass 10 blueprints are drafted and awaiting author review. Part 6 overview/recap drafts are also prepared; Part 6 remains open pending author review of both Pass 9 and Pass 10.
