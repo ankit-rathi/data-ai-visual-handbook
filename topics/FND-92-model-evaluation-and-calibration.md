@@ -1,0 +1,59 @@
+# FND-92 — Model Evaluation and Calibration
+
+## 1. Identity and place in the book
+- **Topic ID and exact title:** FND-92 — Model Evaluation and Calibration
+- **Part / position:** Part 6 — Machine learning; seventeenth concept.
+- **Required visual header label:** `MACHINE LEARNING • FND-92`.
+- **Prerequisites:** FND-69 Estimation and Uncertainty; FND-70 Hypothesis Testing; FND-81 Training, Validation and Test Data; FND-84 Generalisation; FND-88 Classification and Regression.
+- **Previous and next:** FND-91 → FND-92 → FND-93.
+
+## 2. Teaching responsibility
+- **Teaching shape:** Comparative / foundational.
+- **Why this concept needs its own page:** A model's apparent quality depends on how it is evaluated. Readers need to connect metrics to the task and consequences, and distinguish ranking/correctness from the reliability of predicted probabilities.
+- **Central idea:** Model evaluation compares predictions with relevant outcomes using measures suited to the task; calibration asks whether predicted probabilities correspond to observed frequencies.
+- **Beginner-friendly explanation:** **Model evaluation** examines how well predictions match outcomes on data that was not used to fit or repeatedly tune the model. The right measure depends on the task and the cost of different errors. For classification, accuracy may be useful in some settings, but precision and recall can matter more when false alarms and missed cases have different consequences. For regression, measures of numerical error show how far estimates are from observed values. No single score describes every aspect of performance. A model that outputs probabilities raises a further question: are those probabilities reliable? **Calibration** compares predicted probabilities with what happens across cases receiving similar predictions. If a group of cases receives a predicted probability around 0.8, a well-calibrated model should see the event occur roughly 80% of the time in that group over an appropriate sample. This is a statement about groups of cases, not a guarantee for one individual prediction.
+- **Why it matters:** Evaluation provides evidence about whether a model is useful for its intended decision. Calibration matters when people or systems rely on predicted probabilities to compare risk, set thresholds or plan action.
+- **Example:** A model estimates whether a delivery will be late. The company examines missed late deliveries and unnecessary alerts, not only the percentage of correct classifications. It also checks whether deliveries assigned a 70% chance of being late are late about 70% of the time across a sufficiently large group.
+- **Limits / common confusion:** A high overall score can hide poor performance on important cases or groups. Metrics depend on data quality, sample size, representativeness and the decision threshold. Calibration does not guarantee strong ranking or good decisions; a model can be calibrated but not very discriminating, or rank cases well while its probabilities are poorly calibrated.
+- **What the reader should remember:** Choose evaluation measures for the task and its error costs; check probability calibration when predicted confidence is used.
+
+### Conceptual completeness check
+- Explain why evaluation must use appropriately held-out data.
+- Connect metrics to the target task and consequences of errors.
+- Distinguish classification and regression evaluation at a conceptual level.
+- Explain calibration as agreement between predicted probabilities and observed frequencies across groups.
+- Recognise that one score cannot establish overall usefulness.
+
+## 3. Boundaries and coherence
+- **This page teaches:** Task-aligned evaluation, classification/regression error measures at a high level, and probability calibration.
+- **It does not teach:** A full metric catalogue, detailed statistical confidence intervals, fairness auditing, causal evaluation or business decision analysis.
+- **Earlier ideas:** FND-69 and FND-70 provide uncertainty and evidence foundations; FND-81 defines data splits; FND-84 introduces generalisation; FND-88 defines task types.
+- **Later ideas:** FND-93 moves from evaluation into production use and monitoring.
+- **Related boundaries:** FND-75 concerns decisions and consequences; this page measures predictive model behaviour. FND-73 concerns statistical bias/confounding; societal fairness is treated in Part 9. FND-87 covers changing conditions; FND-93 covers operational monitoring and feedback.
+- **Sequence hand-off:** Offline evidence is not the end of a model's lifecycle. The next concept examines how a model is put into a real workflow and monitored.
+- **Architecture decision:** Keep as-is.
+
+## 4. Visual brief
+- **Central mental model:** Predictions are compared with outcomes using task-relevant measures; predicted probabilities need a separate reliability check against observed frequencies.
+- **Main visual:** A model's probability estimates grouped into a few ranges, with the proportion of observed outcomes beside each range. A small secondary cue can show that task errors have different consequences, without adding a metric catalogue.
+- **Reading path:** Prediction → compare with outcome → task-specific performance → probability group → predicted versus observed frequency → calibration.
+- **Essential labels:** PREDICTED PROBABILITY; OBSERVED FREQUENCY; EVALUATION; CALIBRATION.
+- **Takeaway:** Evaluation asks how well predictions work; calibration asks whether predicted probabilities match observed frequencies.
+- **Must show:** Calibration is assessed across groups, not as a guarantee for an individual case; metrics depend on the task and error consequences.
+- **Must not imply:** A high score proves usefulness; calibration is the same as accuracy; one metric suits every problem.
+- **Omit:** Dense formulae, metric leaderboards and threshold-optimisation procedures.
+- **Density intention:** One clear reliability comparison with a small number of probability groups; keep the visual distinction between evaluation and calibration explicit.
+
+## 5. Companion reader page
+Explain precision/recall and numerical error with small examples, decision thresholds, calibration plots, sample-size limitations and the distinction between ranking and probability reliability. Link FND-69, FND-70, FND-73, FND-81, FND-84, FND-87, FND-88 and FND-93.
+
+## 6. Review and approval
+- Teaching text: Draft for Pass 10 author review.
+- Architecture and boundary review: Drafted against the canonical sequence; final integrated review pending.
+- Visual brief: Draft; not approved for image generation.
+- Image: Not generated.
+- Reader page: Not created.
+- Author review date: Pending.
+
+## 7. Production record
+Editorial draft only. The Part 6 series label is confirmed centrally as `MACHINE LEARNING • FND-XX`; the exact topic header is provided above. No image-generation authorisation is implied.
