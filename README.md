@@ -119,7 +119,7 @@ The [Project Bible](PROJECT_BIBLE.md) defines the shared teaching and visual sta
 - **FND-25:** teaching text and visual brief approved; v01 image uploaded and author-approved; published reader page available. Book-wide production release remains pending.
 - **FND-27–43:** Part 3 editorial completion and the final all-17-topic coherence review are complete. FND-28 and FND-37 retain their author-approved v01 images and published reader pages. Other approved topics remain eligible for isolated evaluation pilots; book-wide production release remains pending.
 - **FND-44–57:** teaching texts and visual briefs are author-approved. Part 4 overview/recap are author-approved; the Part 4 label `ORGANISING DATA • FND-XX` is confirmed. FND-44 and FND-54 have uploaded, author-approved v01 images; targeted v02 rework is recorded for FND-54, while FND-44 refinement remains optional.
-- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed.
+- **FND-58–67:** Pass 7 teaching text and visual direction are author-approved; Part 5 series label `LEARNING FROM DATA • FND-XX` is confirmed. FND-64 has an uploaded, author-approved v01 image; its gradient/descent direction needs a targeted v02 correction recorded in the RCA register.
 - **FND-68–75:** Pass 8 topic blueprints and Part 5 overview/recap are author-approved.
 - **FND-76–84:** Pass 9 blueprints are drafted; FND-84 is individually author-approved and FND-76–83 await review. Part 6 label `MACHINE LEARNING • FND-XX` is confirmed.
 - **FND-85–93:** Pass 10 blueprints are drafted and awaiting author review. Part 6 overview/recap drafts are also prepared; Part 6 remains open pending author review of both Pass 9 and Pass 10.
