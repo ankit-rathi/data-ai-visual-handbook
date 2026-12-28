@@ -11,7 +11,7 @@
 - **Teaching shape:** Comparative / foundational.
 - **Why this concept needs its own page:** Readers have met unsupervised learning at a high level. They now need to understand two common goals: grouping similar examples and representing complex data with fewer dimensions.
 - **Central idea:** Clustering groups examples according to a chosen notion of similarity; dimensionality reduction represents data using fewer dimensions while trying to preserve aspects of its structure that matter for the task.
-- **Beginner-friendly explanation:** **Clustering** is a way to group examples so that items in the same group are considered more similar to one another than to items in other groups, according to a chosen representation and similarity measure. For example, a retailer might explore groups of shopping patterns without being given a correct group label for every customer. **Dimensionality reduction** transforms data described by many features into a representation with fewer dimensions. It can make patterns easier to explore, reduce redundancy or support later processing. The two ideas can be used together: a lower-dimensional representation may make groups easier to explore, and clustering may reveal structure in that representation. They answer different questions and neither guarantees that the discovered structure is meaningful.
+- **Beginner-friendly explanation:** **Clustering** is a way to group examples so that items in the same group are considered more similar to one another than to items in other groups, according to a chosen representation and similarity measure. For example, a retailer might explore groups of shopping patterns without being given a correct group label for every customer. **Dimensionality reduction** transforms data described by many features into a representation with fewer dimensions. It can make patterns easier to explore, reduce redundancy or support later processing. Many common methods are unsupervised, although some use target information; the defining idea is reducing dimensions, not necessarily the absence of labels. The two ideas can be used together: a lower-dimensional representation may make groups easier to explore, and clustering may reveal structure in that representation. They answer different questions and neither guarantees that the discovered structure is meaningful.
 - **Why it matters:** Both methods help explore complex data when there is no single supplied target label. They can reveal useful structure, but the interpretation must be checked against the task and domain.
 - **Example:** A shop may represent each customer's activity with many measures. Clustering can suggest groups of similar activity patterns. Dimensionality reduction can create a smaller representation that helps people inspect broad patterns in the data.
 - **Limits / common confusion:** Clusters are not necessarily natural or permanent categories; results depend on features, scaling, distance/similarity choices and method settings. A two-dimensional picture is often only a projection of a richer representation and may distort distances or neighbourhoods. Fewer dimensions can discard information.
@@ -48,12 +48,12 @@
 Explain the role of features, scaling and similarity; why cluster interpretation requires domain understanding; what dimensionality reduction preserves or loses; and why two-dimensional visualisations can distort structure. Link FND-63, FND-79, FND-91 and FND-106.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 10 author review.
-- Architecture and boundary review: Drafted against the canonical sequence; final integrated review pending.
-- Visual brief: Draft; not approved for image generation.
+- Teaching text: Author-approved after integrated Part 6 review, including the qualification that dimensionality reduction is not always unsupervised.
+- Architecture and boundary review: Reviewed in the integrated Pass 9–10 Part 6 audit.
+- Visual brief: Author-approved after integrated Part 6 review.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 28 December 2026.
 
 ## 7. Production record
-Editorial draft only. The Part 6 series label is confirmed centrally as `MACHINE LEARNING • FND-XX`; the exact topic header is provided above. No image-generation authorisation is implied.
+Teaching text and visual brief are author-approved. The Part 6 label is confirmed centrally as `MACHINE LEARNING • FND-XX`. Image generation remains subject to the separate book-wide production gates.
