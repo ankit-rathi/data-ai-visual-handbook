@@ -57,4 +57,4 @@ Explain monitoring versus observability, baselines and thresholds, signal combin
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Not started. The Part 4 label is confirmed; FND-54 v01 has been manually uploaded and is author-approved. The v01 image is preserved; v01 is retained. Targeted v02 is planned to distinguish behavioural signals from lineage/dependency context; see the RCA register. This evaluation artwork does not release book-wide production.
+Evaluation artwork uploaded; reader-page publication deferred. The Part 4 label is confirmed; FND-54 v01 has been manually uploaded and is author-approved. Targeted v02 is planned to distinguish behavioural signals from lineage/dependency context; see the RCA register. This evaluation artwork does not release book-wide production.
