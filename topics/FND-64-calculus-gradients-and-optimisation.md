@@ -53,7 +53,7 @@ Explain slope and derivative intuitively, partial change across multiple inputs,
 - Architecture and boundary review: Reviewed — mathematical foundation retained
 - Visual brief: Author-approved for editorial direction; Part 5 label `LEARNING FROM DATA • FND-XX` is author-confirmed
 - Image: Author-approved — `../assets/calculus-gradients-and-optimisation-v01.png` (v01)
-- Reader page: Not yet created — planned path `../pages/064_calculus-gradients-and-optimisation.md`
+- Reader page: Deferred until the targeted v02 corrects the gradient versus negative-gradient/descent direction.
 - Author review date: 27 December 2026
 
 ## 7. Production record
