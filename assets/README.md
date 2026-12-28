@@ -36,9 +36,9 @@ The following manually uploaded v01 files are author-approved under the Project 
 
 | Topic | Approved image | Follow-up |
 |---|---|---|
-| FND-44 — Data Architecture | [data-architecture-v01.png](data-architecture-v01.png) | v01 retained; optional feedback/iteration refinement only if it materially improves clarity. |
-| FND-54 — Data Observability | [data-observability-v01.png](data-observability-v01.png) | Targeted v02 to distinguish behavioural signals from lineage/dependency investigation context. |
-| FND-64 — Calculus, Gradients and Optimisation | [calculus-gradients-and-optimisation-v01.png](calculus-gradients-and-optimisation-v01.png) | Targeted v02 to correct the gradient versus negative-gradient/descent direction. |
+| FND-44 — Data Architecture | [data-architecture-v01.png](data-architecture-v01.png) | v01 retained and companion page published; optional feedback/iteration refinement only if it materially improves clarity. |
+| FND-54 — Data Observability | [data-observability-v01.png](data-observability-v01.png) | Targeted v02 to distinguish behavioural signals from lineage/dependency investigation context; defer reader-page publication until corrected. |
+| FND-64 — Calculus, Gradients and Optimisation | [calculus-gradients-and-optimisation-v01.png](calculus-gradients-and-optimisation-v01.png) | Targeted v02 to correct the gradient versus negative-gradient/descent direction; defer reader-page publication until corrected. |
 
 See the [Visual Note RCA and Deferred Rework Register](../pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all v01 files; an accepted revision receives the next version number.
 
