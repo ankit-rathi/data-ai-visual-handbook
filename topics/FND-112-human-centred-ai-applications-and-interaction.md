@@ -5,9 +5,9 @@
 **Prerequisites:** FND-20 — Software, Applications and Services; FND-22 — APIs and Interfaces; FND-108 — Hallucinations and Model Limitations; FND-109 — Generative AI Evaluation; FND-111 — Deploying and Operating Generative AI Systems  
 **Previous concept:** FND-111 — Deploying and Operating Generative AI Systems  
 **Next concept:** FND-113 — AI Agents and Agentic Systems  
-**Planned image:** `assets/human-centred-ai-applications-and-interaction-v01.png`  
+**Next valid image target:** `assets/human-centred-ai-applications-and-interaction-v02.png`  
 **Required visual header label:** `AGENTS & AI APPLICATIONS • FND-112` (confirmed).  
-**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after paired review and teaching approval. Image `assets/human-centred-ai-applications-and-interaction-v01.png` uploaded and treated as author-approved under the repository's manual-upload rule.
+**Status:** Teaching text and visual brief approved 27 December 2026. The file uploaded as `assets/human-centred-ai-applications-and-interaction-v01.png` was found on 28 December 2026 to contain FND-18 Algorithms artwork, not FND-112. Preserve v01 unchanged; correct FND-112 artwork is outstanding and the reader page is publication-blocked. The next valid FND-112 artwork must use v02.
 
 ## Purpose
 
@@ -162,8 +162,8 @@ The image should establish the human-AI relationship; the reader page should dee
 
 ## Image generation
 
-**Asset-integrity exception — 28 December 2026:** visual inspection of `assets/human-centred-ai-applications-and-interaction-v01.png` found that the image itself is labelled `FOUNDATIONS • FND-18` and depicts Algorithms, not Human-Centred AI Applications and Interaction. Preserve the file unchanged for traceability, but do not treat it as a valid FND-112 image or embed it on the reader page. The FND-112 teaching text and visual brief remain approved; image and publication status are blocked pending a correct FND-112 visual. The expected filename below remains the target path for a future, separately reviewed image.
+**Asset-integrity exception — 28 December 2026:** visual inspection of `assets/human-centred-ai-applications-and-interaction-v01.png` found that the image itself is labelled `FOUNDATIONS • FND-18` and depicts Algorithms, not Human-Centred AI Applications and Interaction. Preserve the file unchanged for traceability, but do not treat it as a valid FND-112 image or embed it on the reader page. The FND-112 teaching text and visual brief remain approved; image and publication status are blocked pending a correct FND-112 visual. The next valid FND-112 image must use v02 so the mismatched v01 file remains preserved.
 
-- **Filename:** `human-centred-ai-applications-and-interaction-v01.png`
-- **Path:** `assets/human-centred-ai-applications-and-interaction-v01.png`
+- **Filename:** `human-centred-ai-applications-and-interaction-v02.png`
+- **Path:** `assets/human-centred-ai-applications-and-interaction-v02.png`
 - **Format:** PNG, landscape, exactly 16:9.
