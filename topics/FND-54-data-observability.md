@@ -53,7 +53,7 @@ Explain monitoring versus observability, baselines and thresholds, signal combin
 - Architecture and boundary review: Reviewed — no architecture change proposed
 - Visual brief: Author-approved
 - Image: Author-approved — `../assets/data-observability-v01.png` (v01)
-- Reader page: Not yet created — planned path `../pages/054_data-observability.md`
+- Reader page: Deferred until the targeted v02 clarifies the signal versus diagnostic-context distinction.
 - Author review date: 27 December 2026
 
 ## 7. Production record
