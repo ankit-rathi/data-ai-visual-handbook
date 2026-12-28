@@ -51,11 +51,11 @@ For each image, replace `FND-XX` with the exact topic identifier. The five topic
 | Exact Part/series labels confirmed | Pass — all three labels author-approved and propagated |
 | Evaluation-only mode selected | Pass |
 | Book-wide production release | Not requested; remains blocked |
-| Candidate images generated | Not started |
+| Candidate images generated | 3 of 5 uploaded as author-approved v01 artwork: FND-44, FND-54 and FND-64. FND-74 and FND-84 have not yet been generated. |
 
-**Overall status: EDITORIAL APPROVAL COMPLETE; FIVE-TOPIC EVALUATION IMAGE GENERATION AUTHORISED. BOOK-WIDE PRODUCTION REMAINS BLOCKED.**
+**Overall status: EDITORIAL APPROVAL COMPLETE; 3/5 SELECTED EVALUATION IMAGES UPLOADED (FND-44, FND-54, FND-64); FND-74 AND FND-84 NOT YET GENERATED. BOOK-WIDE PRODUCTION REMAINS BLOCKED.**
 
-The five topics may now be generated as evaluation candidates only, using the confirmed labels and current Project Bible/prompt. Keep candidates outside `assets/` until author acceptance; inspect at full resolution, normal page size, thumbnail and sequence view.
+The three uploaded v01 images are author-approved under the Project Bible's manual-upload convention. FND-74 and FND-84 remain eligible for evaluation-only generation. Targeted FND-54 and FND-64 v02 revisions, optional FND-44 refinement and the shared-identity findings are tracked in [the Visual Note RCA and Rework Register](VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all existing v01 assets.
 
 ## 5. Non-authorisations and safeguards
 
@@ -64,4 +64,5 @@ The five topics may now be generated as evaluation candidates only, using the co
 - Evaluation candidates must remain outside `assets/` until accepted by the author.
 - No reader-facing concept pages are to be created from unapproved candidate images.
 - Existing approved artwork and approvals elsewhere in the repository must be preserved.
+- FND-54 and FND-64 v02 revisions are deferred; FND-44 v02 is optional. Follow the RCA/rework register when the external image-generation account is available.
 - Pass 9 is not closed by the individual approval of FND-84; FND-76–83 remain subject to the Pass 9 author review.
