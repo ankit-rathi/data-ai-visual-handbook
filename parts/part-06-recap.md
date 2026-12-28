@@ -1,7 +1,7 @@
 # Part 6 Recap — Machine Learning
 
 **Page type:** Part recap  
-**Editorial status:** Draft for author review after Pass 10  
+**Editorial status:** Author-approved — 28 December 2026  
 **Related concepts:** FND-76–93
 
 ## From a real question to a model in use
@@ -32,4 +32,4 @@ Machine learning is a disciplined way to learn useful patterns from data. Its qu
 
 ---
 
-*This recap is an editorial draft prepared from the Pass 10 topic sequence. It must be reviewed alongside the approved Pass 9 and Pass 10 teaching content before author approval.*
+*Author-approved editorial content — 28 December 2026, following the integrated review of FND-76–93.*
