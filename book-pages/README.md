@@ -39,7 +39,7 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 | Page family | Inventory source | Current status |
 |---|---|---|
 | Part overview and recap pages | [parts/README.md](../parts/README.md) | Parts 1–6 are author-approved (12 pages present); Part 7 overview/recap drafts are prepared (14 pages present); Parts 8–9 remain planned. |
-| Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | The architecture contains 132 candidate concepts; 104 teaching blueprints currently exist. Reader-page publication is in progress. |
+| Concept teaching blueprints, visual briefs and reader pages | [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md), topics/ and pages/ | The architecture contains 132 candidate concepts; 112 teaching blueprints currently exist (FND-01–112); 20 of the 132 planned concepts remain to be authored. Reader-page publication is in progress. |
 | Section dividers / transitions | To be identified only if needed | Not yet justified; no filler pages planned. |
 
 ## Back matter
