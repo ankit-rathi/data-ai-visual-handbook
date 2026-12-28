@@ -113,8 +113,8 @@ The evaluation set FND-44/54/64/74/84 was separate from book-wide release. FND-4
 - **Pass 0 — Repository and Production Baseline:** complete. Record: `pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md`. Corrected stale teaching-blueprint inventory from 104 to 112; added recurring repository-quality checks.
 - **Pass 1 — Editorial Architecture Audit:** complete. Record: `pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md`. Nine-Part/132-concept architecture retained; two architecture-document clarifications made.
 - **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of all 112 existing blueprint files. Record: `pilot/READINESS_PASS_2_TEACHING_QUALITY_AUDIT.md`. It reviewed each file's identity, position, prerequisites, purpose, central teaching responsibility and available boundary/visual-intent sections. It is **not** a final line-by-line copy-edit, fact-check of every sentence/example/equation, external source audit or new author approval. Existing approvals remain unchanged.
-- **Pass 3 — Visual Independence and Storytelling Audit:** next. Assess each concept's standalone sketch-note teaching responsibility and what the companion text adds.
-- **Pass 4 — Visual Identity and Production Pilot:** planned; use six representative concept types, including simple foundation, comparison, mathematics, system architecture, process and generative AI. Do not freeze/release identity until evidence and author acceptance.
+- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for FND-01–112. Record: `pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md`. It contains the concept-by-concept standalone visual teaching job and companion-text depth register, cross-book storytelling findings, carry-forward artwork issues, scope limits and repository audit. It does not inspect 112 rendered images, audit every published companion page line by line, grant new approvals or release image production.
+- **Pass 4 — Visual Identity and Production Pilot:** next. Use six representative concept types (simple foundation, comparison, mathematics, system architecture, process and generative AI). Inspect actual candidates at full resolution, normal page size, thumbnail and in sequence. Freeze/version identity only after evidence and explicit author acceptance.
 - **Passes 5–7 — Controlled visual production by Part groups:** planned, small batches (initially 4–6), inspect every actual candidate and obtain author approval.
 - **Pass 8 — Companion-text alignment:** planned.
 - **Pass 9 — Cross-concept visual consistency:** planned.
@@ -154,9 +154,9 @@ At the start of the next account/session:
 1. Open this handover and `BOOK_DEVELOPMENT_ROADMAP.md`.
 2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
 3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
-4. Read the Pass 0, Pass 1 and Pass 2 records before continuing.
-5. Begin **Readiness Programme Pass 3 — Visual Independence and Storytelling Audit**. Do not restart Pass 0–2.
-6. Continue in small, evidence-based batches. Preserve existing approvals, approved images, earlier versions and the canonical nine-Part architecture.
+4. Read the Pass 0, Pass 1, Pass 2 and Pass 3 records before continuing.
+5. Begin **Readiness Programme Pass 4 — Visual Identity and Production Pilot**. Do not restart Pass 0–3.
+6. Continue in small, evidence-based batches. Preserve existing approvals, approved images, earlier versions and the canonical nine-Part architecture. Do not freeze the visual identity or scale production without explicit author acceptance.
 7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
 
 Suggested continuation instruction for a new account:
