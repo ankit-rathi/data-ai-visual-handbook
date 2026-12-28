@@ -3,7 +3,6 @@ topic_id: FND-112
 title: "Human-Centred AI Applications and Interaction"
 page_status: blocked
 visual_status: asset-mismatch
-image: ../assets/human-centred-ai-applications-and-interaction-v01.png
 blueprint: ../topics/FND-112-human-centred-ai-applications-and-interaction.md
 ---
 
