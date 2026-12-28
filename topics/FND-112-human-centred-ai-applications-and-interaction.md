@@ -162,7 +162,7 @@ The image should establish the human-AI relationship; the reader page should dee
 
 ## Image generation
 
-The teaching text and visual brief are approved, and the v01 image has been uploaded and is author-approved. Preserve this artwork. Keep the AI output visibly a suggestion; the person's deliberate choice remains distinct from sending or taking a consequential action.
+**Asset-integrity exception — 28 December 2026:** visual inspection of `assets/human-centred-ai-applications-and-interaction-v01.png` found that the image itself is labelled `FOUNDATIONS • FND-18` and depicts Algorithms, not Human-Centred AI Applications and Interaction. Preserve the file unchanged for traceability, but do not treat it as a valid FND-112 image or embed it on the reader page. The FND-112 teaching text and visual brief remain approved; image and publication status are blocked pending a correct FND-112 visual. The expected filename below remains the target path for a future, separately reviewed image.
 
 - **Filename:** `human-centred-ai-applications-and-interaction-v01.png`
 - **Path:** `assets/human-centred-ai-applications-and-interaction-v01.png`
