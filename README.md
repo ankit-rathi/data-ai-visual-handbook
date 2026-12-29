@@ -52,7 +52,7 @@ These two pages retain their blocked publication status because the correspondin
 
 ## Current development
 
-As of 28 December 2026, Passes 1–11 are author-approved. Pass 12 (DNAI-103–110, with previously approved DNAI-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
+As of 29 December 2026, Passes 1–11 are author-approved. Pass 12 (DNAI-103–110, with previously approved DNAI-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
 
 Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 
