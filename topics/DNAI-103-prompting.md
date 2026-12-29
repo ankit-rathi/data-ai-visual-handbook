@@ -52,9 +52,9 @@ Prompting operates at use time. It changes the input the model receives, not the
 Explain how task definition, context, examples, constraints and output formats can help different tasks. Include a short prompt comparison and show when adding context helps versus when it creates noise. Clarify that prompting does not fine-tune a model and that outputs still need evaluation. Link DNAI-095, DNAI-101, DNAI-102, DNAI-104 and DNAI-107.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
