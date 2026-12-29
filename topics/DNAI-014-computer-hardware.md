@@ -105,7 +105,7 @@ Hardware is the physical foundation of computing. Processing, memory, storage, i
 
 The author-uploaded `assets/computer-hardware-v01.png` is accepted as author-approved production artwork under the manual-upload convention. It is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Selected image:** `assets/computer-hardware-v01.png`
+- **Selected image:** [`computer-hardware-v01.png`](../assets/computer-hardware-v01.png)
 - **Series label:** `COMPUTERS & SOFTWARE • DNAI-014`
 - **Reader page:** `pages/014_computer-hardware.md`
 - **Status:** Published with author-approved artwork.
