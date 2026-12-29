@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; tenth concept and final concept in Pass 7.
 - **Slug:** sampling
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-067`.
 - **Prerequisites:** DNAI-002 Observation and Measurement; DNAI-008 Data Types, Values and Units; DNAI-065 Probability; DNAI-066 Distributions.
 - **Previous and next:** DNAI-066 → DNAI-067 → DNAI-068 Descriptive Statistics.
 
