@@ -4,7 +4,7 @@
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; twelfth concept.
 - **Prerequisites:** DNAI-065 Probability; DNAI-066 Distributions; DNAI-067 Sampling; DNAI-068 Descriptive Statistics.
 - **Previous and next:** DNAI-068 → DNAI-069 → DNAI-070 Hypothesis Testing.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-069`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Foundational / explanatory.
