@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 04 completed)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 05 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -307,3 +307,14 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Topic blueprints exist for DNAI-001–112; DNAI-113–132 remain unwritten. Part overview/recap files exist for Parts 1–7; Part 7 pages remain drafts, Parts 8–9 are planned. Full Part 8/9 synthesis cannot yet be validated from finished teaching content.
 - No teaching content, concept sequence, Part membership, author approval, visual brief, artwork, reader-page publication status or production release changed in Pass 04.
 - **Next:** Whole-Book Readiness Pass 05 — Editorial Completion Plan. Plan completion/review of DNAI-103–110 and Part 7 closure, authoring DNAI-113–122 and DNAI-123–132, and Part 8/9 overview/recap work with prerequisite-aware sequencing and explicit author checkpoints. No image generation is authorised by this pass.
+
+
+## Whole-Book Readiness Pass 05 — Editorial Completion Plan (29 December 2026)
+
+- **Pass 05:** complete as an editorial completion planning/dependency audit. Report: `pilot/WHOLE_BOOK_READINESS_PASS_05_EDITORIAL_COMPLETION_PLAN.md`.
+- Plan sequence: **Part 7 close-out** (integrated DNAI-103–110 + Part 7 overview/recap; preserve DNAI-111 approval) → **Part 8 authoring/closure** (preserve DNAI-112 approval; author DNAI-113–122; then overview/recap) → **Part 9 authoring/closure** (DNAI-123–132; then overview/recap) → **whole-book integration** of all 132 concepts and 18 Part pages.
+- Part 8 blueprint boundary guide: DNAI-113 agent system; 114 observe–reason–act loop; 115 tool use/function calling; 116 planning/task decomposition; 117 state/context/memory; 118 workflow orchestration; 119 multi-agent systems; 120 MCP/tool connections; 121 permissions/sandboxes/human approval; 122 agent evaluation/reliability/recovery. Preserve distinctions from RL, model context windows, data pipelines, APIs, generic identity/access, prompting, RAG and generative evaluation. Treat these as planning guidance, not author-approved topic content.
+- Part 9 blueprint boundary guide: 123 security/threat modelling; 124 privacy/consent/minimisation; 125 AI governance; 126 fairness/bias; 127 transparency/interpretability/explainability; 128 provenance/auditability/reproducibility; 129 robustness/reliability/resilience; 130 AI safety/misuse/oversight; 131 risk assessment/controls; 132 regulation/compliance. Keep governance, risk controls and external compliance distinct; qualify time-sensitive/jurisdictional claims.
+- Whole-book exit: all 132 blueprints have author-approved teaching and visual briefs; all 18 Part pages author-approved; prerequisites, boundaries, terminology, examples, links/status and trust-throughout-the-book pass integration. Editorial completion does not imply artwork or reader-page publication complete.
+- No new concept or sequence change authorised; no topic text drafted or approved; no image generation or approval/publication state changed in Pass 05.
+- **Next:** Whole-Book Readiness Pass 06 — Part 7 Completion and Author-Review Checkpoint. Review DNAI-103–110 plus Part 7 overview/recap as one connected batch, preserve DNAI-111's approval, record author decisions, then stop for author review. Do not treat AI review as author acceptance.
