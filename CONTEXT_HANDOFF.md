@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Holistic Review Pass 02 completed)  
+**Last reconciled:** 29 December 2026 (Holistic Review Pass 03 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -251,3 +251,10 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - **Pass 02 — Knowledge Architecture and Learning Journey Revalidation:** complete. The nine-Part/132-concept architecture is retained. Corrected confirmed Part 4 labels in DNAI-045–053 and DNAI-055–057, and Part 5 labels in DNAI-058–075, against the Project Bible; aligned DNAI-075's Part title. No teaching text or approval state was changed. Report: `pilot/HOLISTIC_REVIEW_PASS_02_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md`.
 - **Open prerequisite-classification questions:** DNAI-064 in DNAI-075's prerequisite list; broad prerequisite set for DNAI-076; DNAI-091 in DNAI-105's prerequisite list. Reassess essential versus helpful context in detailed SME review; preserve the distinction between decision analysis and mathematical optimisation, and between semantic retrieval and vector search.
 - **Next:** Holistic Review Pass 03 — detailed SME and beginner-teaching audit of DNAI-001–026. Read the Pass 02 report and Roadmap before continuing. Preserve existing approvals; record proposed changes before altering approved teaching content.
+
+
+## Holistic review progress — Pass 03 completed
+
+- **Pass 03 — SME and Beginner-Teaching Audit, DNAI-001–026:** complete. Reviewed the first two Parts. Corrected DNAI-002 measurement wording, DNAI-018 prerequisite/context contradiction and DNAI-025 stale publication status. No concept sequence changes or artwork changes. Report: `pilot/HOLISTIC_REVIEW_PASS_03_SME_AUDIT_DNAI_001_026.md`.
+- **Prerequisite watchlist:** classify essential versus helpful context in DNAI-017, DNAI-019, DNAI-020, DNAI-021 and DNAI-026. Do not silently alter author-approved teaching content.
+- **Next:** Pass 04 — SME and Beginner-Teaching Audit, DNAI-027–057. Read the Pass 03 report and Roadmap first; preserve approvals and use the same concept-level quality gates.
