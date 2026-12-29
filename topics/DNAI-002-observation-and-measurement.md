@@ -15,7 +15,7 @@ Explain how noticing something differs from measuring it. This page builds on Re
 - **Measurement:** determining the value of a particular attribute by applying an agreed method or scale.
 - An observation can be qualitative, such as noticing that a leaf looks yellow.
 - A measurement expresses an attribute in a defined way, such as a leaf being 8 cm long.
-- Measurement is a way of making some observations more precise and comparable; not every observation is a measurement.
+- Measurement is a way of making some observations more specific and comparable; it does not automatically make them more accurate or precise, and not every observation is a measurement.
 
 Keep the distinction clear: noticing that a room feels warm is an observation; using a thermometer to determine its temperature is a measurement.
 
