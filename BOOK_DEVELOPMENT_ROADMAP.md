@@ -239,3 +239,19 @@ Asset-readiness work has its own ARP identifiers. These do **not** renumber, rep
 | **ARP-06 — Independent asset release audit** | Recheck the final selected assets and page integrations against the visual framework, technical accuracy, legibility and publication gates. | Final asset-readiness audit and open-issues list. | Pending. |
 
 **ARP-01 findings carried forward:** algorithms-v01.png visibly contains FND-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains FND-18 Algorithms artwork. Both originals remain unchanged and unselected. Both FND-18 and FND-112 reader pages are publication-blocked until correct, separately reviewed assets exist. FND-54 v02 and FND-64 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for FND-01–08, FND-25, FND-28, FND-37 and FND-44 reference the selected filenames recorded in assets/README.md. FND-09–17 are editorial placeholders without embedded artwork. See the ARP-01 record for the full checked inventory and limitations.
+
+
+## 12. Asset Readiness Programme (ARP)
+
+Asset Readiness Passes are a separate sequence from editorial Passes 1–15. They address the integrity, technical correctness, integration and release-readiness of visual assets without renumbering editorial work.
+
+| Pass | Scope | Status |
+|---|---|---|
+| **ARP-01 — Asset and Publication Integrity** | Inventory and verify asset-to-topic mapping; correct the FND-18/FND-112 mismatch in registers and page status. | Complete — see [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
+| **ARP-02 — Technical Correction Briefs** | Specify testable, topic-specific corrections for FND-18, FND-54, FND-64 and FND-112. | Complete — see [ARP-02 record](pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md). Four canonical topic blueprints contain the detailed briefs. Text-only; no artwork touched. |
+| **ARP-03 — Controlled Candidate Generation and Review** | Generate/review only authorised candidates against the approved briefs; keep candidates outside `assets/` until author acceptance. | Pending explicit author instruction. |
+| **ARP-04 — Whole-book Asset and Reader-page Integration** | Reconcile all image references, page statuses, navigation and registers. | Pending |
+| **ARP-05 — Print and Cover Readiness** | Check resolution, legibility, cover and physical production requirements. | Pending |
+| **ARP-06 — Independent Asset Release Audit** | Independently verify release criteria and publication integrity. | Pending |
+
+ARP-02 does not release image generation. Preserve all existing v01 files. FND-18 and FND-112 remain blocked until correctly identified artwork is accepted; FND-54 and FND-64 remain deferred until their specified v02 revisions are accepted. See the ARP-02 record and topic blueprints for exact semantic acceptance criteria.
