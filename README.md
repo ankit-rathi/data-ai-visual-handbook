@@ -14,7 +14,7 @@ Published reader pages combine an author-approved visual note with a supporting 
 
 ### Published reader pages
 
-The following 12 reader pages are published with author-approved artwork.
+The following 17 reader pages are published with author-approved artwork.
 
 1. [DNAI-001 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
 2. [DNAI-002 — Observation and Measurement](pages/002_observation-and-measurement.md)
@@ -24,22 +24,22 @@ The following 12 reader pages are published with author-approved artwork.
 6. [DNAI-006 — Context and Meaning](pages/006_context-and-meaning.md)
 7. [DNAI-007 — Knowledge](pages/007_knowledge.md)
 8. [DNAI-008 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
-9. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-10. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-11. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-12. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
+9. [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+10. [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+11. [DNAI-011 — Metadata](pages/011_metadata.md)
+12. [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
+13. [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
+14. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+15. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+16. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+17. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
 
 ### Editorial placeholders
 
-The following nine files reserve positions in the reading sequence. None is published yet. Their artwork states differ: DNAI-009–011 have author-approved evaluation visuals embedded for isolated review; DNAI-012 has an unapproved candidate retained in the asset register but not embedded; DNAI-013–017 have no uploaded topic visual currently registered. All nine still need publication-ready companion explanations and explicit artwork selection before publication.
+The following four files reserve positions in the reading sequence and remain unpublished. DNAI-012 has an explicitly named unapproved candidate that is not embedded; DNAI-013, DNAI-016 and DNAI-017 do not yet have selected production artwork. Each still needs its approved image and complete companion page before publication.
 
-- [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
-- [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
-- [DNAI-011 — Metadata](pages/011_metadata.md)
 - [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
 - [DNAI-013 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
-- [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
-- [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
 - [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 - [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
 
