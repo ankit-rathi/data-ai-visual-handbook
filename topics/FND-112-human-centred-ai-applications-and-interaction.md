@@ -132,6 +132,31 @@ This example illustrates assistance and human control. Do not turn it into a ful
 
 **Density intention:** One human task, one AI contribution and a visible review/control relationship. Use a few labels only; avoid a checklist-heavy infographic.
 
+## ARP-02 technical correction brief — FND-112
+
+**Disposition:** The approved teaching text and visual brief remain valid. The existing file named `human-centred-ai-applications-and-interaction-v01.png` actually depicts FND-18 Algorithms; it is preserved unchanged and is not FND-112 artwork. A correct FND-112 image is outstanding. This is an asset-identity correction, not a redesign of the approved concept.
+
+**Production target:** `assets/human-centred-ai-applications-and-interaction-v02.png` (candidate remains outside `assets/` until independent review and author acceptance).
+
+**Non-negotiable teaching content:** Anchor the visual in one real human task: a support worker preparing a customer reply. The worker's goal comes first; AI contributes a clearly labelled draft; relevant context/evidence is inspectable; the person can edit, reject or use the suggestion; sending remains a deliberate human action in this example.
+
+**Natural reading path:** person's goal → AI suggestion (clearly a draft, not verified fact or completed action) → inspect relevant context → edit / reject / use → person chooses whether to send.
+
+**Exact identity and labels:** Title `Human-Centred AI Applications and Interaction`; header `AGENTS & AI APPLICATIONS • FND-112`; retain the approved labels `PERSON'S GOAL`, `AI SUGGESTION — REVIEW`, `CHECK CONTEXT`, `EDIT / REJECT / USE`, `PERSON CHOOSES — SENDS DELIBERATELY` and the approved takeaway: “Good AI applications help people act with understanding and control—not just receive generated answers.”
+
+**Semantic and ethical acceptance requirements:**
+- The task, not the AI feature, is the starting point.
+- The output is visibly a suggestion/draft, not a verified fact or completed action.
+- The person can meaningfully inspect, correct or reject the draft; the interaction must not depict a token approval click with no real agency.
+- The person, not the AI, deliberately chooses whether to send in this example.
+- Context/evidence can support checking but must not be depicted as proof of correctness.
+- Do not imply human review automatically makes the system safe or that the person is responsible for detecting every hidden system failure.
+- Do not invent numerical confidence or certainty cues.
+
+**Must not add:** Agent architecture, tool calls, autonomous action sequences, generic UI component catalogues, multi-agent systems, detailed governance/security checklists or a universal human-approval step for every AI interaction. Keep the image about human-centred application interaction; FND-113 onward teaches agents.
+
+**Acceptance checks:** Correct topic identity and exact header; one clear human task; visible distinction between AI draft and human decision; useful context inspection; meaningful edit/reject/use choice; deliberate send; accessible, uncluttered reading path; no algorithm content; 16:9 landscape and legible at intended page size. FND-112 remains publication-blocked until correct artwork is accepted.
+
 ## Companion reader page
 
 The companion page should explain:
@@ -162,7 +187,7 @@ The image should establish the human-AI relationship; the reader page should dee
 
 ## Image generation
 
-**Asset-integrity exception — 28 December 2026:** visual inspection of `assets/human-centred-ai-applications-and-interaction-v01.png` found that the image itself is labelled `FOUNDATIONS • FND-18` and depicts Algorithms, not Human-Centred AI Applications and Interaction. Preserve the file unchanged for traceability, but do not treat it as a valid FND-112 image or embed it on the reader page. The FND-112 teaching text and visual brief remain approved; image and publication status are blocked pending a correct FND-112 visual. The next valid FND-112 image must use v02 so the mismatched v01 file remains preserved.
+**Asset-integrity exception — 28 December 2026:** visual inspection of `assets/human-centred-ai-applications-and-interaction-v01.png` found that the image itself is labelled `FOUNDATIONS • FND-18` and depicts Algorithms, not Human-Centred AI Applications and Interaction. Preserve the file unchanged for traceability, but do not treat it as a valid FND-112 image or embed it on the reader page. The FND-112 teaching text and visual brief remain approved; image and publication status are blocked pending a correct FND-112 visual. ARP-02 has documented the targeted v02 requirements; preserve the mismatched v01 and target `human-centred-ai-applications-and-interaction-v02.png` for the next valid candidate. The next valid FND-112 image must use v02 so the mismatched v01 file remains preserved.
 
 - **Filename:** `human-centred-ai-applications-and-interaction-v02.png`
 - **Path:** `assets/human-centred-ai-applications-and-interaction-v02.png`
