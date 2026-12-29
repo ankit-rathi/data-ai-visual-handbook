@@ -52,12 +52,12 @@ A sound evaluation uses representative test cases, a clear rubric or task measur
 Explain how to build representative test cases, create task-specific rubrics, combine human and automated review, and interpret benchmark results cautiously. Include edge cases and unanswerable prompts. Distinguish pre-release evaluation from production monitoring and connect evaluation to safe iteration. Link DNAI-092, DNAI-108, DNAI-111 and DNAI-122.
 
 ## 6. Review and approval
-- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
-- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) following integrated Pass 06 and explicit author approval.
+- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 06 review and author approval complete.
 - Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 29 December 2026.
 
 ## 7. Production record
 Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • DNAI-109`. No image-generation authorisation is implied.
