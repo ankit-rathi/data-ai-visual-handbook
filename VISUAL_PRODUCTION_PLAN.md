@@ -20,6 +20,12 @@ A topic can be editorially complete without being released for illustration.
 
 Do not use an image-generation result to decide what a concept means, what belongs in its teaching text or what the book-wide visual identity should be.
 
+### Author-reviewed manual uploads are production approvals
+
+A correctly named topic PNG that the author manually uploads to `assets/` after their own review is treated as author-approved production artwork, provided it actually depicts the named concept and is not explicitly labelled as a candidate. No separate approval message or evaluation-only downgrade is required. Integrate that image into the canonical topic blueprint, asset register and reader page; complete the companion explanation and reader-safe navigation; and update the Roadmap and handover. Preserve the uploaded binary and all earlier versions. A filename/content mismatch, known technical defect, corruption or explicit `candidate` designation remains an exception and must not be promoted automatically.
+
+This rule applies to artwork the author has already generated, reviewed and uploaded. It does not release new image generation beyond the named controlled batch, change the global production gate or turn an evaluation candidate into an approved asset.
+
 ## Staged workflow and release gates
 
 ### Stage 1 — Complete the teaching architecture and blueprints
@@ -158,7 +164,7 @@ The author accepted the representative identity recommendation on 29 December 20
 - Record the author decision and the scope of the first production batch.
 - Keep the current version stable during that batch unless a material accuracy or usability defect requires a controlled stop.
 
-**No production scale-up beyond the named controlled batch before its review and author checkpoint.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including DNAI-018, DNAI-111 and DNAI-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
+**No new image-generation scale-up beyond the named controlled batch before its review and author checkpoint.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. This restriction does not prevent integration of correctly named, author-reviewed manual uploads under the rule above; those uploads are already author-approved production artwork. Topic-level image authorisation recorded earlier (including DNAI-018, DNAI-111 and DNAI-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
 
 ### Stage 7 — Controlled batch production
 
