@@ -50,6 +50,10 @@ These two pages retain their blocked publication status because the correspondin
 - [DNAI-018 — Algorithms](pages/018_algorithms.md)
 - [DNAI-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
+## Repository integrity and current status
+
+The Whole-Book Readiness Pass 02 repository integrity and status reconciliation is complete. The live status source remains the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); historical audit records preserve checkpoint evidence. The folder structure and permanent DNAI concept IDs are retained. Reader-page filenames `pages/NNN_slug.md` remain sequence locators, not identity; broad renaming is deferred. Pass 02 reviewed current status and selected cross-references but did not claim a complete automated local link/anchor/path validation. See [Pass 02 report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md).
+
 ## Current development
 
 As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.
