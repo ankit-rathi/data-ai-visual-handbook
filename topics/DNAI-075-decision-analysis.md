@@ -1,7 +1,7 @@
 # DNAI-075 — Decision Analysis
 
 ## 1. Identity and place in the book
-- **Part / position:** Part 5 — Learning from Data and Making Decisions; eighteenth and final concept.
+- **Part / position:** Part 5 — Learning from Data; eighteenth and final concept.
 - **Prerequisites:** DNAI-058 Analytics; DNAI-059 Measurement, Metrics and KPIs; DNAI-064 Calculus, Gradients and Optimisation; DNAI-065 Probability; DNAI-069 Estimation and Uncertainty; DNAI-070 Hypothesis Testing; DNAI-071 Correlation, Regression and Causation; DNAI-072 Experiments and A/B Testing; DNAI-073 Bias and Confounding; DNAI-074 Forecasting and Time Series.
 - **Previous and next:** DNAI-074 → DNAI-075 → DNAI-076 Artificial Intelligence, Machine Learning and Deep Learning.
 - **Required visual header label:** `LEARNING FROM DATA • DNAI-075`.
