@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; second concept.
 - **Slug:** measurement-metrics-and-kpis
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-059`.
 - **Prerequisites:** DNAI-002 Observation and Measurement; DNAI-008 Data Types, Values and Units; DNAI-058 Descriptive, Diagnostic, Predictive and Prescriptive Analytics.
 - **Previous and next:** DNAI-058 → DNAI-059 → DNAI-060 Data Visualisation.
 
