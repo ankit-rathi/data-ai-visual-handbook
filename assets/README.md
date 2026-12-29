@@ -30,6 +30,7 @@ The following is the currently selected image for each published page. Earlier v
 | DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v01.png](structured-semi-structured-and-unstructured-data-v01.png) |
 | DNAI-011 — Metadata | [metadata-v01.png](metadata-v01.png) |
 | DNAI-012 — Schemas, Semantics and Vocabularies | [schemas-semantics-and-vocabularies-v01.png](schemas-semantics-and-vocabularies-v01.png) |
+| DNAI-013 — Bits, Bytes and Binary | [bits-bytes-and-binary-v01.png](bits-bytes-and-binary-v01.png) |
 | DNAI-014 — Computer Hardware | [computer-hardware-v01.png](computer-hardware-v01.png) |
 | DNAI-015 — Memory and Storage | [memory-and-storage-v01.png](memory-and-storage-v01.png) |
 | DNAI-025 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
@@ -60,12 +61,6 @@ See the [Visual Note RCA and Deferred Rework Register](../pilot/VISUAL_NOTE_RCA_
 ## Author-approved upload with filename normalisation
 
 The author explicitly approved the manually uploaded DNAI-012 visual note for production. The original upload used the filename `schemas-semantics-and-vocabularies-candidate-v01.png`; its repository path has been normalised to `schemas-semantics-and-vocabularies-v01.png`. The PNG binary is unchanged. Explicit author approval supersedes the earlier candidate designation. Future unapproved candidates should remain outside `assets/`.
-
-## Author-approved artwork awaiting reader-page publication
-
-| Topic | Approved image | Publication status |
-|---|---|---|
-| DNAI-013 — Bits, Bytes and Binary | [bits-bytes-and-binary-v01.png](bits-bytes-and-binary-v01.png) | Visual note author-approved; companion-text blueprint still awaits author review. The image is embedded in an editorial draft, not a published reader page. |
 
 ## Display and navigation
 
@@ -101,7 +96,7 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved; selected for published reader page. |
 | DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved; selected for published reader page. |
 | DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-v01.png` | v01 | Author-approved; selected for published reader page. |
-| DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v01.png` | v01 | Author-approved visual note; embedded in editorial draft; companion-text approval pending. |
+| DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v01.png` | v01 | Author-approved; selected for the published reader page. |
 | DNAI-014 | Part 2 · COMPUTERS & SOFTWARE | `computer-hardware-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
 | DNAI-015 | Part 2 · COMPUTERS & SOFTWARE | `memory-and-storage-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
 | DNAI-018 | Part 2 · COMPUTERS & SOFTWARE | `algorithms-v01.png` | v01 | Integrity exception: actually depicts DNAI-112; preserve unchanged; not valid or selected for DNAI-018. |
