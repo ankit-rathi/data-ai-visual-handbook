@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; ninth concept.
 - **Slug:** distributions
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-066`.
 - **Prerequisites:** DNAI-008 Data Types, Values and Units; DNAI-061 Mathematical Thinking, Algebra and Notation; DNAI-065 Probability.
 - **Previous and next:** DNAI-065 → DNAI-066 → DNAI-067 Sampling.
 
