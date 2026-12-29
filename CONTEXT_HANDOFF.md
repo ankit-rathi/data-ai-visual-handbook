@@ -155,7 +155,7 @@ At the start of the next account/session:
 2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
 3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
 4. Read the Pass 0, Pass 1, Pass 2, Pass 3 and Pass 4 records before continuing.
-5. Review the provisional visual identity recommendation in `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md` and record explicit acceptance or requested revisions. Do not begin Passes 5–7 or scale image production until the Project Bible and reusable prompt are updated/versioned after acceptance. Do not restart Pass 0–4.
+5. Use the author-accepted VISUAL-IDENTITY v1.0 and matching VISUAL-PROMPT v1.0. Continue Pass 5 with candidate generation/review for FND-09–12 while proceeding with non-image work in parallel. Do not place candidates in `assets/` until they pass review and the author accepts them. Do not restart Pass 0–4.
 6. Preserve existing approvals and earlier versions. The FND-112 asset mismatch and required FND-54/FND-64 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
 7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
 
