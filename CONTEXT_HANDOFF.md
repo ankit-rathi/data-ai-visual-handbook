@@ -101,8 +101,8 @@ Historical editorial authoring passes and Readiness Programme passes are differe
 
 A prior review of FND-44, FND-54 and FND-64 found:
 - FND-44: generally sound; optional subtle feedback path only if it genuinely improves clarity.
-- FND-54: distinguish operational signals from lineage/dependency diagnostic context; anomaly is not automatically a defect; alert is not root cause.
-- FND-64: gradient direction and descent direction must not be confused. For minimisation, gradient points toward steepest local increase; gradient-based descent generally updates in the opposite direction.
+- FND-54: operational signals (freshness, volume, schema, distribution) must be distinguished from lineage/dependency context used for diagnosis and impact analysis; anomaly is not automatically a defect; alert is not root cause.
+- FND-64: gradient direction and descent direction must not be confused. The gradient points toward steepest local increase; minimisation follows the opposite direction (negative gradient).
 
 Required revisions: FND-54 v02 and FND-64 v02. FND-44 v02 optional. Preserve v01 images. See `pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md`.
 
@@ -175,3 +175,13 @@ If the answer is no, fix the teaching design before scaling image production.
 ### Asset Readiness Programme (ARP)
 
 Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **ARP-01 — Asset and Publication Integrity is complete (29 December 2026)**. It corrected the assets/README.md mapping for the two swapped FND-18/FND-112 files, blocked the FND-18 page and removed its wrong-topic image embed, confirmed FND-112 remains blocked, and preserved both originals. No artwork was generated, edited, renamed or deleted. Full crosswalk, page inventory, scope and limitations: pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md. Next: ARP-02 technical correction briefs; do not start artwork work until separately directed.
+
+
+## 13. Asset Readiness Pass continuation (29 December 2026)
+
+- **ARP-01 — Asset and Publication Integrity:** complete. See `pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md`. Both swapped FND-18/FND-112 v01 images remain unchanged and unselected; both reader pages are blocked.
+- **ARP-02 — Technical Correction Briefs:** complete. See `pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md` and the ARP-02 sections in the four canonical topic blueprints. FND-18 and FND-112 require correctly identified new artwork; FND-54 and FND-64 require semantic v02 corrections (signals vs diagnostic context; gradient vs negative-gradient descent).
+- **ARP-03 — Controlled Candidate Generation and Review:** not started; requires explicit author instruction. The four correction briefs are ready to use. Generate candidates separately or in a tightly controlled batch; keep them outside `assets/`; inspect at full resolution, intended page size and thumbnail; compare relevant neighbours; do not integrate until author acceptance.
+- **No artwork was touched in ARP-02.** Do not infer that image generation or production release has been authorised by completion of the text briefs.
+
+Recommended next action: when the author authorises ARP-03, use the four canonical correction briefs as the sole topic-specific visual authority. Preserve all v01 files and use the exact next-version candidate filenames recorded in the briefs.
