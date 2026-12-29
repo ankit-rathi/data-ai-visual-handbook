@@ -24,14 +24,18 @@ The following is the currently selected image for each published page. Earlier v
 | FND-06 — Context and Meaning | [context-and-meaning-v02.png](context-and-meaning-v02.png) |
 | FND-07 — Knowledge | [knowledge-v02.png](knowledge-v02.png) |
 | FND-08 — Data Types, Values and Units | [data-types-values-and-units-v02.png](data-types-values-and-units-v02.png) |
-| FND-18 — Algorithms | [algorithms-v01.png](algorithms-v01.png) |
 | FND-25 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
 | FND-28 — Databases and Database Management Systems | [databases-and-database-management-systems-v01.png](databases-and-database-management-systems-v01.png) |
 | FND-37 — Streaming, Events and Change Data Capture | [streaming-events-and-change-data-capture-v01.png](streaming-events-and-change-data-capture-v01.png) |
 
-## Asset-integrity exception — not valid artwork for the named topic
+## Asset-integrity exception — two preserved files have swapped topic content
 
-`human-centred-ai-applications-and-interaction-v01.png` is preserved in this folder, but inspection on 28 December 2026 found that its visible content is labelled `FOUNDATIONS • FND-18` and depicts Algorithms. It is therefore not a valid FND-112 visual and must not be embedded or treated as selected artwork for FND-112. The FND-112 reader page is publication-blocked until a correct image is reviewed. The next valid FND-112 image must use `human-centred-ai-applications-and-interaction-v02.png`; do not overwrite the mismatched v01 file. Retain v01 for traceability and resolve the mismatch through a separately reviewed correction.
+The two files below were visually inspected as part of the 29 December 2026 asset audit. Their visible topic content is the opposite of their filenames:
+
+- `algorithms-v01.png` visibly contains **FND-112 — Human-Centred AI Applications and Interaction** (the human-in-the-loop support-reply interaction). It is not Algorithms artwork.
+- `human-centred-ai-applications-and-interaction-v01.png` visibly contains **FND-18 — Algorithms** (the plant-height comparison procedure). It is not FND-112 artwork.
+
+**Neither file is selected for publication.** Preserve both v01 files unchanged for traceability. Do not silently rename, overwrite, or embed either file on a reader page. FND-18 and FND-112 remain publication-blocked until a correctly named, visually verified and author-approved replacement is uploaded. The next valid FND-18 asset should use `algorithms-v02.png`; the next valid FND-112 asset should use `human-centred-ai-applications-and-interaction-v02.png`.
 
 ## Approved evaluation artwork not yet selected for published pages
 
