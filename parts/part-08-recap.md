@@ -33,3 +33,8 @@ A benchmark, simulation or successful demo cannot prove real-world reliability. 
 ## Ready for Part 9
 
 Part 8 explains how AI applications can pursue tasks and take actions. Part 9 examines how data and AI systems should be protected, governed and assessed for privacy, fairness, security, safety and risk throughout their lifecycle.
+
+
+---
+
+**Editorial status:** Author-approved 29 December 2026 following explicit approval of Pass 07. This approval covers Part 8 teaching synthesis only; it does not release artwork generation or reader-page publication.
