@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-051 — Data Catalogues and Business Glossaries
 - **Part / position:** Part 4 — Organising and Managing Data; eighth concept.
 - **Slug:** data-catalogues-and-business-glossaries
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • DNAI-051`.
 - **Prerequisites:** DNAI-011 Metadata; DNAI-012 Schemas, Semantics and Vocabularies; DNAI-046 Data Products.
 - **Previous and next concepts:** DNAI-050 → DNAI-051 → DNAI-052 Data Lineage and Provenance.
 
