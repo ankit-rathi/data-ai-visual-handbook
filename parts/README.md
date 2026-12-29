@@ -2,7 +2,7 @@
 
 Each of the book's nine Parts has two dedicated reader-facing learning pages: an **overview** to orient the reader before the Part, and a **recap** to synthesise learning after it. These are not additional concepts and do not receive FND identifiers.
 
-The complete publication is expected to contain 18 Part pages. Fourteen overview/recap pages currently exist for Parts 1–7: Parts 1–6 are author-approved, while Part 7's two pages remain drafts awaiting author review. Parts 8–9 will be added when their concept sequences are ready.
+The complete publication is expected to contain 18 Part pages. Sixteen overview/recap pages now exist for Parts 1–8: Parts 1–6 are author-approved; Part 7's two pages remain drafts awaiting author review; Part 8's two pages are Pass 07 editorial drafts pending author review. Part 9 remains planned.
 
 ## Status and navigation
 
@@ -15,7 +15,7 @@ The complete publication is expected to contain 18 Part pages. Fourteen overview
 | 5 — Learning from data | [Overview](part-05-overview.md) | [Recap](part-05-recap.md) | Author-approved |
 | 6 — Machine learning | [Overview](part-06-overview.md) | [Recap](part-06-recap.md) | Author-approved |
 | 7 — Generative AI | [Draft](part-07-overview.md) | [Draft](part-07-recap.md) | Prepared after Pass 12; awaiting author review of DNAI-103–110 and both Part pages. DNAI-111's prior approval is preserved. |
-| 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 concept sequence |
+| 8 — Agents and AI applications | [Draft](part-08-overview.md) | [Draft](part-08-recap.md) | Pass 07 authored the synthesis pages and DNAI-113–122 blueprints; all remain drafts pending author checkpoint. |
 | 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 concept sequence |
 
 ## Authoring standard
