@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; third concept.
 - **Slug:** data-visualisation
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-060`.
 - **Prerequisites:** DNAI-005 Information; DNAI-008 Data Types, Values and Units; DNAI-009 Representation, Formats and Encoding; DNAI-058 Analytics; DNAI-059 Measurement, Metrics and KPIs.
 - **Previous and next:** DNAI-059 → DNAI-060 → DNAI-061 Mathematical Thinking, Algebra and Notation.
 
