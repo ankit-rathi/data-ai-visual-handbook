@@ -49,4 +49,4 @@ The application should support human judgement—not quietly transfer every resp
 
 ---
 
-[Part 8 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-111 — Deploying and Operating Generative AI Systems](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-113 — AI Agents and Agentic Systems](../KNOWLEDGE_ARCHITECTURE.md#part-8--agents-and-ai-applications)
+[Part 8 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-111 — Deploying and Operating Generative AI Systems](../topics/DNAI-111-deploying-and-operating-generative-ai-systems.md) | Next planned concept: DNAI-113 — AI Agents and Agentic Systems (blueprint not yet authored)

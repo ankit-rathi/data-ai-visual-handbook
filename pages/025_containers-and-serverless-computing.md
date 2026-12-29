@@ -39,4 +39,4 @@ Neither approach guarantees security, portability, lower cost or unlimited scali
 
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-024 — Cloud Computing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-026 — Identity, Authentication and Authorisation](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-024 — Cloud Computing](../topics/DNAI-024-cloud-computing.md) | [Next concept: DNAI-026 — Identity, Authentication and Authorisation](../topics/DNAI-026-identity-authentication-and-authorisation.md)

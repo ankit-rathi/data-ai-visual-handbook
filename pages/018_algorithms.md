@@ -56,4 +56,4 @@ A **data structure** is a way of organising data. Algorithms and data structures
 
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-019 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-017 — Programming Languages](../topics/DNAI-017-programming-languages.md) | [Next concept: DNAI-019 — Data Structures](../topics/DNAI-019-data-structures.md)

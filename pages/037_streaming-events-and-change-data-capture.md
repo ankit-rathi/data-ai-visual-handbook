@@ -42,4 +42,4 @@ An application can emit business events directly into a stream. A separate CDC p
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-036 — Batch Processing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-038 — Data Pipelines and Orchestration](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-036 — Batch Processing](../topics/DNAI-036-batch-processing.md) | [Next concept: DNAI-038 — Data Pipelines and Orchestration](../topics/DNAI-038-data-pipelines-and-orchestration.md)

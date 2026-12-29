@@ -44,4 +44,4 @@ The next concepts build on this foundation: data modelling explains how to repre
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-027 — Files and Object Storage](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-029 — Data Modelling](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-027 — Files and Object Storage](../topics/DNAI-027-files-and-object-storage.md) | [Next concept: DNAI-029 — Data Modelling](../topics/DNAI-029-data-modelling.md)

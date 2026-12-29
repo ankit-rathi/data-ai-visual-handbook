@@ -51,4 +51,4 @@ The next concept moves from this system-wide view to the business domains that c
 
 ---
 
-[Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-043 — Deploying and Operating Data Systems](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-045 — Data Domains and Ownership](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-043 — Deploying and Operating Data Systems](../topics/DNAI-043-deploying-and-operating-data-systems.md) | [Next concept: DNAI-045 — Data Domains and Ownership](../topics/DNAI-045-data-domains-and-ownership.md)
