@@ -3,11 +3,11 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 06 completed; Part 7 author review pending)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 07 completed; Part 8 author review pending)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
-## Latest Whole-Book Readiness checkpoint — Pass 06
+## Previous Whole-Book Readiness checkpoint — Pass 06
 
 **Pass 06 — Part 7 Completion and Author-Review Checkpoint** is complete as an integrated editorial review of DNAI-103–110, the Part 7 overview/recap, and the hand-off to already-approved DNAI-111. Report: `pilot/WHOLE_BOOK_READINESS_PASS_06_PART_7_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.
 
@@ -29,6 +29,18 @@ Current reader-page status: **19 published, 2 editorial placeholders (DNAI-016/0
 Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork. If a file is explicitly named as a candidate, a later explicit author approval overrides that designation; normalise its path to the production naming convention without changing its binary. Known filename/content mismatches, corruption or technical defects remain exceptions. Do not ask for duplicate approval. Integrate approved uploads into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
 
 The integration relied on the author's confirmation that the newly uploaded visual notes had already undergone visual review; it did not independently reopen those PNGs at full resolution or perform print proofs. Publication report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review baseline: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
+
+
+## Latest Whole-Book Readiness checkpoint — Pass 07
+
+The author explicitly accepted Pass 06 and authorised Pass 07. **Pass 07 — Part 8 Completion and Author-Review Checkpoint** is complete as draft authoring and integrated editorial review. Report: `pilot/WHOLE_BOOK_READINESS_PASS_07_PART_8_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.
+
+- Created draft blueprints DNAI-113–122 and `parts/part-08-overview.md`, `parts/part-08-recap.md`; updated `parts/README.md`.
+- Sequence retained: agents/system → feedback loop → tool use → planning → state/context/memory → workflows → multi-agent systems → MCP/tool connections → permissions/sandboxes/human approval → agent evaluation/reliability/recovery.
+- All ten topic blueprints and both Part 8 pages remain **drafts pending explicit author review**. AI review is not author acceptance.
+- Review watchpoints: DNAI-112 vs agents; feedback loop vs planning/workflow; tool use vs MCP; application memory vs model context window; multi-agent trade-offs; meaningful/risk-proportionate approval and sandbox limitations; agent evaluation vs generative evaluation/operations.
+- DNAI-112's approved teaching text and visual brief remain approved. Its mismatched DNAI-018 v01 art is preserved and reader-page publication remains blocked pending correct artwork. No image generation, asset approval or reader publication occurred in Pass 07.
+- **Next:** author review and decisions for Pass 07. Only after approval or requested edits are reconciled should Pass 08 — Part 9 Completion and Author-Review Checkpoint begin.
 
 ## Current governing decisions — Whole-Book Readiness Pass 01
 
