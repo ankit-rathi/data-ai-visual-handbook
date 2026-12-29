@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026 (DNAI-013 publication and holistic audit Pass 01 completed)  
+**Status:** Active editorial and production roadmap — updated 29 December 2026 (Holistic Review Pass 02 completed)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
@@ -293,3 +293,19 @@ Historical Pass 02 checkpoint: 18 published, 3 editorial placeholders/drafts and
 The DNAI-013 topic blueprint now records approval of the teaching text, visual brief and visual note, and links to the published reader page. The selected-artwork index and binary register now identify DNAI-013 as published. The root README no longer lists DNAI-013 among unpublished placeholders. Current reader-page inventory: **19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 files total**. The live PNG inventory remains 31.
 
 **Scope boundary:** this publication pass does not claim a fresh pixel-level inspection of the author-approved image or a complete independent sentence-by-sentence fact-check of all other book content. It verifies the existing DNAI-013 teaching blueprint, companion page, selected asset path and publication metadata. Full holistic review is being carried out as a separate multi-pass programme; see [DNAI-013 publication and holistic review Pass 01](pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md).
+
+
+## 19. Holistic Review Pass 02 — Knowledge Architecture and Learning Journey
+
+**Completed 29 December 2026.** Revalidated the canonical nine-Part/132-concept architecture against the Project Bible and completed Readiness Pass 1–3 records. The architecture and concept sequence are retained; no renumbering, split, merge or new concept was justified. DNAI-113–132 remain planned without topic blueprints.
+
+Corrected confirmed Part-label metadata drift against the already-approved Project Bible:
+- Part 4 `ORGANISING DATA • DNAI-NNN`: DNAI-045–053 and DNAI-055–057 corrected; DNAI-044 and DNAI-054 were already correct.
+- Part 5 `LEARNING FROM DATA • DNAI-NNN`: DNAI-058–075 corrected.
+- DNAI-075's Part title was aligned to the canonical “Learning from Data”.
+
+No teaching prose, examples, visual briefs, concept IDs or approval states were changed. Three prerequisite-classification questions remain for detailed review: DNAI-064 as a prerequisite for DNAI-075; the broad prerequisite set on DNAI-076; and DNAI-091 embeddings as a prerequisite for DNAI-105. These should be classified as essential versus helpful context without implying calculus is required for decision analysis or vector embeddings are required for all semantic retrieval.
+
+Part 9's series label remains intentionally unconfirmed in the Project Bible. Do not invent it. Full evidence, coverage and limitations: [Holistic Review Pass 02 — Knowledge Architecture and Learning Journey Revalidation](pilot/HOLISTIC_REVIEW_PASS_02_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md).
+
+**Next:** Holistic Review Pass 03 — detailed SME and beginner-teaching audit of DNAI-001–026, in controlled batches.
