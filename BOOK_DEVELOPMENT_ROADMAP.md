@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 28 December 2026  
+**Status:** Active editorial and production roadmap — updated 29 December 2026  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
@@ -223,3 +223,19 @@ The readiness programme runs alongside the historical editorial authoring passes
 - **Pass 14 — Final independent quality audit:** planned.
 
 Every readiness-programme pass includes the recurring repository usability and structure audit in Section 11. The programme does not renumber or invalidate the historical editorial pass records above.
+
+
+## 11. Asset Readiness Passes (separate from editorial Passes 1–15)
+
+Asset-readiness work has its own ARP identifiers. These do **not** renumber, replace or alter the historical/editorial Pass 1–15 sequence above. Work proceeds one pass at a time; do not begin artwork generation or revision until ARP-01 is complete and its repository-integrity findings are verified.
+
+| Asset pass | Scope | Deliverable | State |
+|---|---|---|---|
+| **ARP-01 — Asset and publication integrity** | Verify visible asset identity against filenames, topic IDs, selected-asset register and reader-page references/status; preserve all originals; audit current page inventory and navigation; update handover and evidence. | Verified asset-to-topic-to-reader-page crosswalk and corrected repository integrity records. | **Complete — 29 December 2026.** Two swapped v01 assets are now documented accurately and neither is selected; FND-18 reader page is blocked and no longer embeds the wrong-topic image. FND-112 remains blocked. No artwork was changed. See [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
+| **ARP-02 — Technical correction briefs** | Prepare precise, blueprint-aligned visual correction briefs for FND-18, FND-54, FND-64 and FND-112; verify exact topic/series labels and intended teaching relationships. | Author-reviewable correction briefs; no image generation in this pass. | Pending. |
+| **ARP-03 — Controlled artwork revision and review** | Generate and inspect only the approved correction candidates; preserve all v01 files; keep candidates outside assets/ until author acceptance. | Accepted replacement images, if any. | Pending. |
+| **ARP-04 — Whole-book asset/page integration** | Audit every existing concept page, asset reference, metadata status, TOC/previous/next navigation and asset register against the architecture. | Consistent reader-facing publication inventory. | Pending. |
+| **ARP-05 — Print and cover readiness** | Check selected images at intended physical size; resolve FND-07 resolution based on proof; review cover separately; validate print specifications with a physical prototype. | Evidence-based print/cover readiness decisions. | Pending. |
+| **ARP-06 — Independent asset release audit** | Recheck the final selected assets and page integrations against the visual framework, technical accuracy, legibility and publication gates. | Final asset-readiness audit and open-issues list. | Pending. |
+
+**ARP-01 findings carried forward:** algorithms-v01.png visibly contains FND-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains FND-18 Algorithms artwork. Both originals remain unchanged and unselected. Both FND-18 and FND-112 reader pages are publication-blocked until correct, separately reviewed assets exist. FND-54 v02 and FND-64 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for FND-01–08, FND-25, FND-28, FND-37 and FND-44 reference the selected filenames recorded in assets/README.md. FND-09–17 are editorial placeholders without embedded artwork. See the ARP-01 record for the full checked inventory and limitations.
