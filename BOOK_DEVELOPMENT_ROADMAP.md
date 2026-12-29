@@ -360,3 +360,17 @@ Applied three evidence-backed corrections:
 The audit also recorded prerequisite-classification watchpoints for DNAI-017, DNAI-019, DNAI-020, DNAI-021 and DNAI-026. These need essential-versus-helpful classification; no approved teaching content was silently rewritten for those watchpoints. No artwork was generated, edited or deleted. Full coverage, findings and limitations: [Holistic Review Pass 03 — DNAI-001–026](pilot/HOLISTIC_REVIEW_PASS_03_SME_AUDIT_DNAI_001_026.md).
 
 **Next:** Holistic Review Pass 04 — detailed SME and beginner-teaching audit of DNAI-027–057.
+
+
+## 21. Whole-Book Readiness Pass 15 — Terminology and Example Continuity Audit (29 December 2026)
+
+**Completed.** Audited terminology, definitions, acronym handling, example continuity, diagram-label vocabulary and concept hand-offs across the 132 canonical topic blueprints, carrying forward Passes 10–14 and the governing Project Bible/architecture. Report: [Whole-Book Readiness Pass 15 — Terminology and Example Continuity Audit, DNAI-001–132](pilot/WHOLE_BOOK_READINESS_PASS_15_TERMINOLOGY_AND_EXAMPLE_CONTINUITY_AUDIT_DNAI_001_132.md).
+
+- Nine-Part / 132-concept architecture retained; no concept addition, removal, split, merge, renumbering or reorder recommended.
+- Confirmed editorial principle: use consistent core terminology while preserving purposeful distinctions; example reuse is an anchor, not a compulsory book-wide storyline.
+- Recorded continuity watchpoints for Part 1 observation/measurement/data/information; Part 2 program/process/algorithm/API/network/distributed system; Part 3 database/DBMS/model/schema, ingestion/transformation/ETL/ELT, batch/stream/CDC and quality/observability/lineage; Part 4–5 metric/KPI/analysis/forecast/decision; Part 6 ML data splits, model/loss/training/evaluation/calibration and drift; Part 7–8 retrieval/vector search/RAG, context vs memory, agent loop vs workflow, tool vs MCP and approval boundaries; Part 9 trust-domain distinctions.
+- Recommended later lightweight term/acronym index and companion-page editorial check during Pass 20; visual label/arrow semantics during Passes 17–19. DNAI-117 “memory” and DNAI-127 “feature importance” remain wording watchpoints, not silent edits.
+- No approved teaching text, examples, prerequisites, visual briefs, artwork, approval or reader-page status changed. No image generation or release.
+- Audit limitation: no exhaustive automated term-frequency/diff, full line-by-line proof, external source/legal audit, pixel inspection, print proof or user study.
+
+**Next:** Pass 16 — Source and Evidence Audit across all 132 concepts. Review technical claims, references, evolving practice and date/jurisdiction-specific claims; record verification needs without silently changing approved teaching content.
