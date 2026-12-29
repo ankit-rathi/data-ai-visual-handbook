@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-046 — Data Products
 - **Part / position:** Part 4; third concept.
 - **Slug:** data-products
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-046`.
 - **Prerequisites:** DNAI-033 Data Ingestion; DNAI-038 Data Pipelines and Orchestration; DNAI-044 Data Architecture; DNAI-045 Data Domains and Ownership.
 - **Previous and next concepts:** DNAI-045 → DNAI-046 → DNAI-047 Data Mesh.
 
