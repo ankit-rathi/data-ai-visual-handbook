@@ -52,9 +52,9 @@ The cost of a generative AI request may include input processing, generated outp
 Explain context processing and autoregressive generation at a high level, latency versus throughput, the influence of input/output tokens and model capacity, and trade-offs among response quality, speed and cost. Distinguish hosted usage charges from self-hosted infrastructure costs without listing changeable price tables. Link DNAI-095, DNAI-096, DNAI-104, DNAI-109 and DNAI-111.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
