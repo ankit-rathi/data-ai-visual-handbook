@@ -35,15 +35,44 @@
 - **Architecture decision:** Keep as-is.
 
 ## 4. Visual brief
-- **Central mental model:** A curve has a local slope; a multi-input landscape has a gradient; optimisation follows information about change to improve a score.
-- **Main visual:** One simple bowl-shaped curve with a point and tangent, paired with a small downhill-arrow landscape.
-- **Reading path:** Function → slope at a point → gradient across inputs → objective improved by adjustment.
-- **Essential labels:** OUTPUT; INPUT; TANGENT / LOCAL SLOPE; GRADIENT; OBJECTIVE / LOSS; IMPROVE.
+- **Central mental model:** A curve has a local slope; a multi-input function has a gradient pointing toward steepest local increase; minimisation moves in the opposite direction, down the objective landscape.
+- **Main visual:** One simple bowl-shaped curve with a marked point and tangent, paired with a small multi-input landscape showing both the gradient (uphill) and the opposite descent direction (downhill).
+- **Reading path:** Function → local slope at a point → gradient as multi-input rate/direction information → move opposite the gradient to reduce an objective locally.
+- **Essential labels:** OUTPUT; INPUT; TANGENT / LOCAL SLOPE; GRADIENT (∇f, steepest local increase); NEGATIVE GRADIENT (−∇f, descent direction); OBJECTIVE / LOSS; LOWER VALUE / IMPROVE.
 - **Takeaway:** Optimisation uses information about change to search for better values.
-- **Must show:** Local nature of gradient information and objective context.
-- **Must not imply:** Every problem has one easy global minimum or the gradient guarantees the best real-world decision.
+- **Must show:** Local nature of gradient information; the gradient points toward steepest local increase; for minimisation, the negative gradient points in the local descent direction; objective context.
+- **Must not imply:** The gradient itself points downhill during minimisation; every problem has one easy global minimum; following a local descent direction guarantees the global best solution or the best real-world decision.
 - **Omit:** Derivation formulas, backpropagation diagrams and optimiser names.
 - **Density:** One curve plus one simplified landscape; keep the conceptual progression readable.
+
+## ARP-02 targeted v02 correction brief
+
+**Disposition:** Preserve the author-approved v01 unchanged. A targeted v02 is required because the current visual confuses the gradient with the downhill/descent direction. The teaching text and concept scope remain approved; this is a correction of mathematical direction and visual semantics, not a request for additional calculus content.
+
+**Non-negotiable mathematical meaning:**
+- For a differentiable one-variable function, the derivative at a point is the local slope (instantaneous rate of change).
+- For a function of several inputs, the gradient collects the partial derivatives and points in the direction of steepest local increase (under the usual Euclidean geometry).
+- For minimisation, a gradient-based descent step moves in the opposite direction, the negative gradient. The gradient and descent direction must never share the same arrow or label.
+- The direction is local. It does not guarantee a global minimum; constraints, boundaries, non-convex landscapes and the objective's limitations matter.
+
+**Required visual treatment:** Retain the approved progression from a one-variable curve/tangent to a multi-input landscape. At a clearly marked point on the landscape, draw two distinct, clearly labelled, opposite arrows: `GRADIENT (∇f)` toward locally higher objective values / uphill, and `DESCENT (−∇f)` toward locally lower objective values / downhill. Show a small optimisation step following the descent arrow. Ensure the contour/surface geometry and arrow placement agree; do not place the arrows ambiguously at different points or imply that the gradient arrow itself performs minimisation.
+
+**Natural reading path:** function and output → tangent/local slope → multi-input gradient (steepest increase) → opposite negative-gradient direction → local reduction in objective/loss.
+
+**Required labels:** `LOCAL SLOPE`; `GRADIENT ∇f — STEEPEST INCREASE`; `DESCENT −∇f — OPPOSITE DIRECTION`; `OBJECTIVE / LOSS`; `LOWER VALUE`. The mathematical symbols must be legible and correctly paired with the arrows.
+
+**Accuracy qualifications:**
+- Use “local” where direction is described; do not imply global knowledge.
+- A descent step reduces the objective locally only when the step is appropriately chosen; do not suggest every arbitrary step is guaranteed to reduce it.
+- Optimisation may be constrained; do not imply all values are feasible.
+- Do not imply the lowest numerical loss automatically corresponds to the best real-world outcome.
+- Keep the multi-input gradient distinct from the one-variable derivative/slope; they are related, not interchangeable labels.
+
+**Must not add:** Limit proofs, integration, chain-rule derivations, backpropagation, named optimisers, training-loop diagrams or complex formula panels. Keep the visual accessible to a beginner.
+
+**Exact identity and takeaway:** `LEARNING FROM DATA • FND-64`; title `Calculus, Gradients and Optimisation`; retain the approved takeaway “Optimisation uses information about change to search for better values.”
+
+**Acceptance checks:** At the same point, the gradient and negative-gradient arrows are visibly opposite; the gradient is labelled as steepest increase; descent is labelled as the opposite direction; lower objective values are on the descent side; no contradictory arrow, axis or label remains; local/global limitation is clear; 16:9 and legible at intended page size. Preserve v01; target `calculus-gradients-and-optimisation-v02.png` as a new candidate outside `assets/` until accepted.
 
 ## 5. Companion reader page
 Explain slope and derivative intuitively, partial change across multiple inputs, gradient direction, objective functions, constraints and why local search can fail to find a global optimum. Link FND-61–63, FND-75, FND-82 and FND-83.
@@ -57,4 +86,4 @@ Explain slope and derivative intuitively, partial change across multiple inputs,
 - Author review date: 27 December 2026
 
 ## 7. Production record
-Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-64 v01 has been manually uploaded and is author-approved. Targeted v02 is required to correct the gradient/descent direction; see the RCA register. This evaluation artwork does not release book-wide production.
+Editorial content and visual direction are author-approved. The author-confirmed Part 5 label is `LEARNING FROM DATA • FND-XX`. FND-64 v01 has been manually uploaded and is author-approved. ARP-02 has specified the targeted v02 correction: the gradient points toward steepest local increase, while minimisation follows the opposite direction (negative gradient). Preserve v01; the next candidate target is `calculus-gradients-and-optimisation-v02.png`. This evaluation artwork does not release book-wide production.
