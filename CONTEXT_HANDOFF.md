@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 28 December 2026  
+**Last reconciled:** 29 December 2026  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -170,3 +170,8 @@ At every stage ask:
 **Can a beginner learn the central concept from the visual note alone, then use the companion text to deepen that understanding, and progress through the book without missing prerequisites or encountering unnecessary repetition?**
 
 If the answer is no, fix the teaching design before scaling image production.
+
+
+### Asset Readiness Programme (ARP)
+
+Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **ARP-01 — Asset and Publication Integrity is complete (29 December 2026)**. It corrected the assets/README.md mapping for the two swapped FND-18/FND-112 files, blocked the FND-18 page and removed its wrong-topic image embed, confirmed FND-112 remains blocked, and preserved both originals. No artwork was generated, edited, renamed or deleted. Full crosswalk, page inventory, scope and limitations: pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md. Next: ARP-02 technical correction briefs; do not start artwork work until separately directed.
