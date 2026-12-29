@@ -2,7 +2,7 @@
 part_id: 2
 part_title: "Understanding computers and software"
 page_type: part-overview
-page_status: editorial-draft
+page_status: author-approved
 concept_range: DNAI-013–DNAI-026
 ---
 

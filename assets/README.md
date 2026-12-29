@@ -29,6 +29,7 @@ The following is the currently selected image for each published page. Earlier v
 | DNAI-025 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
 | DNAI-028 — Databases and Database Management Systems | [databases-and-database-management-systems-v01.png](databases-and-database-management-systems-v01.png) |
 | DNAI-037 — Streaming, Events and Change Data Capture | [streaming-events-and-change-data-capture-v01.png](streaming-events-and-change-data-capture-v01.png) |
+| DNAI-044 — Data Architecture | [data-architecture-v01.png](data-architecture-v01.png) |
 
 ## Asset-integrity exception — two preserved files have swapped topic content
 

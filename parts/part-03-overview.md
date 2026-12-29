@@ -2,7 +2,7 @@
 part_id: 3
 part_title: "Working with data"
 page_type: part-overview
-page_status: editorial-draft
+page_status: author-approved
 concept_range: DNAI-027–DNAI-043
 ---
 

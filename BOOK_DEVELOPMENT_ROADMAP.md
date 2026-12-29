@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026  
+**Status:** Active editorial and production roadmap — updated 29 December 2026 (Integration Pass 02 reconciled)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
@@ -146,10 +146,14 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-1. Review Pass 12 DNAI-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of DNAI-111.
+**Repository integration checkpoint (29 December 2026):** Integration Pass 02 reconciled the live reader-page and Part-page status metadata with recorded author decisions. The current tree has 23 concept reader-page files: 12 published, 9 editorial placeholders and 2 blocked; 14 Part overview/recap files for Parts 1–7; and 26 PNG assets including the separate cover exploration. Parts 2 and 3 overview/recap front matter now records their author-approved state, consistent with the accepted Pass 3/4 decisions. The selected-artwork index now includes DNAI-044. See [Integration Pass 02](pilot/INTEGRATION_PASS_02_REPOSITORY_REFERENCE_AND_STATUS_VALIDATION.md). This was a focused reader/Part integration check, not a full 212-Markdown-file link scan or a fresh visual inspection of all PNGs.
+
+
+1. **Next editorial action:** Review Pass 12 DNAI-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of DNAI-111.
 2. After Pass 12 acceptance, proceed to Pass 13 — Part 8 (DNAI-112–122), integrating the already approved DNAI-112 blueprint and authoring DNAI-113–122.
 3. Complete the Part 8 overview and recap after its concept sequence is reviewed. VCA-04 is complete; VCA-05 follows Pass 14.
 4. Resume DNAI-054/DNAI-064 image revisions when the separate image-generation account is available; DNAI-044 refinement remains optional. See the [RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+5. **Next repository pass:** run a genuinely exhaustive automated relative-link, image-reference and canonical-path scan across all Markdown files (including all 112 topic blueprints, pilot records, templates and registers). Fix only confirmed broken references and record exact counts. Do not conflate this with the focused page/Part check in Integration Pass 02.
 
 
 ## 9. Whole-book page production is part of every pass
