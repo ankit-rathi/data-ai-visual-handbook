@@ -2,7 +2,7 @@
 
 Each of the book's nine Parts has two dedicated reader-facing learning pages: an **overview** to orient the reader before the Part, and a **recap** to synthesise learning after it. These are not additional concepts and do not receive FND identifiers.
 
-The complete publication is expected to contain 18 Part pages. Eighteen overview/recap pages now exist for Parts 1–9: Parts 1–6 are author-approved; Part 7's two pages are explicitly author-approved; Part 8's two pages were explicitly author-approved 29 December 2026; Part 9's two pages are Pass 08 editorial drafts pending author review.
+The complete publication is expected to contain 18 Part pages. Eighteen overview/recap pages now exist for Parts 1–9: Parts 1–6 are author-approved; Part 7's two pages are explicitly author-approved; Part 8's two pages were explicitly author-approved 29 December 2026; Part 9's two pages were explicitly author-approved 29 December 2026 following Pass 08.
 
 ## Status and navigation
 
@@ -16,7 +16,7 @@ The complete publication is expected to contain 18 Part pages. Eighteen overview
 | 6 — Machine learning | [Overview](part-06-overview.md) | [Recap](part-06-recap.md) | Author-approved |
 | 7 — Generative AI | [Overview](part-07-overview.md) | [Recap](part-07-recap.md) | Pass 06 and author-approved 29 December 2026; DNAI-111's prior approval preserved. Artwork and publication remain separate gates. |
 | 8 — Agents and AI applications | [Overview](part-08-overview.md) | [Recap](part-08-recap.md) | Pass 07 batch DNAI-113–122 and overview/recap explicitly author-approved 29 December 2026. Artwork and publication remain separate gates. |
-| 9 — Trustworthy data and AI | [Draft](part-09-overview.md) | [Draft](part-09-recap.md) | Pass 08 authored DNAI-123–132 and synthesis pages; pending author review. |
+| 9 — Trustworthy data and AI | [Overview](part-09-overview.md) | [Recap](part-09-recap.md) | Pass 08 DNAI-123–132 and synthesis pages explicitly author-approved 29 December 2026; artwork/publication remain separate gates. |
 
 ## Authoring standard
 
