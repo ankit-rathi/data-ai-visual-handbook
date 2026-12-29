@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; fifth concept.
 - **Slug:** functions-graphs-and-change
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-062`.
 - **Prerequisites:** DNAI-008 Data Types, Values and Units; DNAI-060 Data Visualisation; DNAI-061 Mathematical Thinking, Algebra and Notation.
 - **Previous and next:** DNAI-061 → DNAI-062 → DNAI-063 Vectors and Matrices.
 
