@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 11  
 **Planned image:** `assets/metadata-v01.png`  
-**Status:** Teaching text and visual brief author-approved following Pass 2. The correctly named `metadata-v01.png` candidate has been manually uploaded and is author-approved under the project convention; it is available for isolated evaluation only and is not selected for publication. Book-wide image production remains gated.
+**Status:** Teaching text and visual brief author-approved. The correctly named, manually uploaded v01 visual is author-approved for production and selected for the published reader page.
 
 ## Purpose
 
@@ -97,6 +97,11 @@ Metadata is descriptive information about data or a resource. It gives useful de
 - [ ] Wording is concise, accurate and readable.
 - [ ] Author has approved the text and visual plan.
 
-## Image generation and current candidate
+## Image and publication status
 
-The author-uploaded `assets/metadata-v01.png` is the current evaluation candidate. Preserve it unchanged. Do not treat its presence or evaluation-page embedding as selection for publication. Any revised candidate must use the next version number and be reviewed separately.
+The author-uploaded `assets/metadata-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
+
+- **Selected image:** `assets/metadata-v01.png`
+- **Series label:** `FOUNDATIONS • DNAI-011`
+- **Reader page:** `pages/011_metadata.md`
+- **Status:** Published with author-approved artwork.
