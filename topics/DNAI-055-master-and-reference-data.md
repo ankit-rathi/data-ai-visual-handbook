@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-055 — Master Data and Reference Data
 - **Part / position:** Part 4; twelfth concept.
 - **Slug:** master-and-reference-data
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • DNAI-055`.
 - **Prerequisites:** DNAI-003 Entities, Attributes and Relationships; DNAI-029 Data Modelling; DNAI-030 Relational Data, Tables, Keys and Constraints; DNAI-045 Data Domains and Ownership.
 - **Previous and next concepts:** DNAI-054 → DNAI-055 → DNAI-056 Data Lifecycle, Retention and Archival.
 
