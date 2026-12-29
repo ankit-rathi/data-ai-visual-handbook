@@ -31,4 +31,4 @@ You should be able to explain why trustworthy AI requires multiple complementary
 
 No single metric, model card, approval click, policy, audit trail or legal checklist guarantees trust. Part 9 closes the book by connecting these responsibilities back to the foundations of data, systems, analytics, machine learning, generative AI and applications introduced throughout the earlier Parts.
 
-**Status:** Pass 08 draft; pending author review.
+**Status:** Author-approved 29 December 2026 following Pass 08.
