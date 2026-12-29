@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-048 — Data Fabric
 - **Part / position:** Part 4; fifth concept.
 - **Slug:** data-fabric
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-048`.
 - **Prerequisites:** DNAI-011 Metadata; DNAI-022 APIs and Interfaces; DNAI-038 Data Pipelines and Orchestration; DNAI-044 Data Architecture.
 - **Previous and next concepts:** DNAI-047 → DNAI-048 → DNAI-049 Self-Service Data Platforms.
 
