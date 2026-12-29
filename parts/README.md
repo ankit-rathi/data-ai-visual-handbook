@@ -14,7 +14,7 @@ The complete publication is expected to contain 18 Part pages. Sixteen overview/
 | 4 — Organising data | [Overview](part-04-overview.md) | [Recap](part-04-recap.md) | Author-approved |
 | 5 — Learning from data | [Overview](part-05-overview.md) | [Recap](part-05-recap.md) | Author-approved |
 | 6 — Machine learning | [Overview](part-06-overview.md) | [Recap](part-06-recap.md) | Author-approved |
-| 7 — Generative AI | [Draft](part-07-overview.md) | [Draft](part-07-recap.md) | Prepared after Pass 12; awaiting author review of DNAI-103–110 and both Part pages. DNAI-111's prior approval is preserved. |
+| 7 — Generative AI | [Draft](part-07-overview.md) | [Draft](part-07-recap.md) | Pass 06 reviewed and explicitly author-approved 29 December 2026; DNAI-111's prior approval is preserved. Editorial approval does not release artwork or reader-page publication. |
 | 8 — Agents and AI applications | [Draft](part-08-overview.md) | [Draft](part-08-recap.md) | Pass 07 authored the synthesis pages and DNAI-113–122 blueprints; all remain drafts pending author checkpoint. |
 | 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 concept sequence |
 
