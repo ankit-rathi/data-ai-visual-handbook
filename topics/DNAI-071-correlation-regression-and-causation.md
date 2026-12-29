@@ -4,7 +4,7 @@
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; fourteenth concept.
 - **Prerequisites:** DNAI-058 Analytics; DNAI-062 Functions, Graphs and Change; DNAI-065 Probability; DNAI-068 Descriptive Statistics; DNAI-069 Estimation and Uncertainty; DNAI-070 Hypothesis Testing.
 - **Previous and next:** DNAI-070 → DNAI-071 → DNAI-072 Experiments and A/B Testing.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-071`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Comparative / explanatory.
