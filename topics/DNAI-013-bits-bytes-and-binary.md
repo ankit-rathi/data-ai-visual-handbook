@@ -4,7 +4,7 @@
 **Position:** Concept 13  
 **Prerequisites:** DNAI-009 — Representation, Formats and Encoding; basic familiarity with numbers  
 **Author-approved image:** [`bits-bytes-and-binary-v01.png`](../assets/bits-bytes-and-binary-v01.png)  
-**Status:** Visual note author-approved for production. The companion-text blueprint remains ready for author review; reader-page publication is pending that text approval.
+**Status:** Teaching text, visual brief and visual note author-approved for production. Reader page published.
 
 ## Purpose
 
@@ -89,7 +89,7 @@ Central takeaway:
 
 A bit is a binary digit; eight bits form a byte. Digital content is represented through patterns of bits, and those patterns become meaningful only when interpreted using the appropriate rules.
 
-## Review gates before image generation
+## Review gates and author approval
 
 - [ ] Bit, byte and binary are distinguished accurately.
 - [ ] The byte is shown as exactly eight bits.
@@ -101,10 +101,10 @@ A bit is a binary digit; eight bits form a byte. Digital content is represented 
 - [ ] It does not pre-teach memory and storage.
 - [ ] It is understandable to a complete beginner and uses concise, legible wording.
 - [ ] The visual plan has one dominant idea and balanced density.
-- [ ] Author has approved the text and visual plan.
+- [x] Author has approved the text and visual plan.
 
 ## Author-approved visual note
 
 The author has confirmed that the manually uploaded visual note is approved for production: [bits-bytes-and-binary-v01.png](../assets/bits-bytes-and-binary-v01.png).
 
-The visual is approved; the companion-text blueprint still requires author review before the reader page can be published.
+The author has approved both the visual note and companion teaching text. The companion page is published at [DNAI-013 — Bits, Bytes and Binary](../pages/013_bits-bytes-and-binary.md).
