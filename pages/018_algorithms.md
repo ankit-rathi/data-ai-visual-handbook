@@ -1,9 +1,8 @@
 ---
 topic_id: FND-18
 title: "Algorithms"
-page_status: published
-visual_status: author-approved
-image: ../assets/algorithms-v01.png
+page_status: blocked
+visual_status: asset-mismatch
 blueprint: ../topics/FND-18-algorithms.md
 ---
 
@@ -11,9 +10,7 @@ blueprint: ../topics/FND-18-algorithms.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-18 — Algorithms](../assets/algorithms-v01.png)
-
-<small>Author-approved visual note. Its current image carries the earlier series label; preserve this version. The confirmed label is documented in the topic blueprint, and a corrected image can be considered in a future revision.</small>
+ > **Publication blocked — asset filename/content mismatch identified 29 December 2026.** The file `algorithms-v01.png` visibly contains FND-112 Human-Centred AI Applications and Interaction artwork, not Algorithms. It is preserved unchanged and is not embedded here. The Algorithms teaching text remains available for editorial reference; restore publication only after a correctly named FND-18 visual has been reviewed and selected.
 
 An **algorithm** is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make and when to stop. Its purpose is to produce an intended result—not simply to list actions.
 
