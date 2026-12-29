@@ -388,3 +388,17 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - No teaching text, examples, prerequisites, visual briefs, artwork, approval or publication states changed; no image generated or released.
 
 **Next:** Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit across all 132 concepts. Compare approved briefs with teaching blueprints for claims, labels, arrows, example values, qualifications and omissions; no image generation or editing.
+
+
+## 23. Whole-Book Readiness Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit (DNAI-001–132, 29 December 2026)
+
+**Pass 17 complete.** Report: [Whole-Book Readiness Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit, DNAI-001–132](pilot/WHOLE_BOOK_READINESS_PASS_17_VISUAL_BRIEF_AND_TEACHING_CLAIM_FIDELITY_AUDIT_DNAI_001_132.md).
+
+- Audited all 132 live concept blueprint files against the corresponding teaching responsibilities, central claims, examples, boundaries, visual brief/composition guidance, essential labels, reading paths, takeaways, omissions and limitations. Applied the Project Bible, VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.1, Visual Production Plan and findings from Passes 10–16.
+- Main finding: briefs are generally meaning-preserving and concept-led, with explicit anti-overclaim and boundary guidance. No broad brief-to-teaching contradiction requiring architecture change was identified.
+- Main production risk: actual image execution may reverse/flatten direction, causal meaning, values, time boundaries, uncertainty or adjacent-concept distinctions. This audit does not mark images as pixel-verified.
+- High-priority invariants recorded for DNAI-064/083 gradient vs negative-gradient; DNAI-069/070 confidence intervals and p-values; DNAI-071–073 causality/sampling/assignment/confounding; DNAI-077/081/086 prediction-time and held-out boundaries; DNAI-087 shift vs performance evidence; DNAI-097 causal attention; DNAI-104 decoding vs model weights; DNAI-107–109 retrieval/citation/evaluation limits; DNAI-054 operational signals vs lineage context; DNAI-091/105–107 embedding/vector/RAG boundaries; DNAI-102/117 context vs memory; DNAI-115/120/121 tool/protocol/permission/approval boundaries; DNAI-125/131/132 governance/risk/compliance and legal scope.
+- Older and newer visual-brief formats remain intentionally varied. No rigid template migration, architecture change or blanket status approval is justified.
+- No teaching text, examples, prerequisites, visual briefs, artwork, selected assets, approval states or reader-page publication statuses changed. No image generated, edited, selected or released.
+- **Scope limit:** no full-resolution inspection/OCR/pixel comparison of the 31 PNGs; no existing image has been certified as matching its brief. No exhaustive external fact-check, source-ledger completion, print proof or beginner user study.
+- **Next:** Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit across all 132 concepts. Map required relationship types, arrow direction/polarity, hierarchy, feedback, uncertainty, role boundaries and schematic caveats to image QA checks. No image generation/editing without separate author instruction.
