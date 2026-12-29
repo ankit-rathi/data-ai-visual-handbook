@@ -133,7 +133,7 @@ The register should assign stable IDs such as BM-FRONT-01, BM-COVER-01, BM-BACK-
 ## 8. Integration into the development passes
 
 - Pass 1 — framework: establish this universal system, page register, non-concept page template and Part overview/recap templates.
-- Pass 2 — Part 1: complete FND-01–12 and Part 1 overview/recap; check how the first Part works after the book-level orientation pages.
+- Pass 2 — Part 1: complete DNAI-001–12 and Part 1 overview/recap; check how the first Part works after the book-level orientation pages.
 - Passes 3–14 — Parts 2–9: each pass must include the Part's concept blueprints/visual briefs, overview and recap, plus a page-family checkpoint for any cross-Part or publication element affected by that content. Preserve existing approved work.
 - Pass 15 — book-wide integration: expand beyond the 132 concepts and 18 Part pages. Complete the full book-page register; author and approve the book overview, preface, how-to-use page, front matter, publication TOC, whole-book concluding recap, and justified back matter; resolve glossary/references/index decisions; finalise cover/back-cover/spine briefs and metadata; audit every page and every hand-off.
 - Final production sub-pass within Pass 15: freeze page order and pagination; complete design/layout, proofing, print specifications, cover/spine dimensions, colour and bleed checks, publisher/ISBN/legal metadata, final export and physical/digital proof review. No print-ready claim until the actual publisher specifications and proof are verified.

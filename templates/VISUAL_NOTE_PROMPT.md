@@ -52,7 +52,7 @@ A generated candidate is not automatically approved artwork. Keep it outside `as
 
 ## Page identity
 
-- Use the exact series/part label and zero-padded topic ID from the approved blueprint.
+- Use the exact Part/series label and permanent book-wide `DNAI-NNN` concept ID from the approved blueprint. They are separate fields; never use a Part prefix as the concept ID.
 - Display the full, exact topic title prominently as the main heading. Do not abbreviate, paraphrase, replace “and” with “&”, or hide the title in a diagram.
 - Include one concise approved takeaway near the natural end of the reading path.
 - Do not invent a subtitle.

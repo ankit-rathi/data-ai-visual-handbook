@@ -14,7 +14,7 @@ The complete publication is expected to contain 18 Part pages. The 12 pages curr
 | 4 — Organising data | [Overview](part-04-overview.md) | [Recap](part-04-recap.md) | Author-approved |
 | 5 — Learning from data | [Overview](part-05-overview.md) | [Recap](part-05-recap.md) | Author-approved |
 | 6 — Machine learning | [Overview](part-06-overview.md) | [Recap](part-06-recap.md) | Author-approved |
-| 7 — Generative AI | [Draft](part-07-overview.md) | [Draft](part-07-recap.md) | Prepared after Pass 12; awaiting author review of FND-103–110 and both Part pages. FND-111's prior approval is preserved. |
+| 7 — Generative AI | [Draft](part-07-overview.md) | [Draft](part-07-recap.md) | Prepared after Pass 12; awaiting author review of DNAI-103–110 and both Part pages. DNAI-111's prior approval is preserved. |
 | 8 — Agents and AI applications | Planned | Planned | Develop alongside the Part 8 concept sequence |
 | 9 — Trustworthy data and AI | Planned | Planned | Develop alongside the Part 9 concept sequence |
 
