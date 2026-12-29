@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Integration Pass 03; metadata-v01 upload pending integration)  
+**Last reconciled:** 29 December 2026 (Integration Pass 04 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -79,7 +79,7 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 - 132 planned concepts across nine Parts.
 - 112 topic blueprints exist: DNAI-001–112.
 - 20 blueprints remain: DNAI-113–132.
-- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 27 PNG files (including the separate cover exploration), 5 templates and 48 pilot records. The repository contains 213 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
+- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 28 PNG files (including the separate cover exploration), 5 templates and 49 pilot records. The repository contains 214 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
 - Current approved Part overview/recap coverage: Parts 1–6. Part 7 overview/recap drafts await author review; Parts 8–9 remain.
 - Reader-page and artwork status is partial. Never imply all 132 visual notes or pages exist.
 - The nine-Part architecture is retained after Readiness Pass 1; no reorder/split/merge/addition was justified.
@@ -96,6 +96,14 @@ Historical editorial authoring passes and Readiness Programme passes are differe
 - Part 1 DNAI-001–08 has approved visual artwork; preserve all versions. DNAI-009–12 teaching text/visual briefs were approved and eligible for isolated visual evaluation, not book-wide production.
 - Part 2 DNAI-013–26, Part 3 DNAI-027–43, Part 4 DNAI-044–57, Part 5 DNAI-058–75 and Part 6 DNAI-076–93 have historical approvals as recorded in the Roadmap and individual files.
 - Existing approved assets include DNAI-018, DNAI-025, DNAI-028, DNAI-037, DNAI-044 v01, DNAI-054 v01 and DNAI-064 v01, among others. DNAI-112's named v01 asset is a wrong-topic image and is not valid DNAI-112 artwork; preserve it and use v02 for the next valid DNAI-112 image. The live assets register and Pass 4 record are authoritative; never infer the complete list from this snapshot.
+
+## Integration Pass 04 — current reconciliation findings
+
+- DNAI-011 `metadata-v01.png` is integrated in the topic blueprint, evaluation-only reader page and asset register. Its reader page remains an editorial placeholder; the image is not selected for publication.
+- DNAI-012 `schemas-semantics-and-vocabularies-candidate-v01.png` is present but explicitly marked as a candidate. It is not treated as approved, is not embedded and remains pending author disposition.
+- Current PNG inventory is 28: 27 topic-related files (including retained versions, evaluation artwork, correction-required artwork, two swapped-content exceptions and the unapproved candidate) plus one separate cover exploration.
+- Integration Pass 04 found DNAI-047 lists DNAI-049 as a prerequisite even though DNAI-049 follows DNAI-047 in the canonical sequence. It also found stale approval and Part 4 series-label metadata in the DNAI-044–057 blueprint group. Resolve these before the next visual production involving those topics.
+- Full report: `pilot/INTEGRATION_PASS_04_ASSET_TOPIC_READER_PAGE_RECONCILIATION.md`.
 
 ## 7. Visual-note RCA and required rework
 

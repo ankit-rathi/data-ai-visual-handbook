@@ -5,7 +5,7 @@
 - **Part / position:** Part 4; fourth concept.
 - **Slug:** data-mesh
 - **Required visual header label:** Pending Part 4 series-label confirmation.
-- **Prerequisites:** DNAI-044 Data Architecture; DNAI-045 Data Domains and Ownership; DNAI-046 Data Products; DNAI-049 Self-Service Data Platforms.
+- **Prerequisites:** DNAI-044 Data Architecture; DNAI-045 Data Domains and Ownership; DNAI-046 Data Products.
 - **Previous and next concepts:** DNAI-046 → DNAI-047 → DNAI-048 Data Fabric.
 
 ## 2. Teaching responsibility
@@ -28,7 +28,7 @@
 ## 3. Boundaries and coherence
 - **This page teaches:** The four principles, how they fit together, the organisational change involved, federated decision-making and trade-offs.
 - **It does not teach:** A full implementation playbook; vendor products; detailed platform architecture; the complete Data Fabric concept; a universal claim that decentralisation is always better.
-- **Earlier ideas it relies on:** DNAI-044–46 and DNAI-049. Explain each briefly in context but do not reteach.
+- **Earlier ideas it relies on:** DNAI-044–46. Introduce the self-service-platform principle briefly as part of the four-principle model; DNAI-049 develops the platform concept in depth later. Explain each briefly in context but do not reteach.
 - **Later ideas it prepares for:** Data Fabric (DNAI-048), interoperability and contracts (DNAI-050), catalogue, quality, observability and governance capabilities (DNAI-051–57).
 - **Related topics and distinction:** DNAI-044 is broad data architecture; Mesh is one organisational/architectural approach. DNAI-048 addresses a different emphasis—connecting and making data usable across a distributed landscape through capabilities often described as metadata-driven integration and automation. Mesh and Fabric are not synonyms and may coexist.
 - **Sequence hand-off:** Having explored domain-oriented responsibility, compare it with a complementary approach focused on connecting data across systems.

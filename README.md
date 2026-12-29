@@ -31,7 +31,7 @@ The following 12 reader pages are published with author-approved artwork.
 
 ### Editorial placeholders
 
-The following nine files reserve positions in the reading sequence. They are not published pages; each still needs its approved visual and companion explanation.
+The following nine files reserve positions in the reading sequence. None is published yet. Their artwork states differ: DNAI-009–011 have author-approved evaluation visuals embedded for isolated review; DNAI-012 has an unapproved candidate retained in the asset register but not embedded; DNAI-013–017 have no uploaded topic visual currently registered. All nine still need publication-ready companion explanations and explicit artwork selection before publication.
 
 - [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
 - [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)

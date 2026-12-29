@@ -2,7 +2,7 @@
 
 Each of the book's nine Parts has two dedicated reader-facing learning pages: an **overview** to orient the reader before the Part, and a **recap** to synthesise learning after it. These are not additional concepts and do not receive FND identifiers.
 
-The complete publication is expected to contain 18 Part pages. The 12 pages currently present cover Parts 1–6; Parts 7–9 will be added when their concept sequences are ready.
+The complete publication is expected to contain 18 Part pages. Fourteen overview/recap pages currently exist for Parts 1–7: Parts 1–6 are author-approved, while Part 7's two pages remain drafts awaiting author review. Parts 8–9 will be added when their concept sequences are ready.
 
 ## Status and navigation
 

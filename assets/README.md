@@ -6,7 +6,7 @@ Do not put drafts, experiments or unapproved variants here. Keep candidates outs
 
 ## Filename convention
 
-Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. The visible series label and concept ID inside each image are separate: Part label plus `DNAI-NNN`. Existing image files and their embedded labels are not modified in this migration stage; see the identifier migration record. **Important migration note:** all 26 PNG binaries are byte-for-byte unchanged in this stage. Their visible embedded concept labels still use the legacy `FND-N` form; repository text now uses `DNAI-NNN`. A later artwork-only pass must update those embedded labels while preserving the illustration and all other page content.
+Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. The visible series label and concept ID inside each image are separate: Part label plus `DNAI-NNN`. Existing image files and their embedded labels are not modified in this migration stage; see the identifier migration record. **Migration note:** all 26 PNG binaries present at the identifier-migration baseline were byte-for-byte unchanged in that stage. Subsequent author uploads have expanded the live inventory to 28 PNG files. Their visible embedded concept labels still use the legacy `FND-N` form; repository text now uses `DNAI-NNN`. A later artwork-only pass must update those embedded labels while preserving the illustration and all other page content.
 
 `<topic-slug>-v01.png`
 
@@ -42,15 +42,22 @@ The two files below were visually inspected as part of the 29 December 2026 asse
 
 ## Approved evaluation artwork not yet selected for published pages
 
-The following manually uploaded v01 files are author-approved under the Project Bible convention. DNAI-054 and DNAI-064 reader-page publication is deferred until their targeted v02 corrections are complete. DNAI-044 is listed above because its companion page is published. All v01 files remain preserved.
+The following correctly named, manually uploaded files are author-approved under the Project Bible convention. They are available for isolated evaluation only and are not selected for publication. DNAI-054 and DNAI-064 reader-page publication is deferred until their targeted v02 corrections are complete. DNAI-044 is listed above because its companion page is published. All versions remain preserved.
 
 | Topic | Approved image | Follow-up |
 |---|---|---|
+| DNAI-009 — Representation, Formats and Encoding | [representation-formats-and-encoding-v01.png](representation-formats-and-encoding-v01.png) | Embedded on its evaluation page only; not selected for publication. |
+| DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v01.png](structured-semi-structured-and-unstructured-data-v01.png) | Embedded on its evaluation page only; not selected for publication. |
+| DNAI-011 — Metadata | [metadata-v01.png](metadata-v01.png) | Newly integrated on its evaluation page; not selected for publication. |
 | DNAI-044 — Data Architecture | [data-architecture-v01.png](data-architecture-v01.png) | v01 retained and companion page published; optional feedback/iteration refinement only if it materially improves clarity. |
 | DNAI-054 — Data Observability | [data-observability-v01.png](data-observability-v01.png) | Targeted v02 to distinguish behavioural signals from lineage/dependency investigation context; defer reader-page publication until corrected. |
 | DNAI-064 — Calculus, Gradients and Optimisation | [calculus-gradients-and-optimisation-v01.png](calculus-gradients-and-optimisation-v01.png) | Targeted v02 to correct the gradient versus negative-gradient/descent direction; defer reader-page publication until corrected. |
 
 See the [Visual Note RCA and Deferred Rework Register](../pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all v01 files; an accepted revision receives the next version number.
+
+## Unapproved candidate retained for author decision
+
+`schemas-semantics-and-vocabularies-candidate-v01.png` is present in this folder but does not follow the approved final-asset naming convention and is explicitly marked as a candidate. It is not treated as author-approved under the manual-upload rule, is not embedded on the DNAI-012 reader page, and is not selected for publication. It is recorded for traceability below. Do not rename, delete or promote it without an author decision. Future unapproved candidates should remain outside `assets/`.
 
 ## Display and navigation
 
@@ -61,7 +68,7 @@ Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJ
 The separate `data-ai-handbook-cover-v01.png` file is a cover exploration, not one of the concept visual notes listed above. Its approval/production status must be managed separately from topic artwork.
 
 
-## Complete binary asset register — migration baseline
+## Current binary asset register
 
 The table records the concept association implied by each descriptive filename. It keeps the permanent concept ID, Part/series classification, asset filename, version and current disposition separate. For the two integrity exceptions, the actual depicted concept is stated in the status column.
 
@@ -84,6 +91,8 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; selected for the published reader page. |
 | DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved visual candidate; isolated evaluation only; not selected for publication. |
 | DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved visual candidate; isolated evaluation only; not selected for publication. |
+| DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved by manual upload; isolated evaluation only; not selected for publication. |
+| DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-candidate-v01.png` | candidate v01 | Unapproved candidate retained for author decision; not embedded or selected. |
 | DNAI-018 | Part 2 · COMPUTERS & SOFTWARE | `algorithms-v01.png` | v01 | Integrity exception: actually depicts DNAI-112; preserve unchanged; not valid or selected for DNAI-018. |
 | DNAI-025 | Part 2 · COMPUTERS & SOFTWARE | `containers-and-serverless-computing-v01.png` | v01 | Author-approved; selected for the published reader page. |
 | DNAI-028 | Part 3 · WORKING WITH DATA | `databases-and-database-management-systems-v01.png` | v01 | Author-approved; selected for the published reader page. |

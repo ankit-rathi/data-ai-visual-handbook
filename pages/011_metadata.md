@@ -2,7 +2,8 @@
 topic_id: DNAI-011
 title: "Metadata"
 page_status: editorial-placeholder
-visual_status: pending
+visual_status: author-approved-evaluation-only
+image: ../assets/metadata-v01.png
 blueprint: ../topics/DNAI-011-metadata.md
 ---
 
@@ -11,6 +12,10 @@ blueprint: ../topics/DNAI-011-metadata.md
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
 <small>Editorial placeholder — not yet a published reader page.</small>
+
+<small>Evaluation visual — author-approved for isolated evaluation only; not selected for publication.</small>
+
+![DNAI-011 — Metadata](../assets/metadata-v01.png)
 
 
 ---
