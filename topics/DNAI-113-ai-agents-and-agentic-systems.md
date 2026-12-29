@@ -2,12 +2,12 @@
 
 **Part:** 8 — Agents and AI Applications  
 **Position:** Concept 113  
-**Prerequisites:** DNAI-112 (helpful foundations; review for essential vs helpful during author checkpoint)  
+**Prerequisites:** DNAI-112 (helpful foundations; reviewed and author-approved 29 December 2026)  
 **Previous concept:** DNAI-112  
 **Next concept:** DNAI-114  
 **Planned image:** `assets/ai-agents-and-agentic-systems-v01.png`  
 **Required visual header label:** `AGENTS & AI APPLICATIONS • DNAI-113`  
-**Status:** Teaching text and visual brief draft; not author-approved. No image generated.
+**Status:** Teaching text and visual brief author-approved 29 December 2026. No image generated.
 
 ## Purpose
 
@@ -70,12 +70,12 @@ Agentic does not mean fully autonomous, reliable or conscious. Many systems call
 
 ## Review and approval
 
-- Teaching text: Draft
-- Architecture and boundary review: Reviewed in Pass 07; author checkpoint pending
-- Visual brief: Draft
+- Teaching text: Author-approved 29 December 2026
+- Architecture and boundary review: Pass 07 and author-approved 29 December 2026
+- Visual brief: Author-approved 29 December 2026
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 29 December 2026
 
 ## Files
 
