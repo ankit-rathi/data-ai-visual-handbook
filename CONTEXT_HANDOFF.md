@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (DNAI-013 publication and holistic review Pass 01 completed)  
+**Last reconciled:** 29 December 2026 (Holistic Review Pass 02 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -243,3 +243,11 @@ Recommended next action: when the author authorises ARP-03, use the four canonic
 The author approved the companion teaching text and instructed publication. DNAI-013 is now `page_status: published`, with `visual_status: author-approved`. The selected image is `assets/bits-bytes-and-binary-v01.png`. Its topic blueprint, reader page, selected-artwork table, binary asset register, root README, roadmap and this handoff are aligned. Current inventory: 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 reader-page files and 31 PNG assets.
 
 Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review is proceeding in separate passes; Pass 01 establishes the current publication/control baseline and does not imply the whole repository has already passed all editorial, technical or visual checks.
+
+
+## Holistic review progress — 29 December 2026
+
+- **Pass 01 — Publication and Repository Control Baseline:** complete. DNAI-013 was published after explicit author approval; current inventory is 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 reader-page files and 31 PNGs. Report: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
+- **Pass 02 — Knowledge Architecture and Learning Journey Revalidation:** complete. The nine-Part/132-concept architecture is retained. Corrected confirmed Part 4 labels in DNAI-045–053 and DNAI-055–057, and Part 5 labels in DNAI-058–075, against the Project Bible; aligned DNAI-075's Part title. No teaching text or approval state was changed. Report: `pilot/HOLISTIC_REVIEW_PASS_02_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md`.
+- **Open prerequisite-classification questions:** DNAI-064 in DNAI-075's prerequisite list; broad prerequisite set for DNAI-076; DNAI-091 in DNAI-105's prerequisite list. Reassess essential versus helpful context in detailed SME review; preserve the distinction between decision analysis and mathematical optimisation, and between semantic retrieval and vector search.
+- **Next:** Holistic Review Pass 03 — detailed SME and beginner-teaching audit of DNAI-001–026. Read the Pass 02 report and Roadmap before continuing. Preserve existing approvals; record proposed changes before altering approved teaching content.
