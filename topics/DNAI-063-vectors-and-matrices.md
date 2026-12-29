@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; sixth concept.
 - **Slug:** vectors-and-matrices
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-063`.
 - **Prerequisites:** DNAI-008 Data Types, Values and Units; DNAI-061 Mathematical Thinking, Algebra and Notation; DNAI-062 Functions, Graphs and Change.
 - **Previous and next:** DNAI-062 → DNAI-063 → DNAI-064 Calculus, Gradients and Optimisation.
 
