@@ -90,7 +90,7 @@ Do not introduce formal complexity analysis here. The reader only needs the intu
 - Formal time/space complexity, Big O notation, proofs of correctness, recursion, dynamic programming or algorithm-design paradigms.
 - Computer architecture or how processors execute machine instructions (DNAI-013 and DNAI-014).
 
-**Earlier ideas it relies on:** computers execute instructions; operating systems manage running processes; programming languages let people express instructions and computations.
+**Earlier context:** DNAI-017 explains one way to express computational instructions, but an algorithm can be understood and described without a programming language or computer. Operating-system process management is not a prerequisite for understanding an algorithm.
 
 **Later ideas it prepares for:** data structures organise information so algorithms can access and manipulate it; later data and AI topics apply algorithms to larger and more specialised problems.
 
