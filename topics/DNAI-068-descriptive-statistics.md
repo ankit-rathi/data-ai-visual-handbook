@@ -4,7 +4,7 @@
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; eleventh concept.
 - **Prerequisites:** DNAI-059 Measurement, Metrics and KPIs; DNAI-065 Probability; DNAI-066 Distributions; DNAI-067 Sampling.
 - **Previous and next:** DNAI-067 → DNAI-068 → DNAI-069 Estimation and Uncertainty.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-068`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Foundational / comparative.
