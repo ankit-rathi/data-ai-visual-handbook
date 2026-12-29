@@ -344,3 +344,16 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Whole-book exit: all 132 blueprints have author-approved teaching and visual briefs; all 18 Part pages author-approved; prerequisites, boundaries, terminology, examples, links/status and trust-throughout-the-book pass integration. Editorial completion does not imply artwork or reader-page publication complete.
 - No new concept or sequence change authorised; no topic text drafted or approved; no image generation or approval/publication state changed in Pass 05.
 - **Next:** Whole-Book Readiness Pass 06 — Part 7 Completion and Author-Review Checkpoint. Review DNAI-103–110 plus Part 7 overview/recap as one connected batch, preserve DNAI-111's approval, record author decisions, then stop for author review. Do not treat AI review as author acceptance.
+
+
+## Whole-Book Readiness Pass 15 — Terminology and Example Continuity (29 December 2026)
+
+**Pass 15 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_15_TERMINOLOGY_AND_EXAMPLE_CONTINUITY_AUDIT_DNAI_001_132.md`. Reviewed shared terminology, first-use definitions, acronym expansion, example assumptions/continuity, diagram labels and boundaries across all 132 canonical concept blueprints, carrying forward SME audits and Pass 14 dependency/boundary classifications.
+
+- Retain the nine-Part / 132-concept architecture. No concept addition/removal/split/merge/renumber/reorder recommended.
+- Editorial principle: consistent terms where meanings match, explicit qualifiers where meanings differ, and selective example reuse as a learning anchor rather than a forced one-story template.
+- Main continuity watchpoints: observation/measurement/data/information; program/process/algorithm/workflow/agent loop; database/DBMS/model/schema; ETL/ELT, batch/stream/CDC, quality/observability/lineage; metric/KPI/forecast/decision; ML data splits, loss/training/evaluation/calibration/drift; retrieval/vector search/RAG, context vs memory, tools vs MCP and permissions/approval; Part 9 trust terms are related but non-interchangeable.
+- DNAI-117 “memory” and DNAI-127 “feature importance” remain explicit wording watchpoints. Proposed lightweight term/acronym index and editorial checklist deferred to Pass 20; visual label and arrow-semantic check to Passes 17–19. No approved teaching text silently changed.
+- No artwork, visual brief, approval, selected asset or reader-page status changed; no image generated or released.
+- Audit limitation: no exhaustive automated term-frequency report, line-by-line proof, external fact/legal source audit, pixel-level inspection, print proof or reader study.
+- **Next:** Pass 16 — Source and Evidence Audit across all 132 concepts.
