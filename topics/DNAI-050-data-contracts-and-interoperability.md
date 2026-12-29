@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-050 — Data Contracts and Interoperability
 - **Part / position:** Part 4; seventh concept.
 - **Slug:** data-contracts-and-interoperability
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-050`.
 - **Prerequisites:** DNAI-012 Schemas, Semantics and Vocabularies; DNAI-022 APIs and Interfaces; DNAI-030 Relational Data, Tables, Keys and Constraints; DNAI-046 Data Products.
 - **Previous and next concepts:** DNAI-049 → DNAI-050 → DNAI-051 Data Catalogues and Business Glossaries.
 
