@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-047 — Data Mesh
 - **Part / position:** Part 4; fourth concept.
 - **Slug:** data-mesh
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-047`.
 - **Prerequisites:** DNAI-044 Data Architecture; DNAI-045 Data Domains and Ownership; DNAI-046 Data Products.
 - **Previous and next concepts:** DNAI-046 → DNAI-047 → DNAI-048 Data Fabric.
 
