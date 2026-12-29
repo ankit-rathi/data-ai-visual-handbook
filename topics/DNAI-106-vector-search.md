@@ -52,9 +52,9 @@ Vector search is commonly used for semantic retrieval, recommendations and simil
 Explain embeddings and vector similarity with a small example, distinguish exact from approximate nearest-neighbour search, and discuss filters, hybrid retrieval and reranking at a high level. Clarify that vector proximity is a candidate signal, not a truth score. Link DNAI-063, DNAI-091, DNAI-105 and DNAI-107.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
