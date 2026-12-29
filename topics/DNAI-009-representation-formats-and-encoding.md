@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 9  
 **Planned image:** `assets/representation-formats-and-encoding-v01.png`  
-**Status:** Teaching text and visual brief author-approved following Pass 2. The v01 visual candidate has been uploaded and is author-approved under the manual-upload convention; it is available for isolated evaluation but is not selected for publication. Book-wide image production remains gated.
+**Status:** Teaching text and visual brief author-approved. The correctly named, manually uploaded v01 visual is author-approved for production and selected for the published reader page.
 
 ## Purpose
 
@@ -109,9 +109,11 @@ A value or piece of content is not identical to the form in which it is expresse
 - [ ] Wording is concise, accurate and readable.
 - [ ] Author has approved the text and visual plan.
 
-## Image generation
+## Image and publication status
 
-The v01 candidate has been uploaded to `assets/` and is author-approved for isolated evaluation. Preserve it unchanged. Do not treat its presence as release for book-wide production or publication; selection for the reader page requires the author's explicit decision after visual review.
+The author-uploaded `assets/representation-formats-and-encoding-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Uploaded candidate:** `assets/representation-formats-and-encoding-v01.png`
-- **Format:** PNG, landscape, exactly 16:9.
+- **Selected image:** `assets/representation-formats-and-encoding-v01.png`
+- **Series label:** `FOUNDATIONS • DNAI-009`
+- **Reader page:** `pages/009_representation-formats-and-encoding.md`
+- **Status:** Published with author-approved artwork.
