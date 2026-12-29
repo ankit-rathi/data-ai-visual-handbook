@@ -52,9 +52,9 @@ A sound evaluation uses representative test cases, a clear rubric or task measur
 Explain how to build representative test cases, create task-specific rubrics, combine human and automated review, and interpret benchmark results cautiously. Include edge cases and unanswerable prompts. Distinguish pre-release evaluation from production monitoring and connect evaluation to safe iteration. Link DNAI-092, DNAI-108, DNAI-111 and DNAI-122.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
