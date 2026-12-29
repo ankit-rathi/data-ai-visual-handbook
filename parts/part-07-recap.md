@@ -48,3 +48,8 @@ Do not overclaim: model scale is not a quality guarantee, a larger context does 
 ## The hand-off to Part 8
 
 Part 7 has explained generative models and the systems that serve them. Part 8 now turns to the applications and agents around those models: how people interact with them, how systems use tools and maintain state, and how actions, autonomy and human control are organised.
+
+
+## Editorial approval status
+
+Author-approved 29 December 2026 following explicit author acceptance of Whole-Book Readiness Pass 06. This approval covers the Part page text only; it does not authorise image generation or reader-page publication.
