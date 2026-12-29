@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-056 — Data Lifecycle, Retention and Archival
 - **Part / position:** Part 4; thirteenth concept.
 - **Slug:** data-lifecycle-retention-and-archival
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • DNAI-056`.
 - **Prerequisites:** DNAI-027 Files and Object Storage; DNAI-039 Warehouses, Data Lakes and Lakehouses; DNAI-045 Data Domains and Ownership; DNAI-055 Master Data and Reference Data.
 - **Previous and next concepts:** DNAI-055 → DNAI-056 → DNAI-057 Data Stewardship and Governance.
 
