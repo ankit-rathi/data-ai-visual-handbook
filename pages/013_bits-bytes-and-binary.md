@@ -1,7 +1,7 @@
 ---
 topic_id: DNAI-013
 title: "Bits, Bytes and Binary"
-page_status: editorial-draft
+page_status: published
 visual_status: author-approved
 image: ../assets/bits-bytes-and-binary-v01.png
 blueprint: ../topics/DNAI-013-bits-bytes-and-binary.md
@@ -10,8 +10,6 @@ blueprint: ../topics/DNAI-013-bits-bytes-and-binary.md
 # DNAI-013 — Bits, Bytes and Binary
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-<small>Editorial draft — the visual note is author-approved; companion-text approval is pending.</small>
 
 ![Bits, Bytes and Binary — author-approved visual note](../assets/bits-bytes-and-binary-v01.png)
 
