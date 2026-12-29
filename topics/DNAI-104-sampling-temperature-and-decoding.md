@@ -52,9 +52,9 @@ After a token is selected, it is appended to the sequence and the model predicts
 Explain greedy decoding and sampling with a small example, then describe temperature and top-k/top-p qualitatively. Note that these controls affect variability and candidate selection, not the model's knowledge or reliability. Link DNAI-096, DNAI-103, DNAI-109 and DNAI-110.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
