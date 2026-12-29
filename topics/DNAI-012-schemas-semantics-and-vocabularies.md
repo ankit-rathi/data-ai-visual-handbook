@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 12  
-**Planned image:** `assets/schemas-semantics-and-vocabularies-v01.png`  
-**Status:** Teaching text and visual brief author-approved following Pass 2; eligible for isolated visual evaluation. Book-wide image production remains gated.
+**Selected image:** [`schemas-semantics-and-vocabularies-v01.png`](../assets/schemas-semantics-and-vocabularies-v01.png)  
+**Status:** Teaching text, visual brief and manually uploaded visual note author-approved; selected for the published reader page.
 
 ## Purpose
 
@@ -126,10 +126,8 @@ Schemas make expected structure explicit; semantics concerns what data means; vo
 - [ ] Wording is concise, accurate and readable.
 - [ ] Author has approved the text and visual plan.
 
-## Image generation
+## Selected production artwork
 
-Generate one image only after author approval.
+The author explicitly approved the manually uploaded visual note for production. It is selected for the published reader page: [schemas-semantics-and-vocabularies-v01.png](../assets/schemas-semantics-and-vocabularies-v01.png).
 
-- **Filename:** schemas-semantics-and-vocabularies-v01.png
-- **Path:** `assets/schemas-semantics-and-vocabularies-v01.png`
-- **Format:** PNG, landscape, exactly 16:9.
+The original upload used a `candidate` filename. Following explicit author approval, the repository path was normalised to the production filename without changing the PNG binary.

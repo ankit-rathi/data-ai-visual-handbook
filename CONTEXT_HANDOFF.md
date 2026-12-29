@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Manual Asset Approval and Reader Integration Pass 01 completed)  
+**Last reconciled:** 29 December 2026 (Manual Asset Approval and Reader Integration Pass 02 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -11,12 +11,13 @@ This is the continuation brief for this project. If work moves to another ChatGP
 
 ## Latest completed repository update — 29 December 2026
 
-**Manual Asset Approval and Reader Integration Pass 01** integrated five author-reviewed manual uploads as production-approved assets: DNAI-009, DNAI-010, DNAI-011, DNAI-014 and DNAI-015. All five now have selected-asset references in `assets/README.md`, matching topic-blueprint status and image references, and published reader pages with complete companion explanations and reader-safe navigation. The root README and Roadmap reflect 17 published reader pages, 4 editorial placeholders and 2 blocked pages. The live asset folder contains 30 PNGs.
+**Manual Asset Approval and Reader Integration Pass 02** integrated DNAI-012 and DNAI-013 artwork. DNAI-012's previously candidate-named upload was explicitly approved by the author and its repository path was normalised to `schemas-semantics-and-vocabularies-v01.png`, reusing the exact existing Git blob so the PNG binary is unchanged. DNAI-012 now has a selected-artwork link in its topic blueprint and a complete published reader page. DNAI-013's `bits-bytes-and-binary-v01.png` is present and author-approved; it is linked from its topic blueprint, recorded in the asset register and embedded in a reader-page draft. The DNAI-013 companion-text blueprint still awaits author review, so its page remains `editorial-draft`, not published.
 
-Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork, unless it is explicitly marked as a candidate or there is a known filename/content mismatch, corruption or technical defect. Do not ask for duplicate approval. Integrate it into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
+Current reader-page status: 18 published, 3 editorial placeholders/drafts and 2 blocked. The live `assets/` folder contains 31 PNGs.
 
-Still excluded: DNAI-012's explicitly named candidate; DNAI-013, DNAI-016 and DNAI-017 without selected images; DNAI-018/DNAI-112 swapped-content assets; DNAI-054/064 pending technical corrections. The pass did not independently re-inspect the five uploaded PNG binaries; it relied on the author's confirmation that they had already been reviewed. Full report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_01.md`.
+Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork. If a file is explicitly named as a candidate, a later explicit author approval overrides that designation; normalise its path to the production naming convention without changing its binary. Known filename/content mismatches, corruption or technical defects remain exceptions. Do not ask for duplicate approval. Integrate approved uploads into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
 
+The pass relied on the author's confirmation that the newly uploaded visual notes had already undergone visual review; it did not independently reopen the two PNGs at full resolution or perform print proofs. Full report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_02.md`.
 ## 1. The book and its intended reader experience
 
 The book is **The Visual Handbook of Data & AI**, by Ankit Rathi, under the broader identity **From Data To Decisions**.

@@ -3,8 +3,8 @@
 **Part:** 2 — Understanding computers and software  
 **Position:** Concept 13  
 **Prerequisites:** DNAI-009 — Representation, Formats and Encoding; basic familiarity with numbers  
-**Planned image:** `assets/bits-bytes-and-binary-v01.png`  
-**Status:** Text blueprint ready for author review; image generation not authorised.
+**Author-approved image:** [`bits-bytes-and-binary-v01.png`](../assets/bits-bytes-and-binary-v01.png)  
+**Status:** Visual note author-approved for production. The companion-text blueprint remains ready for author review; reader-page publication is pending that text approval.
 
 ## Purpose
 
@@ -103,10 +103,8 @@ A bit is a binary digit; eight bits form a byte. Digital content is represented 
 - [ ] The visual plan has one dominant idea and balanced density.
 - [ ] Author has approved the text and visual plan.
 
-## Image generation
+## Author-approved visual note
 
-Generate one image only after author approval.
+The author has confirmed that the manually uploaded visual note is approved for production: [bits-bytes-and-binary-v01.png](../assets/bits-bytes-and-binary-v01.png).
 
-- **Filename:** bits-bytes-and-binary-v01.png
-- **Path:** `assets/bits-bytes-and-binary-v01.png`
-- **Format:** PNG, landscape, exactly 16:9.
+The visual is approved; the companion-text blueprint still requires author review before the reader page can be published.
