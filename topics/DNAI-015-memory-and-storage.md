@@ -109,7 +109,7 @@ Memory and storage are complementary. Working memory holds what the computer nee
 
 The author-uploaded `assets/memory-and-storage-v01.png` is accepted as author-approved production artwork under the manual-upload convention. It is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Selected image:** `assets/memory-and-storage-v01.png`
+- **Selected image:** [`memory-and-storage-v01.png`](../assets/memory-and-storage-v01.png)
 - **Series label:** `COMPUTERS & SOFTWARE • DNAI-015`
 - **Reader page:** `pages/015_memory-and-storage.md`
 - **Status:** Published with author-approved artwork.
