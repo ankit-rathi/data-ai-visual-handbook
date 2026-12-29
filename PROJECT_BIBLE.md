@@ -9,13 +9,40 @@ Create **The Visual Handbook of Data & AI**, under **From Data To Decisions**: a
 Each page should make the reader understand the idea, why it matters, how it works and where it is useful. Include an example and important limits where they help. Do not force every concept into the same diagram or composition.
 
 ## Shared visual identity
-Every page must look like part of the same book, even when its illustration and layout differ.
 
-### Required page identity
-Use this exact hierarchy on every visual note:
-1. **Series/part label:** use the confirmed label for the concept's part, preserving the exact topic ID from `KNOWLEDGE_ARCHITECTURE.md` (for example, `FND-18` or `FND-111`). Do not add or remove zeroes from the topic ID.
+**Released standard:** VISUAL-IDENTITY v1.0  
+**Author acceptance:** 28 December 2026, following Readiness Pass 4.
 
-Confirmed series labels:
+The shared identity defines recognisable book-wide invariants, not a fixed page template. The concept and its approved visual brief determine composition and teaching density.
+
+### Required identity
+
+- **Canvas:** landscape, exactly 16:9 for every new final PNG. Keep essential content within a visible safe inset; exact print-trim margins remain subject to the physical prototype.
+- **Paper:** warm off-white/cream with subtle, natural paper texture. Texture must never interfere with text, symbols or fine diagram lines.
+- **Linework:** dark charcoal/navy pencil and fineliner character; organic but controlled, with clear visual-weight hierarchy.
+- **Palette:** restrained pastel blue, green, warm yellow/orange and violet. Red is reserved for a genuine warning, contrast or negative branch when the concept calls for it. Colours have no universal fixed semantic meanings; do not force a colour legend.
+- **Header zone:** one small, consistently treated series-label capsule or band in the upper-left header zone. It carries the exact confirmed series label and exact zero-padded FND identifier. Do not invent or abbreviate labels.
+- **Title:** full exact concept title, largest text on the page, dark and clearly legible hand-lettering. No invented subtitle.
+- **Teaching visual:** one dominant concept-led visual or visual story with a natural reading path. It must teach the central mental model, not decorate the page.
+- **Annotations:** concise, legible labels placed close to the elements they explain. Use all-caps selectively for short technical labels, not whole sentences.
+- **Takeaway:** one concise, approved takeaway near the natural end of the reading path. Use a recognisable treatment family (restrained highlight, ribbon or bordered strip); exact shape and placement may vary.
+- **Whitespace:** provide breathing room between ideas and around the page edge. Simplify secondary content before reducing text size. Do not fill space with decoration.
+- **Tone:** adult, approachable, technically accurate educator's notebook—not a corporate infographic, dashboard, generic slide or childish worksheet.
+
+### Flexible by design
+
+Composition, reading direction, diagram type, number of panels, callouts, examples and annotations, relative use of palette colours, visual metaphor, character use and exact takeaway shape remain concept-led. There is no fixed word count, panel count, annotation count, text/artwork ratio or density quota.
+
+### Legibility and technical fidelity
+
+- Proofread exact wording, spelling, values, units, symbols and labels.
+- Inspect at full resolution, normal page size and thumbnail.
+- Keep text comfortably readable at normal page size. If generated lettering is unreliable, correct it with editable typesetting/overlay rather than accepting pseudo-text.
+- Check that arrows, direction, signs, axes, grouping, boundaries, containment, sequence, feedback and spatial relationships preserve the approved teaching. These visual relationships make claims.
+- Never trade conceptual accuracy for style, neatness or brevity.
+- Do not imply that exact print margins or minimum type sizes have been validated before the physical print prototype.
+
+### Confirmed series labels
 
 | Part | Series label |
 |---|---|
@@ -28,67 +55,11 @@ Confirmed series labels:
 | Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
 | Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
 
-Use the exact topic identifier after the separator, such as `COMPUTERS & SOFTWARE • FND-18`. These labels establish a shared visual identity; they do not change topic titles, IDs or architecture.
-
-The series labels for Parts 4, 5 and 6 are author-confirmed and listed above. Part 9 remains unconfirmed; do not invent its label in topic briefs or images. Confirm it centrally in this Project Bible before approving its visual briefs or generating its images.
-2. **Concept title:** the full, exact topic title from the blueprint, clearly the largest text on the page.
-3. **Teaching visual:** the main illustration or diagram that explains the concept.
-4. **Supporting labels:** concise annotations placed close to what they explain.
-5. **Takeaway:** one short, clearly distinguished sentence near the bottom or natural end of the reading path.
-
-The concept title is mandatory and must never be omitted, abbreviated to a generic word, hidden inside a small callout, or treated as an ordinary label. For example, FND-05 must visibly carry **Information** as its page title, not merely as a word inside a box. Do not invent subtitles. A short subtitle is optional only when the blueprint supplies one and it genuinely clarifies the concept.
-
-### Consistent, not templated
-- Keep the same paper feel, line quality, restrained pastel palette, hand-lettering character, title hierarchy, ID treatment, annotation style and takeaway treatment across pages.
-- Vary the composition to suit the concept. Do not force identical panels, columns, boxes, arrows or a fixed number of illustrations onto every page.
-- Use one dominant visual idea and a clear reading path. Supporting elements must explain that idea, not compete with it.
-- Use recurring examples or characters only where the topic blueprint calls for them. Do not add a garden, character or prop simply to fill space.
-
-### Visual density and legibility
-Aim for a balanced, purposeful page—not the fullest page and not the emptiest page.
-- The main visual should occupy enough space to teach at a glance; whitespace should separate ideas and make the page breathe.
-- As a practical content budget, prefer one dominant visual, around two to four supporting annotations or small elements, and one takeaway. Use fewer when the idea is simple; use more only when the blueprint genuinely requires them.
-- Avoid large unused areas that make a page feel unfinished. Add meaningful explanation or enlarge the main visual; never add decoration or unrelated facts just to fill space.
-- Avoid dense clusters, long paragraphs, tiny handwriting, repeated definitions, decorative labels and multiple competing focal points. Simplify before shrinking text.
-- Keep all text comfortably readable at normal page view, with clear contrast and safe margins.
-
-## Consolidated visual identity baseline
-
-**Released standard:** VISUAL-IDENTITY v1.0  
-**Author acceptance:** 28 December 2026, following Readiness Pass 4.
-
-This is the canonical shared identity. It defines recognisable book-wide invariants, not a fixed page template. The concept and approved visual brief determine composition and teaching density.
-
-### Required identity
-
-- **Canvas:** landscape, exactly 16:9 for every new final PNG. Keep all essential content within a visible safe inset; exact print-trim margins remain subject to the physical prototype.
-- **Paper:** warm off-white/cream with subtle, natural paper texture. Texture must never interfere with text, symbols or fine diagram lines.
-- **Linework:** dark charcoal/navy pencil and fineliner character; organic but controlled. Use clear visual-weight hierarchy between primary structures and secondary annotations.
-- **Palette:** restrained pastel blue, green, warm yellow/orange and violet. Red is reserved for a genuine warning, contrast or negative branch when the concept calls for it. Colours have no universal fixed semantic meanings; do not force a colour legend.
-- **Header zone:** one small, consistently treated series-label capsule or band, anchored in the upper-left header zone. It must contain the exact confirmed series label and exact zero-padded FND identifier. Do not invent or abbreviate labels.
-- **Title:** full exact concept title, largest text on the page, dark and clearly legible hand-lettering. It sits directly below or alongside the header zone. No invented subtitle.
-- **Teaching visual:** one dominant concept-led visual or visual story with a natural reading path. It must teach the central mental model, not decorate the page.
-- **Annotations:** concise, legible hand-lettered labels placed close to the elements they explain. Use all-caps selectively for short technical labels, not whole sentences.
-- **Takeaway:** one concise, approved takeaway near the natural end of the reading path. Use a recognisable treatment family (restrained highlight, ribbon or bordered strip); exact shape and placement may vary with composition.
-- **Whitespace:** provide breathing room between ideas and around the page edge. Simplify secondary content before reducing text size. Do not fill empty space with decoration.
-- **Tone:** adult, approachable, technically accurate educator's notebook—not a corporate infographic, dashboard, generic slide or childish worksheet.
-
-### Flexible by design
-
-The following remain concept-led: composition, reading direction, diagram type, number of panels, callouts, examples and annotations, relative use of palette colours, visual metaphor, character use and exact takeaway shape. There is no fixed word count, panel count, annotation count, text/artwork ratio or density quota.
-
-### Legibility and technical fidelity
-
-- Proofread exact wording, spelling, values, units, symbols and labels.
-- Inspect at full resolution, normal page size and thumbnail.
-- Keep text comfortably readable at normal page size; if generated lettering is unreliable, correct it with editable typesetting/overlay rather than accepting pseudo-text.
-- Check that arrows, direction, signs, axes, grouping, boundaries, containment, sequence, feedback and spatial relationships preserve the approved teaching. These visual relationships make claims.
-- Never trade conceptual accuracy for style, visual neatness or brevity.
-- Do not imply that exact print margins or minimum type sizes have been validated before the physical print prototype.
+Part 9's series label remains unconfirmed. Do not invent it; confirm centrally before approving its visual briefs or generating its images. Always use the exact topic ID after the separator.
 
 ### Identity version control
 
-The Project Bible is the canonical identity source. The reusable prompt operationalises it and must carry a matching version reference; it must not create competing policy. A global identity change requires a new identity version and matching prompt revision, plus an impact review of affected briefs and existing assets. A local concept correction does not change the global version.
+This Project Bible is the canonical identity source. The reusable prompt operationalises it and carries a matching version reference; it must not create competing policy. A global identity change requires a new identity version and matching prompt revision, plus an impact review of affected briefs and existing assets. A local concept correction does not change the global version.
 
 ## The visual note and its companion page
 
