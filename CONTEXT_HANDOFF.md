@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 03 completed)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 04 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -295,3 +295,15 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 remain the released aligned standard. Project Bible is policy authority; prompt is operational instruction; Visual Production Plan owns batch gates and image QA; Roadmap is live status authority; `pilot/` preserves dated evidence.
 - **Next:** Whole-Book Readiness Pass 04 — Knowledge Architecture and Learning Journey. Revalidate the 132-concept sequence, Part transitions, prerequisites, concept boundaries and reader journey. Stop for author review after the pass.
 
+
+
+## Whole-Book Readiness Pass 04 — Knowledge Architecture and Learning Journey (29 December 2026)
+
+- **Pass 04:** complete as a live architecture and learning-journey revalidation. Report: `pilot/WHOLE_BOOK_READINESS_PASS_04_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md`.
+- Retain the canonical nine-Part / 132-concept sequence. The journey from reality/data foundations through computing, data systems, organisation, analytics/decision-making, ML, generative AI, applications/agents and trustworthy use remains coherent. No Part reorder or concept addition/removal/merge/split/renumbering is justified.
+- Boundary contracts remain important: preserve distinct concept responsibilities and link/recall rather than repeat. DNAI-111 system operations and DNAI-112 human-centred interaction remain justified additions with distinct teaching jobs. Part 9 consolidates trust but earlier Parts must also introduce security, privacy, fairness, human control and accountability in context.
+- Carry prerequisite-classification watchpoints into detailed SME review: DNAI-075's DNAI-064 calculus/optimisation prerequisite; DNAI-076's broad prerequisite list; DNAI-105's DNAI-091 embeddings prerequisite. Classify essential vs helpful context; do not silently change approved blueprints.
+- Live DNAI-047 blueprint lists DNAI-044–046 as prerequisites; DNAI-049 self-service platform is introduced briefly as a Data Mesh principle and developed later. Prior forward-prerequisite concern is a historical watchpoint, not a current live error.
+- Topic blueprints exist for DNAI-001–112; DNAI-113–132 remain unwritten. Part overview/recap files exist for Parts 1–7; Part 7 pages remain drafts, Parts 8–9 are planned. Full Part 8/9 synthesis cannot yet be validated from finished teaching content.
+- No teaching content, concept sequence, Part membership, author approval, visual brief, artwork, reader-page publication status or production release changed in Pass 04.
+- **Next:** Whole-Book Readiness Pass 05 — Editorial Completion Plan. Plan completion/review of DNAI-103–110 and Part 7 closure, authoring DNAI-113–122 and DNAI-123–132, and Part 8/9 overview/recap work with prerequisite-aware sequencing and explicit author checkpoints. No image generation is authorised by this pass.
