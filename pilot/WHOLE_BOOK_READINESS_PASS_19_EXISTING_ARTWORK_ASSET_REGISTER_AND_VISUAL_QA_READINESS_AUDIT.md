@@ -30,7 +30,7 @@ This is an **inventory and reference reconciliation**, not fresh image-content c
 | Item | Live count | Reconciled disposition |
 |---|---:|---|
 | PNGs under `assets/` | 31 | 30 concept artwork versions + 1 separate cover exploration |
-| Distinct concepts with artwork filenames | 20 concepts represented in filenames/register | Includes selected/published, retained revisions, correction-pending and integrity exceptions; not 20 fully publication-ready pages |
+| Distinct concepts with artwork filenames | 23 concepts represented in filenames/register | Includes selected/published, retained revisions, correction-pending and integrity exceptions; not 20 fully publication-ready pages |
 | Selected artwork entries | 19 | Correspond to the 19 published pages with approved image embeds |
 | Reader-page files | 23 | 19 published + 2 placeholders + 2 blocked |
 | Published reader pages | 19 | DNAI-001–015, DNAI-025, DNAI-028, DNAI-037, DNAI-044 |
@@ -40,7 +40,7 @@ This is an **inventory and reference reconciliation**, not fresh image-content c
 | Wrong-topic filename/content exceptions | 2 | DNAI-018 `algorithms-v01.png`; DNAI-112 `human-centred-ai-applications-and-interaction-v01.png` |
 | Separate cover exploration | 1 | `data-ai-handbook-cover-v01.png`; not a concept visual note |
 
-The 20-concept figure means concepts represented among filename/register entries, not a claim that all 20 have a valid current selected image. DNAI-018/112 files are exceptions and DNAI-054/064 are correction-pending.
+The 23-concept figure means concepts represented among filename/register entries, not a claim that all 23 have a valid current selected image. DNAI-018/112 files are exceptions and DNAI-054/064 are correction-pending.
 
 ## 4. Full PNG inventory and disposition
 
@@ -95,7 +95,7 @@ The following 19 page embeds were fetched and checked against the selected artwo
 | DNAI-007 | `pages/007_knowledge.md` | `knowledge-v02.png` |
 | DNAI-008 | `pages/008_data-types-values-and-units.md` | `data-types-values-and-units-v02.png` |
 | DNAI-009 | `pages/009_representation-formats-and-encoding.md` | `representation-formats-and-encoding-v01.png` |
-| DNAI-010 | `pages/010_structured-semi-structured-and-unstructured-data.md` | `structured-semi-semi-structured-and-unstructured-data-v01.png` |
+| DNAI-010 | `pages/010_structured-semi-structured-and-unstructured-data.md` | `structured-semi-structured-and-unstructured-data-v01.png` |
 | DNAI-011 | `pages/011_metadata.md` | `metadata-v01.png` |
 | DNAI-012 | `pages/012_schemas-semantics-and-vocabularies.md` | `schemas-semantics-and-vocabularies-v01.png` |
 | DNAI-013 | `pages/013_bits-bytes-and-binary.md` | `bits-bytes-and-binary-v01.png` |
