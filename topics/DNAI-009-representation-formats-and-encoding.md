@@ -113,7 +113,7 @@ A value or piece of content is not identical to the form in which it is expresse
 
 The author-uploaded `assets/representation-formats-and-encoding-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Selected image:** `assets/representation-formats-and-encoding-v01.png`
+- **Selected image:** [`representation-formats-and-encoding-v01.png`](../assets/representation-formats-and-encoding-v01.png)
 - **Series label:** `FOUNDATIONS • DNAI-009`
 - **Reader page:** `pages/009_representation-formats-and-encoding.md`
 - **Status:** Published with author-approved artwork.
