@@ -430,3 +430,16 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Open gates: full claim-source matching, companion-page source check, line proof, glossary/acronym index, formal DAG/cycle check, fresh 31-PNG binary QA, corrected v02 art/review, whole-repo automated path/anchor/navigation validation, print prototype and beginner study.
 - Accurate status: whole-book editorial and audit integration completed; final claim verification, line proof, actual artwork QA, automated publication integrity, print proof and beginner validation remain open.
 - **Next recommended work:** author-approved G1 editorial clarification list plus G2 high-risk claim-source ledger. Do not declare final publication readiness before required gates are evidenced or accepted as exceptions.
+
+
+## Latest completed repository update — Whole-Book Readiness Pass 21 (30 December 2026)
+
+**Pass 21 — Editorial Clarification Queue and Author Decision Register DNAI-001–132** is complete. Report: pilot/WHOLE_BOOK_READINESS_PASS_21_EDITORIAL_CLARIFICATION_QUEUE_AND_AUTHOR_DECISION_REGISTER_DNAI_001_132.md.
+
+- Live baseline reconciled: 9 Parts / 132 concepts, 132 topic blueprints; recursive tree before report addition had 304 entries, not truncated.
+- Created 20 clarification clusters and an individually routed 132-concept decision register across concept boundaries, prerequisites, data systems, statistics, ML, GenAI, agent/tool/state/permission and trust/legal topics.
+- No architecture change supported. No approved teaching, prerequisite, visual brief, Part page, artwork, selected asset, approval or reader publication state changed. No image generated, edited or released.
+- Author decisions remain outstanding; this pass is a queue/register, not automatic editing or line-proof certification. Claim-source ledger, sentence-level copy-edit, actual artwork QA, automated link validation, print proof and beginner study remain open.
+- Known status retained: DNAI-018/112 wrong-topic v01 assets blocked; DNAI-054/064 targeted v02 visual fixes open; DNAI-044 v02 optional; DNAI-016/017 placeholders; 19 published reader pages unchanged.
+- **Next:** Pass 22 — High-Risk Claim Extraction and Primary-Source Evidence Ledger, beginning with legal/trust DNAI-123–132 and evolving GenAI/agent/protocol DNAI-094–122. Source records first; proposed teaching changes require author approval.
+
