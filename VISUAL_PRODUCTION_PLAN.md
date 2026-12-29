@@ -72,7 +72,7 @@ Do not add decorative rules that do not improve clarity or coherence. Preserve t
 
 ### Stage 4 — Cross-book readiness audit
 
-Before releasing any production batch, review the complete set of teaching texts, visual briefs and shared identity rules together. This is a production-release gate, not a prerequisite for an isolated evaluation pilot. Evaluation pilots may run in parallel with sequential editorial groundwork when the individual topic's teaching text, visual brief and exact series label are approved. They must use EVALUATION PILOT mode, remain clearly identified as candidates, and must not be treated as evidence that the wider book is production-ready.
+Before releasing a controlled batch, review the teaching texts, visual briefs and shared identity rules for that batch, its adjacent concepts and all known related topics. This batch-level gate allows approved concepts to proceed while later Parts are still being authored; it does not imply that the whole book has passed its final cross-book audit. Every candidate remains subject to independent review and author acceptance.
 
 Audit for:
 - Exact IDs, titles and confirmed part labels.
@@ -129,7 +129,7 @@ The six representative visual demands (simple foundation, comparison, mathematic
 - FND-64: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
 - FND-38: no image generated; FND-37 supplied the process exemplar for this identity comparison.
 
-The author explicitly accepted the provisional identity recommendation on 28 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. This author decision authorises the first controlled production batch only; it is not blanket approval of generated artwork or an unrestricted book-wide scale-up. The FND-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the provisional identity recommendation on 29 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. The first controlled batch is Part 1 FND-09–12. This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The FND-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Evaluation sequence
 
@@ -148,10 +148,10 @@ Inspect each candidate at:
 
 Also verify the companion reader page and navigation remain complementary and intact. If no reader page exists yet, review the intended companion-page responsibilities in the blueprint rather than creating a premature published page.
 
-**Gate 4 passes when:** all three evaluation candidates satisfy the Project Bible's quality gates, the set demonstrates a coherent identity across different concept types and part labels, corrections are incorporated into the canonical standards, and the author explicitly accepts the pilot. These candidates test the production system; they do not release book-wide production by themselves.
+**Batch gate passes when:** every candidate in the named batch satisfies the Project Bible's quality gates, the batch demonstrates a coherent identity without repetitive composition, corrections are incorporated at the right scope, and the author explicitly accepts the images. This releases only the named batch.
 ### Stage 6 — Freeze and release the production standard
 
-Only after the representative pilot has passed and the author has accepted it:
+The author accepted the representative identity recommendation on 29 December 2026. The identity and prompt have been versioned together. The first controlled batch is FND-09–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.
