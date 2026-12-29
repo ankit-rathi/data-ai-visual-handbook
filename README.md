@@ -8,7 +8,7 @@ A first-principles visual journey from data to modern AI.
 
 [**Open the complete learning map and Table of Contents**](KNOWLEDGE_ARCHITECTURE.md)
 
-The learning architecture is the single canonical sequence for all nine Parts and 132 candidate concepts. Permanent concept IDs use the book-wide `DNAI-NNN` format; Part/series labels remain separate. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
+The learning architecture is the canonical reading sequence for all nine Parts and 132 planned concepts. Permanent `DNAI-NNN` keys identify concepts independently of Part membership, reading order and page number. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
 
 Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md).
 
@@ -52,13 +52,13 @@ These two pages retain their blocked publication status because the correspondin
 
 ## Current development
 
-As of 29 December 2026, Passes 1–11 are author-approved. Pass 12 (DNAI-103–110, with previously approved DNAI-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
+As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.
 
 Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 
 ## Identifier migration
 
-The book-wide identifier standard is `DNAI-NNN`. The non-image migration is now applied across all 112 topic blueprints, all 23 reader pages, navigation, templates and historical Markdown records. Existing image filenames and binary artwork are unchanged; their embedded visible labels still use the legacy FND form and are deferred to a separate artwork-label pass. See `pilot/IDENTIFIER_MIGRATION_01.md` for the migration record and remaining work.
+The permanent internal concept key is `DNAI-NNN`; it is not a sequence number and is never displayed on concept artwork under the current brand-only identity. The earlier identifier migration updated repository text while preserving image binaries. Historical embedded labels remain untouched unless a future concept-specific image revision is justified. See `pilot/IDENTIFIER_MIGRATION_01.md` for the historical migration record.
 
 ## Project guide
 

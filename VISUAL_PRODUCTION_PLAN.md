@@ -1,7 +1,7 @@
 # Visual Production Plan
 
 **Project:** The Visual Handbook of Data & AI  
-**Status:** Readiness Pass 4 accepted; VISUAL-IDENTITY v1.0 and VISUAL-PROMPT v1.0 released; Readiness Pass 5 controlled Part 1 batch in progress  
+**Status:** VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 released (brand-only artwork identity); Whole-Book Readiness Pass 01 complete; controlled image production remains governed by existing batch gates  
 **Applies to:** All concepts and all new or revised visual-note images  
 **Canonical companions:** [Project Bible](PROJECT_BIBLE.md), [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md), [Reusable Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md)
 
@@ -16,7 +16,7 @@ This plan changes the production sequence, not the book's editorial principles, 
 A topic can be editorially complete without being released for illustration.
 
 - **Editorial readiness:** teaching text is accurate, appropriately scoped, connected to prerequisites and adjacent topics, and author-approved.
-- **Illustration readiness:** its visual brief is approved, the series identity is confirmed, the book-wide standards are frozen, and the relevant production batch has passed the release gate.
+- **Illustration readiness:** its visual brief is approved, the concept's teaching content and boundaries are settled, the book-wide standards are frozen, and the relevant production batch has passed the release gate. Part/series labels are not an artwork prerequisite.
 
 Do not use an image-generation result to decide what a concept means, what belongs in its teaching text or what the book-wide visual identity should be.
 
@@ -42,7 +42,7 @@ This rule applies to artwork the author has already generated, reviewed and uplo
 ### Stage 2 — Complete all topic visual briefs
 
 For every concept intended to receive a visual note, define in text:
-- Exact topic ID, title and confirmed series label.
+- Exact internal concept ID and title (repository metadata); render only the exact brand mark and concept title on the artwork.
 - The central mental model and the single primary teaching responsibility of the image.
 - Primary example or visual metaphor, with exact facts and values.
 - Essential wording, labels, takeaway and natural reading path.
@@ -64,8 +64,8 @@ The frozen identity must make the following explicit:
 - Warm paper treatment and texture.
 - Pencil/fineliner line character and level of hand-drawn irregularity.
 - Restrained palette, including whether colours have consistent semantic roles.
-- Lettering and typography hierarchy, including title, series label, annotations and takeaway.
-- Exact series/part label treatment and topic-ID formatting.
+- Lettering and typography hierarchy, including the brand mark, concept title, annotations and optional takeaway.
+- Brand mark treatment and exact concept-title rendering. DNAI IDs and Part/series metadata are never rendered on concept artwork.
 - Contrast, text size and legibility expectations at normal reading size.
 - Illustration character, diagram conventions, arrows, symbols and visual metaphors.
 - Rules for recurring characters/examples, including when not to use them.
@@ -81,7 +81,7 @@ Do not add decorative rules that do not improve clarity or coherence. Preserve t
 Before releasing a controlled batch, review the teaching texts, visual briefs and shared identity rules for that batch, its adjacent concepts and all known related topics. This batch-level gate allows approved concepts to proceed while later Parts are still being authored; it does not imply that the whole book has passed its final cross-book audit. Every candidate remains subject to independent review and author acceptance.
 
 Audit for:
-- Exact IDs, titles and confirmed part labels.
+- Exact internal concept IDs and titles in repository metadata; verify that no ID, Part/series label or sequence/page number is required or rendered on the artwork.
 - Consistent terminology, spelling and treatment of symbols/units.
 - Contradictions between concepts or between teaching text and visual brief.
 - Duplicate explanations, repeated visual metaphors and unnecessary composition repetition.
@@ -98,22 +98,22 @@ Record each finding as **global**, **series-level**, **concept-level** or **prod
 
 ### Stage 5 — Representative pilot
 
-Run a fresh representative pilot as a controlled set of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its teaching-text, visual-brief and exact series-label review.
+Run a fresh representative pilot as a controlled set of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its teaching-text and visual-brief review.
 
 The original Data/Information pilot, first-eight image revisions and already-published images remain useful historical examples. They do **not** constitute the fresh representative pilot of the consolidated visual identity and prompt. In particular:
-- DNAI-018 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its known series-label defect must remain visible in any comparison.
+- DNAI-018 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its legacy embedded identifier/Part label is historical artwork content; do not revise it solely to remove metadata.
 - The file named for DNAI-112 was found in Pass 4 to depict DNAI-018 Algorithms; it is preserved but is not valid DNAI-112 artwork. The DNAI-112 reader page is publication-blocked until a correct v02 visual is reviewed; preserve the mismatched v01 file.
 - DNAI-025, DNAI-028 and DNAI-037 are also existing approved evaluation examples, not new evaluation candidates.
 
 #### Separate author-selected five-topic evaluation set
 
-The author separately selected DNAI-044, DNAI-054, DNAI-064, DNAI-074 and DNAI-084 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_DNAI-044-054-064-074-084.md). As of 28 December 2026, DNAI-044, DNAI-054 and DNAI-064 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; DNAI-074 and DNAI-084 have not yet been generated.
+The author separately selected DNAI-044, DNAI-054, DNAI-064, DNAI-074 and DNAI-084 for evaluation-only image generation. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_DNAI-044-054-064-074-084.md). As of 28 December 2026, DNAI-044, DNAI-054 and DNAI-064 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; DNAI-074 and DNAI-084 have not yet been generated.
 
 The DNAI-054 and DNAI-064 v02 corrections, optional DNAI-044 refinement and shared-identity findings are recorded in [the Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all uploaded v01 artwork. This five-topic set is a separate evaluation batch: it does not by itself freeze the consolidated visual identity or release book-wide production.
 
 #### Proposed three-topic evaluation set
 
-The following set is recommended because all three topics have author-approved teaching text and visual briefs, their series labels are confirmed, no image has yet been generated for them, and together they test different visual demands and part identities:
+The following set is recommended because all three topics have author-approved teaching text and visual briefs, no image has yet been generated for them, and together they test different visual demands and part identities:
 
 | Candidate | Visual demand | Why it is useful |
 |---|---|---|
@@ -135,7 +135,7 @@ The six representative visual demands (simple foundation, comparison, mathematic
 - DNAI-064: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
 - DNAI-038: no image generated; DNAI-037 supplied the process exemplar for this identity comparison.
 
-The author explicitly accepted the provisional identity recommendation on 29 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. The first controlled batch is Part 1 DNAI-009–12. This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the brand-only identity decision on 29 December 2026. It is released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.1. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Evaluation sequence
 
@@ -157,7 +157,7 @@ Also verify the companion reader page and navigation remain complementary and in
 **Batch gate passes when:** every candidate in the named batch satisfies the Project Bible's quality gates, the batch demonstrates a coherent identity without repetitive composition, corrections are incorporated at the right scope, and the author explicitly accepts the images. This releases only the named batch.
 ### Stage 6 — Freeze and release the production standard
 
-The author accepted the representative identity recommendation on 29 December 2026. The identity and prompt have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
+The author approved the brand-only identity decision on 29 December 2026. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.

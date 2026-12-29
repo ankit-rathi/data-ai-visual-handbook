@@ -2,10 +2,10 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026 (Holistic Review Pass 03 completed)  
+**Status:** Active editorial and production roadmap — updated 29 December 2026 (Whole-Book Readiness Pass 01 completed)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
-This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
+This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md). The separate 27-pass Whole-Book Readiness Programme governs the remaining end-to-end work; its current state is summarised below.
 
 ## 1. Development principle
 
@@ -18,6 +18,19 @@ Every major pass includes a proportionate repository audit: findability, source-
 The remaining work is divided into coherent editorial passes. The main production stream is intellectual: establish what each concept teaches, why it belongs, how it depends on neighbouring concepts, and what it deliberately leaves for later. Visual production is a separate validation stream that periodically tests whether the approved intellectual content can be translated into clear, coherent visual notes.
 
 Do not let image generation drive the meaning, sequence or scope of the book. Complete and approve the teaching text before treating a visual brief as production-ready.
+
+
+## 1A. Whole-Book Readiness Programme — 27 passes
+
+The author requested a staged, manually reviewed programme spanning governance, repository integrity, architecture, technical content, learning-unit integration, visual production and physical publication. Complete one pass at a time; stop for author review after each. The legacy editorial pass numbers and historical records remain intact and are not renumbered by this programme.
+
+**Pass 01 — Governance Realignment and Production-System Reset: COMPLETE.** The canonical concept key is stable and independent of sequence; artwork identity is brand-only (`FROM DATA TO DECISIONS` + exact concept title); the visual standard and prompt have been revised together; stale active status language has been reconciled; reader-page filename migration was assessed and deferred. Report: [Pass 01](pilot/WHOLE_BOOK_READINESS_PASS_01_GOVERNANCE_REALIGNMENT.md).
+
+**Next: Pass 02 — Repository Integrity and Status Reconciliation.** Audit every current file, status, link, image path, identifier, index and cross-reference; reconcile active documentation and report historical-only contradictions without rewriting evidence records unnecessarily.
+
+Remaining sequence: **02** repository integrity/status; **03** production framework; **04** knowledge architecture; **05** editorial completion plan; **06–08** Parts 7–9 completion; **09–13** subject-matter audits by concept range; **14** dependency/boundary audit; **15** terminology/example continuity; **16** technical evidence/reference audit; **17–19** visual briefs by concept range; **20** companion text; **21** whole-book learning-unit integration; **22** supporting publication content; **23** independent quality/readiness audit; **24** controlled visual production; **25** whole-book visual integration; **26** physical prototype/reader testing; **27** final publication/release audit.
+
+Each pass verifies live `main`, preserves approvals and asset history, completes its declared scope, validates affected references and paths, updates this Roadmap and `CONTEXT_HANDOFF.md`, creates a pass record, commits directly to `main`, verifies the commit and stops for author review. No image generation is authorised by Passes 01–23.
 
 ## 2. Two parallel workstreams
 
@@ -60,7 +73,7 @@ If the image service/account is unavailable or rate-limited, record the deferred
 ## 3. Current repository state
 
 - Part 1 has 12 topic blueprints. DNAI-001–12 now have author-approved teaching text and visual briefs. DNAI-001–012 now have selected author-approved images and published reader pages.
-- Part 2 teaching texts and visual briefs DNAI-013–26 have completed editorial approval. DNAI-014 and DNAI-015 now have author-approved manually uploaded artwork and published companion pages; DNAI-025 also has approved artwork and a reader page. DNAI-013 has an author-approved visual note, but its companion-text blueprint awaits author review; DNAI-016 and DNAI-017 remain placeholders without selected artwork. Part 2 overview/recap drafts are author-approved following Pass 3 acceptance.
+- Part 2 teaching texts and visual briefs DNAI-013–26 have completed editorial approval. DNAI-013, DNAI-014 and DNAI-015 have author-approved artwork and published companion pages; DNAI-025 also has approved artwork and a reader page. DNAI-016 and DNAI-017 remain editorial placeholders without selected artwork. Part 2 overview/recap drafts are author-approved following Pass 3 acceptance.
 - Part 3 teaching texts and visual briefs DNAI-027–43 have completed integrated editorial approval. DNAI-028 and DNAI-037 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
 - Part 4A DNAI-044–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 DNAI-051–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 DNAI-058–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 DNAI-068–75 and Part 5 overview/recap are author-approved. Passes 9–10 (DNAI-076–93) and the Part 6 overview/recap were author-approved after integrated review on 28 December 2026; see [the Part 6 integrated review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 11 (DNAI-094–102) is author-approved after integrated review on 28 December 2026; see [the Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 12 has drafted DNAI-103–110 for author review, preserved the approved DNAI-111 blueprint, prepared the Part 7 overview/recap as drafts, and completed VCA-04. DNAI-113–122 and DNAI-123–132 remain to be authored.
 - DNAI-111 and DNAI-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.

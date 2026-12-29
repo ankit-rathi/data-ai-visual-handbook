@@ -6,7 +6,7 @@ Do not put drafts, experiments or unapproved variants here. Keep candidates outs
 
 ## Filename convention
 
-Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. The visible series label and concept ID inside each image are separate: Part label plus `DNAI-NNN`. Existing image files and their embedded labels are not modified in this migration stage; see the identifier migration record. **Migration note:** all 26 PNG binaries present at the identifier-migration baseline were byte-for-byte unchanged in that stage. Subsequent author uploads have expanded the live inventory to 30 PNG files. Their visible embedded concept labels still use the legacy `FND-N` form; repository text now uses `DNAI-NNN`. A later artwork-only pass must update those embedded labels while preserving the illustration and all other page content.
+Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. Concept IDs and Part membership are repository metadata; neither is required on the artwork. The current visual identity requires the brand mark `FROM DATA TO DECISIONS` and the exact concept title, with no DNAI ID or Part/series label displayed. Existing PNG binaries are preserved as authored historical assets; their embedded legacy identifiers or labels are not a reason to alter them automatically. Any future artwork revision must be justified by a concept-specific accuracy, comprehension, identity or production defect and must use the next version while preserving prior files.
 
 `<topic-slug>-v01.png`
 
@@ -73,9 +73,9 @@ The separate `data-ai-handbook-cover-v01.png` file is a cover exploration, not o
 
 ## Current binary asset register
 
-The table records the concept association implied by each descriptive filename. It keeps the permanent concept ID, Part/series classification, asset filename, version and current disposition separate. For the two integrity exceptions, the actual depicted concept is stated in the status column.
+The table records the concept association implied by each descriptive filename. It keeps the permanent concept ID, internal Part classification, asset filename, version and current disposition separate. Part classification is repository metadata, not an artwork label. For the two integrity exceptions, the actual depicted concept is stated in the status column.
 
-| Permanent concept ID | Part / series label | Asset filename | Version | Approval / publication status |
+| Permanent concept ID | Internal Part classification | Asset filename | Version | Approval / publication status |
 |---|---|---|---:|---|
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |

@@ -10,8 +10,8 @@ Each page should make the reader understand the idea, why it matters, how it wor
 
 ## Shared visual identity
 
-**Released standard:** VISUAL-IDENTITY v1.0  
-**Author acceptance:** 28 December 2026, following Readiness Pass 4.
+**Released standard:** VISUAL-IDENTITY v1.1  
+**Author acceptance:** 29 December 2026 — brand-only artwork identity; Whole-Book Readiness Pass 01.
 
 The shared identity defines recognisable book-wide invariants, not a fixed page template. The concept and its approved visual brief determine composition and teaching density.
 
@@ -21,7 +21,7 @@ The shared identity defines recognisable book-wide invariants, not a fixed page 
 - **Paper:** warm off-white/cream with subtle, natural paper texture. Texture must never interfere with text, symbols or fine diagram lines.
 - **Linework:** dark charcoal/navy pencil and fineliner character; organic but controlled, with clear visual-weight hierarchy.
 - **Palette:** restrained pastel blue, green, warm yellow/orange and violet. Red is reserved for a genuine warning, contrast or negative branch when the concept calls for it. Colours have no universal fixed semantic meanings; do not force a colour legend.
-- **Header zone:** one small, consistently treated series-label capsule or band in the upper-left header zone. It carries the exact confirmed series label and exact zero-padded book-wide DNAI identifier. Do not invent or abbreviate labels.
+- **Brand mark:** show the exact words `FROM DATA TO DECISIONS` as the stable book-wide brand mark. Its treatment and placement should be consistent without competing with the concept title.
 - **Title:** full exact concept title, largest text on the page, dark and clearly legible hand-lettering. No invented subtitle.
 - **Teaching visual:** one dominant concept-led visual or visual story with a natural reading path. It must teach the central mental model, not decorate the page.
 - **Annotations:** concise, legible labels placed close to the elements they explain. Use all-caps selectively for short technical labels, not whole sentences.
@@ -42,22 +42,16 @@ Composition, reading direction, diagram type, number of panels, callouts, exampl
 - Never trade conceptual accuracy for style, neatness or brevity.
 - Do not imply that exact print margins or minimum type sizes have been validated before the physical print prototype.
 
-### Confirmed series labels
+### Artwork identity: brand, not navigation metadata
 
-**Permanent concept identifier:** `DNAI-NNN` (for example, `DNAI-009`). This is book-wide and does not encode the Part. The series label identifies the current Part and remains a separate field. Use three digits for every concept, including concepts below 100. Never use `FND` as a book-wide prefix.
+The visual note artwork carries only two required identity elements:
 
-| Part | Series label |
-|---|---|
-| Part 1 — Foundations | `FOUNDATIONS • DNAI-XXX` |
-| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • DNAI-XXX` |
-| Part 3 — Working with data | `WORKING WITH DATA • DNAI-XXX` |
-| Part 4 — Organising data | `ORGANISING DATA • DNAI-XXX` |
-| Part 5 — Learning from data | `LEARNING FROM DATA • DNAI-XXX` |
-| Part 6 — Machine learning | `MACHINE LEARNING • DNAI-XXX` |
-| Part 7 — Generative AI | `GENERATIVE AI • DNAI-XXX` |
-| Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • DNAI-XXX` |
+- The exact book-wide brand mark: **FROM DATA TO DECISIONS**.
+- The full, exact concept title.
 
-Part 9's series label remains unconfirmed. Do not invent it; confirm centrally before approving its visual briefs or generating its images. Always use the exact topic ID after the separator.
+Do not display a DNAI identifier, Part number, Part title, series label, sequence number, page number or other repository/navigation metadata anywhere on concept artwork. These values belong in filenames, front matter, indexes, captions or other reader-navigation surfaces where useful—not in the illustration itself. No Part-specific artwork label is required, including for Part 9. This is a permanent design decision, not an unresolved label-confirmation task.
+
+`DNAI-NNN` remains the permanent internal concept key. Part membership and canonical reading order are separate, changeable metadata. Never use `FND` as a book-wide prefix.
 
 ### Identity version control
 
@@ -150,9 +144,9 @@ Follow the staged, book-wide workflow in [VISUAL_PRODUCTION_PLAN.md](VISUAL_PROD
 
 1. **Complete the editorial work first.** Draft and review the teaching blueprints across the learning architecture. Check each against prerequisites, neighbouring concepts, related topics, boundaries and the five teaching responsibilities. Approve teaching text before approving its visual brief.
 2. **Prepare all visual briefs.** Each brief must be grounded in approved teaching, identify the central mental model, primary example, essential wording, reading path and deliberate omissions, and be checked against adjacent topics. Do not generate images to resolve an editorial uncertainty.
-3. **Apply the released shared visual identity.** Use VISUAL-IDENTITY v1.0 and the matching reusable prompt revision. Reopen the identity only if a material cross-concept defect or physical-production finding justifies a new version.
+3. **Apply the released shared visual identity.** Use VISUAL-IDENTITY v1.1 and the matching VISUAL-PROMPT v1.1. Reopen the identity only if a material cross-concept defect or physical-production finding justifies a new version.
 4. **Run a cross-book readiness audit.** Check the complete set of teaching texts, visual briefs and labels for contradictions, terminology drift, repeated compositions, missing hand-offs and inconsistent instructions. Resolve global issues centrally and update affected briefs before generating.
-5. **Validate with a small, representative pilot.** Begin with one evaluation-only image from an author-approved topic whose teaching text, visual brief and series label are confirmed. This first candidate tests the workflow and provisional identity; it does not require the pilot to have already passed. Review it, refine the provisional standards with the author, then generate two further approved concepts with different visual demands. Inspect all three at full resolution, normal page size and thumbnail, and compare them with one another and neighbouring concepts. Evaluation candidates are not production assets and must not be uploaded to `assets/`.
+5. **Validate with a small, representative pilot.** Begin with an evaluation-only image from a topic whose teaching text and visual brief are author-approved. Review it, refine the provisional standards with the author, then test further concepts with different visual demands. Inspect candidates at full resolution, normal page size and thumbnail, and compare them with one another and neighbouring concepts. Evaluation candidates are not production assets and must not be uploaded to `assets/`.
 6. **Freeze the production standard.** After all representative pilot candidates have been reviewed and the author accepts the pilot, incorporate justified findings into the Project Bible and reusable prompt; assign explicit versions. Re-audit affected briefs. Do not begin production until the author accepts the pilot and the standard.
 7. **Generate in controlled batches.** Use only the frozen identity/prompt versions and approved topic briefs. Keep batches small enough to inspect and correct before proceeding. Record the versions used for each candidate.
 8. **Inspect, approve and publish.** Check accuracy, exact identity text, spelling, legibility, composition, sequence and companion-page integration. Only author-approved PNGs enter the assets folder; preserve earlier approved versions and use the next version number for revisions. Update topic status, reader page and project status without changing the canonical TOC unless a genuine learning-architecture issue is found.
@@ -169,7 +163,7 @@ The working digital format is one 16:9 landscape PNG per page.
 
 A manually uploaded PNG in `assets/` using the correct topic filename is treated as author-approved **when the visible content actually matches that topic**. Filename and upload convention do not override a demonstrable wrong-topic, corrupted or mismatched image. If an integrity check finds such a mismatch, preserve the original file unchanged for traceability, exclude it from the reader page, mark the affected page as publication-blocked, and record the correction needed. Do not delete or overwrite the mismatched file.
 
-Reader-facing Markdown pages use the architecture's three-digit position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the exact `DNAI-XXX` identifier. Do not use an unnumbered `pages/[slug].md` path. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
+Reader-facing Markdown pages currently use the canonical reading position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the permanent `DNAI-NNN` concept key. The numeric filename prefix is a mutable navigation/sequence locator, not the concept's identity; if the learning order changes, assess and update affected paths and inbound links as a dedicated migration. Keep this convention for now: Pass 01 found no sufficient benefit to justify a broad path migration before the complete link graph and publication workflow are audited. Do not use an unnumbered `pages/[slug].md` path without a separately approved migration. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
 `<topic-slug>-v01.png`
 
 Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
@@ -181,7 +175,7 @@ Every Part has two additional reader-facing learning pages, separate from the co
 - **Overview:** appears before the Part's concepts. It explains why the Part matters, the questions it addresses, the route through its concepts, what the reader should be able to understand by the end, and why the next Part follows.
 - **Recap:** appears after the Part's concepts. It reconstructs the Part's central mental model, connects important ideas, clarifies distinctions and limits, and identifies what the reader can now explain or do.
 
-These pages are not additional concepts. They do not receive FND identifiers, do not change the canonical concept count, and do not require a separate concept PNG in `assets/`. They may use a small map or visual motif if it improves orientation or synthesis, but must not become decorative filler or a duplicate concept illustration.
+These pages are not additional concepts. They do not receive DNAI concept identifiers, do not change the canonical concept count, and do not require a separate concept PNG in `assets/`. They may use a small map or visual motif if it improves orientation or synthesis, but must not become decorative filler or a duplicate concept illustration.
 
 The overview must orient without teaching every concept in advance. The recap must synthesise rather than repeat the overview or list every topic as a glossary. Both should fit one landscape book page without imposing a rigid word count or identical layout.
 

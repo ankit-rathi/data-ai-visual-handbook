@@ -3,12 +3,11 @@
 > Use one blueprint for one worthwhile concept. It is the source of truth for the page's teaching content; the reader page and visual note serve different purposes.
 
 ## 1. Identity and place in the book
-- Permanent book-wide concept ID: `DNAI-NNN` (three digits; independent of Part)
-- Part / series label (separate from the concept ID):
+- Permanent book-wide concept ID: `DNAI-NNN` (three digits; stable and independent of Part, reading order and page number)
+- Part membership (repository metadata; not displayed on artwork):
 - Topic ID and exact title:
-- Part / position:
+- Canonical reading position (mutable metadata; not encoded in the concept ID):
 - Slug:
-- Required visual header label:
 - Prerequisites:
 - Previous and next concepts:
 

@@ -13,7 +13,7 @@ A page explains the idea, why it matters, how it works, one useful example, and 
 
 ## Permanent concept identifiers
 
-Every concept has one permanent, book-wide identifier: `DNAI-NNN`, where `NNN` is its three-digit position in the canonical learning sequence (for example, `DNAI-001`, `DNAI-009`, `DNAI-112`). The identifier is independent of Part and remains stable if a concept is moved between Parts. Part/series labels are separate classifications, not part of the identifier. New concepts receive the next available three-digit identifier; existing identifiers are not renumbered merely because a concept moves. `FND` is not a book-wide prefix.
+Every concept has one permanent, book-wide identifier: `DNAI-NNN`, a three-digit administrative key assigned once (for example, `DNAI-001`, `DNAI-009`, `DNAI-112`). The identifier does not encode reading order, Part membership, publication position or page number. It remains attached to the same concept if the concept moves, the learning sequence changes or the book is divided into volumes. New concepts receive an unused identifier; existing identifiers are never renumbered to match a revised sequence. The canonical learning order is maintained separately in this document. Part membership and reading position are repository metadata, not components of the concept ID. `FND` is not a book-wide prefix.
 
 ## The learning journey
 

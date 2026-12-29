@@ -3,10 +3,10 @@
 Use this template for non-concept pages and publication surfaces. Concept pages continue to use the topic template and visual-note prompt, with their records linked from the Book Page Register. Adapt the sections to the page type; mark irrelevant fields not applicable with a reason rather than forcing content.
 
 ## Identity and placement
-- **Page ID:**
+- **Stable page ID:**
 - **Page family/type:**
 - **Working title:**
-- **Placement / sequence:**
+- **Placement / sequence (mutable metadata; not part of the ID):
 - **Status:** Planned / Content draft / Editorial review / Editorially approved / Visual-layout brief approved / Production-ready / Design candidate / Proofing / Author-approved / Published
 - **Dependencies:**
 

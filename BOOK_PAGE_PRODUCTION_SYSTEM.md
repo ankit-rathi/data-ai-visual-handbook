@@ -55,8 +55,8 @@ The following is the planning inventory. It is not a fixed pagination plan; some
 
 Every planned page must be represented in a Book Page Register (the register is the inventory and status source; the canonical concept TOC remains in KNOWLEDGE_ARCHITECTURE.md). Each entry must identify:
 
-1. Stable page ID and page family/type.
-2. Working title and intended placement / sequence dependency.
+1. Stable page ID and page family/type; the ID must not encode reading order or pagination.
+2. Working title and intended placement / sequence dependency, maintained separately from the stable ID.
 3. Reader purpose and the question or job the page fulfils.
 4. Intended audience and prior knowledge assumed.
 5. Content blueprint: key messages, required content, boundaries, claims needing verification, and deliberate omissions.

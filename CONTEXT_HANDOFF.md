@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Holistic Review Pass 03 completed)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 01 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -18,6 +18,18 @@ Current reader-page status: **19 published, 2 editorial placeholders (DNAI-016/0
 Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork. If a file is explicitly named as a candidate, a later explicit author approval overrides that designation; normalise its path to the production naming convention without changing its binary. Known filename/content mismatches, corruption or technical defects remain exceptions. Do not ask for duplicate approval. Integrate approved uploads into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
 
 The integration relied on the author's confirmation that the newly uploaded visual notes had already undergone visual review; it did not independently reopen those PNGs at full resolution or perform print proofs. Publication report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review baseline: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
+
+## Current governing decisions — Whole-Book Readiness Pass 01
+
+- **Concept identifiers:** `DNAI-NNN` is a permanent internal key, independent of Part membership, reading order and page number. Never renumber an existing concept because its position changes.
+- **Artwork identity:** the exact brand mark **FROM DATA TO DECISIONS** plus the exact concept title. No DNAI ID, Part number/title, series label, reading-order number, page number or repository/navigation metadata appears on concept artwork. No Part 9 artwork label is pending.
+- **Released versions:** `VISUAL-IDENTITY v1.1` and `VISUAL-PROMPT v1.1`, author-approved 29 December 2026. The Project Bible is the canonical policy; the reusable prompt operationalises it.
+- **Reader-page filenames:** retain `pages/NNN_slug.md` for now. The prefix is a mutable sequence locator, not identity. A broad rename was deferred until Pass 02 maps inbound links, navigation and publishing dependencies and demonstrates a net benefit.
+- **Asset preservation:** no existing PNG was changed, renamed, deleted or regenerated. Legacy labels visible in existing artwork are historical content, not an automatic rework queue. Revise only when a separate quality review finds a material defect.
+- **Status correction:** DNAI-013 companion text is approved and its page is published; older active-status statements implying it awaits review are stale. Historical audit records remain historical evidence and are not silently rewritten.
+
+Pass report: `pilot/WHOLE_BOOK_READINESS_PASS_01_GOVERNANCE_REALIGNMENT.md`. Next: **Pass 02 — Repository Integrity and Status Reconciliation**. Do not start it until the author has reviewed Pass 01.
+
 ## 1. The book and its intended reader experience
 
 The book is **The Visual Handbook of Data & AI**, by Ankit Rathi, under the broader identity **From Data To Decisions**.
@@ -172,13 +184,13 @@ At the start of the next account/session:
 2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
 3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
 4. Read the Pass 0, Pass 1, Pass 2, Pass 3 and Pass 4 records before continuing.
-5. Use the author-accepted VISUAL-IDENTITY v1.0 and matching VISUAL-PROMPT v1.0. Continue Pass 5 with candidate generation/review for DNAI-009–12 while proceeding with non-image work in parallel. Do not place candidates in `assets/` until they pass review and the author accepts them. Do not restart Pass 0–4.
+5. Use the author-approved VISUAL-IDENTITY v1.1 and matching VISUAL-PROMPT v1.1. Follow the 27-pass Whole-Book Readiness Programme in the Roadmap, one pass at a time, beginning with Pass 02 only after the author requests it. Passes 01–23 are textual/editorial and do not authorise image generation. Do not restart historical passes.
 6. Preserve existing approvals and earlier versions. The DNAI-112 asset mismatch and required DNAI-054/DNAI-064 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
 7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
 
 Suggested continuation instruction for a new account:
 
-> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. First verify the current main branch and read the completed Readiness Pass 0–4 records. Do not restart or redesign the project. Obtain the author's explicit decision on the provisional visual identity recommendation in Pass 4. Only after acceptance, update/version PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md together, then begin controlled visual production. Preserve all existing approved artwork and versions, including the DNAI-112 wrong-topic file (do not delete or overwrite it); keep the DNAI-112 page publication-blocked until a correct visual is reviewed. Keep DNAI-054 and DNAI-064 v02 revisions open. Commit directly to main and include the recurring repository usability/structure audit.
+> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. Verify live `main`, read the latest pass report and complete only the next explicitly requested pass in the 27-pass Whole-Book Readiness Programme. The current artwork identity is VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.1: brand mark plus exact concept title; no concept ID or Part label on artwork. Preserve existing images and approvals. Do not generate images during Passes 01–23. Commit directly to `main`, update the Roadmap and handoff, verify the commit and stop for author review.
 
 ## 12. Core quality question
 
