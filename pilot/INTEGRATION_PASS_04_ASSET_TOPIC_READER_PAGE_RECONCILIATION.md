@@ -27,10 +27,10 @@ The live recursive Git tree at the start of this pass contained:
 | Part overview/recap pages | 14 (Parts 1–7) |
 | Part index | 1 |
 | PNG assets | 28 |
-| Pilot/audit records | 49, including this pass record after commit |
+| Pilot/audit records | 49 before this report; 50 after commit |
 | Total Markdown files before this report | 214 |
 
-The 28 PNGs comprise 27 topic-related files (including retained versions and exceptions) and one separate cover exploration. Counts are live-tree counts, not targets or claims of publication readiness.
+The 28 PNGs comprise 27 topic-related files (including retained versions and exceptions) and one separate cover exploration. After adding this report, the live tree contains 215 Markdown files and 50 pilot/audit records. Counts are live-tree counts, not targets or claims of publication readiness.
 
 ## 3. Asset-to-topic-to-page reconciliation
 

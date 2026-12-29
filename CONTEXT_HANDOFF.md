@@ -79,7 +79,7 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 - 132 planned concepts across nine Parts.
 - 112 topic blueprints exist: DNAI-001–112.
 - 20 blueprints remain: DNAI-113–132.
-- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 28 PNG files (including the separate cover exploration), 5 templates and 49 pilot records. The repository contains 214 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
+- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 28 PNG files (including the separate cover exploration), 5 templates and 50 pilot records. The repository contains 215 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
 - Current approved Part overview/recap coverage: Parts 1–6. Part 7 overview/recap drafts await author review; Parts 8–9 remain.
 - Reader-page and artwork status is partial. Never imply all 132 visual notes or pages exist.
 - The nine-Part architecture is retained after Readiness Pass 1; no reorder/split/merge/addition was justified.
