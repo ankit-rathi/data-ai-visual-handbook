@@ -101,7 +101,7 @@ Metadata is descriptive information about data or a resource. It gives useful de
 
 The author-uploaded `assets/metadata-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Selected image:** `assets/metadata-v01.png`
+- **Selected image:** [`metadata-v01.png`](../assets/metadata-v01.png)
 - **Series label:** `FOUNDATIONS • DNAI-011`
 - **Reader page:** `pages/011_metadata.md`
 - **Status:** Published with author-approved artwork.
