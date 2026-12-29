@@ -1,13 +1,13 @@
 ---
-topic_id: FND-04
+topic_id: DNAI-004
 title: "Data"
 page_status: published
 visual_status: author-approved
 image: ../assets/data-v01.png
-blueprint: ../topics/FND-04-data.md
+blueprint: ../topics/DNAI-004-data.md
 ---
 
-# FND-04 — Data
+# DNAI-004 — Data
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -39,4 +39,4 @@ Recording makes it possible to revisit information after the original event or o
 
 ---
 
-[← Previous: FND-03 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [Next: FND-05 — Information](./005_information.md)
+[← Previous: DNAI-003 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [Next: DNAI-005 — Information](./005_information.md)

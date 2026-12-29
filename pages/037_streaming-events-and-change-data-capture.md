@@ -1,13 +1,13 @@
 ---
-topic_id: FND-37
+topic_id: DNAI-037
 title: "Streaming, Events and Change Data Capture"
 page_status: published
 visual_status: author-approved
 image: ../assets/streaming-events-and-change-data-capture-v01.png
-blueprint: ../topics/FND-37-streaming-events-and-change-data-capture.md
+blueprint: ../topics/DNAI-037-streaming-events-and-change-data-capture.md
 ---
 
-# FND-37 — Streaming, Events and Change Data Capture
+# DNAI-037 — Streaming, Events and Change Data Capture
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -42,4 +42,4 @@ An application can emit business events directly into a stream. A separate CDC p
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-36 — Batch Processing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-38 — Data Pipelines and Orchestration](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-036 — Batch Processing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-038 — Data Pipelines and Orchestration](../KNOWLEDGE_ARCHITECTURE.md)

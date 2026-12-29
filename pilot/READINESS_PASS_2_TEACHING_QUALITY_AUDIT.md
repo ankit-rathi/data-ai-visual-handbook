@@ -8,9 +8,9 @@
 
 ## 1. Purpose
 
-Evaluate the teaching design of every existing topic blueprint (FND-01–112) as the next quality gate after the architecture audit. This pass checks whether each concept has a clear teaching responsibility, an intelligible beginner entry point, a defensible position in the learning sequence, explicit prerequisites and boundaries, and a suitable role for examples and later visual storytelling.
+Evaluate the teaching design of every existing topic blueprint (DNAI-001–112) as the next quality gate after the architecture audit. This pass checks whether each concept has a clear teaching responsibility, an intelligible beginner entry point, a defensible position in the learning sequence, explicit prerequisites and boundaries, and a suitable role for examples and later visual storytelling.
 
-The 20 not-yet-authored concepts (FND-113–132) cannot be audited as completed blueprints. They must follow the same standard when drafted.
+The 20 not-yet-authored concepts (DNAI-113–132) cannot be audited as completed blueprints. They must follow the same standard when drafted.
 
 ## 2. Scope and evidence
 
@@ -47,51 +47,51 @@ The existing teaching sequence is retained. The highest-value work is to improve
 
 Do not force a new concept or reorder the book to solve a dependency that can be handled with a short bridge or reminder.
 
-**Watchpoints:** FND-76 has a wide prerequisite set; check whether each item is essential or merely helpful. FND-75's dependency on FND-64 optimisation should be tested against the intended decision-analysis teaching depth. FND-105's dependency on embeddings should not imply that semantic retrieval always requires vector search. These are review questions, not confirmed errors.
+**Watchpoints:** DNAI-076 has a wide prerequisite set; check whether each item is essential or merely helpful. DNAI-075's dependency on DNAI-064 optimisation should be tested against the intended decision-analysis teaching depth. DNAI-105's dependency on embeddings should not imply that semantic retrieval always requires vector search. These are review questions, not confirmed errors.
 
 ### TQ-03 — Mathematical foundations need an applied sufficiency check
 
-**Finding:** FND-61–64 provide a deliberate bridge into probability, statistics and ML. Their placement is sound, but the architecture alone cannot prove that the explanations teach enough for the later use.
+**Finding:** DNAI-061–64 provide a deliberate bridge into probability, statistics and ML. Their placement is sound, but the architecture alone cannot prove that the explanations teach enough for the later use.
 
-**Decision:** Pass 2's next detailed content review should verify the actual notation, examples and minimum operations required by FND-65–75, FND-82–83, FND-89, FND-91 and the generative-AI material. Preserve conceptual intuition; do not turn the book into a formal mathematics textbook.
+**Decision:** Pass 2's next detailed content review should verify the actual notation, examples and minimum operations required by DNAI-065–75, DNAI-082–83, DNAI-089, DNAI-091 and the generative-AI material. Preserve conceptual intuition; do not turn the book into a formal mathematics textbook.
 
 ### TQ-04 — Avoid collapsing related but distinct concepts
 
 The following boundaries must remain explicit during detailed editing and visual production:
 
-- FND-09 representation/format/encoding versus FND-10 organisation categories.
-- FND-11 metadata versus FND-12 schema, semantics and vocabulary.
-- FND-28 database versus DBMS; FND-29 modelling versus FND-30 relational implementation.
-- FND-33 ingestion versus FND-34 transformation versus FND-35 ETL/ELT.
-- FND-36 batch versus FND-37 streaming and CDC.
-- FND-38 pipeline versus orchestration.
-- FND-44 architecture versus FND-45 domains/ownership and FND-46 data products.
-- FND-47 Data Mesh versus FND-48 Data Fabric; explain these as distinct approaches, not competing products or synonyms.
-- FND-52 lineage versus provenance; FND-53 quality/validation versus FND-54 observability.
-- FND-61–64 mathematical vectors/matrices versus FND-91 learned embeddings.
-- FND-69 estimation/uncertainty versus FND-70 hypothesis testing.
-- FND-71 association/regression/causation versus FND-72 experiments.
-- FND-76 AI/ML/deep learning versus later model families and application patterns.
-- FND-81 data splits versus FND-92 evaluation/calibration.
-- FND-87 distribution shift versus model drift.
-- FND-94 neural networks/sequence models versus FND-98 transformer architecture.
-- FND-96 next-token prediction versus FND-104 decoding.
-- FND-105 retrieval/semantic search versus FND-106 vector search versus FND-107 RAG.
-- FND-108 hallucinations/limitations versus FND-109 evaluation.
-- FND-110 inference versus FND-111 production operations.
-- FND-112 human-centred AI applications versus FND-113 onward agentic systems.
+- DNAI-009 representation/format/encoding versus DNAI-010 organisation categories.
+- DNAI-011 metadata versus DNAI-012 schema, semantics and vocabulary.
+- DNAI-028 database versus DBMS; DNAI-029 modelling versus DNAI-030 relational implementation.
+- DNAI-033 ingestion versus DNAI-034 transformation versus DNAI-035 ETL/ELT.
+- DNAI-036 batch versus DNAI-037 streaming and CDC.
+- DNAI-038 pipeline versus orchestration.
+- DNAI-044 architecture versus DNAI-045 domains/ownership and DNAI-046 data products.
+- DNAI-047 Data Mesh versus DNAI-048 Data Fabric; explain these as distinct approaches, not competing products or synonyms.
+- DNAI-052 lineage versus provenance; DNAI-053 quality/validation versus DNAI-054 observability.
+- DNAI-061–64 mathematical vectors/matrices versus DNAI-091 learned embeddings.
+- DNAI-069 estimation/uncertainty versus DNAI-070 hypothesis testing.
+- DNAI-071 association/regression/causation versus DNAI-072 experiments.
+- DNAI-076 AI/ML/deep learning versus later model families and application patterns.
+- DNAI-081 data splits versus DNAI-092 evaluation/calibration.
+- DNAI-087 distribution shift versus model drift.
+- DNAI-094 neural networks/sequence models versus DNAI-098 transformer architecture.
+- DNAI-096 next-token prediction versus DNAI-104 decoding.
+- DNAI-105 retrieval/semantic search versus DNAI-106 vector search versus DNAI-107 RAG.
+- DNAI-108 hallucinations/limitations versus DNAI-109 evaluation.
+- DNAI-110 inference versus DNAI-111 production operations.
+- DNAI-112 human-centred AI applications versus DNAI-113 onward agentic systems.
 
 These are teaching-boundary controls, not a claim that all neighbouring blueprints contain errors.
 
 ### TQ-05 — Agent terminology needs careful staging
 
-FND-80 Reinforcement Learning uses the term agent in its established machine-learning sense. Part 8 later introduces AI agents and agentic systems in an application/system-design sense.
+DNAI-080 Reinforcement Learning uses the term agent in its established machine-learning sense. Part 8 later introduces AI agents and agentic systems in an application/system-design sense.
 
-**Decision:** Preserve the distinction. Explain that an RL agent is an entity that selects actions in an environment to learn a policy; this does not make every RL agent equivalent to a modern tool-using agentic application. Avoid teaching the Part 8 architecture prematurely in FND-80.
+**Decision:** Preserve the distinction. Explain that an RL agent is an entity that selects actions in an environment to learn a policy; this does not make every RL agent equivalent to a modern tool-using agentic application. Avoid teaching the Part 8 architecture prematurely in DNAI-080.
 
 ### TQ-06 — Data-product teaching should stay consumer-centred
 
-FND-46's central idea correctly starts with an identified consumer and useful outcome. Preserve that orientation when reviewing its full examples and visual brief. A data product is not merely a dataset, pipeline or catalogue entry; the offering includes the context, ownership, access, quality expectations, documentation and support needed for use.
+DNAI-046's central idea correctly starts with an identified consumer and useful outcome. Preserve that orientation when reviewing its full examples and visual brief. A data product is not merely a dataset, pipeline or catalogue entry; the offering includes the context, ownership, access, quality expectations, documentation and support needed for use.
 
 ### TQ-07 — Time-sensitive technology topics need stable framing
 
@@ -118,8 +118,8 @@ Data Mesh, Data Fabric, MCP, model adaptation, agent orchestration and generativ
 - **Part 5:** Moves from analytics questions and measurement through mathematics, probability, statistics, causal reasoning, forecasting and decisions. Mathematical accessibility is the principal content-depth check.
 - **Part 6:** Moves from AI/ML distinctions and task framing through learning approaches, training, generalisation, model types, evaluation and operation. Preserve the ML lifecycle and avoid treating model evaluation as one metric.
 - **Part 7:** Moves from neural-network and language-model foundations to adaptation, prompting, decoding, retrieval, limitations, evaluation, inference and operations. Avoid conflating a model with the application around it.
-- **Part 8:** Only FND-112 is currently authored in this range. FND-113–122 must preserve the distinction between human-centred applications, agent capabilities, autonomy, tools, planning, orchestration, protocols and controls.
-- **Part 9:** FND-123–132 remain to be authored. Their blueprints must integrate trust responsibilities across the book rather than suggesting safety, privacy or fairness begins only in the final Part.
+- **Part 8:** Only DNAI-112 is currently authored in this range. DNAI-113–122 must preserve the distinction between human-centred applications, agent capabilities, autonomy, tools, planning, orchestration, protocols and controls.
+- **Part 9:** DNAI-123–132 remain to be authored. Their blueprints must integrate trust responsibilities across the book rather than suggesting safety, privacy or fairness begins only in the final Part.
 
 ## 6. Repository usability audit
 

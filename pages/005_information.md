@@ -1,13 +1,13 @@
 ---
-topic_id: FND-05
+topic_id: DNAI-005
 title: "Information"
 page_status: published
 visual_status: author-approved
 image: ../assets/information-v02.png
-blueprint: ../topics/FND-05-information.md
+blueprint: ../topics/DNAI-005-information.md
 ---
 
-# FND-05 — Information
+# DNAI-005 — Information
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -38,4 +38,4 @@ The same data may help answer different questions. An interpretation can also be
 
 ---
 
-[← Previous: FND-04 — Data](./004_data.md) | [Next: FND-06 — Context and Meaning](./006_context-and-meaning.md)
+[← Previous: DNAI-004 — Data](./004_data.md) | [Next: DNAI-006 — Context and Meaning](./006_context-and-meaning.md)

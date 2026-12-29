@@ -2,28 +2,28 @@
 
 **Date:** 27 December 2026  
 **Status:** Complete — teaching blueprints and Part 4 overview/recap author-approved on 27 December 2026.  
-**Scope:** FND-51–57; Part 4 overview and recap; end-to-end Part 4 sequence review.  
+**Scope:** DNAI-051–57; Part 4 overview and recap; end-to-end Part 4 sequence review.  
 **Author checkpoint:** Passes 1–5 accepted by the author.  
 **Vision & Coherence Audit:** VCA-02 completed; see [VISION_COHERENCE_AUDIT_02.md](VISION_COHERENCE_AUDIT_02.md).
 
 ## 1. Inputs and preserved decisions
 
 - The canonical sequence and exact titles in [KNOWLEDGE_ARCHITECTURE.md](../KNOWLEDGE_ARCHITECTURE.md) were preserved.
-- Pass 5 (FND-44–50) was accepted by the author before this pass.
-- The Part 4 series label is now author-confirmed in PROJECT_BIBLE.md as `ORGANISING DATA • FND-XX`. This resolves the label dependency; only the selected FND-44 and FND-54 topics are authorised for evaluation-only image generation. Other topics remain subject to the separate production gates.
+- Pass 5 (DNAI-044–50) was accepted by the author before this pass.
+- The Part 4 series label is now author-confirmed in PROJECT_BIBLE.md as `ORGANISING DATA • DNAI-XXX`. This resolves the label dependency; only the selected DNAI-044 and DNAI-054 topics are authorised for evaluation-only image generation. Other topics remain subject to the separate production gates.
 - Existing approved teaching, artwork and published pages were not changed.
 
 ## 2. Deliverables
 
 | Topic | Teaching responsibility |
 |---|---|
-| [FND-51 — Data Catalogues and Business Glossaries](../topics/FND-51-data-catalogues-and-business-glossaries.md) | Discover and assess assets; agree shared business language. |
-| [FND-52 — Data Lineage and Provenance](../topics/FND-52-data-lineage-and-provenance.md) | Trace data paths and transformations; record origin and history. |
-| [FND-53 — Data Quality and Validation](../topics/FND-53-data-quality-and-validation.md) | Fitness for purpose and checks against explicit expectations. |
-| [FND-54 — Data Observability](../topics/FND-54-data-observability.md) | Ongoing signals, detection and investigation of data-system behaviour. |
-| [FND-55 — Master Data and Reference Data](../topics/FND-55-master-and-reference-data.md) | Shared business entities and controlled code sets. |
-| [FND-56 — Data Lifecycle, Retention and Archival](../topics/FND-56-data-lifecycle-retention-and-archival.md) | Purpose, retention, archival and authorised disposal. |
-| [FND-57 — Data Stewardship and Governance](../topics/FND-57-data-stewardship-and-governance.md) | Decision rights, policies, oversight and practical data care. |
+| [DNAI-051 — Data Catalogues and Business Glossaries](../topics/DNAI-051-data-catalogues-and-business-glossaries.md) | Discover and assess assets; agree shared business language. |
+| [DNAI-052 — Data Lineage and Provenance](../topics/DNAI-052-data-lineage-and-provenance.md) | Trace data paths and transformations; record origin and history. |
+| [DNAI-053 — Data Quality and Validation](../topics/DNAI-053-data-quality-and-validation.md) | Fitness for purpose and checks against explicit expectations. |
+| [DNAI-054 — Data Observability](../topics/DNAI-054-data-observability.md) | Ongoing signals, detection and investigation of data-system behaviour. |
+| [DNAI-055 — Master Data and Reference Data](../topics/DNAI-055-master-and-reference-data.md) | Shared business entities and controlled code sets. |
+| [DNAI-056 — Data Lifecycle, Retention and Archival](../topics/DNAI-056-data-lifecycle-retention-and-archival.md) | Purpose, retention, archival and authorised disposal. |
+| [DNAI-057 — Data Stewardship and Governance](../topics/DNAI-057-data-stewardship-and-governance.md) | Decision rights, policies, oversight and practical data care. |
 
 Each blueprint includes a beginner explanation, example, limits, conceptual completeness check, boundaries, prerequisites, next-concept hand-off, concept-specific visual brief, companion-page direction and honest approval status.
 
@@ -35,16 +35,16 @@ Part-level reader pages:
 
 ### Learning progression
 
-- **FND-44 → FND-45:** move from system-wide architecture to business domains and accountable ownership.
-- **FND-45 → FND-46:** move from knowing who is responsible to providing useful data for consumers.
-- **FND-46 → FND-47/48/49:** distinguish the data product from approaches and platform capabilities that help organise, connect and deliver products.
-- **FND-49 → FND-50:** move from reusable enablement to explicit producer-consumer expectations.
-- **FND-50 → FND-51:** move from compatible exchange to discovery and shared language.
-- **FND-51 → FND-52:** move from finding and understanding an asset to tracing its origin and transformations.
-- **FND-52 → FND-53 → FND-54:** move from traceability to fitness checks, then to ongoing operational signals and investigation.
-- **FND-54 → FND-55 → FND-56:** move from data-system behaviour to shared business records and decisions about data over time.
-- **FND-56 → FND-57:** move from lifecycle rules to the governance and stewardship responsibilities that establish and apply them.
-- **FND-57 → FND-58:** move from responsibly managed data to learning from it and supporting decisions.
+- **DNAI-044 → DNAI-045:** move from system-wide architecture to business domains and accountable ownership.
+- **DNAI-045 → DNAI-046:** move from knowing who is responsible to providing useful data for consumers.
+- **DNAI-046 → DNAI-047/48/49:** distinguish the data product from approaches and platform capabilities that help organise, connect and deliver products.
+- **DNAI-049 → DNAI-050:** move from reusable enablement to explicit producer-consumer expectations.
+- **DNAI-050 → DNAI-051:** move from compatible exchange to discovery and shared language.
+- **DNAI-051 → DNAI-052:** move from finding and understanding an asset to tracing its origin and transformations.
+- **DNAI-052 → DNAI-053 → DNAI-054:** move from traceability to fitness checks, then to ongoing operational signals and investigation.
+- **DNAI-054 → DNAI-055 → DNAI-056:** move from data-system behaviour to shared business records and decisions about data over time.
+- **DNAI-056 → DNAI-057:** move from lifecycle rules to the governance and stewardship responsibilities that establish and apply them.
+- **DNAI-057 → DNAI-058:** move from responsibly managed data to learning from it and supporting decisions.
 
 ### Important boundaries
 
@@ -82,10 +82,10 @@ Both pages are author-approved as editorial content. No artwork or final publica
 
 ## 6. Open items
 
-1. Use the confirmed Part 4 label in affected briefs. This does not authorise image generation for FND-51–57 as a batch; follow the evaluation and book-wide production gates.
+1. Use the confirmed Part 4 label in affected briefs. This does not authorise image generation for DNAI-051–57 as a batch; follow the evaluation and book-wide production gates.
 2. VCA-02 is complete; its status/navigation corrections are integrated.
-3. Pass 7 — Part 5A (FND-58–67) has now been completed; see [Pass 7 record](PASS_7_PART_5A_COMPLETION.md).
+3. Pass 7 — Part 5A (DNAI-058–67) has now been completed; see [Pass 7 record](PASS_7_PART_5A_COMPLETION.md).
 
 ## 7. Next step
 
-The author-approved Part 4 content is integrated. The Part 4 label is confirmed; selected evaluation topics FND-44 and FND-54 are eligible for evaluation-only generation. Book-wide production remains separately gated.
+The author-approved Part 4 content is integrated. The Part 4 label is confirmed; selected evaluation topics DNAI-044 and DNAI-054 are eligible for evaluation-only generation. Book-wide production remains separately gated.

@@ -1,13 +1,13 @@
 ---
-topic_id: FND-25
+topic_id: DNAI-025
 title: "Containers and Serverless Computing"
 page_status: published
 visual_status: author-approved
 image: ../assets/containers-and-serverless-computing-v01.png
-blueprint: ../topics/FND-25-containers-and-serverless-computing.md
+blueprint: ../topics/DNAI-025-containers-and-serverless-computing.md
 ---
 
-# FND-25 — Containers and Serverless Computing
+# DNAI-025 — Containers and Serverless Computing
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -39,4 +39,4 @@ Neither approach guarantees security, portability, lower cost or unlimited scali
 
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-24 — Cloud Computing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-26 — Identity, Authentication and Authorisation](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-024 — Cloud Computing](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-026 — Identity, Authentication and Authorisation](../KNOWLEDGE_ARCHITECTURE.md)

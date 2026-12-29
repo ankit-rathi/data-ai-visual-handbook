@@ -9,7 +9,7 @@
 
 VCA-02 applies the principles in [Project Bible](../PROJECT_BIBLE.md) and the criteria established by [VCA-01](VISION_COHERENCE_AUDIT_01.md). The governing test remains **simplicity with sufficient depth**: remove complexity that does not help, but preserve distinctions, examples and qualifications required for accurate beginner understanding.
 
-The audit considered the canonical 132-concept learning map, accepted Part 1–3 teaching work and reader pages, the newly accepted-by-author Pass 5 FND-44–50 blueprints, and the now author-approved Pass 6 FND-51–57 blueprints and Part 4 reader pages. It also checked the Project Bible's series-label table and project status/navigation documents.
+The audit considered the canonical 132-concept learning map, accepted Part 1–3 teaching work and reader pages, the newly accepted-by-author Pass 5 DNAI-044–50 blueprints, and the now author-approved Pass 6 DNAI-051–57 blueprints and Part 4 reader pages. It also checked the Project Bible's series-label table and project status/navigation documents.
 
 ## 2. Verified alignment
 
@@ -44,10 +44,10 @@ The audit considered the canonical 132-concept learning map, accepted Part 1–3
 
 ## 3. Issues found and corrections made
 
-1. **Pass 5 approval status:** the author approved FND-44–50 before Pass 6. The Pass 5 record and current project status are updated to reflect this.
+1. **Pass 5 approval status:** the author approved DNAI-044–50 before Pass 6. The Pass 5 record and current project status are updated to reflect this.
 2. **Part 3 reader-page status drift:** some orientation text still described Part 3 overview/recap as drafts awaiting review. The author had accepted them after Pass 4. README and relevant handoff/status text are corrected.
-3. **Part 4 status:** FND-51–57 and the Part 4 overview/recap were drafts at the time of the audit. The author subsequently approved their editorial content; repository statuses and the Pass 6 record now reflect that decision. Visual production remains separately gated.
-4. **Stale inventory/handoff text:** the context handoff contained an obsolete blueprint count and described FND-44–50 as drafts awaiting review. It is updated to distinguish the accepted Pass 5 work from the Pass 6 drafts.
+3. **Part 4 status:** DNAI-051–57 and the Part 4 overview/recap were drafts at the time of the audit. The author subsequently approved their editorial content; repository statuses and the Pass 6 record now reflect that decision. Visual production remains separately gated.
+4. **Stale inventory/handoff text:** the context handoff contained an obsolete blueprint count and described DNAI-044–50 as drafts awaiting review. It is updated to distinguish the accepted Pass 5 work from the Pass 6 drafts.
 5. **Visual identity dependency:** the Project Bible confirms labels for Parts 1–3, 7 and 8, but not Part 4. The seven Part 4 briefs correctly retain a pending label. No new label is invented and image generation remains blocked for these topics until the label is confirmed.
 
 ## 4. Decisions deliberately left unchanged

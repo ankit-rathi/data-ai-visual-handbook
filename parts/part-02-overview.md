@@ -3,7 +3,7 @@ part_id: 2
 part_title: "Understanding computers and software"
 page_type: part-overview
 page_status: editorial-draft
-concept_range: FND-13–FND-26
+concept_range: DNAI-013–DNAI-026
 ---
 
 # Part 2 — Understanding Computers and Software
@@ -16,19 +16,19 @@ You do not need to know how to program or build a computer to follow this Part. 
 
 ## The journey
 
-**1. From representation to digital form (FND-13)**  
+**1. From representation to digital form (DNAI-013)**  
 Begin with bits, bytes and binary. Understand how text, images and other content can be represented as patterns of digital values, and why a bit pattern needs agreed rules before it has meaning.
 
-**2. The physical computer and its working space (FND-14–16)**  
+**2. The physical computer and its working space (DNAI-014–16)**  
 Meet the main hardware roles: processing, memory, storage, input and output. Then distinguish working memory from persistent storage and see how an operating system manages resources and runs programs as processes.
 
-**3. From instructions to useful software (FND-17–20)**  
+**3. From instructions to useful software (DNAI-017–20)**  
 Explore programming languages as ways to express computations, algorithms as precise procedures, and data structures as ways of organising information for those procedures. See how programs and components combine into applications and services people or other software can use.
 
-**4. Communication and cooperation between systems (FND-21–23)**  
+**4. Communication and cooperation between systems (DNAI-021–23)**  
 Learn how networks connect devices, how protocols establish shared communication rules, and how APIs define software interaction boundaries. Then examine distributed systems, where components on different computers cooperate—and where delay or partial failure changes what reliable operation means.
 
-**5. Obtaining computing capabilities and controlling access (FND-24–26)**  
+**5. Obtaining computing capabilities and controlling access (DNAI-024–26)**  
 Understand cloud computing as a way to provision resources and services, then compare containers and serverless computing as different execution and management abstractions. Finish with identity, authentication and authorisation: who or what is making a request, how the identity is checked, and what it is allowed to do.
 
 ## Questions this Part answers

@@ -1,13 +1,13 @@
 ---
-topic_id: FND-07
+topic_id: DNAI-007
 title: "Knowledge"
 page_status: published
 visual_status: author-approved
 image: ../assets/knowledge-v02.png
-blueprint: ../topics/FND-07-knowledge.md
+blueprint: ../topics/DNAI-007-knowledge.md
 ---
 
-# FND-07 — Knowledge
+# DNAI-007 — Knowledge
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -36,4 +36,4 @@ Information can tell us something; knowledge helps us understand how ideas and r
 
 ---
 
-[← Previous: FND-06 — Context and Meaning](./006_context-and-meaning.md) | [Next: FND-08 — Data Types, Values and Units](./008_data-types-values-and-units.md)
+[← Previous: DNAI-006 — Context and Meaning](./006_context-and-meaning.md) | [Next: DNAI-008 — Data Types, Values and Units](./008_data-types-values-and-units.md)

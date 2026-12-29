@@ -6,7 +6,7 @@ Do not put drafts, experiments or unapproved variants here. Keep candidates outs
 
 ## Filename convention
 
-Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. The visible series label and concept ID inside each image are separate: Part label plus `DNAI-NNN`. Existing image files and their embedded labels are not modified in this migration stage; see the identifier migration record.
+Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. The visible series label and concept ID inside each image are separate: Part label plus `DNAI-NNN`. Existing image files and their embedded labels are not modified in this migration stage; see the identifier migration record. **Important migration note:** all 26 PNG binaries are byte-for-byte unchanged in this stage. Their visible embedded concept labels still use the legacy `FND-N` form; repository text now uses `DNAI-NNN`. A later artwork-only pass must update those embedded labels while preserving the illustration and all other page content.
 
 `<topic-slug>-v01.png`
 
@@ -32,7 +32,7 @@ The following is the currently selected image for each published page. Earlier v
 
 ## Asset-integrity exception — two preserved files have swapped topic content
 
-The two files below were visually inspected as part of the 29 December 2026 asset audit. Their visible topic content is the opposite of their filenames:
+The two files below were visually inspected as part of the 29 December 2026 asset audit. The depicted concept is the opposite of the concept implied by each filename (the embedded labels in both binaries remain legacy-form labels):
 
 - `algorithms-v01.png` visibly contains **DNAI-112 — Human-Centred AI Applications and Interaction** (the human-in-the-loop support-reply interaction). It is not Algorithms artwork.
 - `human-centred-ai-applications-and-interaction-v01.png` visibly contains **DNAI-018 — Algorithms** (the plant-height comparison procedure). It is not DNAI-112 artwork.
@@ -58,3 +58,39 @@ Every selected visual note must be embedded in its reader-facing Markdown page u
 Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJECT_BIBLE.md).
 
 The separate `data-ai-handbook-cover-v01.png` file is a cover exploration, not one of the concept visual notes listed above. Its approval/production status must be managed separately from topic artwork.
+
+
+## Complete binary asset register — migration baseline
+
+The table records the concept association implied by each descriptive filename. It keeps the permanent concept ID, Part/series classification, asset filename, version and current disposition separate. For the two integrity exceptions, the actual depicted concept is stated in the status column.
+
+| Permanent concept ID | Part / series label | Asset filename | Version | Approval / publication status |
+|---|---|---|---:|---|
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v03.png` | v03 | Author-approved; selected for the published reader page. |
+| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-004 | Part 1 · FOUNDATIONS | `data-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-005 | Part 1 · FOUNDATIONS | `information-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-005 | Part 1 · FOUNDATIONS | `information-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved visual candidate; isolated evaluation only; not selected for publication. |
+| DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved visual candidate; isolated evaluation only; not selected for publication. |
+| DNAI-018 | Part 2 · COMPUTERS & SOFTWARE | `algorithms-v01.png` | v01 | Integrity exception: actually depicts DNAI-112; preserve unchanged; not valid or selected for DNAI-018. |
+| DNAI-025 | Part 2 · COMPUTERS & SOFTWARE | `containers-and-serverless-computing-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-028 | Part 3 · WORKING WITH DATA | `databases-and-database-management-systems-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-037 | Part 3 · WORKING WITH DATA | `streaming-events-and-change-data-capture-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-044 | Part 4 · ORGANISING DATA | `data-architecture-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-054 | Part 4 · ORGANISING DATA | `data-observability-v01.png` | v01 | Author-approved v01; targeted v02 correction required before reader-page publication. |
+| DNAI-064 | Part 5 · LEARNING FROM DATA | `calculus-gradients-and-optimisation-v01.png` | v01 | Author-approved v01; targeted v02 correction required before reader-page publication. |
+| DNAI-112 | Part 8 · AGENTS & AI APPLICATIONS | `human-centred-ai-applications-and-interaction-v01.png` | v01 | Integrity exception: actually depicts DNAI-018; preserve unchanged; not valid or selected for DNAI-112. |
+| — | Separate cover asset | `data-ai-handbook-cover-v01.png` | v01 | Cover exploration; not a concept visual note; managed separately. |
+
+**Migration boundary:** the filename association above does not certify the depicted content where an integrity exception is recorded. No asset filename, version, binary, embedded label, approval state or reader-page publication state was changed during the text migration.

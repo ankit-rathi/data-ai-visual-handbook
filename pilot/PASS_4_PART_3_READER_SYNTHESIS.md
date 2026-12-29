@@ -2,15 +2,15 @@
 
 **Date:** 27 December 2026  
 **Status:** Complete — author-approved following Pass 4 author checkpoint.  
-**Scope:** Part 3 — Working with Data; FND-27–FND-43.  
+**Scope:** Part 3 — Working with Data; DNAI-027–DNAI-043.  
 **Vision checkpoint:** VCA-01 completed; see [Vision & Coherence Audit 01](VISION_COHERENCE_AUDIT_01.md).
 
 ## Inputs and preserved decisions
 
-- The Part 3 concept teaching texts and visual briefs FND-27–FND-43 remain author-approved as recorded in [Pass 8 — Part 3 Editorial Completion](PASS_8_PART_3_COMPLETION.md).
+- The Part 3 concept teaching texts and visual briefs DNAI-027–DNAI-043 remain author-approved as recorded in [Pass 8 — Part 3 Editorial Completion](PASS_8_PART_3_COMPLETION.md).
 - The canonical sequence and concept boundaries were preserved.
-- FND-28 and FND-37 approved artwork and reader pages were not modified.
-- The FND-43 → FND-44 hand-off remains from reliable operation of data systems to organisation-wide data architecture, domains and ownership.
+- DNAI-028 and DNAI-037 approved artwork and reader pages were not modified.
+- The DNAI-043 → DNAI-044 hand-off remains from reliable operation of data systems to organisation-wide data architecture, domains and ownership.
 
 ## Deliverables
 
@@ -35,4 +35,4 @@ The VCA-01 audit identified stale status descriptions in the roadmap and book na
 
 ## Next step
 
-The author accepted the Part 3 overview and recap. Pass 5 proceeds with Part 4A (FND-44–50). The next scheduled Vision & Coherence Audit is VCA-02 after Pass 6.
+The author accepted the Part 3 overview and recap. Pass 5 proceeds with Part 4A (DNAI-044–50). The next scheduled Vision & Coherence Audit is VCA-02 after Pass 6.

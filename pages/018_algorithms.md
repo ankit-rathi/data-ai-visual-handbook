@@ -1,16 +1,16 @@
 ---
-topic_id: FND-18
+topic_id: DNAI-018
 title: "Algorithms"
 page_status: blocked
 visual_status: asset-mismatch
-blueprint: ../topics/FND-18-algorithms.md
+blueprint: ../topics/DNAI-018-algorithms.md
 ---
 
-# FND-18 — Algorithms
+# DNAI-018 — Algorithms
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
- > **Publication blocked — asset filename/content mismatch identified 29 December 2026.** The file `algorithms-v01.png` visibly contains FND-112 Human-Centred AI Applications and Interaction artwork, not Algorithms. It is preserved unchanged and is not embedded here. The Algorithms teaching text remains available for editorial reference; restore publication only after a correctly named FND-18 visual has been reviewed and selected.
+ > **Publication blocked — asset filename/content mismatch identified 29 December 2026.** The file `algorithms-v01.png` visibly contains DNAI-112 Human-Centred AI Applications and Interaction artwork, not Algorithms. It is preserved unchanged and is not embedded here. The Algorithms teaching text remains available for editorial reference; restore publication only after a correctly named DNAI-018 visual has been reviewed and selected.
 
 An **algorithm** is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make and when to stop. Its purpose is to produce an intended result—not simply to list actions.
 
@@ -56,4 +56,4 @@ A **data structure** is a way of organising data. Algorithms and data structures
 
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-19 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-019 — Data Structures](../KNOWLEDGE_ARCHITECTURE.md)

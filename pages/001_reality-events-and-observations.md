@@ -1,13 +1,13 @@
 ---
-topic_id: FND-01
+topic_id: DNAI-001
 title: "Reality, Events and Observations"
 page_status: published
 visual_status: author-approved
 image: ../assets/reality-events-and-observations-v03.png
-blueprint: ../topics/FND-01-reality-events-and-observations.md
+blueprint: ../topics/DNAI-001-reality-events-and-observations.md
 ---
 
-# FND-01 — Reality, Events and Observations
+# DNAI-001 — Reality, Events and Observations
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -34,4 +34,4 @@ Every later step—from measuring and recording to interpreting data—begins wi
 
 ---
 
-[Part 1 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next: FND-02 — Observation and Measurement](./002_observation-and-measurement.md)
+[Part 1 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next: DNAI-002 — Observation and Measurement](./002_observation-and-measurement.md)

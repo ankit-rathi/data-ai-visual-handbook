@@ -1,12 +1,12 @@
 ---
-topic_id: FND-16
+topic_id: DNAI-016
 title: "Operating Systems and Processes"
 page_status: editorial-placeholder
 visual_status: pending
-blueprint: ../topics/FND-16-operating-systems-and-processes.md
+blueprint: ../topics/DNAI-016-operating-systems-and-processes.md
 ---
 
-# FND-16 — Operating Systems and Processes
+# DNAI-016 — Operating Systems and Processes
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -15,4 +15,4 @@ blueprint: ../topics/FND-16-operating-systems-and-processes.md
 
 ---
 
-[← Previous: FND-15 — Memory and Storage](./015_memory-and-storage.md) | [Next: FND-17 — Programming Languages](./017_programming-languages.md)
+[← Previous: DNAI-015 — Memory and Storage](./015_memory-and-storage.md) | [Next: DNAI-017 — Programming Languages](./017_programming-languages.md)

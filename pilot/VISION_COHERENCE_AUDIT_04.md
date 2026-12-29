@@ -1,7 +1,7 @@
 # Vision & Coherence Audit 04
 
 **Date:** 28 December 2026  
-**Checkpoint:** After Pass 12 — Part 7 concept sequence prepared through FND-111.  
+**Checkpoint:** After Pass 12 — Part 7 concept sequence prepared through DNAI-111.  
 **Status:** Cumulative audit completed; Pass 11 approved, Pass 12 drafts and Part 7 synthesis pages await author review.  
 **Scope:** Parts 1–7; cumulative 132-concept architecture; Part 6 → Part 7 → Part 8 hand-offs; generative-AI topic boundaries; reader synthesis, repository status and production governance.
 
@@ -13,11 +13,11 @@ This is a cumulative coherence audit, not a claim that every historical paragrap
 - The canonical 132-concept learning architecture and its Part hand-offs.
 - Accepted review records and Part overviews/recaps for Parts 1–5.
 - The integrated Part 6 approval record and its overview/recap.
-- The integrated Pass 11 review and approved FND-94–102 blueprints.
-- The FND-103–110 Pass 12 drafts, the pre-existing approved FND-111 blueprint and the prepared Part 7 overview/recap.
+- The integrated Pass 11 review and approved DNAI-094–102 blueprints.
+- The DNAI-103–110 Pass 12 drafts, the pre-existing approved DNAI-111 blueprint and the prepared Part 7 overview/recap.
 - The Project Bible, current Roadmap, Part and publication-page indexes, and visual-note RCA/rework record.
 
-Parts 1–5 retain detailed findings from VCA-01 through VCA-03 and earlier topic reviews. Part 6 retains the integrated review of FND-76–93. This audit checks cumulative architecture and interfaces rather than reopening every accepted decision without new evidence.
+Parts 1–5 retain detailed findings from VCA-01 through VCA-03 and earlier topic reviews. Part 6 retains the integrated review of DNAI-076–93. This audit checks cumulative architecture and interfaces rather than reopening every accepted decision without new evidence.
 
 ## 2. Cumulative learning journey: Parts 1–7
 
@@ -37,7 +37,7 @@ Parts 1–5 retain detailed findings from VCA-01 through VCA-03 and earlier topi
 
 ### Part 6 to Part 7
 
-FND-93 closes predictive ML with production deployment and monitoring. FND-94 begins with neural networks and sequence models, building on the place of deep learning established in FND-76. Part 7 does not repeat the general training loop (FND-83), predictive evaluation (FND-92) or predictive deployment lifecycle (FND-93).
+DNAI-093 closes predictive ML with production deployment and monitoring. DNAI-094 begins with neural networks and sequence models, building on the place of deep learning established in DNAI-076. Part 7 does not repeat the general training loop (DNAI-083), predictive evaluation (DNAI-092) or predictive deployment lifecycle (DNAI-093).
 
 ### Within Part 7
 
@@ -60,18 +60,18 @@ Three Pass 11 clarifications improve attention-pattern accuracy, transformer pos
 
 ### Part 7 to Part 8
 
-FND-111 ends with deployment and operation of a complete generative AI system. FND-112 begins with human interaction and user control; FND-113 introduces AI agents and agentic systems. This is a sound transition from model/system operation to applications, human interaction and more autonomous behaviour.
+DNAI-111 ends with deployment and operation of a complete generative AI system. DNAI-112 begins with human interaction and user control; DNAI-113 introduces AI agents and agentic systems. This is a sound transition from model/system operation to applications, human interaction and more autonomous behaviour.
 
-The distinction between reinforcement-learning agents in FND-80 and agentic AI applications in Part 8 remains important. They share the word “agent” but describe different learning and system concepts.
+The distinction between reinforcement-learning agents in DNAI-080 and agentic AI applications in Part 8 remains important. They share the word “agent” but describe different learning and system concepts.
 
 ## 4. Boundaries with Part 9: trustworthy data and AI
 
 Part 7 introduces reliability limits without trying to teach the whole discipline of trustworthy AI:
-- FND-108 explains hallucinations and model limitations; FND-127 owns transparency, interpretability and explainability.
-- FND-109 evaluates generative task/output quality; Part 9 covers fairness, safety, risk and compliance across wider contexts.
-- FND-111 acknowledges privacy, safe logging and operational controls but does not replace FND-123–132.
+- DNAI-108 explains hallucinations and model limitations; DNAI-127 owns transparency, interpretability and explainability.
+- DNAI-109 evaluates generative task/output quality; Part 9 covers fairness, safety, risk and compliance across wider contexts.
+- DNAI-111 acknowledges privacy, safe logging and operational controls but does not replace DNAI-123–132.
 - Retrieval permissions and source access are recognised as constraints, while full security and privacy responsibilities remain in Part 9.
-- Alignment in FND-101 is a broad, imperfect model-behaviour goal; it is not a substitute for governance, safety, oversight or risk controls.
+- Alignment in DNAI-101 is a broad, imperfect model-behaviour goal; it is not a substitute for governance, safety, oversight or risk controls.
 
 **Finding:** No standalone concept or duplicate treatment is required. Part 9 retains its distinct teaching responsibilities.
 
@@ -85,7 +85,7 @@ The established visual-note and companion-page model remains appropriate:
 
 Part 7 briefs follow this model. Diagrams should not imply unrestricted attention, treat vector proximity as truth, portray RAG as a guarantee, or equate service health with output quality. Companion pages retain those qualifications.
 
-The prior visual RCA remains active: FND-54 v02 and FND-64 v02 are required image corrections; FND-44 v02 is optional. The FND-83 clarification remains integrated. These targeted artwork tasks do not justify redesigning the visual identity or learning architecture.
+The prior visual RCA remains active: DNAI-054 v02 and DNAI-064 v02 are required image corrections; DNAI-044 v02 is optional. The DNAI-083 clarification remains integrated. These targeted artwork tasks do not justify redesigning the visual identity or learning architecture.
 
 ## 6. Simplicity and repository governance
 
@@ -102,8 +102,8 @@ No additional folder, template, process stage or governance document is justifie
 ## 7. Findings and decisions
 
 1. **Architecture:** retain all nine Parts and 132 candidate concepts in canonical order.
-2. **Pass 11:** approve FND-94–102 after the three documented clarifications.
-3. **Pass 12:** FND-103–110 are coherent editorial drafts; FND-111's pre-existing approval is preserved. The eight new topics and Part 7 overview/recap remain awaiting author review.
+2. **Pass 11:** approve DNAI-094–102 after the three documented clarifications.
+3. **Pass 12:** DNAI-103–110 are coherent editorial drafts; DNAI-111's pre-existing approval is preserved. The eight new topics and Part 7 overview/recap remain awaiting author review.
 4. **Part 7 closure:** do not label Part 7 editorially complete until Pass 12 drafts and the Part overview/recap are accepted by the author.
 5. **Images:** no new image-generation authorisation or scaled-production release is created by this audit.
 6. **Repository:** use the Roadmap as the live status source; preserve historical pass records and approved assets.

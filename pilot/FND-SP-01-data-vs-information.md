@@ -6,7 +6,7 @@ concepts:
 status: "HISTORICAL — COMPLETED"
 ---
 
-> **Historical pilot record.** This file preserves the original Data/Information pilot plan and its original filenames. The current published reader pages are [FND-04 — Data](../pages/004_data.md) and [FND-05 — Information](../pages/005_information.md). The selected current images are `data-v01.png` and `information-v02.png`; the original `information-v01.png` remains preserved as an earlier approved version. Do not recreate the old unnumbered page paths.
+> **Historical pilot record.** This file preserves the original Data/Information pilot plan and its original filenames. The current published reader pages are [DNAI-004 — Data](../pages/004_data.md) and [DNAI-005 — Information](../pages/005_information.md). The selected current images are `data-v01.png` and `information-v02.png`; the original `information-v01.png` remains preserved as an earlier approved version. Do not recreate the old unnumbered page paths.
 
 # Pilot: Data and Information
 

@@ -4,7 +4,7 @@
 **Branch:** `main`  
 **Scope:** Integrate Pass 4 coverage decisions into the authoring system, draft the two newly added concept blueprints, and assess readiness for visual-note generation.
 
-> **Historical workstream note:** This was Pass 5 in the earlier editorial-authoring sequence, not Pass 5 of the later repository-wide audit. Its FND-111/112 draft-status statements were superseded by the author approval checkpoint in [Pass 6](PASS_6_PAIRED_REVIEW_AND_SEQUENTIAL_AUTHORING.md). The current repository-wide Pass 5 is [the Visual Production System Audit](PASS_5_VISUAL_PRODUCTION_SYSTEM_AUDIT.md). Preserve this file as historical decision evidence; do not use its old next-action instructions as current status.
+> **Historical workstream note:** This was Pass 5 in the earlier editorial-authoring sequence, not Pass 5 of the later repository-wide audit. Its DNAI-111/112 draft-status statements were superseded by the author approval checkpoint in [Pass 6](PASS_6_PAIRED_REVIEW_AND_SEQUENTIAL_AUTHORING.md). The current repository-wide Pass 5 is [the Visual Production System Audit](PASS_5_VISUAL_PRODUCTION_SYSTEM_AUDIT.md). Preserve this file as historical decision evidence; do not use its old next-action instructions as current status.
 
 ## Outcome
 
@@ -14,15 +14,15 @@ Pass 5 is complete at the level supported by the current repository. Two new tex
 
 ## Repository baseline
 
-At the start of this pass, the `topics/` directory contained detailed blueprints FND-01 through FND-17. The Pass 4 integration targets—Data Products, Data Quality and Validation, Data Observability, Data Stewardship and Governance, Privacy, AI Governance, Fairness and Bias, and AI Risk Assessment and Controls—did not yet have individual topic blueprint files.
+At the start of this pass, the `topics/` directory contained detailed blueprints DNAI-001 through DNAI-017. The Pass 4 integration targets—Data Products, Data Quality and Validation, Data Observability, Data Stewardship and Governance, Privacy, AI Governance, Fairness and Bias, and AI Risk Assessment and Controls—did not yet have individual topic blueprint files.
 
 Accordingly, this pass did not pretend to edit those absent blueprints. Their required teaching responsibilities and boundaries are now recorded in `KNOWLEDGE_ARCHITECTURE.md` for application when those blueprints are authored.
 
 ## New blueprints drafted
 
-### FND-111 — Deploying and Operating Generative AI Systems
+### DNAI-111 — Deploying and Operating Generative AI Systems
 
-File: `topics/FND-111-deploying-and-operating-generative-ai-systems.md`
+File: `topics/DNAI-111-deploying-and-operating-generative-ai-systems.md`
 
 Teaching responsibility:
 - Production release and versioning of a generative AI application configuration.
@@ -37,9 +37,9 @@ Readiness:
 - Part 7 visual header convention unresolved.
 - Image generation not authorised.
 
-### FND-112 — Human-Centred AI Applications and Interaction
+### DNAI-112 — Human-Centred AI Applications and Interaction
 
-File: `topics/FND-112-human-centred-ai-applications-and-interaction.md`
+File: `topics/DNAI-112-human-centred-ai-applications-and-interaction.md`
 
 Teaching responsibility:
 - Start with the person's goal rather than the AI feature.
@@ -72,18 +72,18 @@ No standalone Data Ethics or Data Product Consumer Evaluation topic is added.
 ## Sequence and overlap review
 
 The proposed hand-offs are coherent:
-- FND-110 (Inference and Cost) → FND-111 (Deploying and Operating Generative AI Systems): generation mechanics and resource trade-offs lead into operating the production system.
-- FND-111 → FND-112 (Human-Centred AI Applications and Interaction): the running system is considered from the person's task and experience.
-- FND-112 → FND-113 (AI Agents and Agentic Systems): human-centred interaction establishes goals, visibility and control before introducing systems that pursue tasks and use tools.
+- DNAI-110 (Inference and Cost) → DNAI-111 (Deploying and Operating Generative AI Systems): generation mechanics and resource trade-offs lead into operating the production system.
+- DNAI-111 → DNAI-112 (Human-Centred AI Applications and Interaction): the running system is considered from the person's task and experience.
+- DNAI-112 → DNAI-113 (AI Agents and Agentic Systems): human-centred interaction establishes goals, visibility and control before introducing systems that pursue tasks and use tools.
 
 Important boundaries:
-- FND-111 does not reteach FND-93 deployment, FND-109 evaluation or FND-110 inference.
-- FND-112 does not become a general HCI textbook or teach agent/tool-use architecture.
+- DNAI-111 does not reteach DNAI-093 deployment, DNAI-109 evaluation or DNAI-110 inference.
+- DNAI-112 does not become a general HCI textbook or teach agent/tool-use architecture.
 - Part 9 remains responsible for the wider disciplines of security, privacy, fairness, safety and governance.
 
 ## Visual production readiness
 
-| Gate | FND-111 | FND-112 |
+| Gate | DNAI-111 | DNAI-112 |
 |---|---|---|
 | Text blueprint drafted | Yes | Yes |
 | Five-part conceptual depth considered | Yes | Yes |
@@ -100,16 +100,16 @@ The visual production prompt requires an approved blueprint, an approved visual 
 ## Documentation updated
 
 - `KNOWLEDGE_ARCHITECTURE.md`: records Pass 5 integration requirements and clarifies which future blueprints must carry them.
-- `README.md`: updates the candidate concept count to 132 and records the status of FND-111 and FND-112.
-- `topics/FND-111-deploying-and-operating-generative-ai-systems.md`: new draft.
-- `topics/FND-112-human-centred-ai-applications-and-interaction.md`: new draft.
+- `README.md`: updates the candidate concept count to 132 and records the status of DNAI-111 and DNAI-112.
+- `topics/DNAI-111-deploying-and-operating-generative-ai-systems.md`: new draft.
+- `topics/DNAI-112-human-centred-ai-applications-and-interaction.md`: new draft.
 
 ## Recommended next step
 
-Conduct an author review of FND-111 and FND-112 as a pair:
+Conduct an author review of DNAI-111 and DNAI-112 as a pair:
 1. Approve or revise their teaching text.
 2. Confirm the Part 7 and Part 8 visual header conventions.
 3. Review and approve each visual brief separately.
 4. Only then move either concept to image generation.
 
-In parallel, continue authoring the remaining concepts in book order, beginning with FND-18 — Algorithms, using the depth contract and the Pass 4 integration requirements where relevant.
+In parallel, continue authoring the remaining concepts in book order, beginning with DNAI-018 — Algorithms, using the depth contract and the Pass 4 integration requirements where relevant.

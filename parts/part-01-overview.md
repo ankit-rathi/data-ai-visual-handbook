@@ -3,7 +3,7 @@ part_id: 1
 part_title: "Understanding the world and data"
 page_type: part-overview
 page_status: author-approved
-concept_range: FND-01–FND-12
+concept_range: DNAI-001–DNAI-012
 ---
 
 # Part 1 — Understanding the World and Data
@@ -14,16 +14,16 @@ Data does not begin as rows in a table or numbers on a screen. It begins with a 
 
 ## The journey
 
-**1. Start with the world (FND-01–03)**  
+**1. Start with the world (DNAI-001–03)**  
 Distinguish reality, events and observations. Learn how measurement makes some observations more specific, and how entities, attributes and relationships help describe the things and connections that matter.
 
-**2. Move from records to understanding (FND-04–07)**  
+**2. Move from records to understanding (DNAI-004–07)**  
 Explore data as recorded representation, information as data interpreted in context for a purpose, and knowledge as an organised understanding developed through evidence and experience.
 
-**3. Understand how data is expressed and organised (FND-08–10)**  
+**3. Understand how data is expressed and organised (DNAI-008–10)**  
 Recognise types, values and units; distinguish content from its representation, format and encoding; and see how data can be structured, semi-structured or unstructured.
 
-**4. Make data understandable across people and systems (FND-11–12)**  
+**4. Make data understandable across people and systems (DNAI-011–12)**  
 Learn how metadata describes a resource, while schemas, semantics and shared vocabularies help establish expected structure and meaning.
 
 ## Questions this Part answers

@@ -3,7 +3,7 @@ part_id: 7
 part_title: "Generative AI"
 page_type: part-recap
 page_status: editorial-draft
-concept_range: FND-94–FND-111
+concept_range: DNAI-094–DNAI-111
 ---
 
 # Part 7 Recap — From Model to Generative System

@@ -1,7 +1,7 @@
 # Pass 11 — Part 7A Integrated Review and Approval
 
 **Date:** 28 December 2026  
-**Scope:** FND-94–102 — Neural Networks and Sequence Models through Context Windows and Positional Information.  
+**Scope:** DNAI-094–102 — Neural Networks and Sequence Models through Context Windows and Positional Information.  
 **Decision:** Author-approved after integrated review.  
 **Architecture:** Canonical order and IDs preserved; no split, merge, reorder or new concept recommended.
 
@@ -11,26 +11,26 @@ Pass 11 aligns with the book's first-principles, beginner-friendly and vendor-in
 
 The progression is coherent: neural networks and sequences → tokens → next-token prediction → attention → transformer architecture → model categories → pre-training → adaptation/alignment → context windows and positional information.
 
-The Part 6 → Part 7 hand-off is sound. After learning how predictive models are framed, trained, evaluated and operated, readers examine neural networks and sequence-based generative systems. FND-94 does not repeat the general training loop from FND-83.
+The Part 6 → Part 7 hand-off is sound. After learning how predictive models are framed, trained, evaluated and operated, readers examine neural networks and sequence-based generative systems. DNAI-094 does not repeat the general training loop from DNAI-083.
 
 ## Integrated boundary review
 
 - **Neural networks versus sequence models:** related but not synonymous; not every neural network is a sequence model.
-- **Tokens versus embeddings:** FND-95 owns tokenizer units and token IDs; FND-91 owns learned vector representations.
-- **Prediction versus decoding:** FND-96 explains the next-token distribution; FND-104 explains selection from it.
-- **Attention versus architecture:** FND-97 explains the mechanism; FND-98 explains the wider transformer architecture.
+- **Tokens versus embeddings:** DNAI-095 owns tokenizer units and token IDs; DNAI-091 owns learned vector representations.
+- **Prediction versus decoding:** DNAI-096 explains the next-token distribution; DNAI-104 explains selection from it.
+- **Attention versus architecture:** DNAI-097 explains the mechanism; DNAI-098 explains the wider transformer architecture.
 - **Architecture versus model category:** transformer is an architecture; foundation, language and multimodal labels describe different, potentially overlapping characteristics.
-- **Prediction objective versus training stage:** FND-96 explains autoregressive behaviour; FND-100 explains pre-training and its possible objectives.
-- **Pre-training versus adaptation:** FND-100 builds broad starting capabilities; FND-101 covers fine-tuning, instruction tuning and the wider alignment goal.
-- **Training-time adaptation versus use-time prompting:** FND-101 changes model parameters; FND-103 covers instructions supplied at inference time.
-- **Context versus memory:** FND-102 explains bounded model input; FND-117 owns persistent application or agent state.
-- **Attention versus explainability:** attention weights are not a complete explanation of model reasoning; FND-127 retains that broader responsibility.
+- **Prediction objective versus training stage:** DNAI-096 explains autoregressive behaviour; DNAI-100 explains pre-training and its possible objectives.
+- **Pre-training versus adaptation:** DNAI-100 builds broad starting capabilities; DNAI-101 covers fine-tuning, instruction tuning and the wider alignment goal.
+- **Training-time adaptation versus use-time prompting:** DNAI-101 changes model parameters; DNAI-103 covers instructions supplied at inference time.
+- **Context versus memory:** DNAI-102 explains bounded model input; DNAI-117 owns persistent application or agent state.
+- **Attention versus explainability:** attention weights are not a complete explanation of model reasoning; DNAI-127 retains that broader responsibility.
 
 ## Targeted clarifications made
 
-1. **FND-97 — Attention access pattern.** The explanation and visual brief now specify that positions use information from positions permitted by the model's attention pattern. A left-to-right language model cannot use future tokens when predicting the next one. Diagrams must not imply unrestricted all-to-all access.
-2. **FND-98 — Position-wise information use.** The explanation now describes each position as using information from other positions according to the attention pattern, avoiding an unnecessarily symmetric “exchange” metaphor.
-3. **FND-99 — Meaning of “large”.** The LLM definition clarifies that “large” is a broad term with no single universal numerical threshold. Model scale is not presented as a quality guarantee.
+1. **DNAI-097 — Attention access pattern.** The explanation and visual brief now specify that positions use information from positions permitted by the model's attention pattern. A left-to-right language model cannot use future tokens when predicting the next one. Diagrams must not imply unrestricted all-to-all access.
+2. **DNAI-098 — Position-wise information use.** The explanation now describes each position as using information from other positions according to the attention pattern, avoiding an unnecessarily symmetric “exchange” metaphor.
+3. **DNAI-099 — Meaning of “large”.** The LLM definition clarifies that “large” is a broad term with no single universal numerical threshold. Model scale is not presented as a quality guarantee.
 
 These are accuracy improvements at the narrowest correct level. No additional topic or mandatory visual element was introduced.
 
@@ -52,14 +52,14 @@ These are accuracy improvements at the narrowest correct level. No additional to
 
 The author directed that Pass 11 be reviewed and completed against the book's vision and principles. The integrated review finds the work suitable for approval after the clarifications above.
 
-- FND-94–102 teaching texts: **Author-approved — 28 December 2026**.
-- FND-94–102 visual briefs: **Author-approved for editorial direction — 28 December 2026**.
+- DNAI-094–102 teaching texts: **Author-approved — 28 December 2026**.
+- DNAI-094–102 visual briefs: **Author-approved for editorial direction — 28 December 2026**.
 - Part 7 overview and recap: drafted after Pass 12; reviewed separately.
 - Images and reader pages: none created in Pass 11.
 - Book-wide visual production: remains separately gated.
 
 ## Handoff to Pass 12
 
-FND-102 explains the model's finite working context and positional information. FND-103 can now introduce how a person structures instructions and context at use time. The remaining sequence proceeds through decoding, retrieval and RAG, model limitations, evaluation, inference economics and production operations.
+DNAI-102 explains the model's finite working context and positional information. DNAI-103 can now introduce how a person structures instructions and context at use time. The remaining sequence proceeds through decoding, retrieval and RAG, model limitations, evaluation, inference economics and production operations.
 
-**Decision:** Pass 11 is complete and author-approved. Proceed to Pass 12 — FND-103–111, preserving FND-111's pre-existing approval.
+**Decision:** Pass 11 is complete and author-approved. Proceed to Pass 12 — DNAI-103–111, preserving DNAI-111's pre-existing approval.

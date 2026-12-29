@@ -2,11 +2,11 @@
 
 **Date:** 27 December 2026  
 **Status:** Complete  
-**Scope:** The nine FND-09–17 placeholder pages, their publication metadata, reader-facing wording, navigation positions and README index.
+**Scope:** The nine DNAI-009–17 placeholder pages, their publication metadata, reader-facing wording, navigation positions and README index.
 
 ## 1. Placeholder inventory
 
-The nine files FND-09–17 are intentional editorial placeholders. Each was checked for:
+The nine files DNAI-009–17 are intentional editorial placeholders. Each was checked for:
 - `page_status: editorial-placeholder`.
 - `visual_status: pending`.
 - No image field or embedded image.
@@ -21,23 +21,23 @@ All nine meet these conditions after the changes made in Pass 4A.
 The placeholders reserve positions in the reading/navigation layer while the teaching and visual-production work continues. They do not substitute for approved teaching or artwork.
 
 The files remain:
-- FND-09 — Representation, Formats and Encoding
-- FND-10 — Structured, Semi-Structured and Unstructured Data
-- FND-11 — Metadata
-- FND-12 — Schemas, Semantics and Vocabularies
-- FND-13 — Bits, Bytes and Binary
-- FND-14 — Computer Hardware
-- FND-15 — Memory and Storage
-- FND-16 — Operating Systems and Processes
-- FND-17 — Programming Languages
+- DNAI-009 — Representation, Formats and Encoding
+- DNAI-010 — Structured, Semi-Structured and Unstructured Data
+- DNAI-011 — Metadata
+- DNAI-012 — Schemas, Semantics and Vocabularies
+- DNAI-013 — Bits, Bytes and Binary
+- DNAI-014 — Computer Hardware
+- DNAI-015 — Memory and Storage
+- DNAI-016 — Operating Systems and Processes
+- DNAI-017 — Programming Languages
 
 The visible links to their topic blueprints have been removed. Blueprint references remain in front matter as repository metadata only.
 
 ## 3. Navigation decisions
 
-- The placeholder sequence FND-09–17 remains connected in canonical order.
-- FND-09 links back to the published FND-08 page; FND-17 links forward to the published FND-18 page.
-- Published FND-08 and FND-18 do not send readers into unpublished placeholders; they now return to the canonical learning architecture for the adjacent unpublished concept.
+- The placeholder sequence DNAI-009–17 remains connected in canonical order.
+- DNAI-009 links back to the published DNAI-008 page; DNAI-017 links forward to the published DNAI-018 page.
+- Published DNAI-008 and DNAI-018 do not send readers into unpublished placeholders; they now return to the canonical learning architecture for the adjacent unpublished concept.
 - Published pages link directly to adjacent published reader pages when available. Otherwise they link to the canonical learning architecture.
 
 This keeps the published reading experience distinct from the editorial work-in-progress while retaining the planned concept positions.

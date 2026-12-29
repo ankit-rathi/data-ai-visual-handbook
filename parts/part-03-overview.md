@@ -3,7 +3,7 @@ part_id: 3
 part_title: "Working with data"
 page_type: part-overview
 page_status: editorial-draft
-concept_range: FND-27–FND-43
+concept_range: DNAI-027–DNAI-043
 ---
 
 # Part 3 — Working with Data
@@ -16,19 +16,19 @@ The aim is not to learn a catalogue of technologies. It is to understand the job
 
 ## The journey
 
-**1. Store and organise data (FND-27–31)**  
+**1. Store and organise data (DNAI-027–31)**  
 Start with files and object storage, then distinguish a database from the database management system that operates it. Learn why data modelling begins with the things and relationships in a domain, and how relational and non-relational databases organise data in different ways.
 
-**2. Ask questions and prepare data (FND-32–35)**  
+**2. Ask questions and prepare data (DNAI-032–35)**  
 See how SQL expresses requests to work with relational data. Follow data as it enters a target system, is transformed for a purpose, and is handled through ETL or ELT patterns. Keep the responsibilities distinct: ingestion brings data in, transformation changes it, and ETL/ELT describes where that transformation occurs relative to loading.
 
-**3. Process data and coordinate work (FND-36–38)**  
+**3. Process data and coordinate work (DNAI-036–38)**  
 Compare batch processing with streaming and event-driven flows, including change data capture. Then connect tasks into data pipelines and understand orchestration as the coordination of their execution and dependencies.
 
-**4. Build analytical data systems (FND-39–41)**  
+**4. Build analytical data systems (DNAI-039–41)**  
 Explore warehouses, data lakes and lakehouses as different analytical platform patterns. Understand how formats, partitioning and compression affect data layout and efficiency, and how distributed processing and query engines divide, coordinate and combine work.
 
-**5. Test, deploy and operate (FND-42–43)**  
+**5. Test, deploy and operate (DNAI-042–43)**  
 Finish by testing data systems against explicit expectations, then deploying and operating them as running services. Reliable operation requires more than a successful job: data correctness, system health, failures and controlled change all matter.
 
 ## Questions this Part answers

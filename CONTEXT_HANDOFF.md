@@ -79,7 +79,7 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 - 132 planned concepts across nine Parts.
 - 112 topic blueprints exist: DNAI-001–112.
 - 20 blueprints remain: DNAI-113–132.
-- At the Pass 0 inventory checkpoint: 23 reader Markdown files (14 published and 9 placeholders), 14 Part overview/recap pages (Parts 1–6 approved; Part 7 drafts), 24 PNG files, 5 templates and 35 historical pilot records. Counts can change; verify the live tree before quoting them.
+- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 26 PNG files (including the separate cover exploration), 5 templates and 45 pilot records. The repository contains 210 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
 - Current approved Part overview/recap coverage: Parts 1–6. Part 7 overview/recap drafts await author review; Parts 8–9 remain.
 - Reader-page and artwork status is partial. Never imply all 132 visual notes or pages exist.
 - The nine-Part architecture is retained after Readiness Pass 1; no reorder/split/merge/addition was justified.
@@ -185,3 +185,27 @@ Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **A
 - **No artwork was touched in ARP-02.** Do not infer that image generation or production release has been authorised by completion of the text briefs.
 
 Recommended next action: when the author authorises ARP-03, use the four canonical correction briefs as the sole topic-specific visual authority. Preserve all v01 files and use the exact next-version candidate filenames recorded in the briefs.
+
+
+## 14. DNAI identifier migration — non-image stage
+
+**Canonical decision:** all concepts use permanent `DNAI-NNN` identifiers, exactly three digits, based on the canonical sequence in `KNOWLEDGE_ARCHITECTURE.md`. Part/series labels remain separate. The 132-concept architecture is unchanged; topic blueprints currently exist for DNAI-001–112, with DNAI-113–132 still planned and without topic files.
+
+**Migration baseline:** remote `main` was fetched at `54f74aa720e157f315f4e7fa8a37e9e7b90bcf0a` (29 December 2026). The uploaded ZIP matched the remote tree's file count and key governing-file Git blob hashes before editing. The non-image migration was prepared against that baseline.
+
+**Changes prepared:**
+- Renamed all 112 topic blueprints to `topics/DNAI-NNN-[slug].md`.
+- Updated topic IDs, headings, metadata, Part labels, prerequisites, previous/next links, related-concept references and cross-file paths.
+- Updated all 23 reader pages, front matter and blueprint links without renaming reader-page files.
+- Updated Part pages, templates, indexes, historical records, audit records and production documentation.
+- Renamed the evaluation pilot filename to `EVALUATION_PILOT_DNAI-044-054-064-074-084.md`; other historical record filenames remain stable.
+- Updated `assets/README.md` with the permanent-ID / Part-label / asset-filename / version / approval distinction and a 26-file binary inventory.
+- Corrected the root README lists to distinguish 12 published pages, 9 editorial placeholders and 2 blocked pages.
+
+**Preservation boundary:** no teaching prose, examples, concept sequence, page status, visual approval decision, image filename, image binary or embedded image label is intentionally changed. All 26 PNG binaries remain unchanged. Their visible embedded concept labels still use the legacy FND form and require a later artwork-only pass. The two swapped-content v01 assets for DNAI-018 and DNAI-112 remain preserved and unselected.
+
+**Validation performed locally:** all 112 topic filenames agree with their in-file DNAI IDs; all 23 reader-page topic IDs and blueprint paths resolve; all local Markdown links and image references were checked after renames; duplicate/missing topic IDs were checked against the canonical 1–112 sequence; page statuses and all 26 image hashes were compared with the pre-migration snapshot. The full repository stale-ID scan should leave no current `FND-N` references; `FND-SP-01` is a separate historical pilot-record code, not a permanent concept identifier.
+
+**GitHub status:** the baseline was verified on remote `main`. Do not claim this migration is committed until the transformed files have been committed and the resulting commit SHA and remote tree are independently verified. If this handoff is read before that push, complete the GitHub write/commit step first; do not replace the repository from the ZIP or overwrite a newer remote head.
+
+**Next artwork stage:** when the full asset binaries are available for visual inspection, update only the visible concept-ID labels to the corresponding `DNAI-NNN` values, retaining Part labels, illustration, composition, wording, aspect ratio, resolution, approval history and version traceability. Do not silently repair the DNAI-018 / DNAI-112 content swap during label-only work; handle it under the separate asset correction process.

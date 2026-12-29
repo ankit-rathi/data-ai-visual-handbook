@@ -1,17 +1,17 @@
 ---
-topic_id: FND-44
+topic_id: DNAI-044
 title: "Data Architecture"
 page_status: published
 visual_status: author-approved
 image: ../assets/data-architecture-v01.png
-blueprint: ../topics/FND-44-data-architecture.md
+blueprint: ../topics/DNAI-044-data-architecture.md
 ---
 
-# FND-44 — Data Architecture
+# DNAI-044 — Data Architecture
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![FND-44 — Data Architecture](../assets/data-architecture-v01.png)
+![DNAI-044 — Data Architecture](../assets/data-architecture-v01.png)
 
 **Data architecture** is the deliberate arrangement of the data capabilities, systems, flows and decisions an organisation needs to create, move, store, understand, govern and use data.
 
@@ -51,4 +51,4 @@ The next concept moves from this system-wide view to the business domains that c
 
 ---
 
-[Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-43 — Deploying and Operating Data Systems](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-45 — Data Domains and Ownership](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-043 — Deploying and Operating Data Systems](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-045 — Data Domains and Ownership](../KNOWLEDGE_ARCHITECTURE.md)

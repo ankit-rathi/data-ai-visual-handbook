@@ -18,7 +18,7 @@ This is an architecture-level review. It is not the detailed teaching-quality re
 ## 2. Evidence reviewed
 
 - Complete `KNOWLEDGE_ARCHITECTURE.md`, including all 132 concept titles, nine Part groupings, mathematics foundations, scope contracts, coverage decisions, hand-offs and pacing guidance.
-- Repository inventory confirming topic files FND-01–112 and the 132-concept architecture.
+- Repository inventory confirming topic files DNAI-001–112 and the 132-concept architecture.
 - Part overview/recap pages currently present for Parts 1–7, including approved Parts 1–6 and draft Part 7 pages.
 - Existing cumulative VCA-04 findings and the Pass 0 repository baseline.
 - Current Roadmap, README, Project Bible and Part index as source-of-truth and status context.
@@ -54,9 +54,9 @@ The four explicit mathematical foundation concepts in Part 5 are a necessary imp
 
 They establish language and mental models that probability, statistics and machine learning can subsequently use. Their placement before probability and the later ML sequence is reasonable.
 
-The architecture correctly distinguishes mathematical vectors and matrices (FND-63) from learned vector representations and embeddings (FND-91). The latter should apply the former rather than repeat linear algebra instruction.
+The architecture correctly distinguishes mathematical vectors and matrices (DNAI-063) from learned vector representations and embeddings (DNAI-091). The latter should apply the former rather than repeat linear algebra instruction.
 
-**Watchpoint for Pass 2:** verify that FND-61–64 contain enough accessible explanation for the later concepts that rely on them. In particular, check that probability, distributions, sampling, estimation, regression, optimisation and embeddings do not assume unintroduced notation or operations. Do not expand the mathematics pages merely to teach formal derivations that the later material does not require.
+**Watchpoint for Pass 2:** verify that DNAI-061–64 contain enough accessible explanation for the later concepts that rely on them. In particular, check that probability, distributions, sampling, estimation, regression, optimisation and embeddings do not assume unintroduced notation or operations. Do not expand the mathematics pages merely to teach formal derivations that the later material does not require.
 
 ## 5. Coverage and concept-boundary findings
 
@@ -86,7 +86,7 @@ No additional standalone concepts are recommended for these areas:
 - **Security and privacy by design:** show them as considerations throughout system design and operation, while Part 9 teaches the deeper disciplines.
 - **Human control and calibrated trust:** address them in human-centred applications, permissions/human approval, AI safety and oversight, and governance as appropriate.
 
-The architecture's existing decisions to add FND-111 (generative AI system operations) and FND-112 (human-centred AI applications) remain justified. They address distinct teaching responsibilities rather than adding pages for fashionable terminology.
+The architecture's existing decisions to add DNAI-111 (generative AI system operations) and DNAI-112 (human-centred AI applications) remain justified. They address distinct teaching responsibilities rather than adding pages for fashionable terminology.
 
 ## 6. Part 8 and Part 9 assessment
 
@@ -94,9 +94,9 @@ The architecture's existing decisions to add FND-111 (generative AI system opera
 
 The sequence from human-centred interaction to agents, feedback loops, tools, planning, state, workflows, multi-agent systems, MCP, permissions and evaluation is defensible.
 
-The placement of FND-112 before FND-113 is useful: the reader first considers the human/application relationship, then the autonomous system architecture. The sequence should not imply that every AI application is an agent or that every agent needs multiple agents, MCP or a particular orchestration framework.
+The placement of DNAI-112 before DNAI-113 is useful: the reader first considers the human/application relationship, then the autonomous system architecture. The sequence should not imply that every AI application is an agent or that every agent needs multiple agents, MCP or a particular orchestration framework.
 
-FND-114's observe–reason–act loop is a useful mental model, but should be presented as a common abstraction rather than a universal implementation sequence. Tool use, planning, memory and workflow orchestration should remain distinct responsibilities.
+DNAI-114's observe–reason–act loop is a useful mental model, but should be presented as a common abstraction rather than a universal implementation sequence. Tool use, planning, memory and workflow orchestration should remain distinct responsibilities.
 
 ### Part 9 — Trustworthy data and AI
 
@@ -116,7 +116,7 @@ The 132 concepts remain a planning inventory, not a fixed page quota. Any future
 
 ### R1 — Historical statement in the canonical architecture is stale
 
-The architecture's Pass 5 note says detailed topic blueprints currently exist only through FND-17. The live repository now contains FND-01–112. This historical statement can mislead anyone treating the contents map as current guidance.
+The architecture's Pass 5 note says detailed topic blueprints currently exist only through DNAI-017. The live repository now contains DNAI-001–112. This historical statement can mislead anyone treating the contents map as current guidance.
 
 **Action:** Reworded it as a historical explanation of the earlier audit, with an explicit pointer to the current blueprint inventory and Roadmap.
 
@@ -143,7 +143,7 @@ No concept was added, removed, renamed or reordered. No approved topic text, art
 
 ## 10. Open watchpoints for later passes
 
-- Pass 2 must inspect the actual teaching blueprints, including the remaining FND-113–132 drafts when authored, for hidden prerequisite gaps and duplicated explanation.
+- Pass 2 must inspect the actual teaching blueprints, including the remaining DNAI-113–132 drafts when authored, for hidden prerequisite gaps and duplicated explanation.
 - Part 8 and Part 9 overview/recap pages must test whether the architecture's transitions are understandable to readers.
 - Verify the mathematical foundations against the actual later use of notation and concepts.
 - Confirm the Part 9 visual series label before visual production.
@@ -156,4 +156,4 @@ No concept was added, removed, renamed or reordered. No approved topic text, art
 
 This is an architecture-level approval for the next stage of the readiness programme, not final approval of every individual blueprint or the complete book.
 
-**Next:** Readiness Programme Pass 2 — concept-level teaching quality audit. Review the 112 existing blueprints in coherent batches, then apply the same standards to FND-113–132 as those topics are authored. Include the recurring repository usability audit.
+**Next:** Readiness Programme Pass 2 — concept-level teaching quality audit. Review the 112 existing blueprints in coherent batches, then apply the same standards to DNAI-113–132 as those topics are authored. Include the recurring repository usability audit.

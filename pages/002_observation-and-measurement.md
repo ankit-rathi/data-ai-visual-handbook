@@ -1,13 +1,13 @@
 ---
-topic_id: FND-02
+topic_id: DNAI-002
 title: "Observation and Measurement"
 page_status: published
 visual_status: author-approved
 image: ../assets/observation-and-measurement-v01.png
-blueprint: ../topics/FND-02-observation-and-measurement.md
+blueprint: ../topics/DNAI-002-observation-and-measurement.md
 ---
 
-# FND-02 — Observation and Measurement
+# DNAI-002 — Observation and Measurement
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -37,4 +37,4 @@ Observation helps us notice. Measurement gives us a defined way to describe sele
 
 ---
 
-[← Previous: FND-01 — Reality, Events and Observations](./001_reality-events-and-observations.md) | [Next: FND-03 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md)
+[← Previous: DNAI-001 — Reality, Events and Observations](./001_reality-events-and-observations.md) | [Next: DNAI-003 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md)

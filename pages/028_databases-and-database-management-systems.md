@@ -1,13 +1,13 @@
 ---
-topic_id: FND-28
+topic_id: DNAI-028
 title: "Databases and Database Management Systems"
 page_status: published
 visual_status: author-approved
 image: ../assets/databases-and-database-management-systems-v01.png
-blueprint: ../topics/FND-28-databases-and-database-management-systems.md
+blueprint: ../topics/DNAI-028-databases-and-database-management-systems.md
 ---
 
-# FND-28 — Databases and Database Management Systems
+# DNAI-028 — Databases and Database Management Systems
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -44,4 +44,4 @@ The next concepts build on this foundation: data modelling explains how to repre
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: FND-27 — Files and Object Storage](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: FND-29 — Data Modelling](../KNOWLEDGE_ARCHITECTURE.md)
+[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-027 — Files and Object Storage](../KNOWLEDGE_ARCHITECTURE.md) | [Next concept: DNAI-029 — Data Modelling](../KNOWLEDGE_ARCHITECTURE.md)

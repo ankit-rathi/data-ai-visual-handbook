@@ -22,7 +22,7 @@ The Project Bible remains the canonical visual and teaching standard. The reusab
 
 **Finding:** `TOPIC_TEMPLATE.md` described reader pages as `pages/[slug].md`, but the actual repository convention is a three-digit architecture position, underscore and slug, for example `pages/018_algorithms.md`.
 
-**Correction:** Updated the template to use `pages/NNN_slug.md` with examples. Added the same canonical naming rule to the Project Bible. The exact `FND-XX` topic ID remains in front matter.
+**Correction:** Updated the template to use `pages/NNN_slug.md` with examples. Added the same canonical naming rule to the Project Bible. The exact `DNAI-XXX` topic ID remains in front matter.
 
 ### B. Unconfirmed visual series labels for four parts
 
@@ -32,12 +32,12 @@ The Project Bible remains the canonical visual and teaching standard. The reusab
 
 ### C. Stale representative-pilot candidate set
 
-**Finding:** The Visual Production Plan still described FND-18 Algorithms and FND-112 Human-Centred AI Applications as candidates for fresh pilot generation. Both already have author-approved images in `assets/`. FND-25, FND-28 and FND-37 also have approved images. Regenerating these concepts just to satisfy the pilot sequence would violate the preserve-approved-artwork rule and would not test an ungenerated candidate.
+**Finding:** The Visual Production Plan still described DNAI-018 Algorithms and DNAI-112 Human-Centred AI Applications as candidates for fresh pilot generation. Both already have author-approved images in `assets/`. DNAI-025, DNAI-028 and DNAI-037 also have approved images. Regenerating these concepts just to satisfy the pilot sequence would violate the preserve-approved-artwork rule and would not test an ungenerated candidate.
 
 **Correction:** Replaced the stale examples with a proposed fresh evaluation set:
-- FND-38 — Data Pipelines and Orchestration (process/system).
-- FND-19 — Data Structures (abstract/relational).
-- FND-111 — Deploying and Operating Generative AI Systems (GenAI lifecycle and Part 7 identity).
+- DNAI-038 — Data Pipelines and Orchestration (process/system).
+- DNAI-019 — Data Structures (abstract/relational).
+- DNAI-111 — Deploying and Operating Generative AI Systems (GenAI lifecycle and Part 7 identity).
 
 All three have approved teaching text, approved visual briefs and confirmed series labels, and none has an image yet. The set is explicitly a proposal requiring author confirmation and release before generation. Existing approved images remain references, not fresh candidates.
 
@@ -117,7 +117,7 @@ No artwork was generated, overwritten or removed. No production release or image
 ## 5. Remaining decisions
 
 The following remain deliberately open:
-1. Confirm the proposed FND-38 / FND-19 / FND-111 representative evaluation set before image generation.
+1. Confirm the proposed DNAI-038 / DNAI-019 / DNAI-111 representative evaluation set before image generation.
 2. Validate the remaining shared visual identity parameters through the pilot.
 3. Confirm series labels for Parts 4, 5, 6 and 9 before visual-brief approval for those parts.
 4. Make a separate cover design/approval decision; the cover exploration is not a topic visual note.

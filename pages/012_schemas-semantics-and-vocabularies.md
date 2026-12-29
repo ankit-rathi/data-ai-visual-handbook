@@ -1,12 +1,12 @@
 ---
-topic_id: FND-12
+topic_id: DNAI-012
 title: "Schemas, Semantics and Vocabularies"
 page_status: editorial-placeholder
 visual_status: pending
-blueprint: ../topics/FND-12-schemas-semantics-and-vocabularies.md
+blueprint: ../topics/DNAI-012-schemas-semantics-and-vocabularies.md
 ---
 
-# FND-12 — Schemas, Semantics and Vocabularies
+# DNAI-012 — Schemas, Semantics and Vocabularies
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -15,4 +15,4 @@ blueprint: ../topics/FND-12-schemas-semantics-and-vocabularies.md
 
 ---
 
-[← Previous: FND-11 — Metadata](./011_metadata.md) | [Next: FND-13 — Bits, Bytes and Binary](./013_bits-bytes-and-binary.md)
+[← Previous: DNAI-011 — Metadata](./011_metadata.md) | [Next: DNAI-013 — Bits, Bytes and Binary](./013_bits-bytes-and-binary.md)

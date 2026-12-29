@@ -1,13 +1,13 @@
 ---
-topic_id: FND-03
+topic_id: DNAI-003
 title: "Entities, Attributes and Relationships"
 page_status: published
 visual_status: author-approved
 image: ../assets/entities-attributes-and-relationships-v02.png
-blueprint: ../topics/FND-03-entities-attributes-and-relationships.md
+blueprint: ../topics/DNAI-003-entities-attributes-and-relationships.md
 ---
 
-# FND-03 — Entities, Attributes and Relationships
+# DNAI-003 — Entities, Attributes and Relationships
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -34,4 +34,4 @@ Before information can be organised consistently, we need to be clear about the 
 
 ---
 
-[← Previous: FND-02 — Observation and Measurement](./002_observation-and-measurement.md) | [Next: FND-04 — Data](./004_data.md)
+[← Previous: DNAI-002 — Observation and Measurement](./002_observation-and-measurement.md) | [Next: DNAI-004 — Data](./004_data.md)

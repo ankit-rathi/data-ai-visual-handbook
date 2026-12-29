@@ -14,6 +14,8 @@ Published reader pages combine an author-approved visual note with a supporting 
 
 ### Published reader pages
 
+The following 12 reader pages are published with author-approved artwork.
+
 1. [DNAI-001 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
 2. [DNAI-002 — Observation and Measurement](pages/002_observation-and-measurement.md)
 3. [DNAI-003 — Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
@@ -22,16 +24,14 @@ Published reader pages combine an author-approved visual note with a supporting 
 6. [DNAI-006 — Context and Meaning](pages/006_context-and-meaning.md)
 7. [DNAI-007 — Knowledge](pages/007_knowledge.md)
 8. [DNAI-008 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
-9. [DNAI-018 — Algorithms](pages/018_algorithms.md)
-10. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-11. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-12. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-13. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
-14. [DNAI-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+9. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+10. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+11. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+12. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
 
 ### Editorial placeholders
 
-The following files reserve their positions in the reading sequence. They are not published pages; each still needs its approved visual and companion explanation.
+The following nine files reserve positions in the reading sequence. They are not published pages; each still needs its approved visual and companion explanation.
 
 - [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
 - [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
@@ -43,6 +43,13 @@ The following files reserve their positions in the reading sequence. They are no
 - [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 - [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
 
+### Blocked reader pages
+
+These two pages retain their blocked publication status because the corresponding v01 artwork files contain the opposite concept. Both original image files remain preserved and unselected.
+
+- [DNAI-018 — Algorithms](pages/018_algorithms.md)
+- [DNAI-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+
 ## Current development
 
 As of 28 December 2026, Passes 1–11 are author-approved. Pass 12 (DNAI-103–110, with previously approved DNAI-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
@@ -51,7 +58,7 @@ Book-wide visual production has **not** been released. The targeted DNAI-054 and
 
 ## Identifier migration
 
-The book-wide identifier standard is `DNAI-NNN`. Topic blueprint filenames, in-file identifiers, reader-page identifiers, historical records and embedded image labels are being migrated in controlled stages. Existing image filenames are intentionally unchanged in this stage. See `pilot/IDENTIFIER_MIGRATION_01.md` for scope and remaining work.
+The book-wide identifier standard is `DNAI-NNN`. The non-image migration is now applied across all 112 topic blueprints, all 23 reader pages, navigation, templates and historical Markdown records. Existing image filenames and binary artwork are unchanged; their embedded visible labels still use the legacy FND form and are deferred to a separate artwork-label pass. See `pilot/IDENTIFIER_MIGRATION_01.md` for the migration record and remaining work.
 
 ## Project guide
 

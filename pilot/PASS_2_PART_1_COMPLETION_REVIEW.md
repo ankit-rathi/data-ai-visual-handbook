@@ -2,37 +2,37 @@
 
 **Date:** 27 December 2026  
 **Status:** Complete — author accepted the editorial review and Part 1 overview/recap drafts on 27 December 2026. No topic approval has been inferred or changed.  
-**Scope:** FND-01–FND-12 and the Part 1 overview/recap drafts.
+**Scope:** DNAI-001–DNAI-012 and the Part 1 overview/recap drafts.
 
 ## 1. Purpose and completion rule
 
-This pass checks the complete Part 1 learning journey, with focused review of FND-09–FND-12, which remain marked **ready for author review**. The eight earlier concepts have author-approved teaching and visual work; this review does not reopen their approved artwork or silently change their status.
+This pass checks the complete Part 1 learning journey, with focused review of DNAI-009–DNAI-012, which remain marked **ready for author review**. The eight earlier concepts have author-approved teaching and visual work; this review does not reopen their approved artwork or silently change their status.
 
 Part 1 is not yet complete. The four final blueprints require the author's review and approval, and the Part overview and recap remain editorial drafts until that checkpoint is resolved.
 
-## 2. Sequence review: FND-01–FND-12
+## 2. Sequence review: DNAI-001–DNAI-012
 
 The sequence is coherent and should remain unchanged:
 
-1. **FND-01–03 — Establish what is being described:** reality, events and observations; observation and measurement; entities, attributes and relationships.
-2. **FND-04–07 — Move from records to understanding:** data; information; context and meaning; knowledge.
-3. **FND-08–10 — Describe values and their expression/organisation:** types, values and units; representation, formats and encoding; structured, semi-structured and unstructured data.
-4. **FND-11–12 — Make resources and exchanges interpretable:** metadata; schemas, semantics and vocabularies.
+1. **DNAI-001–03 — Establish what is being described:** reality, events and observations; observation and measurement; entities, attributes and relationships.
+2. **DNAI-004–07 — Move from records to understanding:** data; information; context and meaning; knowledge.
+3. **DNAI-008–10 — Describe values and their expression/organisation:** types, values and units; representation, formats and encoding; structured, semi-structured and unstructured data.
+4. **DNAI-011–12 — Make resources and exchanges interpretable:** metadata; schemas, semantics and vocabularies.
 
 The hand-offs are sensible:
-- FND-03 → FND-04: a description of the world can be recorded as data.
-- FND-04 → FND-05 → FND-06 → FND-07: records are interpreted in context and connected into understanding.
-- FND-07 → FND-08: understanding needs precise descriptions of values and measured quantities.
-- FND-08 → FND-09: a value is distinct from the form used to express it.
-- FND-09 → FND-10: representation is distinct from how content is organised.
-- FND-10 → FND-11: recognising data forms leads to describing and identifying resources.
-- FND-11 → FND-12: descriptive metadata is distinct from explicit agreements about expected structure and meaning.
+- DNAI-003 → DNAI-004: a description of the world can be recorded as data.
+- DNAI-004 → DNAI-005 → DNAI-006 → DNAI-007: records are interpreted in context and connected into understanding.
+- DNAI-007 → DNAI-008: understanding needs precise descriptions of values and measured quantities.
+- DNAI-008 → DNAI-009: a value is distinct from the form used to express it.
+- DNAI-009 → DNAI-010: representation is distinct from how content is organised.
+- DNAI-010 → DNAI-011: recognising data forms leads to describing and identifying resources.
+- DNAI-011 → DNAI-012: descriptive metadata is distinct from explicit agreements about expected structure and meaning.
 
 **Architecture decision:** no new concept, split, merge or reorder is justified by this review.
 
-## 3. Focused review of FND-09–FND-12
+## 3. Focused review of DNAI-009–DNAI-012
 
-### FND-09 — Representation, Formats and Encoding
+### DNAI-009 — Representation, Formats and Encoding
 
 **Assessment:** Strong teaching purpose and a useful date example. It correctly separates the intended calendar date from its written forms and keeps binary mechanics for Part 2.
 
@@ -43,7 +43,7 @@ The hand-offs are sensible:
 
 **Recommendation:** approve with the current conceptual scope; no structural rewrite is indicated.
 
-### FND-10 — Structured, Semi-Structured and Unstructured Data
+### DNAI-010 — Structured, Semi-Structured and Unstructured Data
 
 **Assessment:** The definitions are balanced and correctly focus on the degree/form of predefined organisation, not usefulness or quality. The same-plant example makes the comparison concrete.
 
@@ -54,7 +54,7 @@ The hand-offs are sensible:
 
 **Recommendation:** approve with the current boundaries and example.
 
-### FND-11 — Metadata
+### DNAI-011 — Metadata
 
 **Assessment:** Clear, beginner-friendly definition and a strong photograph-plus-descriptive-tag example. The blueprint correctly notes that metadata may be embedded, stored alongside content or maintained separately.
 
@@ -65,7 +65,7 @@ The hand-offs are sensible:
 
 **Recommendation:** approve with the single photograph example as the dominant teaching device.
 
-### FND-12 — Schemas, Semantics and Vocabularies
+### DNAI-012 — Schemas, Semantics and Vocabularies
 
 **Assessment:** The three questions—expected shape, intended meaning and shared terms—are distinct and form a suitable Part 1 conclusion. The two-team example exposes why matching field names or structures alone do not guarantee shared meaning.
 
@@ -81,7 +81,7 @@ The hand-offs are sensible:
 
 ### Overview
 
-The draft follows the actual FND-01–12 sequence and gives the reader a useful route through four learning movements. It does not pre-teach the concepts. Its hand-off to Part 2 is appropriate.
+The draft follows the actual DNAI-001–12 sequence and gives the reader a useful route through four learning movements. It does not pre-teach the concepts. Its hand-off to Part 2 is appropriate.
 
 **Minor editorial point:** the phrase “information as data interpreted in context for a purpose” is a useful shorthand. Keep the full distinction between information and knowledge in the concept pages; the overview should remain an orientation, not a second explanation.
 
@@ -94,24 +94,24 @@ The recap synthesises the Part around a strong central idea: data represents sel
 - Preserve the qualification that measurements, metadata and schemas can be incomplete or misleading; the recap already does this well.
 - The recap should not expand into a new technical explanation of encoding or schemas.
 
-**Decision:** both pages are suitable editorial drafts. Do not mark them approved until the author accepts FND-09–FND-12 and the Part 1 synthesis.
+**Decision:** both pages are suitable editorial drafts. Do not mark them approved until the author accepts DNAI-009–DNAI-012 and the Part 1 synthesis.
 
 ## 5. Visual-production readiness
 
-FND-09–FND-12 are **not eligible** for image generation yet because their teaching text and visual briefs are not author-approved. No image should be generated for them at this stage.
+DNAI-009–DNAI-012 are **not eligible** for image generation yet because their teaching text and visual briefs are not author-approved. No image should be generated for them at this stage.
 
-The existing approved artwork for FND-01–FND-08 remains untouched. Their approved versions must not be regenerated merely to complete a sample set.
+The existing approved artwork for DNAI-001–DNAI-008 remains untouched. Their approved versions must not be regenerated merely to complete a sample set.
 
 ## 6. Author decision
 
-The author accepted the four topic blueprints and the Part 1 overview/recap drafts on 27 December 2026. FND-09–FND-12 are now recorded as author-approved for teaching text and visual briefs. This does not authorise book-wide image production.
+The author accepted the four topic blueprints and the Part 1 overview/recap drafts on 27 December 2026. DNAI-009–DNAI-012 are now recorded as author-approved for teaching text and visual briefs. This does not authorise book-wide image production.
 
 The recommendations below remain part of the editorial decision history:
 
-- [ ] **FND-09 — Representation, Formats and Encoding:** approve as written, or request changes.
-- [ ] **FND-10 — Structured, Semi-Structured and Unstructured Data:** approve as written, or request changes.
-- [ ] **FND-11 — Metadata:** approve as written, or request changes.
-- [ ] **FND-12 — Schemas, Semantics and Vocabularies:** approve as written, or request changes.
+- [ ] **DNAI-009 — Representation, Formats and Encoding:** approve as written, or request changes.
+- [ ] **DNAI-010 — Structured, Semi-Structured and Unstructured Data:** approve as written, or request changes.
+- [ ] **DNAI-011 — Metadata:** approve as written, or request changes.
+- [ ] **DNAI-012 — Schemas, Semantics and Vocabularies:** approve as written, or request changes.
 - [ ] **Part 1 overview and recap:** accept as the basis for finalisation, or request changes.
 
 The author approval has been recorded in the four topic files and both Part 1 pages.
@@ -122,7 +122,7 @@ Once the author checkpoint is resolved:
 1. Apply only the accepted text changes and record approval in the relevant topic files.
 2. Finalise the Part 1 overview and recap and update `parts/README.md`.
 3. Close Pass 2 with a short completion record.
-4. Move to the next content work: Part 2 and Part 3 overview/recap pages, followed by the first new blueprint batch FND-44–FND-50.
+4. Move to the next content work: Part 2 and Part 3 overview/recap pages, followed by the first new blueprint batch DNAI-044–DNAI-050.
 5. At the next suitable boundary, select one or two topics randomly from the currently eligible approved pool for independent visual-system evaluation. Keep candidates outside `assets/` until the author accepts and uploads them.
 
 **Pass 2 is complete.** The Part 1 content sequence and Part pages are accepted; visual production remains independently gated.

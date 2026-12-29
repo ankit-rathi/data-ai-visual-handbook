@@ -3,7 +3,7 @@ part_id: 3
 part_title: "Working with data"
 page_type: part-recap
 page_status: editorial-draft
-concept_range: FND-27–FND-43
+concept_range: DNAI-027–DNAI-043
 ---
 
 # Part 3 Recap — From Stored Data to Reliable Data Systems

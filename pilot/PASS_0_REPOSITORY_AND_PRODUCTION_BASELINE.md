@@ -21,8 +21,8 @@ The recursive Git tree at the baseline commit contains 231 entries, including di
 |---|---:|---|
 | Canonical learning architecture | 1 file | `KNOWLEDGE_ARCHITECTURE.md` |
 | Planned concepts | 132 | Across nine Parts |
-| Topic blueprints | 112 | Continuous coverage FND-01–FND-112 |
-| Topic blueprints still to author | 20 | FND-113–FND-132 |
+| Topic blueprints | 112 | Continuous coverage DNAI-001–DNAI-112 |
+| Topic blueprints still to author | 20 | DNAI-113–DNAI-132 |
 | Reader-facing Markdown pages | 23 | 14 published pages and 9 placeholders |
 | Part overview/recap pages | 14 | Parts 1–7; Parts 8–9 remain |
 | PNG assets | 24 | Includes one separate cover exploration; topic artwork and retained versions are catalogued in `assets/README.md` |
@@ -30,9 +30,9 @@ The recursive Git tree at the baseline commit contains 231 entries, including di
 | Historical/review records | 35 | In `pilot/`; archive, not live dashboard |
 | Root-level documents | 8 | Project orientation, architecture, standards, roadmap and handoff |
 
-The 112 topic filenames cover every identifier from FND-01 through FND-112 without a missing number. The canonical architecture contains 132 planned concepts; therefore the remaining 20 blueprints are FND-113–132.
+The 112 topic filenames cover every identifier from DNAI-001 through DNAI-112 without a missing number. The canonical architecture contains 132 planned concepts; therefore the remaining 20 blueprints are DNAI-113–132.
 
-The 23 reader pages comprise 14 published pages and nine explicitly identified placeholders (FND-09–17). The 14 Part pages comprise overview/recap pairs for Parts 1–6 and drafts for Part 7.
+The 23 reader pages comprise 14 published pages and nine explicitly identified placeholders (DNAI-009–17). The 14 Part pages comprise overview/recap pairs for Parts 1–6 and drafts for Part 7.
 
 ## 3. Structure and source-of-truth assessment
 
@@ -54,7 +54,7 @@ The eight root documents have distinct stated responsibilities. The README and C
 
 ### F0-01 — Stale teaching-blueprint inventory
 
-**Finding:** `book-pages/README.md` stated that 104 teaching blueprints existed, while the live repository contains 112 topic files (FND-01–112).
+**Finding:** `book-pages/README.md` stated that 104 teaching blueprints existed, while the live repository contains 112 topic files (DNAI-001–112).
 
 **Impact:** A reader or contributor using the publication register would receive an incorrect project inventory.
 
@@ -80,7 +80,7 @@ The eight root documents have distinct stated responsibilities. The README and C
 
 ### F0-04 — Book-wide image production is correctly gated
 
-**Finding:** Editorial readiness and image-production release are separated in the Visual Production Plan. Existing approved images and versions are catalogued, and the FND-54/FND-64 required revisions plus optional FND-44 refinement are tracked separately.
+**Finding:** Editorial readiness and image-production release are separated in the Visual Production Plan. Existing approved images and versions are catalogued, and the DNAI-054/DNAI-064 required revisions plus optional DNAI-044 refinement are tracked separately.
 
 **Decision:** Preserve the separation. Pass 0 does not release mass image production and does not change any artwork approval.
 

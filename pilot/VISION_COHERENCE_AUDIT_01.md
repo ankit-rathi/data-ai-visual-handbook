@@ -42,7 +42,7 @@ The existing division of responsibility is sound and should be preserved. A begi
 
 ### C. Learning architecture and concept boundaries
 
-The canonical 132-concept sequence and nine-Part structure remain coherent for this audit. Part 3's accepted editorial completion record provides a clear sequence from storage and databases through modelling, querying, data movement, processing, analytical platforms, testing and operations. Its FND-43 to FND-44 hand-off moves appropriately from operating data systems to organising and governing data across an organisation.
+The canonical 132-concept sequence and nine-Part structure remain coherent for this audit. Part 3's accepted editorial completion record provides a clear sequence from storage and databases through modelling, querying, data movement, processing, analytical platforms, testing and operations. Its DNAI-043 to DNAI-044 hand-off moves appropriately from operating data systems to organising and governing data across an organisation.
 
 **Action:** No concept reorder, split, merge or new concept is justified by this audit. Preserve the canonical architecture. Revisit only if later teaching reveals a genuine gap, overload or duplication.
 
@@ -74,9 +74,9 @@ Created:
 - parts/part-03-overview.md
 - parts/part-03-recap.md
 
-Both are editorial drafts awaiting author review. They use the accepted FND-27–FND-43 scope and preserve the established Part overview/recap distinction. The overview gives the reader a route through the Part; the recap reconstructs the connected data-system mental model and clarifies important distinctions.
+Both are editorial drafts awaiting author review. They use the accepted DNAI-027–DNAI-043 scope and preserve the established Part overview/recap distinction. The overview gives the reader a route through the Part; the recap reconstructs the connected data-system mental model and clarifies important distinctions.
 
-No Part 3 topic blueprint or approved artwork was changed. FND-28 and FND-37 remain author-approved visual assets and reader pages.
+No Part 3 topic blueprint or approved artwork was changed. DNAI-028 and DNAI-037 remain author-approved visual assets and reader pages.
 
 ## 5. Recurring audit cadence
 

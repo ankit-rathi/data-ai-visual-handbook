@@ -1,12 +1,12 @@
 ---
-topic_id: FND-17
+topic_id: DNAI-017
 title: "Programming Languages"
 page_status: editorial-placeholder
 visual_status: pending
-blueprint: ../topics/FND-17-programming-languages.md
+blueprint: ../topics/DNAI-017-programming-languages.md
 ---
 
-# FND-17 — Programming Languages
+# DNAI-017 — Programming Languages
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -15,4 +15,4 @@ blueprint: ../topics/FND-17-programming-languages.md
 
 ---
 
-[← Previous: FND-16 — Operating Systems and Processes](./016_operating-systems-and-processes.md) | [Next: FND-18 — Algorithms](./018_algorithms.md)
+[← Previous: DNAI-016 — Operating Systems and Processes](./016_operating-systems-and-processes.md) | [Next: DNAI-018 — Algorithms](./018_algorithms.md)

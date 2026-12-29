@@ -3,7 +3,7 @@ part_id: 1
 part_title: "Understanding the world and data"
 page_type: part-recap
 page_status: author-approved
-concept_range: FND-01–FND-12
+concept_range: DNAI-001–DNAI-012
 ---
 
 # Part 1 Recap — From the World to Meaningful Data

@@ -19,14 +19,14 @@ This is a cumulative coherence audit, not a replacement for the detailed topic-b
 - **Part 2 — Understanding computers and software:** moves from binary and hardware through memory, operating systems, programming, algorithms, software, networks, APIs, distributed systems, cloud, containers and identity. This gives readers the computing substrate without turning the book into a vendor catalogue.
 - **Part 3 — Working with data:** progresses from storage and databases through modelling, querying, ingestion, transformation, processing patterns, analytical platforms, testing and operations.
 - **Part 4 — Organising and managing data:** extends the view from individual data systems to organisational architecture, domains, products, delivery approaches, contracts, discovery, traceability, quality, observability, shared records, lifecycle and stewardship.
-- **Part 5 — Learning from data and making decisions:** now has accepted FND-58–75 teaching content and overview/recap. It moves from analytical questions and measurement through mathematics, probability, statistics, causal reasoning, forecasting and decision analysis.
+- **Part 5 — Learning from data and making decisions:** now has accepted DNAI-058–75 teaching content and overview/recap. It moves from analytical questions and measurement through mathematics, probability, statistics, causal reasoning, forecasting and decision analysis.
 - **Part 5 → Part 6:** the transition is coherent. Part 5 establishes how to frame questions and reason about evidence and decisions; Part 6 introduces systems that learn patterns from data. It does not imply that machine learning replaces measurement, causal reasoning, decision responsibility or human judgement.
 
 No evidence justifies adding, removing, splitting, merging or reordering concepts in Parts 1–5. The nine-Part, 132-concept architecture remains the canonical structure.
 
 ## 3. Part 5 acceptance and boundaries confirmed
 
-The author accepted Pass 8. FND-68–75 and the Part 5 overview/recap are now marked author-approved in their canonical files and indexes.
+The author accepted Pass 8. DNAI-068–75 and the Part 5 overview/recap are now marked author-approved in their canonical files and indexes.
 
 The Part 5 distinctions that remain important to the later book are preserved:
 - Description of observed data is not inference about a population.
@@ -39,7 +39,7 @@ The Part 5 distinctions that remain important to the later book are preserved:
 
 ## 4. Part 6A boundary review
 
-The new FND-76–84 sequence follows the architecture and establishes a clear foundation for the remainder of Part 6:
+The new DNAI-076–84 sequence follows the architecture and establishes a clear foundation for the remainder of Part 6:
 
 1. AI / ML / deep learning gives the reader the correct conceptual map.
 2. Problem framing establishes the task, example, label, feature and prediction-time context.
@@ -50,16 +50,16 @@ The new FND-76–84 sequence follows the architecture and establishes a clear fo
 7. Generalisation establishes the goal of useful performance on unseen examples.
 
 Important boundaries are explicit:
-- FND-76 mentions deep learning only as a subset of ML; neural-network internals belong in Part 7.
-- FND-77 introduces valid feature timing but leaves the detailed data-leakage lesson to FND-86.
-- FND-78 uses classification and regression only as examples of target types; FND-88 owns their fuller treatment.
-- FND-79 introduces clustering as an example; FND-89 owns clustering and dimensionality reduction.
-- FND-80 distinguishes reinforcement-learning agents from agentic AI applications in Part 8.
-- FND-81 distinguishes population sampling from development-data splitting and keeps train, validation and test roles separate.
-- FND-82 defines model/parameters/loss/objective; FND-83 explains parameter updates; FND-64 remains the general calculus/optimisation foundation.
-- FND-84 distinguishes ordinary generalisation from distribution shift/drift (FND-87), overfitting/underfitting (FND-85) and evaluation metrics/calibration (FND-92).
+- DNAI-076 mentions deep learning only as a subset of ML; neural-network internals belong in Part 7.
+- DNAI-077 introduces valid feature timing but leaves the detailed data-leakage lesson to DNAI-086.
+- DNAI-078 uses classification and regression only as examples of target types; DNAI-088 owns their fuller treatment.
+- DNAI-079 introduces clustering as an example; DNAI-089 owns clustering and dimensionality reduction.
+- DNAI-080 distinguishes reinforcement-learning agents from agentic AI applications in Part 8.
+- DNAI-081 distinguishes population sampling from development-data splitting and keeps train, validation and test roles separate.
+- DNAI-082 defines model/parameters/loss/objective; DNAI-083 explains parameter updates; DNAI-064 remains the general calculus/optimisation foundation.
+- DNAI-084 distinguishes ordinary generalisation from distribution shift/drift (DNAI-087), overfitting/underfitting (DNAI-085) and evaluation metrics/calibration (DNAI-092).
 
-The FND-84 → FND-85 hand-off is especially important: generalisation is the goal; overfitting, underfitting and regularisation explain common challenges and responses. No architecture change is recommended.
+The DNAI-084 → DNAI-085 hand-off is especially important: generalisation is the goal; overfitting, underfitting and regularisation explain common challenges and responses. No architecture change is recommended.
 
 ## 5. Vision and publication-system alignment
 
@@ -74,7 +74,7 @@ The FND-84 → FND-85 hand-off is especially important: generalisation is the go
 ## 6. Repository issues found and corrections
 
 1. **Pass 8 status drift:** the author accepted Pass 8, but topic records, Part 5 overview/recap, roadmap, index and handoff still showed review pending. These have now been corrected to author-approved.
-2. **Part 6A records:** FND-76–84 and the Pass 9 completion record are now present as editorial drafts awaiting author review.
+2. **Part 6A records:** DNAI-076–84 and the Pass 9 completion record are now present as editorial drafts awaiting author review.
 3. **Roadmap and handoff:** current active work, topic counts, Pass 8 acceptance and Pass 9 status have been synchronised; the Part 6 series label remains pending.
 4. **Production status:** no Pass 9 image or reader page exists, and none is represented as approved. Book-wide visual production remains gated.
 

@@ -1,12 +1,12 @@
 ---
-topic_id: FND-11
+topic_id: DNAI-011
 title: "Metadata"
 page_status: editorial-placeholder
 visual_status: pending
-blueprint: ../topics/FND-11-metadata.md
+blueprint: ../topics/DNAI-011-metadata.md
 ---
 
-# FND-11 — Metadata
+# DNAI-011 — Metadata
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -15,4 +15,4 @@ blueprint: ../topics/FND-11-metadata.md
 
 ---
 
-[← Previous: FND-10 — Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [Next: FND-12 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md)
+[← Previous: DNAI-010 — Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [Next: DNAI-012 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md)

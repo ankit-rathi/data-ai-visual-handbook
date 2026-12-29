@@ -101,7 +101,7 @@ The original Data/Information pilot, first-eight image revisions and already-pub
 
 #### Separate author-selected five-topic evaluation set
 
-The author separately selected DNAI-044, DNAI-054, DNAI-064, DNAI-074 and DNAI-084 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md). As of 28 December 2026, DNAI-044, DNAI-054 and DNAI-064 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; DNAI-074 and DNAI-084 have not yet been generated.
+The author separately selected DNAI-044, DNAI-054, DNAI-064, DNAI-074 and DNAI-084 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_DNAI-044-054-064-074-084.md). As of 28 December 2026, DNAI-044, DNAI-054 and DNAI-064 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; DNAI-074 and DNAI-084 have not yet been generated.
 
 The DNAI-054 and DNAI-064 v02 corrections, optional DNAI-044 refinement and shared-identity findings are recorded in [the Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all uploaded v01 artwork. This five-topic set is a separate evaluation batch: it does not by itself freeze the consolidated visual identity or release book-wide production.
 

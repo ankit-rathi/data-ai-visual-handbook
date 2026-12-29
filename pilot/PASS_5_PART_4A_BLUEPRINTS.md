@@ -2,7 +2,7 @@
 
 **Date:** 27 December 2026  
 **Status:** Complete — author-approved before Pass 6.  
-**Scope:** Part 4 — Organising and Managing Data; FND-44–50.  
+**Scope:** Part 4 — Organising and Managing Data; DNAI-044–50.  
 **Author checkpoint:** Passes 1–5 are accepted by the author.  
 **Next scheduled Vision & Coherence Audit:** VCA-02 after Pass 6.
 
@@ -20,24 +20,24 @@ Seven new topic blueprints were created:
 
 | Topic | Teaching responsibility |
 |---|---|
-| [FND-44 — Data Architecture](../topics/FND-44-data-architecture.md) | System-wide arrangement of data capabilities, flows and design decisions. |
-| [FND-45 — Data Domains and Ownership](../topics/FND-45-data-domains-and-ownership.md) | Business meaning, domain boundaries, accountability and decision rights. |
-| [FND-46 — Data Products](../topics/FND-46-data-products.md) | Consumer-centred, supported data offering with purpose and expectations. |
-| [FND-47 — Data Mesh](../topics/FND-47-data-mesh.md) | Domain ownership, data as a product, self-service platform and federated governance. |
-| [FND-48 — Data Fabric](../topics/FND-48-data-fabric.md) | Metadata-driven connection, integration and automation across distributed data. |
-| [FND-49 — Self-Service Data Platforms](../topics/FND-49-self-service-data-platforms.md) | Reusable capabilities and guardrails that enable teams. |
-| [FND-50 — Data Contracts and Interoperability](../topics/FND-50-data-contracts-and-interoperability.md) | Explicit producer-consumer expectations and meaningful data exchange. |
+| [DNAI-044 — Data Architecture](../topics/DNAI-044-data-architecture.md) | System-wide arrangement of data capabilities, flows and design decisions. |
+| [DNAI-045 — Data Domains and Ownership](../topics/DNAI-045-data-domains-and-ownership.md) | Business meaning, domain boundaries, accountability and decision rights. |
+| [DNAI-046 — Data Products](../topics/DNAI-046-data-products.md) | Consumer-centred, supported data offering with purpose and expectations. |
+| [DNAI-047 — Data Mesh](../topics/DNAI-047-data-mesh.md) | Domain ownership, data as a product, self-service platform and federated governance. |
+| [DNAI-048 — Data Fabric](../topics/DNAI-048-data-fabric.md) | Metadata-driven connection, integration and automation across distributed data. |
+| [DNAI-049 — Self-Service Data Platforms](../topics/DNAI-049-self-service-data-platforms.md) | Reusable capabilities and guardrails that enable teams. |
+| [DNAI-050 — Data Contracts and Interoperability](../topics/DNAI-050-data-contracts-and-interoperability.md) | Explicit producer-consumer expectations and meaningful data exchange. |
 
 Each blueprint includes teaching responsibility, beginner explanation, example, limits, boundaries, prerequisites, next-concept hand-off, visual brief and approval/production status.
 
 ## 3. Coherence and boundary review
 
-- **FND-44 vs FND-47/FND-48:** architecture is the broad system view; Mesh and Fabric are distinct approaches that may coexist, not universal replacements or synonyms.
-- **FND-45 vs FND-57:** domain ownership establishes accountability and decision rights; stewardship/governance later develops ongoing practices and controls.
-- **FND-46 vs FND-50/FND-53/FND-54:** product thinking starts with consumer value and expectations; contracts formalise producer-consumer agreements; quality validates fitness; observability detects and investigates operational signals.
-- **FND-47 vs FND-49:** Mesh includes self-service infrastructure as one principle; FND-49 explains the platform concept independently and more broadly.
-- **FND-48 vs FND-51:** a catalogue can support discovery within a fabric but is not the whole architecture.
-- **FND-50 vs FND-22:** APIs expose software capabilities; data contracts specify expectations about data exchanged through interfaces. An API is not itself a data contract.
+- **DNAI-044 vs DNAI-047/DNAI-048:** architecture is the broad system view; Mesh and Fabric are distinct approaches that may coexist, not universal replacements or synonyms.
+- **DNAI-045 vs DNAI-057:** domain ownership establishes accountability and decision rights; stewardship/governance later develops ongoing practices and controls.
+- **DNAI-046 vs DNAI-050/DNAI-053/DNAI-054:** product thinking starts with consumer value and expectations; contracts formalise producer-consumer agreements; quality validates fitness; observability detects and investigates operational signals.
+- **DNAI-047 vs DNAI-049:** Mesh includes self-service infrastructure as one principle; DNAI-049 explains the platform concept independently and more broadly.
+- **DNAI-048 vs DNAI-051:** a catalogue can support discovery within a fabric but is not the whole architecture.
+- **DNAI-050 vs DNAI-022:** APIs expose software capabilities; data contracts specify expectations about data exchanged through interfaces. An API is not itself a data contract.
 - No split, merge, reorder or additional concept is proposed.
 
 ## 4. Vision and teaching checks
@@ -48,17 +48,17 @@ Each blueprint includes teaching responsibility, beginner explanation, example, 
 - Examples are used to clarify distinct responsibilities rather than create a repeated fictional organisation across every page.
 - Visual briefs identify a central mental model and omit details better handled by companion pages.
 - Simplicity is balanced with sufficient depth; no essential distinction is removed for brevity.
-- FND-46 explicitly includes consumer usefulness and adoption without becoming generic product management.
+- DNAI-046 explicitly includes consumer usefulness and adoption without becoming generic product management.
 - All seven teaching texts and visual briefs are author-approved. No artwork, reader page or production approval is implied.
-- On 27 December 2026, the author explicitly reconfirmed FND-44 teaching text and visual brief for inclusion in the five-topic evaluation-pilot set. Its image-generation gate remains subject to the centrally confirmed Part 4 series label.
+- On 27 December 2026, the author explicitly reconfirmed DNAI-044 teaching text and visual brief for inclusion in the five-topic evaluation-pilot set. Its image-generation gate remains subject to the centrally confirmed Part 4 series label.
 
 ## 5. Open items and dependencies
 
 1. Author approval received for all seven teaching texts and visual briefs.
 2. Confirm the Part 4 series label centrally in PROJECT_BIBLE.md before approving these visual briefs for image generation.
-3. Part 4B (FND-51–57) must complete before the Part 4 overview and recap can be finalised.
+3. Part 4B (DNAI-051–57) must complete before the Part 4 overview and recap can be finalised.
 4. Revisit Part 4 end-to-end coherence after Pass 6, then run VCA-02 across Parts 1–4 and the cumulative repository.
 
 ## 6. Next step
 
-Pass 5 was accepted by the author. Pass 6 has now prepared FND-51–57 and Part 4 overview/recap; see [Pass 6 completion record](PASS_6_PART_4B_COMPLETION.md). VCA-02 is recorded in [Vision & Coherence Audit 02](VISION_COHERENCE_AUDIT_02.md).
+Pass 5 was accepted by the author. Pass 6 has now prepared DNAI-051–57 and Part 4 overview/recap; see [Pass 6 completion record](PASS_6_PART_4B_COMPLETION.md). VCA-02 is recorded in [Vision & Coherence Audit 02](VISION_COHERENCE_AUDIT_02.md).

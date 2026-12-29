@@ -1,13 +1,13 @@
 ---
-topic_id: FND-06
+topic_id: DNAI-006
 title: "Context and Meaning"
 page_status: published
 visual_status: author-approved
 image: ../assets/context-and-meaning-v02.png
-blueprint: ../topics/FND-06-context-and-meaning.md
+blueprint: ../topics/DNAI-006-context-and-meaning.md
 ---
 
-# FND-06 — Context and Meaning
+# DNAI-006 — Context and Meaning
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -35,4 +35,4 @@ Without context, we can misread a message, misunderstand a measurement or draw a
 
 ---
 
-[← Previous: FND-05 — Information](./005_information.md) | [Next: FND-07 — Knowledge](./007_knowledge.md)
+[← Previous: DNAI-005 — Information](./005_information.md) | [Next: DNAI-007 — Knowledge](./007_knowledge.md)

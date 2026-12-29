@@ -3,7 +3,7 @@ part_id: 2
 part_title: "Understanding computers and software"
 page_type: part-recap
 page_status: editorial-draft
-concept_range: FND-13–FND-26
+concept_range: DNAI-013–DNAI-026
 ---
 
 # Part 2 Recap — From Digital Representation to Computing Systems

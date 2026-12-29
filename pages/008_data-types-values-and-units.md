@@ -1,13 +1,13 @@
 ---
-topic_id: FND-08
+topic_id: DNAI-008
 title: "Data Types, Values and Units"
 page_status: published
 visual_status: author-approved
 image: ../assets/data-types-values-and-units-v02.png
-blueprint: ../topics/FND-08-data-types-values-and-units.md
+blueprint: ../topics/DNAI-008-data-types-values-and-units.md
 ---
 
-# FND-08 — Data Types, Values and Units
+# DNAI-008 — Data Types, Values and Units
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -38,4 +38,4 @@ A value can be misread if we do not know what kind of thing it represents. A mea
 
 ---
 
-[← Previous: FND-07 — Knowledge](./007_knowledge.md) | [Next concept: FND-09 — Representation, Formats and Encoding](../KNOWLEDGE_ARCHITECTURE.md)
+[← Previous: DNAI-007 — Knowledge](./007_knowledge.md) | [Next concept: DNAI-009 — Representation, Formats and Encoding](../KNOWLEDGE_ARCHITECTURE.md)

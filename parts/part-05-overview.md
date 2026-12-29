@@ -3,7 +3,7 @@
 **Page type:** Part overview  
 **Part:** 5 — Concepts 58–75  
 **Status:** Author-approved on 27 December 2026  
-**Visual identity:** `LEARNING FROM DATA • FND-XX` is the author-confirmed Part 5 series label. Use the exact topic ID in each concept header.
+**Visual identity:** `LEARNING FROM DATA • DNAI-XXX` is the author-confirmed Part 5 series label. Use the exact topic ID in each concept header.
 
 ## Why this Part matters
 
@@ -15,23 +15,23 @@ The goal is not to turn every reader into a statistician. It is to give a beginn
 
 ## The learning journey
 
-### 1. Ask the right analytical question — FND-58–60
+### 1. Ask the right analytical question — DNAI-058–60
 
 Analytics can describe what happened, investigate possible reasons, estimate what may happen or compare possible actions. These are different questions and require different evidence. Measurement, metrics and KPIs make the quantities explicit; visualisation helps people see comparisons, patterns and changes without losing the context behind them.
 
-### 2. Build the mathematical language — FND-61–64
+### 2. Build the mathematical language — DNAI-061–64
 
 Before using statistical and machine-learning methods, readers need a working grasp of mathematical notation, variables, expressions, functions, graphs, vectors, matrices, change and optimisation. These are foundations, not a complete mathematics course. The emphasis is on understanding what the objects mean and how they connect.
 
-### 3. Reason about probability and observed data — FND-65–68
+### 3. Reason about probability and observed data — DNAI-065–68
 
 Probability provides a language for uncertainty. Distributions describe how values or probability are spread; sampling explains how a subset is selected from a population. Descriptive statistics then summarise the observations we actually have—without pretending that a sample summary automatically describes everyone.
 
-### 4. Assess evidence and relationships — FND-69–73
+### 4. Assess evidence and relationships — DNAI-069–73
 
 Estimation expresses what a sample suggests about a population and how uncertain that estimate is. Hypothesis testing examines evidence relative to a stated model. Correlation and regression describe relationships, while causal reasoning asks a stronger question: what would change if an intervention were made? Experiments can support that question through controlled comparison, and the study of bias and confounding helps reveal why even apparently persuasive evidence can mislead.
 
-### 5. Look ahead and make choices — FND-74–75
+### 5. Look ahead and make choices — DNAI-074–75
 
 Forecasting uses time-ordered evidence to estimate possible futures, with uncertainty made visible. Decision analysis then connects evidence to alternatives, objectives, constraints and consequences. A forecast is not a decision, and a recommendation is not the same as an accountable choice.
 
