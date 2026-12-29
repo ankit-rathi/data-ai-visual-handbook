@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Manual Asset Approval and Reader Integration Pass 02 completed)  
+**Last reconciled:** 29 December 2026 (DNAI-013 publication and holistic review Pass 01 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -11,9 +11,9 @@ This is the continuation brief for this project. If work moves to another ChatGP
 
 ## Latest completed repository update — 29 December 2026
 
-**Manual Asset Approval and Reader Integration Pass 02** integrated DNAI-012 and DNAI-013 artwork. DNAI-012's previously candidate-named upload was explicitly approved by the author and its repository path was normalised to `schemas-semantics-and-vocabularies-v01.png`, reusing the exact existing Git blob so the PNG binary is unchanged. DNAI-012 now has a selected-artwork link in its topic blueprint and a complete published reader page. DNAI-013's `bits-bytes-and-binary-v01.png` is present and author-approved; it is linked from its topic blueprint, recorded in the asset register and embedded in a reader-page draft. The DNAI-013 companion-text blueprint still awaits author review, so its page remains `editorial-draft`, not published.
+**Manual Asset Approval and Reader Integration Pass 02** integrated DNAI-012 and DNAI-013 artwork. DNAI-012's previously candidate-named upload was explicitly approved by the author and its repository path was normalised to `schemas-semantics-and-vocabularies-v01.png`, reusing the exact existing Git blob so the PNG binary is unchanged. DNAI-012 now has a selected-artwork link in its topic blueprint and a complete published reader page. DNAI-013's `bits-bytes-and-binary-v01.png` and companion teaching text are author-approved. DNAI-013 is now published; its topic blueprint, reader page, selected-artwork index, binary register and root README are reconciled.
 
-Current reader-page status: 18 published, 3 editorial placeholders/drafts and 2 blocked. The live `assets/` folder contains 31 PNGs.
+Current reader-page status: **19 published, 2 editorial placeholders (DNAI-016/017) and 2 blocked (DNAI-018/112)**; 23 reader-page files total. The live `assets/` folder contains 31 PNGs.
 
 Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork. If a file is explicitly named as a candidate, a later explicit author approval overrides that designation; normalise its path to the production naming convention without changing its binary. Known filename/content mismatches, corruption or technical defects remain exceptions. Do not ask for duplicate approval. Integrate approved uploads into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
 
@@ -236,3 +236,10 @@ Recommended next action: when the author authorises ARP-03, use the four canonic
 - Fixed reader navigation on DNAI-025, 028, 037 and 044: removed links to internal topic-blueprint files, added Part overview and canonical TOC links, named adjacent concepts as not-yet-published reader pages, and added concise Remember takeaways.
 - No artwork, concept sequence, page publication status or author approval was changed. No fresh pixel-level image inspection or print-resolution test was performed.
 - Full report: `pilot/PUBLISHED_READER_PAGE_COMPLETENESS_AUDIT_01.md`.
+
+
+## DNAI-013 publication — 29 December 2026
+
+The author approved the companion teaching text and instructed publication. DNAI-013 is now `page_status: published`, with `visual_status: author-approved`. The selected image is `assets/bits-bytes-and-binary-v01.png`. Its topic blueprint, reader page, selected-artwork table, binary asset register, root README, roadmap and this handoff are aligned. Current inventory: 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 reader-page files and 31 PNG assets.
+
+Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review is proceeding in separate passes; Pass 01 establishes the current publication/control baseline and does not imply the whole repository has already passed all editorial, technical or visual checks.
