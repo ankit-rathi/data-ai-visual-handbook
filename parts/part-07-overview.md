@@ -46,3 +46,8 @@ You should be able to explain the basic path from a sequence of tokens to a gene
 ## Where the journey goes next
 
 Part 8 moves from generative models and their operation to the applications and agents built around them. It examines how people interact with AI, how systems observe and act, use tools, plan tasks, maintain state and preserve appropriate control.
+
+
+## Editorial approval status
+
+Author-approved 29 December 2026 following explicit author acceptance of Whole-Book Readiness Pass 06. This approval covers the Part page text only; it does not authorise image generation or reader-page publication.
