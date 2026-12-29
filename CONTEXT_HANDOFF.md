@@ -357,3 +357,17 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - No artwork, visual brief, approval, selected asset or reader-page status changed; no image generated or released.
 - Audit limitation: no exhaustive automated term-frequency report, line-by-line proof, external fact/legal source audit, pixel-level inspection, print proof or reader study.
 - **Next:** Pass 16 — Source and Evidence Audit across all 132 concepts.
+
+
+## Whole-Book Readiness Pass 16 — Source and Evidence Audit (29 December 2026)
+
+**Pass 16 complete at source-readiness/evidence-risk classification level.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_16_SOURCE_AND_EVIDENCE_AUDIT_DNAI_001_132.md`. Coverage: canonical DNAI-001–132; live blueprint inventory, Project Bible/Architecture, prior SME audits and representative direct review across stable foundations, data systems, analytics/statistics, ML, GenAI, agents and trust topics.
+
+- Main gap: consistent claim-to-source traceability. Blueprints often use assumptions, caveats and limits responsibly, but this pass is **not** an exhaustive external fact-check or complete 132-topic bibliography. No claim is labelled independently externally verified solely because it appears in a blueprint or earlier audit.
+- Priority 1: legal, standards and high-stakes security/privacy/governance/fairness/safety/risk/compliance claims DNAI-123–132, plus identity/access and agent permissions.
+- Priority 2: fast-changing model/service/protocol/MCP, GenAI, RAG, agent capability, context, pricing, cost and benchmark claims DNAI-094–122; cloud/platform implementation claims.
+- Priority 3: quantitative/statistical/empirical claims DNAI-061–093.
+- Priority 4: stable technical definitions and implementation-specific protocol/format claims across remaining concepts.
+- Recommended lightweight evidence ledger: concept and exact claim; claim type; source/link; authority/source type; version/date/jurisdiction; evidence scope; editorial disposition; review date. Prefer primary standards/specifications, official regulator/docs, peer-reviewed research and established textbooks as appropriate. Put fuller evidence on companion pages or a controlled ledger rather than cluttering visuals.
+- No approved teaching content, examples, prerequisite fields, visual briefs, artwork, approval states, selected assets or reader-page status changed. No image generated or released.
+- **Next:** Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit across all 132 concepts. Compare brief-to-blueprint claims, labels, arrows, values, qualifications and omissions. No art generation/editing without separate author instruction.
