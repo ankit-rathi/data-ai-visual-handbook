@@ -89,7 +89,7 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 - Keep generated candidates outside `assets/` until author acceptance.
 - A topic's teaching-text/visual-brief approval or evaluation-pilot result does not release book-wide visual production.
 - Do not publish a concept reader page until the approved artwork exists. Keep placeholders visibly marked.
-- Use exact confirmed series labels. Do not invent Part 9's label.
+- Part membership is repository metadata only. Do not add Part/series labels to concept artwork; no Part 9 artwork label is required.
 - Resolve meaning-changing ambiguity in text before image generation.
 - Inspect actual images—not just prompts—at full resolution, normal intended page size and thumbnail, and beside neighbouring concepts.
 - Check arrow direction, polarity, axes, grouping, feedback, signal vs diagnostic context, values, units, spelling and diagram semantics.

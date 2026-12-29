@@ -57,7 +57,7 @@ Review each brief beside the previous and next concepts and against related conc
 
 ### Stage 3 — Establish the provisional shared visual identity
 
-Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy. Before the pilot, the confirmed invariants form a provisional baseline. Parameters explicitly listed for validation remain open and must not be presented as frozen.
+Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy. The brand-only identity has been author-approved and released as VISUAL-IDENTITY v1.1 with VISUAL-PROMPT v1.1. It is the current baseline, not a provisional recommendation. Reopen it only through documented change control when evidence justifies a new version.
 
 The frozen identity must make the following explicit:
 - Page format and safe margins.
@@ -74,7 +74,7 @@ The frozen identity must make the following explicit:
 
 Do not add decorative rules that do not improve clarity or coherence. Preserve the existing principles: simplicity without oversimplification, accuracy before style, no filler, flexible concept-led composition and no quotas for word count or visual elements.
 
-**Versioning:** do not declare a production identity/prompt release yet. Record the repository commit or working revision used for evaluation candidates. Assign explicit identity-guide and reusable-prompt versions only after the pilot findings have been incorporated and the author accepts the standard. A substantive global change creates a new version; a local correction to one concept does not automatically change the global identity.
+**Versioning:** VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 are the released versions. Record both in production metadata for every candidate; never render them on the artwork. A substantive global change requires a new identity version, matching prompt revision, impact review and author acceptance. A local concept correction does not automatically change the global identity.
 
 ### Stage 4 — Cross-book readiness audit
 
@@ -137,14 +137,9 @@ The six representative visual demands (simple foundation, comparison, mathematic
 
 The author explicitly accepted the brand-only identity decision on 29 December 2026. It is released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.1. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
-### Evaluation sequence
+### Historical evaluation sequence and current use
 
-1. Generate one selected candidate in **EVALUATION PILOT** mode using the provisional identity baseline. Do not use an existing approved asset as a reason to regenerate that topic.
-2. Inspect the candidate at full resolution, normal page size and thumbnail. Record issues and proposed identity refinements; do not unilaterally change the Project Bible.
-3. Generate the other two selected candidates under the same provisional identity and prompt revision.
-4. Compare all three candidates together and beside their previous/next concepts. Confirm that they look like one book without forcing the same composition.
-
-These are evaluation candidates, not production assets. Keep them outside `assets/` until the author has reviewed and accepted them. Use evaluation-only filenames; do not consume or reserve production asset version numbers.
+The provisional candidate sequence above records the earlier identity-assessment method; it is not a pending gate to repeat. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 are already released. Existing evaluation candidates remain unapproved and outside `assets/`; do not promote them without the author's review. Any future candidate must belong to an explicitly authorised batch and use the released versions. This release does not authorise unrestricted book-wide generation.
 
 Inspect each candidate at:
 - **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text, technical details and the semantic meaning of every important arrow, sign, direction, axis or relationship.
