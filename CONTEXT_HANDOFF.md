@@ -269,4 +269,18 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 
 - **Pass 03 — SME and Beginner-Teaching Audit, DNAI-001–026:** complete. Reviewed the first two Parts. Corrected DNAI-002 measurement wording, DNAI-018 prerequisite/context contradiction and DNAI-025 stale publication status. No concept sequence changes or artwork changes. Report: `pilot/HOLISTIC_REVIEW_PASS_03_SME_AUDIT_DNAI_001_026.md`.
 - **Prerequisite watchlist:** classify essential versus helpful context in DNAI-017, DNAI-019, DNAI-020, DNAI-021 and DNAI-026. Do not silently alter author-approved teaching content.
-- **Next:** Pass 04 — SME and Beginner-Teaching Audit, DNAI-027–057. Read the Pass 03 report and Roadmap first; preserve approvals and use the same concept-level quality gates.
+- **Next:** Whole-Book Readiness Pass 03 — Production Framework and Workflow Integrity. Read the Roadmap and [Pass 02 repository integrity report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md) first; keep historical reports as checkpoint evidence, preserve approvals and do not authorise image generation unless separately released.
+
+
+## Whole-Book Readiness Pass 02 — Repository Integrity and Status Reconciliation (29 December 2026)
+
+- **Pass 02:** complete as a repository structure, source-of-truth, status reconciliation, navigation model and usability review. Report: `pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md`.
+- Live tree baseline: `3174b9458a378ad13df9a8baa5a73adf3e9acd3c`; 261 tree entries, 215 Markdown files, 46 PNGs; tree response was not truncated.
+- Current status snapshot: 132 planned concepts; 112 topic blueprints; 20 concepts DNAI-113–132 remain un-authored; 23 reader pages (19 published, 2 editorial placeholders DNAI-016/017, 2 blocked DNAI-018/112); 31 PNGs reported in the live asset inventory; 14 Part overview/recap files (Parts 1–6 accepted, Part 7 drafts, Parts 8–9 planned).
+- Governing-source map reaffirmed: Knowledge Architecture = sequence/IDs/Part placement; Project Bible = enduring policy/identity; Roadmap = sole live status/next action; topic blueprint = concept teaching/visual brief; Visual Production Plan = image gates; assets/README = selected image register; parts/README = Part-page status; book-pages/README = publication-page inventory; pilot/ = historical evidence archive.
+- Recommendation: retain `pages/NNN_slug.md` for now. Numeric prefix is a mutable locator, not concept identity. No broad rename is justified without a demonstrated publishing/link benefit and a full inbound-reference migration plan.
+- Current governing docs reconcile DNAI-013 publication, DNAI-012 path normalisation, DNAI-025 publication status and confirmed Part-label corrections. Historical reports retain their dated counts/names/statuses.
+- Full remote review did not execute a local all-file automated Markdown link/anchor/image-path validation; report explicitly states this limit. A read-only validator/report is recommended as a later recurring tool, not a new dashboard.
+- No teaching content, concept sequence, artwork binary, approval or publication status was changed by Pass 02 itself. Image generation remains gated.
+
+
