@@ -35,7 +35,8 @@ The GitHub recursive tree was fetched after the publication updates. The respons
 | PNG files in `assets/` | 31 |
 
 Reader-page status, reconciled from the live repository:
-- **19 published:** DNAI-001–015 except DNAI-016/017, plus DNAI-025, DNAI-028, DNAI-037 and DNAI-044.
+- **19 published:** DNAI-001–015, plus DNAI-025, DNAI-028, DNAI-037 and DNAI-044.
+- **2 editorial placeholders:** DNAI-016 and DNAI-017.
 - **2 editorial placeholders:** DNAI-016 and DNAI-017.
 - **2 blocked:** DNAI-018 and DNAI-112.
 - Total: 23 reader-page files.
