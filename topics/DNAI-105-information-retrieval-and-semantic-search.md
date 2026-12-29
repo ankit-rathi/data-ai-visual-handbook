@@ -52,9 +52,9 @@ The goal is not simply to return something similar-looking; it is to retrieve in
 Explain indexing, query processing, candidate retrieval, ranking and filtering at a beginner level. Compare a case where exact keyword matching is best with one where semantic matching helps. Discuss source authority, freshness and relevance. Link DNAI-032, DNAI-051, DNAI-091, DNAI-106 and DNAI-107.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
