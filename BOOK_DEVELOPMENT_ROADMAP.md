@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026 (Holistic Review Pass 02 completed)  
+**Status:** Active editorial and production roadmap — updated 29 December 2026 (Holistic Review Pass 03 completed)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
@@ -309,3 +309,17 @@ No teaching prose, examples, visual briefs, concept IDs or approval states were 
 Part 9's series label remains intentionally unconfirmed in the Project Bible. Do not invent it. Full evidence, coverage and limitations: [Holistic Review Pass 02 — Knowledge Architecture and Learning Journey Revalidation](pilot/HOLISTIC_REVIEW_PASS_02_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md).
 
 **Next:** Holistic Review Pass 03 — detailed SME and beginner-teaching audit of DNAI-001–026, in controlled batches.
+
+
+## 20. Holistic Review Pass 03 — SME and Beginner-Teaching Audit, DNAI-001–026
+
+**Completed 29 December 2026.** Reviewed the topic blueprints for DNAI-001–026 across Parts 1 and 2. The sequence and concept responsibilities remain sound; no new concept, split, merge or renumbering is justified.
+
+Applied three evidence-backed corrections:
+- DNAI-002: changed “more precise” to “more specific” in the measurement explanation and clarified that measurement does not automatically make an observation accurate or precise.
+- DNAI-018: reconciled the statement that no formal prerequisite is required with the later “earlier ideas it relies on” wording. Programming language is context, not a prerequisite; operating-system process management is not required to understand algorithms.
+- DNAI-025: reconciled the topic blueprint's stale “production release pending” status with its selected author-approved image and published reader page.
+
+The audit also recorded prerequisite-classification watchpoints for DNAI-017, DNAI-019, DNAI-020, DNAI-021 and DNAI-026. These need essential-versus-helpful classification; no approved teaching content was silently rewritten for those watchpoints. No artwork was generated, edited or deleted. Full coverage, findings and limitations: [Holistic Review Pass 03 — DNAI-001–026](pilot/HOLISTIC_REVIEW_PASS_03_SME_AUDIT_DNAI_001_026.md).
+
+**Next:** Holistic Review Pass 04 — detailed SME and beginner-teaching audit of DNAI-027–057.
