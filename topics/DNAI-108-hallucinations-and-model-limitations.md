@@ -52,9 +52,9 @@ Clear prompts, retrieval, external tools, structured checks and human review can
 Explain the difference between plausible fabrication, unsupported claims and other model/application failures. Include examples of missing context, ambiguous requests and outdated or conflicting sources. Discuss proportionate verification and mitigation while keeping safety/governance depth for Part 9. Link DNAI-103, DNAI-107, DNAI-109, DNAI-127 and DNAI-130.
 
 ## 6. Review and approval
-- Teaching text: Draft for Pass 12 author review.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
 - Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
-- Visual brief: Draft; not approved for image generation.
+- Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
 - Author review date: Pending.
