@@ -8,46 +8,50 @@ A first-principles visual journey from data to modern AI.
 
 [**Open the complete learning map and Table of Contents**](KNOWLEDGE_ARCHITECTURE.md)
 
-The learning architecture is the single canonical sequence for all nine Parts and 132 candidate concepts. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
+The learning architecture is the single canonical sequence for all nine Parts and 132 candidate concepts. Permanent concept IDs use the book-wide `DNAI-NNN` format; Part/series labels remain separate. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
 
 Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md).
 
 ### Published reader pages
 
-1. [FND-01 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
-2. [FND-02 — Observation and Measurement](pages/002_observation-and-measurement.md)
-3. [FND-03 — Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
-4. [FND-04 — Data](pages/004_data.md)
-5. [FND-05 — Information](pages/005_information.md)
-6. [FND-06 — Context and Meaning](pages/006_context-and-meaning.md)
-7. [FND-07 — Knowledge](pages/007_knowledge.md)
-8. [FND-08 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
-9. [FND-18 — Algorithms](pages/018_algorithms.md)
-10. [FND-25 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-11. [FND-28 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-12. [FND-37 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-13. [FND-44 — Data Architecture](pages/044_data-architecture.md)
-14. [FND-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+1. [DNAI-001 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
+2. [DNAI-002 — Observation and Measurement](pages/002_observation-and-measurement.md)
+3. [DNAI-003 — Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
+4. [DNAI-004 — Data](pages/004_data.md)
+5. [DNAI-005 — Information](pages/005_information.md)
+6. [DNAI-006 — Context and Meaning](pages/006_context-and-meaning.md)
+7. [DNAI-007 — Knowledge](pages/007_knowledge.md)
+8. [DNAI-008 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
+9. [DNAI-018 — Algorithms](pages/018_algorithms.md)
+10. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+11. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+12. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+13. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
+14. [DNAI-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
 ### Editorial placeholders
 
 The following files reserve their positions in the reading sequence. They are not published pages; each still needs its approved visual and companion explanation.
 
-- [FND-09 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
-- [FND-10 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
-- [FND-11 — Metadata](pages/011_metadata.md)
-- [FND-12 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
-- [FND-13 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
-- [FND-14 — Computer Hardware](pages/014_computer-hardware.md)
-- [FND-15 — Memory and Storage](pages/015_memory-and-storage.md)
-- [FND-16 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
-- [FND-17 — Programming Languages](pages/017_programming-languages.md)
+- [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+- [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+- [DNAI-011 — Metadata](pages/011_metadata.md)
+- [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+- [DNAI-013 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+- [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
+- [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
+- [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
+- [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
 
 ## Current development
 
-As of 28 December 2026, Passes 1–11 are author-approved. Pass 12 (FND-103–110, with previously approved FND-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
+As of 28 December 2026, Passes 1–11 are author-approved. Pass 12 (DNAI-103–110, with previously approved DNAI-111 integrated) is drafted and awaiting author review. The Part 7 overview and recap are also drafts awaiting review; VCA-04 across Parts 1–7 is complete. See the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) for the authoritative status and next actions.
 
-Book-wide visual production has **not** been released. The targeted FND-54 and FND-64 image corrections, and the optional FND-44 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+
+## Identifier migration
+
+The book-wide identifier standard is `DNAI-NNN`. Topic blueprint filenames, in-file identifiers, reader-page identifiers, historical records and embedded image labels are being migrated in controlled stages. Existing image filenames are intentionally unchanged in this stage. See `pilot/IDENTIFIER_MIGRATION_01.md` for scope and remaining work.
 
 ## Project guide
 

@@ -95,15 +95,15 @@ Record each finding as **global**, **series-level**, **concept-level** or **prod
 Run a fresh representative pilot as a controlled set of evaluation candidates. It may overlap with ongoing editorial authoring, but each selected topic must independently pass its teaching-text, visual-brief and exact series-label review.
 
 The original Data/Information pilot, first-eight image revisions and already-published images remain useful historical examples. They do **not** constitute the fresh representative pilot of the consolidated visual identity and prompt. In particular:
-- FND-18 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its known series-label defect must remain visible in any comparison.
-- The file named for FND-112 was found in Pass 4 to depict FND-18 Algorithms; it is preserved but is not valid FND-112 artwork. The FND-112 reader page is publication-blocked until a correct v02 visual is reviewed; preserve the mismatched v01 file.
-- FND-25, FND-28 and FND-37 are also existing approved evaluation examples, not new evaluation candidates.
+- DNAI-018 Algorithms already has author-approved v01 artwork; it is not an ungenerated pilot candidate. Its known series-label defect must remain visible in any comparison.
+- The file named for DNAI-112 was found in Pass 4 to depict DNAI-018 Algorithms; it is preserved but is not valid DNAI-112 artwork. The DNAI-112 reader page is publication-blocked until a correct v02 visual is reviewed; preserve the mismatched v01 file.
+- DNAI-025, DNAI-028 and DNAI-037 are also existing approved evaluation examples, not new evaluation candidates.
 
 #### Separate author-selected five-topic evaluation set
 
-The author separately selected FND-44, FND-54, FND-64, FND-74 and FND-84 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md). As of 28 December 2026, FND-44, FND-54 and FND-64 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; FND-74 and FND-84 have not yet been generated.
+The author separately selected DNAI-044, DNAI-054, DNAI-064, DNAI-074 and DNAI-084 for evaluation-only image generation, with confirmed Part 4–6 labels. This five-topic selection is recorded in [the evaluation-pilot decision record](pilot/EVALUATION_PILOT_FND-44-54-64-74-84.md). As of 28 December 2026, DNAI-044, DNAI-054 and DNAI-064 v01 have been uploaded to `assets/` and are author-approved under the Project Bible's manual-upload convention; DNAI-074 and DNAI-084 have not yet been generated.
 
-The FND-54 and FND-64 v02 corrections, optional FND-44 refinement and shared-identity findings are recorded in [the Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all uploaded v01 artwork. This five-topic set is a separate evaluation batch: it does not by itself freeze the consolidated visual identity or release book-wide production.
+The DNAI-054 and DNAI-064 v02 corrections, optional DNAI-044 refinement and shared-identity findings are recorded in [the Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Preserve all uploaded v01 artwork. This five-topic set is a separate evaluation batch: it does not by itself freeze the consolidated visual identity or release book-wide production.
 
 #### Proposed three-topic evaluation set
 
@@ -111,11 +111,11 @@ The following set is recommended because all three topics have author-approved t
 
 | Candidate | Visual demand | Why it is useful |
 |---|---|---|
-| **FND-38 — Data Pipelines and Orchestration** | Process/system with dependencies and controlled failure or retry | Tests a clear operational flow without becoming a tool diagram |
-| **FND-19 — Data Structures** | Abstract/relational comparison | Tests whether an abstract concept can be made concrete without a catalogue or code tutorial |
-| **FND-111 — Deploying and Operating Generative AI Systems** | Generative-AI system lifecycle; Part 7 identity | Tests a system lifecycle and a different confirmed part-series label |
+| **DNAI-038 — Data Pipelines and Orchestration** | Process/system with dependencies and controlled failure or retry | Tests a clear operational flow without becoming a tool diagram |
+| **DNAI-019 — Data Structures** | Abstract/relational comparison | Tests whether an abstract concept can be made concrete without a catalogue or code tutorial |
+| **DNAI-111 — Deploying and Operating Generative AI Systems** | Generative-AI system lifecycle; Part 7 identity | Tests a system lifecycle and a different confirmed part-series label |
 
-This was a **proposed evaluation set**, not a production release. Readiness Pass 4 has since reviewed the existing FND-111 evaluation candidate from the Library and generated an FND-19 evaluation candidate. Neither is approved artwork or stored in `assets/`. FND-111 was reused rather than regenerated. FND-38 has not been generated; FND-37 was used as the approved process exemplar for the six-type identity assessment. A focused FND-38 dependency/failure-handling candidate may be considered later if the author or a subsequent audit finds it necessary.
+This was a **proposed evaluation set**, not a production release. Readiness Pass 4 has since reviewed the existing DNAI-111 evaluation candidate from the Library and generated an DNAI-019 evaluation candidate. Neither is approved artwork or stored in `assets/`. DNAI-111 was reused rather than regenerated. DNAI-038 has not been generated; DNAI-037 was used as the approved process exemplar for the six-type identity assessment. A focused DNAI-038 dependency/failure-handling candidate may be considered later if the author or a subsequent audit finds it necessary.
 
 #
 
@@ -123,13 +123,13 @@ This was a **proposed evaluation set**, not a production release. Readiness Pass
 
 The six representative visual demands (simple foundation, comparison, mathematics, system architecture, process and generative AI) have been assessed. Evidence and a provisional identity recommendation are recorded in [Readiness Pass 4](pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md).
 
-- FND-19 evaluation candidate: generated in Pass 4; remains unapproved and outside `assets/`.
-- FND-111 evaluation candidate: existing Library candidate re-opened and inspected; remains unapproved and was not regenerated.
-- FND-04, FND-37 and FND-44: existing approved exemplars used without alteration.
-- FND-64: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
-- FND-38: no image generated; FND-37 supplied the process exemplar for this identity comparison.
+- DNAI-019 evaluation candidate: generated in Pass 4; remains unapproved and outside `assets/`.
+- DNAI-111 evaluation candidate: existing Library candidate re-opened and inspected; remains unapproved and was not regenerated.
+- DNAI-004, DNAI-037 and DNAI-044: existing approved exemplars used without alteration.
+- DNAI-064: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
+- DNAI-038: no image generated; DNAI-037 supplied the process exemplar for this identity comparison.
 
-The author explicitly accepted the provisional identity recommendation on 29 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. The first controlled batch is Part 1 FND-09–12. This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The FND-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the provisional identity recommendation on 29 December 2026. It is now released as VISUAL-IDENTITY v1.0, with matching VISUAL-PROMPT v1.0. The first controlled batch is Part 1 DNAI-009–12. This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Evaluation sequence
 
@@ -151,14 +151,14 @@ Also verify the companion reader page and navigation remain complementary and in
 **Batch gate passes when:** every candidate in the named batch satisfies the Project Bible's quality gates, the batch demonstrates a coherent identity without repetitive composition, corrections are incorporated at the right scope, and the author explicitly accepts the images. This releases only the named batch.
 ### Stage 6 — Freeze and release the production standard
 
-The author accepted the representative identity recommendation on 29 December 2026. The identity and prompt have been versioned together. The first controlled batch is FND-09–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
+The author accepted the representative identity recommendation on 29 December 2026. The identity and prompt have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.
 - Record the author decision and the scope of the first production batch.
 - Keep the current version stable during that batch unless a material accuracy or usability defect requires a controlled stop.
 
-**No production scale-up beyond the named controlled batch before its review and author checkpoint.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including FND-18, FND-111 and FND-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
+**No production scale-up beyond the named controlled batch before its review and author checkpoint.** Evaluation-only candidates may be created under Stage 5 for review, but they are not publishable assets and do not bypass the book-wide release gate. Topic-level image authorisation recorded earlier (including DNAI-018, DNAI-111 and DNAI-112) remains valid as editorial approval of those briefs, but it does not bypass this book-wide release gate.
 
 ### Stage 7 — Controlled batch production
 
@@ -205,7 +205,7 @@ This production-method update does not:
 - Introduce rigid page layouts, fixed word counts, fixed annotation counts or visual-density quotas.
 - Authorise image generation before the production gates pass.
 
-Preserve all author-approved images and earlier versions. FND-54 v02 (operational signals versus lineage/dependency context) and FND-64 v02 (gradient versus descent direction) are required targeted corrections; FND-44 v02 remains optional. The current status of these items is recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). FND-74 and FND-84 from the earlier five-topic evaluation set have not yet been generated. These image tasks do not block editorial work or release book-wide production.
+Preserve all author-approved images and earlier versions. DNAI-054 v02 (operational signals versus lineage/dependency context) and DNAI-064 v02 (gradient versus descent direction) are required targeted corrections; DNAI-044 v02 remains optional. The current status of these items is recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). DNAI-074 and DNAI-084 from the earlier five-topic evaluation set have not yet been generated. These image tasks do not block editorial work or release book-wide production.
 
 ## Relationship to the other project documents
 

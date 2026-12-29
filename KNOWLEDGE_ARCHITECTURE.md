@@ -11,6 +11,10 @@ Teach Data and AI from first principles, in a natural learning order.
 
 A page explains the idea, why it matters, how it works, one useful example, and its important limits or connections. Do not repeat a lesson elsewhere. Mention earlier ideas when needed; do not teach them again.
 
+## Permanent concept identifiers
+
+Every concept has one permanent, book-wide identifier: `DNAI-NNN`, where `NNN` is its three-digit position in the canonical learning sequence (for example, `DNAI-001`, `DNAI-009`, `DNAI-112`). The identifier is independent of Part and remains stable if a concept is moved between Parts. Part/series labels are separate classifications, not part of the identifier. New concepts receive the next available three-digit identifier; existing identifiers are not renumbered merely because a concept moves. `FND` is not a book-wide prefix.
+
 ## The learning journey
 
 The book has nine parts. Read them in order. The four mathematical-foundation concepts sit inside Part 5 as a deliberate bridge from analytics to probability and machine learning. Each Part also has an opening overview and a closing recap; these are learning pages, not additional concepts. Their status is tracked in [the Part-page index](parts/README.md).
@@ -201,9 +205,9 @@ The later topics should apply these foundations rather than reteach them. **Vect
 | Model evaluation / Generative AI evaluation / Agent evaluation | Predictive model performance and calibration / generative output quality / end-to-end agent behaviour and recovery. |
 | AI agents (#113) / Observe–reason–act feedback loop (#114) | The complete agentic system / the recurring control-loop mental model within it. |
 | Data lineage and provenance (#52) / Provenance, auditability and reproducibility (#128) | The path and origin of data as it moves through data systems / the evidence needed to trace and reproduce a data or AI result, including relevant data, model, prompt, code, configuration and decision context. Keep operational data-flow lineage distinct from broader evidential traceability across AI and organisational decisions. |
-| Deploying and operating data systems (#43) / Deploying and operating generative AI systems (#111) | General production release, service operation, data-system health and recovery / AI-specific model and application serving, prompt/configuration versioning, output-quality signals, feedback and controlled AI-system change. FND-111 must not repeat general deployment and operations; explain the additional AI-specific lifecycle responsibilities. |
+| Deploying and operating data systems (#43) / Deploying and operating generative AI systems (#111) | General production release, service operation, data-system health and recovery / AI-specific model and application serving, prompt/configuration versioning, output-quality signals, feedback and controlled AI-system change. DNAI-111 must not repeat general deployment and operations; explain the additional AI-specific lifecycle responsibilities. |
 | Model deployment and monitoring (#93) / Deploying and operating generative AI systems (#111) | Production use and monitoring of predictive ML models / the operational lifecycle of generative AI systems, including generation-specific quality, prompt/configuration changes and inference behaviour. Connect the topics without teaching the same generic deployment lifecycle twice. |
-| Human-centred AI applications (#112) / AI agents and agentic systems (#113) | The person's goals, interaction, agency, accessibility, correction and calibrated trust / the system's ability to pursue tasks through reasoning, state and action. FND-112 is not an agent architecture lesson; FND-113 is not a generic user-experience lesson. |
+| Human-centred AI applications (#112) / AI agents and agentic systems (#113) | The person's goals, interaction, agency, accessibility, correction and calibrated trust / the system's ability to pursue tasks through reasoning, state and action. DNAI-112 is not an agent architecture lesson; DNAI-113 is not a generic user-experience lesson. |
 | Identity, authentication and authorisation (#26) / Permissions, sandboxes and human approval (#121) | General identity claims, verification and access decisions / agent-specific limits on tools, execution environments, capabilities and consequential actions requiring human approval. Do not repeat identity fundamentals in the agent-permission topic; make the move from identity to constrained action explicit. |
 | APIs and interfaces (#22) / Data contracts and interoperability (#50) | How software capabilities are exposed and invoked / the expectations and compatibility agreements governing data exchanged between producers and consumers. An API may carry data, but an API interface is not itself a data contract. |
 | Data architecture (#44) / Data Mesh (#47) and Data Fabric (#48) | The broad structure and design of data capabilities and flows / particular organisational and technical approaches to connecting, governing and delivering data. Do not present Mesh or Fabric as synonyms for all data architecture or as mutually exclusive universal replacements. |
@@ -249,7 +253,7 @@ The audit does **not** recommend standalone pages for data ethics or data-produc
 
 ### Pass 5 — Blueprint integration requirements
 
-At the time of the original Pass 5 coverage audit, detailed topic blueprints were available only through FND-17. The requirements below were recorded for later blueprint drafting; they are retained as historical integration guidance. The current blueprint inventory and approval status are maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) and the relevant topic files.
+At the time of the original Pass 5 coverage audit, detailed topic blueprints were available only through DNAI-017. The requirements below were recorded for later blueprint drafting; they are retained as historical integration guidance. The current blueprint inventory and approval status are maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) and the relevant topic files.
 
 | Future blueprint | Required integration from Pass 4 | Boundary to preserve |
 |---|---|---|
@@ -262,7 +266,7 @@ At the time of the original Pass 5 coverage audit, detailed topic blueprints wer
 | **Fairness and Bias** (#126) | Address who may be affected, how harms or unequal outcomes can arise, and why context and evaluation matter. | Distinguish societal/model fairness from statistical bias and confounding in Part 5. |
 | **AI Risk Assessment and Controls** (#131) | Include proportionate controls, ownership, residual risk, monitoring and reassessment as systems and context change. | Do not duplicate the full governance framework or regulatory survey. |
 
-The two additional concepts are **FND-111 — Deploying and Operating Generative AI Systems** and **FND-112 — Human-Centred AI Applications and Interaction**. Their teaching texts and visual briefs have since been author-approved through Pass 6. The Part 7 and Part 8 series labels are confirmed in the Project Bible. FND-112 also has author-approved artwork and a published reader page; FND-111 does not yet have an image or reader page.
+The two additional concepts are **DNAI-111 — Deploying and Operating Generative AI Systems** and **DNAI-112 — Human-Centred AI Applications and Interaction**. Their teaching texts and visual briefs have since been author-approved through Pass 6. The Part 7 and Part 8 series labels are confirmed in the Project Bible. DNAI-112 also has author-approved artwork and a published reader page; DNAI-111 does not yet have an image or reader page.
 
 The resulting architecture contains **132 candidate concepts**. This is a targeted completeness improvement, not a page-count target. It is a planning inventory, not a claim that all 132 blueprints or pages are complete.
 ## Learning depth and sequence

@@ -21,7 +21,7 @@ The shared identity defines recognisable book-wide invariants, not a fixed page 
 - **Paper:** warm off-white/cream with subtle, natural paper texture. Texture must never interfere with text, symbols or fine diagram lines.
 - **Linework:** dark charcoal/navy pencil and fineliner character; organic but controlled, with clear visual-weight hierarchy.
 - **Palette:** restrained pastel blue, green, warm yellow/orange and violet. Red is reserved for a genuine warning, contrast or negative branch when the concept calls for it. Colours have no universal fixed semantic meanings; do not force a colour legend.
-- **Header zone:** one small, consistently treated series-label capsule or band in the upper-left header zone. It carries the exact confirmed series label and exact zero-padded FND identifier. Do not invent or abbreviate labels.
+- **Header zone:** one small, consistently treated series-label capsule or band in the upper-left header zone. It carries the exact confirmed series label and exact zero-padded book-wide DNAI identifier. Do not invent or abbreviate labels.
 - **Title:** full exact concept title, largest text on the page, dark and clearly legible hand-lettering. No invented subtitle.
 - **Teaching visual:** one dominant concept-led visual or visual story with a natural reading path. It must teach the central mental model, not decorate the page.
 - **Annotations:** concise, legible labels placed close to the elements they explain. Use all-caps selectively for short technical labels, not whole sentences.
@@ -44,16 +44,18 @@ Composition, reading direction, diagram type, number of panels, callouts, exampl
 
 ### Confirmed series labels
 
+**Permanent concept identifier:** `DNAI-NNN` (for example, `DNAI-009`). This is book-wide and does not encode the Part. The series label identifies the current Part and remains a separate field. Use three digits for every concept, including concepts below 100. Never use `FND` as a book-wide prefix.
+
 | Part | Series label |
 |---|---|
-| Part 1 — Foundations | `FOUNDATIONS • FND-XX` |
-| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • FND-XX` |
-| Part 3 — Working with data | `WORKING WITH DATA • FND-XX` |
-| Part 4 — Organising data | `ORGANISING DATA • FND-XX` |
-| Part 5 — Learning from data | `LEARNING FROM DATA • FND-XX` |
-| Part 6 — Machine learning | `MACHINE LEARNING • FND-XX` |
-| Part 7 — Generative AI | `GENERATIVE AI • FND-XX` |
-| Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • FND-XX` |
+| Part 1 — Foundations | `FOUNDATIONS • DNAI-XXX` |
+| Part 2 — Understanding computers and software | `COMPUTERS & SOFTWARE • DNAI-XXX` |
+| Part 3 — Working with data | `WORKING WITH DATA • DNAI-XXX` |
+| Part 4 — Organising data | `ORGANISING DATA • DNAI-XXX` |
+| Part 5 — Learning from data | `LEARNING FROM DATA • DNAI-XXX` |
+| Part 6 — Machine learning | `MACHINE LEARNING • DNAI-XXX` |
+| Part 7 — Generative AI | `GENERATIVE AI • DNAI-XXX` |
+| Part 8 — Agents and AI Applications | `AGENTS & AI APPLICATIONS • DNAI-XXX` |
 
 Part 9's series label remains unconfirmed. Do not invent it; confirm centrally before approving its visual briefs or generating its images. Always use the exact topic ID after the separator.
 
@@ -167,7 +169,7 @@ The working digital format is one 16:9 landscape PNG per page.
 
 A manually uploaded PNG in `assets/` using the correct topic filename is treated as author-approved **when the visible content actually matches that topic**. Filename and upload convention do not override a demonstrable wrong-topic, corrupted or mismatched image. If an integrity check finds such a mismatch, preserve the original file unchanged for traceability, exclude it from the reader page, mark the affected page as publication-blocked, and record the correction needed. Do not delete or overwrite the mismatched file.
 
-Reader-facing Markdown pages use the architecture's three-digit position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the exact `FND-XX` identifier. Do not use an unnumbered `pages/[slug].md` path. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
+Reader-facing Markdown pages use the architecture's three-digit position followed by an underscore and a lowercase, hyphen-separated slug: `pages/NNN_slug.md`. Examples include `pages/018_algorithms.md` and `pages/112_human-centred-ai-applications-and-interaction.md`. The `topic_id` in front matter remains the exact `DNAI-XXX` identifier. Do not use an unnumbered `pages/[slug].md` path. Do not ask for separate approval or mark a correctly named manual upload as unauthorised. If an image is present there, update the topic status and related documentation to reflect approval. Keep drafts outside `assets/`. Use this filename pattern:
 `<topic-slug>-v01.png`
 
 Use lowercase words separated by hyphens, for example `data-v01.png` and `information-v01.png`. Increase the version only when a revised image is approved.
