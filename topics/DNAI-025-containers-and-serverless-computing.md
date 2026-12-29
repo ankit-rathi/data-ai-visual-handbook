@@ -6,8 +6,8 @@
 **Previous concept:** DNAI-024 — Cloud Computing  
 **Next concept:** DNAI-026 — Identity, Authentication and Authorisation  
 **Required visual header label:** `COMPUTERS & SOFTWARE • DNAI-025`  
-**Planned image:** `assets/containers-and-serverless-computing-v01.png`  
-**Status:** Teaching text and visual brief author-approved; `containers-and-serverless-computing-v01.png` uploaded and author-approved. Book-wide production release remains pending.
+**Selected image:** [`containers-and-serverless-computing-v01.png`](../assets/containers-and-serverless-computing-v01.png)  
+**Status:** Teaching text, visual brief and manually uploaded visual note author-approved; selected for the published reader page. The reader page is published.
 
 ## Purpose
 
