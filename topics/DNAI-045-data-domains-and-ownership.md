@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-045 — Data Domains and Ownership
 - **Part / position:** Part 4; second concept.
 - **Slug:** data-domains-and-ownership
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-045`.
 - **Prerequisites:** DNAI-003 Entities, Attributes and Relationships; DNAI-029 Data Modelling; DNAI-044 Data Architecture.
 - **Previous and next concepts:** DNAI-044 → DNAI-045 → DNAI-046 Data Products.
 
