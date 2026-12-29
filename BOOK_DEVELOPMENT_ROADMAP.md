@@ -461,3 +461,18 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - No approved blueprint text, prerequisite, visual brief, Part page, artwork, selected asset, approval or reader publication state changed. No image generated/edited/released.
 - **Limitations:** not line proof, external fact-check, source-ledger completion, legal/SME certification, binary visual QA, automated whole-repo link validation, print proof or beginner study.
 - **Next:** Pass 22 — High-Risk Claim Extraction and Primary-Source Evidence Ledger, starting with DNAI-123–132 and DNAI-094–122. Preserve author approval before content revision.
+
+
+## 28. Whole-Book Readiness Pass 23 — Remaining Claim Verification and Evidence Closure (DNAI-001–132, 30 December 2026)
+
+**Pass 23 complete as an evidence-readiness closure audit.** Report: [Whole-Book Readiness Pass 23 — Remaining Claim Verification and Evidence Closure](pilot/WHOLE_BOOK_READINESS_PASS_23_REMAINING_CLAIM_VERIFICATION_AND_EVIDENCE_CLOSURE.md).
+
+- Re-fetched the live tree, governing project standards, Roadmap/Handoff, Pass 21 decision register and selected concept blueprints. Live baseline before this report: 305 entries, not truncated, 132 topic blueprints.
+- Directly inspected representative foundational, computing/network, database, ETL/ELT, observability, causal/statistical, ML evaluation/split and trust/security blueprints; examples generally preserve definitions, boundaries, assumptions and non-guarantee language.
+- Consolidated claim-family evidence policy across DNAI-001–132: stable technical concepts; implementation/protocol/data-system claims; statistical/causal/empirical claims; fast-changing model/GenAI/agent/MCP/benchmark/cost claims; and legal/standards/trust claims.
+- Recorded primary-source anchors including NIST AI RMF 1.0 and GenAI Profile, official consolidated EU AI Act, India DPDP framework, ISO/IEC 42001, UNESCO/OECD guidance, OWASP LLM/agent security, MCP specifications, RFC 9110/1122, NIST container/storage guidance and CERT-In guidance. Scope, version, date, jurisdiction and binding-vs-advisory status must be checked per claim.
+- Established controlled evidence statuses: VERIFIED, SUPPORTED_WITH_SCOPE, NEEDS_QUALIFICATION, VERSION_SENSITIVE, SOURCE_MISSING, CONFLICT_OR_UNCLEAR, SME_OR_LEGAL_REVIEW and AUTHOR_DECISION_REQUIRED. A source mentioning a topic is not evidence that it supports an exact claim.
+- **Important reconciliation:** Pass 22 was planned but is not present as a committed report in the live tree. Pass 23 does not assume its extraction was completed or mark its intended claims verified.
+- **Evidence closure verdict:** source-readiness inventory and audit controls consolidated; exact claim-to-source verification of every blueprint and companion-page assertion remains open. This report is not a sentence-level fact-check, legal opinion, technical certification or publication-readiness sign-off.
+- No architecture, approved teaching text, examples, prerequisites, visual briefs, Part pages, artwork, selected assets, author approval or reader-page publication state changed. No image generated, edited or released.
+- **Next:** populate and review a claim-by-claim evidence ledger, prioritising DNAI-123–132 legal/trust claims, DNAI-094–122 fast-changing GenAI/agent/protocol claims, DNAI-061–093 quantitative/empirical claims, then stable technical claims. Obtain author approval for meaning-changing edits and qualified SME/legal review where needed.
