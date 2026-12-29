@@ -4,7 +4,7 @@
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; fifteenth concept.
 - **Prerequisites:** DNAI-059 Measurement, Metrics and KPIs; DNAI-067 Sampling; DNAI-069 Estimation and Uncertainty; DNAI-070 Hypothesis Testing; DNAI-071 Correlation, Regression and Causation.
 - **Previous and next:** DNAI-071 → DNAI-072 → DNAI-073 Bias and Confounding.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-072`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Process / comparative.
