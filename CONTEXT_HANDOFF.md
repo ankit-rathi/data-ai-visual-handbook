@@ -443,3 +443,18 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Known status retained: DNAI-018/112 wrong-topic v01 assets blocked; DNAI-054/064 targeted v02 visual fixes open; DNAI-044 v02 optional; DNAI-016/017 placeholders; 19 published reader pages unchanged.
 - **Next:** Pass 22 — High-Risk Claim Extraction and Primary-Source Evidence Ledger, beginning with legal/trust DNAI-123–132 and evolving GenAI/agent/protocol DNAI-094–122. Source records first; proposed teaching changes require author approval.
 
+
+
+## Latest completed repository update — Whole-Book Readiness Pass 23 (30 December 2026)
+
+**Pass 23 — Remaining Claim Verification and Evidence Closure DNAI-001–132** is complete as an evidence-readiness closure audit. Report: `pilot/WHOLE_BOOK_READINESS_PASS_23_REMAINING_CLAIM_VERIFICATION_AND_EVIDENCE_CLOSURE.md`.
+
+- Reconciled live tree, Project Bible, Knowledge Architecture, Roadmap, Pass 21 author decision register and selected blueprint files; current baseline before Pass 23 report was 305 entries, not truncated, with all 132 topic blueprints.
+- Directly checked representative concept files spanning foundations, algorithms/networking, databases, ETL/ELT, data observability, causal reasoning, train/validation/test, model evaluation/calibration and security/threat modelling. These show generally well-bounded concept teaching, but do not establish external verification of all 132 blueprints.
+- Consolidated claim families and primary-source anchors: NIST AI RMF 1.0 and GenAI Profile; official consolidated EU AI Act; India DPDP framework; ISO/IEC 42001; UNESCO/OECD guidance; OWASP LLM and agent security; MCP specs; RFC 9110/1122; NIST container/storage guidance; CERT-In security audit guidance.
+- Claim evidence status must be exact: VERIFIED, SUPPORTED_WITH_SCOPE, NEEDS_QUALIFICATION, VERSION_SENSITIVE, SOURCE_MISSING, CONFLICT_OR_UNCLEAR, SME_OR_LEGAL_REVIEW or AUTHOR_DECISION_REQUIRED. Topic-level source relevance alone is not verification.
+- Pass 22 is not present as a committed report in the live tree; Pass 23 does not imply its high-risk claim extraction was completed.
+- Evidence-readiness inventory and controls are consolidated; full claim-to-source matching across every blueprint and reader page remains an open manuscript gate. No legal opinion, external fact-check, technical certification or publication sign-off is implied.
+- No architecture, approved teaching, examples, prerequisites, visual briefs, Part pages, artwork, selected assets, approval or reader publication state changed. No image generated, edited or released.
+- **Next:** populate the claim-by-claim ledger, first DNAI-123–132 (legal/trust), DNAI-094–122 (fast-changing GenAI/agent/protocol), DNAI-061–093 (statistical/empirical), then stable technical claims; obtain author approval for meaning-changing edits and legal/SME review where warranted.
+
