@@ -37,10 +37,9 @@ The following 18 reader pages are published with author-approved artwork.
 
 ### Editorial placeholders
 
-The following three files reserve positions in the reading sequence and remain unpublished. DNAI-013 has author-approved artwork, but its companion-text blueprint still awaits author review. DNAI-016 and DNAI-017 do not yet have selected production artwork.
+The following two files reserve positions in the reading sequence and remain unpublished. DNAI-016 and DNAI-017 do not yet have selected production artwork.
 
 - [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
-- [DNAI-013 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
 - [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 - [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
 
