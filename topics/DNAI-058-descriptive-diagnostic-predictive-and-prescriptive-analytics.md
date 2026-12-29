@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; first concept.
 - **Slug:** descriptive-diagnostic-predictive-and-prescriptive-analytics
-- **Required visual header label:** Part 5 series label is not confirmed in `PROJECT_BIBLE.md`. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-058`.
 - **Prerequisites:** DNAI-005 Information; DNAI-006 Context and Meaning; DNAI-032 SQL and Queries; DNAI-043 Deploying and Operating Data Systems; DNAI-057 Data Stewardship and Governance.
 - **Previous and next:** DNAI-057 → DNAI-058 → DNAI-059 Measurement, Metrics and KPIs.
 
