@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 07 completed; Part 8 author review pending)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 08 completed; Part 9 author review pending)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -31,16 +31,21 @@ Standing rule: a correctly named topic PNG manually uploaded by the author after
 The integration relied on the author's confirmation that the newly uploaded visual notes had already undergone visual review; it did not independently reopen those PNGs at full resolution or perform print proofs. Publication report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review baseline: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
 
 
-## Latest Whole-Book Readiness checkpoint — Pass 07
+## Latest Whole-Book Readiness checkpoint — Pass 08
 
-The author explicitly accepted Pass 06 and authorised Pass 07. **Pass 07 — Part 8 Completion and Author-Review Checkpoint** is complete as draft authoring and integrated editorial review. Report: `pilot/WHOLE_BOOK_READINESS_PASS_07_PART_8_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.
+The author explicitly approved Pass 07 and directed continuation to Pass 08. **Pass 07 — Part 8 Completion and Author-Review Checkpoint** is now author-approved. DNAI-113–122 teaching text and visual briefs, plus the Part 8 overview/recap, are approved 29 December 2026. Report: pilot/WHOLE_BOOK_READINESS_PASS_07_PART_8_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md.
 
-- Created draft blueprints DNAI-113–122 and `parts/part-08-overview.md`, `parts/part-08-recap.md`; updated `parts/README.md`.
-- Sequence retained: agents/system → feedback loop → tool use → planning → state/context/memory → workflows → multi-agent systems → MCP/tool connections → permissions/sandboxes/human approval → agent evaluation/reliability/recovery.
-- All ten topic blueprints and both Part 8 pages remain **drafts pending explicit author review**. AI review is not author acceptance.
-- Review watchpoints: DNAI-112 vs agents; feedback loop vs planning/workflow; tool use vs MCP; application memory vs model context window; multi-agent trade-offs; meaningful/risk-proportionate approval and sandbox limitations; agent evaluation vs generative evaluation/operations.
-- DNAI-112's approved teaching text and visual brief remain approved. Its mismatched DNAI-018 v01 art is preserved and reader-page publication remains blocked pending correct artwork. No image generation, asset approval or reader publication occurred in Pass 07.
-- **Next:** author review and decisions for Pass 07. Only after approval or requested edits are reconciled should Pass 08 — Part 9 Completion and Author-Review Checkpoint begin.
+- Part 8 sequence and boundaries are accepted; no architecture change was made.
+- Approval does not release artwork generation or reader-page publication. DNAI-112's prior approval, wrong-topic DNAI-018 v01 preservation and blocked publication status remain unchanged.
+
+**Pass 08 — Part 9 Completion and Author-Review Checkpoint** is complete as draft authoring and integrated editorial review. Report: pilot/WHOLE_BOOK_READINESS_PASS_08_PART_9_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md.
+
+- Created draft blueprints DNAI-123–132 and parts/part-09-overview.md, parts/part-09-recap.md; updated the Part index, Roadmap and this handoff.
+- Sequence retained: security/threat modelling → privacy/consent/minimisation → governance → fairness/bias → transparency/interpretability/explainability → provenance/auditability/reproducibility → robustness/reliability/resilience → safety/misuse/oversight → risk assessment/controls → regulation/compliance.
+- DNAI-123–132 and both Part 9 pages remain **drafts pending explicit author review**. AI review is not author acceptance.
+- Watchpoints: security vs privacy; governance vs risk assessment vs controls vs compliance; fairness metrics and contextual judgement; explanation vs causality; traceability vs truth/reproducibility; reliability vs resilience; layered safety; uncertainty/residual risk; jurisdiction- and date-sensitive regulation.
+- Part 9's series label was not invented. Artwork identity remains exact brand + concept title only. No image generation, artwork approval or reader-page publication occurred.
+- **Next:** author review and decisions for Pass 08. After approval or edits are reconciled, begin Pass 09 — Whole-Book Integration and Editorial Completion Checkpoint.
 
 ## Current governing decisions — Whole-Book Readiness Pass 01
 
