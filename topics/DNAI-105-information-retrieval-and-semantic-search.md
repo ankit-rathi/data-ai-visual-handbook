@@ -52,12 +52,12 @@ The goal is not simply to return something similar-looking; it is to retrieve in
 Explain indexing, query processing, candidate retrieval, ranking and filtering at a beginner level. Compare a case where exact keyword matching is best with one where semantic matching helps. Discuss source authority, freshness and relevance. Link DNAI-032, DNAI-051, DNAI-091, DNAI-106 and DNAI-107.
 
 ## 6. Review and approval
-- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
-- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) following integrated Pass 06 and explicit author approval.
+- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 06 review and author approval complete.
 - Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 29 December 2026.
 
 ## 7. Production record
 Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • DNAI-105`. No image-generation authorisation is implied.
