@@ -6,8 +6,8 @@
 **Previous concept:** FND-17 — Programming Languages  
 **Next concept:** FND-19 — Data Structures  
 **Required visual header label:** `COMPUTERS & SOFTWARE • FND-18` (confirmed).  
-**Planned image:** `assets/algorithms-v01.png`  
-**Status:** Teaching text approved 27 December 2026. Visual brief approved 27 December 2026 after teaching approval. Image uploaded and treated as author-approved under the repository's manual-upload rule. The uploaded v01 image has a series-label defect: it displays `FOUNDATIONS • FND-18` instead of the confirmed `COMPUTERS & SOFTWARE • FND-18`. Preserve v01; correct the label in a future revision and retain this version.
+**Next valid image target:** `assets/algorithms-v02.png`  
+**Status:** Teaching text and visual brief remain author-approved (27 December 2026). ARP-01 image inspection established that `assets/algorithms-v01.png` actually depicts FND-112, not Algorithms; the FND-18 artwork is present under the opposite filename `assets/human-centred-ai-applications-and-interaction-v01.png`. Preserve both originals unchanged and treat neither filename as a valid selected FND-18 asset. FND-18 reader-page publication is blocked until correct FND-18 artwork is generated, independently reviewed and accepted.
 
 ## Purpose
 
@@ -136,6 +136,28 @@ Use a small loop/return arrow only if it makes repetition clear. The stopping co
 
 **Density intention:** One example and one continuous procedure. The visual should make the repeated comparison and stopping condition immediately understandable. Keep correctness and efficiency as brief supporting ideas for the companion page rather than adding separate panels.
 
+## ARP-02 technical correction brief — FND-18
+
+**Disposition:** The approved teaching text and visual brief remain valid. This is an asset-identity correction, not a conceptual redesign. The current FND-18 image is unavailable under a valid, correctly named asset; the two swapped v01 files are historical evidence only and must not be embedded or renamed.
+
+**Production target:** `assets/algorithms-v02.png` (candidate must remain outside `assets/` until review and author acceptance).
+
+**Non-negotiable teaching content:** Show one complete, finite procedure that transforms input into an intended output. Use the approved tallest-plant example: initialise the current tallest; compare each next plant; update only if it is taller; continue until no unchecked plants remain; report the remembered tallest. Make the two comparison outcomes and the stopping condition explicit.
+
+**Semantic and technical acceptance requirements:**
+- The procedure identifies the tallest plant; it does not sort the plants.
+- Input, ordered steps, conditional branch, repetition, output and stopping condition are all legible and logically connected.
+- The loop advances to the next unchecked plant after either branch; it must not skip or repeat a plant accidentally.
+- The result is the tallest among the checked set only after every plant has been checked.
+- An explicit procedure is not automatically correct unless its problem definition, assumptions and inputs are appropriate.
+- Do not conflate the algorithm with source code or a programming language.
+
+**Exact identity:** Title `Algorithms`; header `COMPUTERS & SOFTWARE • FND-18`; takeaway remains exactly: “An algorithm is a clear set of steps that turns input into a result—and knows when it is done.”
+
+**Must not add:** Code syntax, pseudocode, Big O, complexity graphs, named-algorithm catalogues, processor imagery or data-structure teaching. Correctness and efficiency remain supporting ideas, not additional visual panels.
+
+**Acceptance checks:** Correct topic identity and header; accurate plant comparison loop; visible yes/no outcomes; correct stopping point; exact output; clear beginner reading path; no FND-112 content; 16:9 landscape and legible at intended page size. FND-18 remains blocked until this replacement passes review and is accepted.
+
 ## Companion reader page
 
 The reader page should deepen the visual note with:
@@ -154,8 +176,8 @@ The image should carry the central procedure; the reader page should explain why
 - **Architecture and boundary review:** Approved; no architecture change required.
 - **Visual brief:** Approved 27 December 2026, after teaching-text approval.
 - **Part 2 series label:** Confirmed as `COMPUTERS & SOFTWARE • FND-18`.
-- **Image:** `assets/algorithms-v01.png` uploaded and treated as author-approved; series-label correction required in a future revision.
-- **Reader page:** Companion explanation updated to reflect the approved teaching text.
+- **Image:** No valid selected FND-18 image. The two swapped v01 files are preserved and unselected; `algorithms-v02.png` is the next valid target.
+- **Reader page:** Teaching content retained; publication blocked pending correct, accepted FND-18 artwork.
 - **Author approval date:** 27 December 2026.
 
 ## Review gates before image generation
@@ -175,8 +197,4 @@ The image should carry the central procedure; the reader page should explain why
 
 ## Image generation
 
-The teaching text and visual brief are approved, and the v01 image has been uploaded and author-approved. Preserve v01. Its series label is incorrect; any future revision must correct the label to `COMPUTERS & SOFTWARE • FND-18`. Do not generate another image unless the author requests that revision.
-
-- **Filename:** `algorithms-v01.png`
-- **Path:** `assets/algorithms-v01.png` (uploaded v01; preserve)
-- **Format:** PNG, landscape, exactly 16:9.
+Teaching text and visual brief remain approved. The file named `algorithms-v01.png` is not FND-18 artwork; preserve it unchanged as a mismatched FND-112 image. The file containing FND-18 artwork is also preserved under the FND-112 filename and must not be silently renamed or embedded. A new, correctly identified FND-18 candidate must use `algorithms-v02.png`, remain outside `assets/` until acceptance, and be PNG, landscape, exactly 16:9.
