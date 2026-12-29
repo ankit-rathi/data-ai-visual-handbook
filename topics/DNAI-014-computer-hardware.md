@@ -4,7 +4,7 @@
 **Position:** Concept 14  
 **Prerequisites:** DNAI-013 — Bits, Bytes and Binary  
 **Planned image:** `assets/computer-hardware-v01.png`  
-**Status:** Text blueprint ready for author review; image generation not authorised.
+**Status:** Teaching text and visual brief author-approved. The correctly named, manually uploaded v01 visual is author-approved for production and selected for the published reader page.
 
 ## Purpose
 
@@ -101,10 +101,11 @@ Hardware is the physical foundation of computing. Processing, memory, storage, i
 - [ ] The visual plan has one dominant idea and balanced density.
 - [ ] Author has approved the text and visual plan.
 
-## Image generation
+## Image and publication status
 
-Generate one image only after author approval.
+The author-uploaded `assets/computer-hardware-v01.png` is accepted as author-approved production artwork under the manual-upload convention. It is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Filename:** computer-hardware-v01.png
-- **Path:** `assets/computer-hardware-v01.png`
-- **Format:** PNG, landscape, exactly 16:9.
+- **Selected image:** `assets/computer-hardware-v01.png`
+- **Series label:** `COMPUTERS & SOFTWARE • DNAI-014`
+- **Reader page:** `pages/014_computer-hardware.md`
+- **Status:** Published with author-approved artwork.
