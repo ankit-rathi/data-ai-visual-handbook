@@ -52,12 +52,12 @@ RAG supplies information at use time. It does not normally change the model's le
 Explain preparation versus query-time processing, document chunking, retrieval/ranking, context construction and the generation step. Discuss why source freshness, permissions, relevance, conflicting passages and citation checking matter. Link DNAI-103, DNAI-105, DNAI-106, DNAI-108 and DNAI-111.
 
 ## 6. Review and approval
-- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
-- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) following integrated Pass 06 and explicit author approval.
+- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 06 review and author approval complete.
 - Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 29 December 2026.
 
 ## 7. Production record
 Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • DNAI-107`. No image-generation authorisation is implied.
