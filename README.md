@@ -14,7 +14,7 @@ Published reader pages combine an author-approved visual note with a supporting 
 
 ### Published reader pages
 
-The following 18 reader pages are published with author-approved artwork.
+The following 19 reader pages are published with author-approved artwork.
 
 1. [DNAI-001 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
 2. [DNAI-002 — Observation and Measurement](pages/002_observation-and-measurement.md)
@@ -28,18 +28,18 @@ The following 18 reader pages are published with author-approved artwork.
 10. [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
 11. [DNAI-011 — Metadata](pages/011_metadata.md)
 12. [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
-13. [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
-14. [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
-15. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-16. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-17. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-18. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
+13. [DNAI-013 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+14. [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
+15. [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
+16. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+17. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+18. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+19. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
 
 ### Editorial placeholders
 
 The following two files reserve positions in the reading sequence and remain unpublished. DNAI-016 and DNAI-017 do not yet have selected production artwork.
 
-- [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
 - [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
 - [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
 
