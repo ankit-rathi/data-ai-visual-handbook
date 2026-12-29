@@ -27,3 +27,8 @@ Part 7 introduced generative models and the systems that serve them. Part 8 asks
 You should be able to explain why an agent is more than a language model making a response; trace a feedback loop; distinguish tools, protocols, plans, workflows and persistent state; recognise the trade-offs of multiple agents; and identify controls and tests needed before an AI system is trusted to take consequential steps.
 
 Agents are not automatically autonomous, dependable or safe. Capability, authority and oversight are design choices. Part 9 follows by examining security, privacy, governance, fairness, safety and risk controls across data and AI systems.
+
+
+---
+
+**Editorial status:** Author-approved 29 December 2026 following explicit approval of Pass 07. This approval covers Part 8 teaching synthesis only; it does not release artwork generation or reader-page publication.
