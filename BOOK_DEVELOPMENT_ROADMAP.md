@@ -374,3 +374,17 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - Audit limitation: no exhaustive automated term-frequency/diff, full line-by-line proof, external source/legal audit, pixel inspection, print proof or user study.
 
 **Next:** Pass 16 — Source and Evidence Audit across all 132 concepts. Review technical claims, references, evolving practice and date/jurisdiction-specific claims; record verification needs without silently changing approved teaching content.
+
+
+## 22. Whole-Book Readiness Pass 16 — Source and Evidence Audit (DNAI-001–132, 29 December 2026)
+
+**Completed at source-readiness and evidence-risk classification level.** Report: [Whole-Book Readiness Pass 16 — Source and Evidence Audit, DNAI-001–132](pilot/WHOLE_BOOK_READINESS_PASS_16_SOURCE_AND_EVIDENCE_AUDIT_DNAI_001_132.md).
+
+- Covered the 132-concept range using live blueprints, governing standards, Passes 10–15, and representative direct reviews across foundational, data, statistical, ML, GenAI, agent and trust concepts.
+- Blueprints generally use useful assumptions, limitations and anti-guarantee wording; key gap is consistent claim-to-source traceability, not a finding that all content is wrong.
+- Priority source queues: (1) law/standards/high-stakes trust topics DNAI-123–132 and identity/privacy/security; (2) fast-changing GenAI/agent/protocol/model/cost claims DNAI-094–122; (3) quantitative/statistical/empirical claims DNAI-061–093; (4) stable technical definitions and protocol specifics across remaining concepts.
+- Recommended a lightweight evidence ledger recording concept/claim, claim type, source/link, source authority, version/date/jurisdiction, evidence scope, editorial disposition and review date. Prefer primary standards/specifications, official regulators/docs, peer-reviewed methods and established textbooks as appropriate; keep citations on reader pages or evidence records, not cluttered visuals.
+- **Scope boundary:** not a sentence-by-sentence external fact-check or complete claim-to-source bibliography. No claim marked independently externally verified solely from blueprint/prior audit presence. Specific legal/model/protocol/benchmark claims still need targeted primary-source verification.
+- No teaching text, examples, prerequisites, visual briefs, artwork, approval or publication states changed; no image generated or released.
+
+**Next:** Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit across all 132 concepts. Compare approved briefs with teaching blueprints for claims, labels, arrows, example values, qualifications and omissions; no image generation or editing.
