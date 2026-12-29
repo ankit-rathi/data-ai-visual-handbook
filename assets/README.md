@@ -39,7 +39,7 @@ The two files below were visually inspected as part of the 29 December 2026 asse
 
 ## Approved evaluation artwork not yet selected for published pages
 
-The following manually uploaded v01 files are author-approved under the Project Bible convention. FND-44 now has a published companion page; FND-54 and FND-64 reader-page publication is deferred until their targeted v02 corrections are complete. All v01 files remain preserved.
+The following manually uploaded v01 files are author-approved under the Project Bible convention. FND-54 and FND-64 reader-page publication is deferred until their targeted v02 corrections are complete. FND-44 is listed above because its companion page is published. All v01 files remain preserved.
 
 | Topic | Approved image | Follow-up |
 |---|---|---|
