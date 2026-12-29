@@ -52,12 +52,12 @@ Clear prompts, retrieval, external tools, structured checks and human review can
 Explain the difference between plausible fabrication, unsupported claims and other model/application failures. Include examples of missing context, ambiguous requests and outdated or conflicting sources. Discuss proportionate verification and mitigation while keeping safety/governance depth for Part 9. Link DNAI-103, DNAI-107, DNAI-109, DNAI-127 and DNAI-130.
 
 ## 6. Review and approval
-- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) for Pass 12 author review.
-- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 12 review pending.
+- Teaching text: Author-approved (29 December 2026; author accepted Pass 06) following integrated Pass 06 and explicit author approval.
+- Architecture and boundary review: Reviewed against the canonical sequence; integrated Pass 06 review and author approval complete.
 - Visual brief: Author-approved (29 December 2026; author accepted Pass 06); not approved for image generation.
 - Image: Not generated.
 - Reader page: Not created.
-- Author review date: Pending.
+- Author review date: 29 December 2026.
 
 ## 7. Production record
 Editorial draft only. The Part 7 label is confirmed centrally as `GENERATIVE AI • DNAI-108`. No image-generation authorisation is implied.
