@@ -402,3 +402,17 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - No teaching text, examples, prerequisites, visual briefs, artwork, selected assets, approval states or reader-page publication statuses changed. No image generated, edited, selected or released.
 - **Scope limit:** no full-resolution inspection/OCR/pixel comparison of the 31 PNGs; no existing image has been certified as matching its brief. No exhaustive external fact-check, source-ledger completion, print proof or beginner user study.
 - **Next:** Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit across all 132 concepts. Map required relationship types, arrow direction/polarity, hierarchy, feedback, uncertainty, role boundaries and schematic caveats to image QA checks. No image generation/editing without separate author instruction.
+
+
+## 24. Whole-Book Readiness Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit (DNAI-001–132, 29 December 2026)
+
+**Pass 18 complete.** Report: [Whole-Book Readiness Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit, DNAI-001–132](pilot/WHOLE_BOOK_READINESS_PASS_18_VISUAL_GRAMMAR_LABEL_ARROW_AND_DIAGRAM_SEMANTICS_AUDIT_DNAI_001_132.md).
+
+- Established a controlled grammar for sequence, data flow, causality, feedback, request/response, containment, hierarchy, comparison, branching, role boundaries, time, uncertainty, data splits, evidence/diagnostic relationships, schematic projection and analogy.
+- Recorded concept-family expected grammar and semantic QA checks across all 132 topics, plus named high-risk checks for arrows, signs, labels, values, boundaries and qualifications.
+- Critical watchpoints include DNAI-064/083 gradient vs negative-gradient; DNAI-069/070 interval and p-value interpretation; DNAI-071–073 causality/sampling/assignment/confounding; DNAI-035–037 ETL/ELT, batch/stream and CDC; DNAI-054 operational signals vs lineage context; DNAI-077/081/086 prediction-time and held-out boundaries; DNAI-087/092/093 shift, calibration, performance and service health; DNAI-097 causal mask; DNAI-104 decoding vs learned parameters; DNAI-105–109 retrieval/RAG/evaluation limits; DNAI-102/117 context/state/memory; DNAI-115/120/121 tool/protocol/permission/approval; DNAI-123–132 trust/risk/legal scope.
+- Added a 15-point image-candidate QA checklist spanning exact identity, grammar, arrow polarity, labels/values/units, caveats, adjacent-concept boundaries, page-size and thumbnail legibility, sequence coherence, companion-page complementarity and truthful approval/version state.
+- Finding: no universal visual template is appropriate; controlled semantic conventions plus concept-led composition are recommended. Critical arrow/sign/label errors are factual defects and block acceptance.
+- No approved teaching text, examples, prerequisites, visual briefs, artwork, selected assets, author-approval state or reader-page publication status changed. No image generated, edited, selected or released.
+- **Scope limit:** no pixel/OCR/rendered-page inspection of the 31 PNGs; this defines expected grammar and QA, but certifies no existing image. No external fact-check, source ledger, print proof or user study.
+- **Next:** Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit. Inventory PNGs and related register/topic/page references; classify actual inspection readiness and known defects. Preserve versions and approval gates.
