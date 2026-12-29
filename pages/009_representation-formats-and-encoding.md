@@ -2,7 +2,8 @@
 topic_id: DNAI-009
 title: "Representation, Formats and Encoding"
 page_status: editorial-placeholder
-visual_status: pending
+visual_status: author-approved-evaluation-only
+image: ../assets/representation-formats-and-encoding-v01.png
 blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 ---
 
@@ -10,7 +11,9 @@ blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-<small>Editorial placeholder — not yet a published reader page.</small>
+> **Evaluation visual — not yet selected for publication.** The uploaded v01 visual is retained for isolated evaluation. This page remains an editorial placeholder until the author confirms that the visual and companion page are ready for publication.
+
+![DNAI-009 — Representation, Formats and Encoding — evaluation visual](../assets/representation-formats-and-encoding-v01.png)
 
 
 ---

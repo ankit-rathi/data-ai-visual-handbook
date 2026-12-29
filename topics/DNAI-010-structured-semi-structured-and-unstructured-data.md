@@ -3,7 +3,7 @@
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 10  
 **Planned image:** `assets/structured-semi-structured-and-unstructured-data-v01.png`  
-**Status:** Teaching text and visual brief author-approved following Pass 2; eligible for isolated visual evaluation. Book-wide image production remains gated.
+**Status:** Teaching text and visual brief author-approved following Pass 2. The v01 visual candidate has been uploaded and is author-approved under the manual-upload convention; it is available for isolated evaluation but is not selected for publication. Book-wide image production remains gated.
 
 ## Purpose
 
@@ -112,8 +112,7 @@ Structured, semi-structured and unstructured data differ mainly in how explicitl
 
 ## Image generation
 
-Generate one image only after author approval.
+The v01 candidate has been uploaded to `assets/` and is author-approved for isolated evaluation. Preserve it unchanged. Do not treat its presence as release for book-wide production or publication; selection for the reader page requires the author's explicit decision after visual review.
 
-- **Filename:** structured-semi-structured-and-unstructured-data-v01.png
-- **Path:** `assets/structured-semi-structured-and-unstructured-data-v01.png`
+- **Uploaded candidate:** `assets/structured-semi-structured-and-unstructured-data-v01.png`
 - **Format:** PNG, landscape, exactly 16:9.
