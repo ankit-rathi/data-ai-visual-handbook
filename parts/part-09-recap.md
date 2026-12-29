@@ -36,4 +36,4 @@ These practices reduce risk but do not prove zero harm or universal correctness.
 
 The earlier Parts explain how observations become data, how systems process it, how organisations manage it, how analysis and models learn, and how AI applications act. This final Part asks how all of those capabilities can be used responsibly—with protection, accountability, evidence, care and appropriate limits.
 
-**Status:** Pass 08 draft; pending author review.
+**Status:** Author-approved 29 December 2026 following Pass 08.
