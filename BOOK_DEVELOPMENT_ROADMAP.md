@@ -416,3 +416,18 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - No approved teaching text, examples, prerequisites, visual briefs, artwork, selected assets, author-approval state or reader-page publication status changed. No image generated, edited, selected or released.
 - **Scope limit:** no pixel/OCR/rendered-page inspection of the 31 PNGs; this defines expected grammar and QA, but certifies no existing image. No external fact-check, source ledger, print proof or user study.
 - **Next:** Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit. Inventory PNGs and related register/topic/page references; classify actual inspection readiness and known defects. Preserve versions and approval gates.
+
+
+## 25. Whole-Book Readiness Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit (29 December 2026)
+
+**Pass 19 complete.** Report: [Whole-Book Readiness Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit](pilot/WHOLE_BOOK_READINESS_PASS_19_EXISTING_ARTWORK_ASSET_REGISTER_AND_VISUAL_QA_READINESS_AUDIT.md).
+
+- Reconciled the live recursive tree, `assets/README.md` binary/selected-artwork register, 23 reader-page files, page image embeds, prior Integration Pass 04, Manual Asset Approval Pass 03, visual RCA/rework register and Passes 17–18.
+- Current tree at audit baseline: 302 entries, not truncated. Assets: 31 PNGs = 30 concept-related versioned files + 1 separate cover exploration. Artwork filename/register coverage represents 23 concept IDs, not all publication-ready.
+- Reader pages: 23 total = 19 published, 2 editorial placeholders DNAI-016/017, 2 blocked DNAI-018/112. The 19 selected-image register entries agree with the exact image version embedded on each published page.
+- DNAI-018 `algorithms-v01.png` depicts DNAI-112; DNAI-112 `human-centred-ai-applications-and-interaction-v01.png` depicts DNAI-018. Both historical files remain preserved, explicitly unselected and blocked. Correct v02 artwork required; do not rename or repurpose wrong binaries.
+- DNAI-054/064 v01 files remain approved and preserved, but targeted v02 corrections remain required before reader-page publication. DNAI-044 v01 is approved/published; optional v02 refinement remains optional.
+- Earlier approved versions are retained and clearly marked; the cover is separate from concept artwork. File presence, approval, selection, embed and publication are kept as separate states.
+- No asset, binary, filename, version, register, page, approval or publication status changed. No image generated, edited, selected, released or newly certified.
+- **Limitations:** 31 PNGs inventoried by tree path and register; no fresh binary pixel/OCR/full-resolution/page-size/thumbnail/sequence review. Selected image paths were fetched and checked on all 19 published pages; no exhaustive repo-wide link scanner, print proof or user study.
+- **Next:** Pass 20 — Whole-Book Final Editorial Integration, Terminology, Evidence and Beginner-Readiness Closeout. Combine Passes 10–19 into one actionable editorial/visual QA queue and reconcile indexes; do not claim print/image-level sign-off absent actual proof review.
