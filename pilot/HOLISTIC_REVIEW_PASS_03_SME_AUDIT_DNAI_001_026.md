@@ -103,7 +103,8 @@ This creates useful continuity without requiring one example to be forced onto e
 
 ## 7. Status and preservation controls
 
-- DNAI-001–015: published reader pages and selected author-approved artwork, except DNAI-016/017 which remain editorial placeholders without selected production artwork.
+- DNAI-001–015: published reader pages with selected author-approved artwork.
+- DNAI-016/017: editorial placeholders without selected production artwork.
 - DNAI-018: teaching text and visual brief remain approved, but publication is blocked because the two preserved v01 image files contain swapped topic content. Do not rename, overwrite, delete or embed either original.
 - DNAI-019–024 and DNAI-026: approved teaching/visual briefs remain at their recorded evaluation-pilot or pre-production status; do not infer production release or image approval.
 - DNAI-025: selected author-approved image and published reader page; metadata reconciled in this pass.
