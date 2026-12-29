@@ -7,7 +7,7 @@
 **Next concept:** DNAI-132  
 **Planned image:** `assets/ai-risk-assessment-and-controls-v01.png`  
 **Required visual header label:** exact concept title + FROM DATA TO DECISIONS (no Part/series label; Part 9 series label remains unconfirmed)  
-**Status:** Teaching text and visual brief draft; not author-approved. No image generated.
+**Status:** Teaching text and visual brief author-approved 29 December 2026. No image generated.
 
 ## Purpose
 
@@ -71,12 +71,12 @@ Risk scores are estimates, not objective certainty; low probability may still ma
 
 ## Review and approval
 
-- Teaching text: Draft
-- Architecture and boundary review: Pass 08 editorial checkpoint; author review pending
-- Visual brief: Draft
+- Teaching text: Author-approved 29 December 2026
+- Architecture and boundary review: Pass 08 and author-approved 29 December 2026
+- Visual brief: Author-approved 29 December 2026
 - Image: Not generated
 - Reader page: Not created
-- Author review date: Pending
+- Author review date: 29 December 2026
 
 ## Files
 
