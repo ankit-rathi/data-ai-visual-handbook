@@ -37,9 +37,11 @@ CDC can help keep another system's copy or derived view up to date, trigger down
 
 An application can emit business events directly into a stream. A separate CDC process can capture database changes and publish change events into that same or another stream. Consumers then process the events for their own purposes.
 
-**Streaming is the ongoing handling of events; CDC is one possible source of those events.** They are related, not synonyms. Batch and streaming approaches can also coexist in one data environment.
+**Remember:** Streaming handles an ongoing flow of events; CDC captures changes in a source database and makes them available as events. They are related, not synonyms. Batch and streaming approaches can also coexist in one data environment.
 
 
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-036 — Batch Processing](../topics/DNAI-036-batch-processing.md) | [Next concept: DNAI-038 — Data Pipelines and Orchestration](../topics/DNAI-038-data-pipelines-and-orchestration.md)
+[Part 3 overview](../parts/part-03-overview.md) | [Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+
+Previous concept: DNAI-036 — Batch Processing (reader page not yet published) · Next concept: DNAI-038 — Data Pipelines and Orchestration (reader page not yet published)

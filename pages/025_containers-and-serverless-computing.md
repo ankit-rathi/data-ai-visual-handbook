@@ -37,6 +37,10 @@ They can coexist. A managed platform may run containerised workloads while takin
 Neither approach guarantees security, portability, lower cost or unlimited scaling. Each introduces its own constraints and responsibilities.
 
 
+**Remember:** Containers package an application with its dependencies; serverless platforms manage much of the execution infrastructure. The two approaches can coexist.
+
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-024 — Cloud Computing](../topics/DNAI-024-cloud-computing.md) | [Next concept: DNAI-026 — Identity, Authentication and Authorisation](../topics/DNAI-026-identity-authentication-and-authorisation.md)
+[Part 2 overview](../parts/part-02-overview.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+
+Previous concept: DNAI-024 — Cloud Computing (reader page not yet published) · Next concept: DNAI-026 — Identity, Authentication and Authorisation (reader page not yet published)

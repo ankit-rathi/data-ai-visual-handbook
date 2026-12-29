@@ -49,6 +49,10 @@ A diagram alone does not make a system coherent. The people responsible must und
 
 The next concept moves from this system-wide view to the business domains that create and use data, and the responsibilities they hold.
 
+**Remember:** Data architecture connects organisational needs to data capabilities, flows, consumers and shared controls through deliberate design decisions.
+
 ---
 
-[Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-043 — Deploying and Operating Data Systems](../topics/DNAI-043-deploying-and-operating-data-systems.md) | [Next concept: DNAI-045 — Data Domains and Ownership](../topics/DNAI-045-data-domains-and-ownership.md)
+[Part 4 overview](../parts/part-04-overview.md) | [Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+
+Previous concept: DNAI-043 — Deploying and Operating Data Systems (reader page not yet published) · Next concept: DNAI-045 — Data Domains and Ownership (reader page not yet published)

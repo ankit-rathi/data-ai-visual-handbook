@@ -42,6 +42,10 @@ Database systems also use files and other storage mechanisms underneath. Files a
 The next concepts build on this foundation: data modelling explains how to represent the information a system needs; relational and non-relational database topics explore different ways of organising it; SQL and queries explain how to request data.
 
 
+**Remember:** A database is the organised collection of data; a DBMS is the software that manages it.
+
 ---
 
-[Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-027 — Files and Object Storage](../topics/DNAI-027-files-and-object-storage.md) | [Next concept: DNAI-029 — Data Modelling](../topics/DNAI-029-data-modelling.md)
+[Part 3 overview](../parts/part-03-overview.md) | [Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
+
+Previous concept: DNAI-027 — Files and Object Storage (reader page not yet published) · Next concept: DNAI-029 — Data Modelling (reader page not yet published)

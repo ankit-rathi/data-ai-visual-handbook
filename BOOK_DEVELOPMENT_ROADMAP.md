@@ -261,3 +261,8 @@ Asset Readiness Passes are a separate sequence from editorial Passes 1–15. The
 | **ARP-06 — Independent Asset Release Audit** | Independently verify release criteria and publication integrity. | Pending |
 
 ARP-02 does not release image generation. Preserve all existing v01 files. DNAI-018 and DNAI-112 remain blocked until correctly identified artwork is accepted; DNAI-054 and DNAI-064 remain deferred until their specified v02 revisions are accepted. See the ARP-02 record and topic blueprints for exact semantic acceptance criteria.
+
+
+## 15. Published reader-page completeness audit
+
+**Completed 29 December 2026.** All 12 pages currently marked published were checked against their topic blueprints, selected versions in `assets/README.md`, live asset paths, companion-text coverage and reader navigation. All 12 page images match the latest selected versions recorded in the register; no newer uploaded version is present for these concepts. Companion text covers each blueprint's central teaching responsibility and boundaries. The word-count range is intentionally variable by concept complexity; do not force a uniform length. Corrected reader navigation on DNAI-025, DNAI-028, DNAI-037 and DNAI-044 so it no longer links to internal topic blueprints; added Part overview/TOC navigation, explicit not-yet-published adjacent-page labels and concise Remember takeaways. No artwork binaries, approval states or teaching content were changed. Full record: [Published Reader-Page Completeness and Cross-Reference Audit 01](pilot/PUBLISHED_READER_PAGE_COMPLETENESS_AUDIT_01.md).

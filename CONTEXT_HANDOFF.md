@@ -217,3 +217,13 @@ Recommended next action: when the author authorises ARP-03, use the four canonic
 **GitHub status:** the baseline was verified on remote `main`. Do not claim this migration is committed until the transformed files have been committed and the resulting commit SHA and remote tree are independently verified. If this handoff is read before that push, complete the GitHub write/commit step first; do not replace the repository from the ZIP or overwrite a newer remote head.
 
 **Next artwork stage:** when the full asset binaries are available for visual inspection, update only the visible concept-ID labels to the corresponding `DNAI-NNN` values, retaining Part labels, illustration, composition, wording, aspect ratio, resolution, approval history and version traceability. Do not silently repair the DNAI-018 / DNAI-112 content swap during label-only work; handle it under the separate asset correction process.
+
+
+## Published reader-page completeness audit 01 — 29 December 2026
+
+- All 12 published pages (DNAI-001–008, 025, 028, 037 and 044) were reconciled against their topic blueprint, selected image in `assets/README.md`, image path and live asset inventory.
+- Every published page uses the latest selected image version currently recorded in the repository. Older versions remain preserved and unselected.
+- Textual coverage was checked against each blueprint's central teaching responsibility, examples, distinctions and limits. DNAI-001–008 are concise (about 210–264 words); DNAI-025/028/037/044 are longer (about 309–495 words) because their concepts carry more technical relationships. This is intentional; do not force a fixed word count.
+- Fixed reader navigation on DNAI-025, 028, 037 and 044: removed links to internal topic-blueprint files, added Part overview and canonical TOC links, named adjacent concepts as not-yet-published reader pages, and added concise Remember takeaways.
+- No artwork, concept sequence, page publication status or author approval was changed. No fresh pixel-level image inspection or print-resolution test was performed.
+- Full report: `pilot/PUBLISHED_READER_PAGE_COMPLETENESS_AUDIT_01.md`.
