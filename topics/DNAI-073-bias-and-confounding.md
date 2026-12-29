@@ -4,7 +4,7 @@
 - **Part / position:** Part 5 — Learning from Data and Making Decisions; sixteenth concept.
 - **Prerequisites:** DNAI-067 Sampling; DNAI-069 Estimation and Uncertainty; DNAI-071 Correlation, Regression and Causation; DNAI-072 Experiments and A/B Testing.
 - **Previous and next:** DNAI-072 → DNAI-073 → DNAI-074 Forecasting and Time Series.
-- **Required visual header label:** Part 5 series label remains unconfirmed. Do not invent a label or generate an image.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-073`.
 
 ## 2. Teaching responsibility
 - **Teaching shape:** Explanatory / comparative.
