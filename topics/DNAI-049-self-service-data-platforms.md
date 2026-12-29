@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-049 — Self-Service Data Platforms
 - **Part / position:** Part 4; sixth concept.
 - **Slug:** self-service-data-platforms
-- **Required visual header label:** Pending Part 4 series-label confirmation.
+- **Required visual header label:** `ORGANISING DATA • DNAI-049`.
 - **Prerequisites:** DNAI-020 Software, Applications and Services; DNAI-024 Cloud Computing; DNAI-038 Data Pipelines and Orchestration; DNAI-044 Data Architecture.
 - **Previous and next concepts:** DNAI-048 → DNAI-049 → DNAI-050 Data Contracts and Interoperability.
 
