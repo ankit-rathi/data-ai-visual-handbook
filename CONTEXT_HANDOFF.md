@@ -77,8 +77,8 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 ## 5. Current architecture and inventory
 
 - 132 planned concepts across nine Parts.
-- 112 topic blueprints exist: FND-01–112.
-- 20 blueprints remain: FND-113–132.
+- 112 topic blueprints exist: DNAI-001–112.
+- 20 blueprints remain: DNAI-113–132.
 - At the Pass 0 inventory checkpoint: 23 reader Markdown files (14 published and 9 placeholders), 14 Part overview/recap pages (Parts 1–6 approved; Part 7 drafts), 24 PNG files, 5 templates and 35 historical pilot records. Counts can change; verify the live tree before quoting them.
 - Current approved Part overview/recap coverage: Parts 1–6. Part 7 overview/recap drafts await author review; Parts 8–9 remain.
 - Reader-page and artwork status is partial. Never imply all 132 visual notes or pages exist.
@@ -89,32 +89,32 @@ Do not create another dashboard, parallel architecture, duplicate status registe
 Historical editorial authoring passes and Readiness Programme passes are different numbering systems. Do not rename or invalidate historical records.
 
 - Historical Passes 1–11 are recorded as author-approved.
-- Historical Pass 12 drafted FND-103–110, preserved previously approved FND-111, prepared Part 7 overview/recap drafts and completed VCA-04. At the last recorded state FND-103–110 and Part 7 synthesis drafts awaited author review. Check current files and Roadmap before changing their statuses.
-- FND-111 and FND-112 have approved teaching text and visual briefs; FND-112's named v01 image file was found to display FND-18 Algorithms artwork. Preserve it, exclude it from FND-112 publication, and use v02 for the next valid FND-112 image.
-- Part 6 FND-76–93 and its overview/recap were author-approved after integrated review; key clarifications included gradient vs parameter update, dimensionality reduction not always unsupervised, and validation vs final test.
-- Part 7 FND-94–102 was approved after integrated review; attention causal restrictions, transformer wording and absence of a universal LLM size threshold were clarified.
-- Part 1 FND-01–08 has approved visual artwork; preserve all versions. FND-09–12 teaching text/visual briefs were approved and eligible for isolated visual evaluation, not book-wide production.
-- Part 2 FND-13–26, Part 3 FND-27–43, Part 4 FND-44–57, Part 5 FND-58–75 and Part 6 FND-76–93 have historical approvals as recorded in the Roadmap and individual files.
-- Existing approved assets include FND-18, FND-25, FND-28, FND-37, FND-44 v01, FND-54 v01 and FND-64 v01, among others. FND-112's named v01 asset is a wrong-topic image and is not valid FND-112 artwork; preserve it and use v02 for the next valid FND-112 image. The live assets register and Pass 4 record are authoritative; never infer the complete list from this snapshot.
+- Historical Pass 12 drafted DNAI-103–110, preserved previously approved DNAI-111, prepared Part 7 overview/recap drafts and completed VCA-04. At the last recorded state DNAI-103–110 and Part 7 synthesis drafts awaited author review. Check current files and Roadmap before changing their statuses.
+- DNAI-111 and DNAI-112 have approved teaching text and visual briefs; DNAI-112's named v01 image file was found to display DNAI-018 Algorithms artwork. Preserve it, exclude it from DNAI-112 publication, and use v02 for the next valid DNAI-112 image.
+- Part 6 DNAI-076–93 and its overview/recap were author-approved after integrated review; key clarifications included gradient vs parameter update, dimensionality reduction not always unsupervised, and validation vs final test.
+- Part 7 DNAI-094–102 was approved after integrated review; attention causal restrictions, transformer wording and absence of a universal LLM size threshold were clarified.
+- Part 1 DNAI-001–08 has approved visual artwork; preserve all versions. DNAI-009–12 teaching text/visual briefs were approved and eligible for isolated visual evaluation, not book-wide production.
+- Part 2 DNAI-013–26, Part 3 DNAI-027–43, Part 4 DNAI-044–57, Part 5 DNAI-058–75 and Part 6 DNAI-076–93 have historical approvals as recorded in the Roadmap and individual files.
+- Existing approved assets include DNAI-018, DNAI-025, DNAI-028, DNAI-037, DNAI-044 v01, DNAI-054 v01 and DNAI-064 v01, among others. DNAI-112's named v01 asset is a wrong-topic image and is not valid DNAI-112 artwork; preserve it and use v02 for the next valid DNAI-112 image. The live assets register and Pass 4 record are authoritative; never infer the complete list from this snapshot.
 
 ## 7. Visual-note RCA and required rework
 
-A prior review of FND-44, FND-54 and FND-64 found:
-- FND-44: generally sound; optional subtle feedback path only if it genuinely improves clarity.
-- FND-54: operational signals (freshness, volume, schema, distribution) must be distinguished from lineage/dependency context used for diagnosis and impact analysis; anomaly is not automatically a defect; alert is not root cause.
-- FND-64: gradient direction and descent direction must not be confused. The gradient points toward steepest local increase; minimisation follows the opposite direction (negative gradient).
+A prior review of DNAI-044, DNAI-054 and DNAI-064 found:
+- DNAI-044: generally sound; optional subtle feedback path only if it genuinely improves clarity.
+- DNAI-054: operational signals (freshness, volume, schema, distribution) must be distinguished from lineage/dependency context used for diagnosis and impact analysis; anomaly is not automatically a defect; alert is not root cause.
+- DNAI-064: gradient direction and descent direction must not be confused. The gradient points toward steepest local increase; minimisation follows the opposite direction (negative gradient).
 
-Required revisions: FND-54 v02 and FND-64 v02. FND-44 v02 optional. Preserve v01 images. See `pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md`.
+Required revisions: DNAI-054 v02 and DNAI-064 v02. DNAI-044 v02 optional. Preserve v01 images. See `pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md`.
 
-The evaluation set FND-44/54/64/74/84 was separate from book-wide release. FND-44/54/64 v01 exist and are author-approved; FND-74/84 were not yet generated at the recorded checkpoint. Recheck live status.
+The evaluation set DNAI-044/54/64/74/84 was separate from book-wide release. DNAI-044/54/64 v01 exist and are author-approved; DNAI-074/84 were not yet generated at the recorded checkpoint. Recheck live status.
 
 ## 8. Readiness Programme status
 
 - **Pass 0 — Repository and Production Baseline:** complete. Record: `pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md`. Corrected stale teaching-blueprint inventory from 104 to 112; added recurring repository-quality checks.
 - **Pass 1 — Editorial Architecture Audit:** complete. Record: `pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md`. Nine-Part/132-concept architecture retained; two architecture-document clarifications made.
 - **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of all 112 existing blueprint files. Record: `pilot/READINESS_PASS_2_TEACHING_QUALITY_AUDIT.md`. It reviewed each file's identity, position, prerequisites, purpose, central teaching responsibility and available boundary/visual-intent sections. It is **not** a final line-by-line copy-edit, fact-check of every sentence/example/equation, external source audit or new author approval. Existing approvals remain unchanged.
-- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for FND-01–112. Record: `pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md`. It contains the concept-by-concept standalone visual teaching job and companion-text depth register, cross-book storytelling findings, carry-forward artwork issues, scope limits and repository audit. It does not inspect 112 rendered images, audit every published companion page line by line, grant new approvals or release image production.
-- **Pass 4 — Visual Identity and Production Pilot:** complete as an evidence-based six-type assessment. Record: `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`. Six representative types were assessed using existing approved exemplars and evaluation-only candidates. A provisional identity recommendation is documented; it is not frozen or versioned until explicit author acceptance. FND-19 candidate remains unapproved; the existing FND-111 Library candidate was re-opened, not regenerated. FND-112's named asset was found to contain FND-18 Algorithms artwork; it is preserved but excluded from the FND-112 page, which is publication-blocked until a correct visual is supplied.
+- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for DNAI-001–112. Record: `pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md`. It contains the concept-by-concept standalone visual teaching job and companion-text depth register, cross-book storytelling findings, carry-forward artwork issues, scope limits and repository audit. It does not inspect 112 rendered images, audit every published companion page line by line, grant new approvals or release image production.
+- **Pass 4 — Visual Identity and Production Pilot:** complete as an evidence-based six-type assessment. Record: `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`. Six representative types were assessed using existing approved exemplars and evaluation-only candidates. A provisional identity recommendation is documented; it is not frozen or versioned until explicit author acceptance. DNAI-019 candidate remains unapproved; the existing DNAI-111 Library candidate was re-opened, not regenerated. DNAI-112's named asset was found to contain DNAI-018 Algorithms artwork; it is preserved but excluded from the DNAI-112 page, which is publication-blocked until a correct visual is supplied.
 - **Passes 5–7 — Controlled visual production by Part groups:** planned, small batches (initially 4–6), inspect every actual candidate and obtain author approval.
 - **Pass 8 — Companion-text alignment:** planned.
 - **Pass 9 — Cross-concept visual consistency:** planned.
@@ -129,12 +129,12 @@ Every readiness pass includes a recurring repository audit: findability, single 
 ## 9. Pass 2 findings to carry forward
 
 1. Prerequisite lists must distinguish essential knowledge from helpful context; do not overstate dependencies.
-2. Specifically review whether FND-76's broad prerequisite list is all essential and whether FND-75 genuinely needs FND-64 optimisation.
-3. FND-105 semantic retrieval must not imply that semantic search always requires vector search.
-4. Check mathematical sufficiency in FND-61–64 against probability/statistics and later ML use; teach the minimum needed accurately.
+2. Specifically review whether DNAI-076's broad prerequisite list is all essential and whether DNAI-075 genuinely needs DNAI-064 optimisation.
+3. DNAI-105 semantic retrieval must not imply that semantic search always requires vector search.
+4. Check mathematical sufficiency in DNAI-061–64 against probability/statistics and later ML use; teach the minimum needed accurately.
 5. Preserve distinctions among data representation vs organisation; metadata vs schema/semantics/vocabulary; ingestion vs transformation vs ETL/ELT; batch vs streaming/CDC; quality vs observability; lineage vs provenance; Data Mesh vs Data Fabric; statistics vs causal inference; model evaluation vs generative/agent evaluation; model context vs application state; tool use vs MCP; agents vs workflows/orchestration.
-6. FND-80's reinforcement-learning agent is not synonymous with a tool-using agentic application in Part 8.
-7. FND-46 Data Products must remain consumer-centred: useful outcome, ownership, quality expectations, access, documentation and support—not merely a dataset or pipeline.
+6. DNAI-080's reinforcement-learning agent is not synonymous with a tool-using agentic application in Part 8.
+7. DNAI-046 Data Products must remain consumer-centred: useful outcome, ownership, quality expectations, access, documentation and support—not merely a dataset or pipeline.
 8. Time-sensitive topics (Data Mesh/Fabric, MCP, agent frameworks, model adaptation and operations) need durable framing and dated/qualified examples where appropriate.
 9. Part 4 and Part 5 topic headers have a repository inconsistency: some files still say the series label is pending/unconfirmed although the Roadmap records later confirmation and other topic files use the label. Reconcile exact labels from `PROJECT_BIBLE.md` before visual production. Do not invent labels.
 10. Do not mass-convert older blueprints to a newer template merely for cosmetic uniformity. Add missing teaching information only when needed.
@@ -155,13 +155,13 @@ At the start of the next account/session:
 2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
 3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
 4. Read the Pass 0, Pass 1, Pass 2, Pass 3 and Pass 4 records before continuing.
-5. Use the author-accepted VISUAL-IDENTITY v1.0 and matching VISUAL-PROMPT v1.0. Continue Pass 5 with candidate generation/review for FND-09–12 while proceeding with non-image work in parallel. Do not place candidates in `assets/` until they pass review and the author accepts them. Do not restart Pass 0–4.
-6. Preserve existing approvals and earlier versions. The FND-112 asset mismatch and required FND-54/FND-64 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
+5. Use the author-accepted VISUAL-IDENTITY v1.0 and matching VISUAL-PROMPT v1.0. Continue Pass 5 with candidate generation/review for DNAI-009–12 while proceeding with non-image work in parallel. Do not place candidates in `assets/` until they pass review and the author accepts them. Do not restart Pass 0–4.
+6. Preserve existing approvals and earlier versions. The DNAI-112 asset mismatch and required DNAI-054/DNAI-064 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
 7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
 
 Suggested continuation instruction for a new account:
 
-> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. First verify the current main branch and read the completed Readiness Pass 0–4 records. Do not restart or redesign the project. Obtain the author's explicit decision on the provisional visual identity recommendation in Pass 4. Only after acceptance, update/version PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md together, then begin controlled visual production. Preserve all existing approved artwork and versions, including the FND-112 wrong-topic file (do not delete or overwrite it); keep the FND-112 page publication-blocked until a correct visual is reviewed. Keep FND-54 and FND-64 v02 revisions open. Commit directly to main and include the recurring repository usability/structure audit.
+> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. First verify the current main branch and read the completed Readiness Pass 0–4 records. Do not restart or redesign the project. Obtain the author's explicit decision on the provisional visual identity recommendation in Pass 4. Only after acceptance, update/version PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md together, then begin controlled visual production. Preserve all existing approved artwork and versions, including the DNAI-112 wrong-topic file (do not delete or overwrite it); keep the DNAI-112 page publication-blocked until a correct visual is reviewed. Keep DNAI-054 and DNAI-064 v02 revisions open. Commit directly to main and include the recurring repository usability/structure audit.
 
 ## 12. Core quality question
 
@@ -174,13 +174,13 @@ If the answer is no, fix the teaching design before scaling image production.
 
 ### Asset Readiness Programme (ARP)
 
-Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **ARP-01 — Asset and Publication Integrity is complete (29 December 2026)**. It corrected the assets/README.md mapping for the two swapped FND-18/FND-112 files, blocked the FND-18 page and removed its wrong-topic image embed, confirmed FND-112 remains blocked, and preserved both originals. No artwork was generated, edited, renamed or deleted. Full crosswalk, page inventory, scope and limitations: pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md. Next: ARP-02 technical correction briefs; do not start artwork work until separately directed.
+Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **ARP-01 — Asset and Publication Integrity is complete (29 December 2026)**. It corrected the assets/README.md mapping for the two swapped DNAI-018/DNAI-112 files, blocked the DNAI-018 page and removed its wrong-topic image embed, confirmed DNAI-112 remains blocked, and preserved both originals. No artwork was generated, edited, renamed or deleted. Full crosswalk, page inventory, scope and limitations: pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md. Next: ARP-02 technical correction briefs; do not start artwork work until separately directed.
 
 
 ## 13. Asset Readiness Pass continuation (29 December 2026)
 
-- **ARP-01 — Asset and Publication Integrity:** complete. See `pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md`. Both swapped FND-18/FND-112 v01 images remain unchanged and unselected; both reader pages are blocked.
-- **ARP-02 — Technical Correction Briefs:** complete. See `pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md` and the ARP-02 sections in the four canonical topic blueprints. FND-18 and FND-112 require correctly identified new artwork; FND-54 and FND-64 require semantic v02 corrections (signals vs diagnostic context; gradient vs negative-gradient descent).
+- **ARP-01 — Asset and Publication Integrity:** complete. See `pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md`. Both swapped DNAI-018/DNAI-112 v01 images remain unchanged and unselected; both reader pages are blocked.
+- **ARP-02 — Technical Correction Briefs:** complete. See `pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md` and the ARP-02 sections in the four canonical topic blueprints. DNAI-018 and DNAI-112 require correctly identified new artwork; DNAI-054 and DNAI-064 require semantic v02 corrections (signals vs diagnostic context; gradient vs negative-gradient descent).
 - **ARP-03 — Controlled Candidate Generation and Review:** not started; requires explicit author instruction. The four correction briefs are ready to use. Generate candidates separately or in a tightly controlled batch; keep them outside `assets/`; inspect at full resolution, intended page size and thumbnail; compare relevant neighbours; do not integrate until author acceptance.
 - **No artwork was touched in ARP-02.** Do not infer that image generation or production release has been authorised by completion of the text briefs.
 

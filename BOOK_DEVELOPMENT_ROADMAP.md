@@ -59,12 +59,12 @@ If the image service/account is unavailable or rate-limited, record the deferred
 
 ## 3. Current repository state
 
-- Part 1 has 12 topic blueprints. FND-01–12 now have author-approved teaching text and visual briefs. FND-01–08 have selected approved images; FND-09–12 are eligible for isolated visual evaluation, not book-wide production.
-- Part 2 teaching texts and visual briefs FND-13–26 have completed editorial approval. FND-25 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
-- Part 3 teaching texts and visual briefs FND-27–43 have completed integrated editorial approval. FND-28 and FND-37 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
-- Part 4A FND-44–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 FND-51–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 FND-58–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 FND-68–75 and Part 5 overview/recap are author-approved. Passes 9–10 (FND-76–93) and the Part 6 overview/recap were author-approved after integrated review on 28 December 2026; see [the Part 6 integrated review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 11 (FND-94–102) is author-approved after integrated review on 28 December 2026; see [the Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 12 has drafted FND-103–110 for author review, preserved the approved FND-111 blueprint, prepared the Part 7 overview/recap as drafts, and completed VCA-04. FND-113–122 and FND-123–132 remain to be authored.
-- FND-111 and FND-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
-- Part 8 remaining blueprints FND-113–122 and Part 9 FND-123–132 remain to be authored.
+- Part 1 has 12 topic blueprints. DNAI-001–12 now have author-approved teaching text and visual briefs. DNAI-001–08 have selected approved images; DNAI-009–12 are eligible for isolated visual evaluation, not book-wide production.
+- Part 2 teaching texts and visual briefs DNAI-013–26 have completed editorial approval. DNAI-025 has approved artwork and a reader page. Part 2 overview/recap drafts are now author-approved following Pass 3 acceptance.
+- Part 3 teaching texts and visual briefs DNAI-027–43 have completed integrated editorial approval. DNAI-028 and DNAI-037 have approved artwork and reader pages. Part 3 overview/recap drafts were accepted by the author following Pass 4.
+- Part 4A DNAI-044–50 teaching blueprints and visual briefs were accepted by the author before Pass 6. Pass 6 DNAI-051–57 and Part 4 overview/recap are author-approved; visual production for selected evaluation topics is now eligible under the author-confirmed Part 4 label; book-wide production remains gated. Pass 7 DNAI-058–67 are author-approved for teaching text and visual direction; Part 5 series label is author-confirmed. Pass 8 DNAI-068–75 and Part 5 overview/recap are author-approved. Passes 9–10 (DNAI-076–93) and the Part 6 overview/recap were author-approved after integrated review on 28 December 2026; see [the Part 6 integrated review](pilot/PART_6_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 11 (DNAI-094–102) is author-approved after integrated review on 28 December 2026; see [the Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md). Pass 12 has drafted DNAI-103–110 for author review, preserved the approved DNAI-111 blueprint, prepared the Part 7 overview/recap as drafts, and completed VCA-04. DNAI-113–122 and DNAI-123–132 remain to be authored.
+- DNAI-111 and DNAI-112 already have approved teaching text and visual briefs; preserve their approvals and integrate them at their canonical positions.
+- Part 8 remaining blueprints DNAI-113–122 and Part 9 DNAI-123–132 remain to be authored.
 - The canonical architecture contains 132 concepts. The count is not a claim that all 132 blueprints or reader pages exist.
 - Existing approved images and earlier versions must be preserved. Do not regenerate approved images to fill a pilot sample.
 
@@ -76,26 +76,26 @@ The World-Class Book Readiness Programme begins with Pass 0 (repository and prod
 | Pass | Scope | Main deliverable | Current state |
 |---|---|---|---|
 | **1 — Part-page framework** | Templates, index and Part 1 drafts | Overview/recap standard and Part 1 drafts | Complete |
-| **2 — Part 1 completion** | FND-01–12 | Review FND-09–12; finalise Part 1 overview/recap | Complete — author accepted |
-| **3 — Part 2 reader synthesis** | FND-13–26 | Part 2 overview and recap, with sequence/hand-off check | Complete — author accepted |
-| **4 — Part 3 reader synthesis** | FND-27–43 | Part 3 overview and recap, with sequence/hand-off check | Complete — author accepted |
-| **5 — Part 4A** | FND-44–50 | Topic blueprints, boundaries, examples and visual briefs | Complete — author accepted; see [Pass 5 record](pilot/PASS_5_PART_4A_BLUEPRINTS.md) |
-| **6 — Part 4B and closure** | FND-51–57 | Topic blueprints; Part 4 coherence review, overview and recap | Complete — author-approved; Part 4 label subsequently confirmed; selected evaluation-only generation is limited to FND-44/FND-54 — see [Pass 6 record](pilot/PASS_6_PART_4B_COMPLETION.md) and [VCA-02](pilot/VISION_COHERENCE_AUDIT_02.md) |
-| **7 — Part 5A** | FND-58–67 | Topic blueprints and visual briefs | Complete — author-approved for editorial content and visual direction; Part 5 series label confirmed — see [Pass 7 record](pilot/PASS_7_PART_5A_COMPLETION.md) |
-| **8 — Part 5B and closure** | FND-68–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Complete — author-approved; Part 5 series label confirmed — see [Pass 8 record](pilot/PASS_8_PART_5B_COMPLETION.md) |
-| **9 — Part 6A** | FND-76–84 | Topic blueprints and visual briefs | Complete — author-approved after integrated Part 6 review — see [Pass 9 record](pilot/PASS_9_PART_6A_COMPLETION.md) |
-| **10 — Part 6B and closure** | FND-85–93 | Topic blueprints; ML lifecycle review, overview and recap | Complete — author-approved after integrated Part 6 review — see [Pass 10 record](pilot/PASS_10_PART_6B_COMPLETION.md) |
-| **11 — Part 7A** | FND-94–102 | Topic blueprints and visual briefs | Complete — author-approved after integrated review on 28 Dec 2026; see [Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md) |
-| **12 — Part 7B and closure** | FND-103–111 | FND-103–110 blueprints; preserve approved FND-111; Part 7 overview/recap | Drafts prepared 28 Dec 2026 — author review pending; VCA-04 complete |
-| **13 — Part 8 completion** | FND-112–122 | Preserve/integrate approved FND-112; author FND-113–122; overview and recap | Pending |
-| **14 — Part 9 completion** | FND-123–132 | Topic blueprints; trust/governance coherence review, overview and recap | Pending |
+| **2 — Part 1 completion** | DNAI-001–12 | Review DNAI-009–12; finalise Part 1 overview/recap | Complete — author accepted |
+| **3 — Part 2 reader synthesis** | DNAI-013–26 | Part 2 overview and recap, with sequence/hand-off check | Complete — author accepted |
+| **4 — Part 3 reader synthesis** | DNAI-027–43 | Part 3 overview and recap, with sequence/hand-off check | Complete — author accepted |
+| **5 — Part 4A** | DNAI-044–50 | Topic blueprints, boundaries, examples and visual briefs | Complete — author accepted; see [Pass 5 record](pilot/PASS_5_PART_4A_BLUEPRINTS.md) |
+| **6 — Part 4B and closure** | DNAI-051–57 | Topic blueprints; Part 4 coherence review, overview and recap | Complete — author-approved; Part 4 label subsequently confirmed; selected evaluation-only generation is limited to DNAI-044/DNAI-054 — see [Pass 6 record](pilot/PASS_6_PART_4B_COMPLETION.md) and [VCA-02](pilot/VISION_COHERENCE_AUDIT_02.md) |
+| **7 — Part 5A** | DNAI-058–67 | Topic blueprints and visual briefs | Complete — author-approved for editorial content and visual direction; Part 5 series label confirmed — see [Pass 7 record](pilot/PASS_7_PART_5A_COMPLETION.md) |
+| **8 — Part 5B and closure** | DNAI-068–75 | Topic blueprints; statistical/decision hand-off review, overview and recap | Complete — author-approved; Part 5 series label confirmed — see [Pass 8 record](pilot/PASS_8_PART_5B_COMPLETION.md) |
+| **9 — Part 6A** | DNAI-076–84 | Topic blueprints and visual briefs | Complete — author-approved after integrated Part 6 review — see [Pass 9 record](pilot/PASS_9_PART_6A_COMPLETION.md) |
+| **10 — Part 6B and closure** | DNAI-085–93 | Topic blueprints; ML lifecycle review, overview and recap | Complete — author-approved after integrated Part 6 review — see [Pass 10 record](pilot/PASS_10_PART_6B_COMPLETION.md) |
+| **11 — Part 7A** | DNAI-094–102 | Topic blueprints and visual briefs | Complete — author-approved after integrated review on 28 Dec 2026; see [Pass 11 integrated review](pilot/PASS_11_INTEGRATED_REVIEW_AND_APPROVAL_01.md) |
+| **12 — Part 7B and closure** | DNAI-103–111 | DNAI-103–110 blueprints; preserve approved DNAI-111; Part 7 overview/recap | Drafts prepared 28 Dec 2026 — author review pending; VCA-04 complete |
+| **13 — Part 8 completion** | DNAI-112–122 | Preserve/integrate approved DNAI-112; author DNAI-113–122; overview and recap | Pending |
+| **14 — Part 9 completion** | DNAI-123–132 | Topic blueprints; trust/governance coherence review, overview and recap | Pending |
 | **15 — Book-wide integration** | All nine Parts and all 132 concepts | Full learning-journey audit, all 18 Part pages, editorial and visual-readiness review | Pending |
 
 **Numbering note:** the repository contains completed Part 2 and Part 3 completion records labelled Pass 7 and Pass 8 from the earlier sequential authoring work. Those records remain valid historical decisions. The roadmap above is now a forward-looking work plan; its pass numbers identify the remaining sequence and are not intended to rename those historical records.
 
 ## 5. Visual-system validation cadence
 
-The proposed representative topics were FND-19, FND-38 and FND-111. Pass 4 generated an FND-19 evaluation candidate and re-opened the existing FND-111 Library candidate; neither is approved artwork. FND-38 remains ungenerated. The six-type identity assessment used FND-37 as its approved process exemplar. See `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`; no scaled production release was granted.
+The proposed representative topics were DNAI-019, DNAI-038 and DNAI-111. Pass 4 generated an DNAI-019 evaluation candidate and re-opened the existing DNAI-111 Library candidate; neither is approved artwork. DNAI-038 remains ungenerated. The six-type identity assessment used DNAI-037 as its approved process exemplar. See `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`; no scaled production release was granted.
 
 At the next suitable boundary:
 - Resume with a fresh eligibility check.
@@ -106,7 +106,7 @@ At the next suitable boundary:
 
 The sample is an independent validation loop, not a substitute for the user's separate agent/account and not a release of book-wide production.
 
-The 28 December 2026 visual RCA is recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Carry FND-64 v02 (gradient/descent direction) and FND-54 v02 (signals versus lineage context) into the next available image-generation window. FND-44 v02 is optional; preserve its current approved v01 unless a feedback cue is shown to improve understanding. Compare shared identity choices only after additional representative candidates are available. This rework is tracked independently and does not block editorial passes.
+The 28 December 2026 visual RCA is recorded in [VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). Carry DNAI-064 v02 (gradient/descent direction) and DNAI-054 v02 (signals versus lineage context) into the next available image-generation window. DNAI-044 v02 is optional; preserve its current approved v01 unless a feedback cue is shown to improve understanding. Compare shared identity choices only after additional representative candidates are available. This rework is tracked independently and does not block editorial passes.
 
 ## 6. Quality gates
 
@@ -146,10 +146,10 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-1. Review Pass 12 FND-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of FND-111.
-2. After Pass 12 acceptance, proceed to Pass 13 — Part 8 (FND-112–122), integrating the already approved FND-112 blueprint and authoring FND-113–122.
+1. Review Pass 12 DNAI-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of DNAI-111.
+2. After Pass 12 acceptance, proceed to Pass 13 — Part 8 (DNAI-112–122), integrating the already approved DNAI-112 blueprint and authoring DNAI-113–122.
 3. Complete the Part 8 overview and recap after its concept sequence is reviewed. VCA-04 is complete; VCA-05 follows Pass 14.
-4. Resume FND-54/FND-64 image revisions when the separate image-generation account is available; FND-44 refinement remains optional. See the [RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
+4. Resume DNAI-054/DNAI-064 image revisions when the separate image-generation account is available; DNAI-044 refinement remains optional. See the [RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 
 
 ## 9. Whole-book page production is part of every pass
@@ -211,8 +211,8 @@ The readiness programme runs alongside the historical editorial authoring passes
 - **Pass 0 — Repository and Production Baseline:** complete; see [Pass 0 record](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
 - **Pass 1 — Editorial Architecture Audit:** complete; nine-Part, 132-concept architecture retained; two documentation clarifications integrated. See [Pass 1 record](pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md).
 - **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of all 112 existing blueprints. Scope and limits are explicit; no blanket sentence-level technical approval or new author approvals were inferred. See [Pass 2 record](pilot/READINESS_PASS_2_TEACHING_QUALITY_AUDIT.md).
-- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for FND-01–112. The record provides a concept-by-concept standalone visual teaching responsibility and companion-text depth register; no new approvals or image-production release were inferred. See [Pass 3 record](pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md).
-- **Pass 4 — Visual Identity and Production Pilot:** complete as an evidence-based six-type assessment. Provisional identity recommendation and candidate findings are recorded in [Pass 4](pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md). The global identity is not frozen; explicit author acceptance is the next decision. FND-112's wrong-topic asset was preserved but removed from the published page; that page is blocked pending correct artwork.
+- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for DNAI-001–112. The record provides a concept-by-concept standalone visual teaching responsibility and companion-text depth register; no new approvals or image-production release were inferred. See [Pass 3 record](pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md).
+- **Pass 4 — Visual Identity and Production Pilot:** complete as an evidence-based six-type assessment. Provisional identity recommendation and candidate findings are recorded in [Pass 4](pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md). The global identity is not frozen; explicit author acceptance is the next decision. DNAI-112's wrong-topic asset was preserved but removed from the published page; that page is blocked pending correct artwork.
 - **Passes 5–7 — Controlled visual production by Part groups:** planned, but do not start scaled production until the author accepts the provisional identity and the Project Bible/reusable prompt are versioned together.
 - **Pass 8 — Companion-text alignment:** planned.
 - **Pass 9 — Cross-concept visual consistency:** planned.
@@ -231,14 +231,14 @@ Asset-readiness work has its own ARP identifiers. These do **not** renumber, rep
 
 | Asset pass | Scope | Deliverable | State |
 |---|---|---|---|
-| **ARP-01 — Asset and publication integrity** | Verify visible asset identity against filenames, topic IDs, selected-asset register and reader-page references/status; preserve all originals; audit current page inventory and navigation; update handover and evidence. | Verified asset-to-topic-to-reader-page crosswalk and corrected repository integrity records. | **Complete — 29 December 2026.** Two swapped v01 assets are now documented accurately and neither is selected; FND-18 reader page is blocked and no longer embeds the wrong-topic image. FND-112 remains blocked. No artwork was changed. See [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
-| **ARP-02 — Technical correction briefs** | Prepare precise, blueprint-aligned visual correction briefs for FND-18, FND-54, FND-64 and FND-112; verify exact topic/series labels and intended teaching relationships. | Author-reviewable correction briefs; no image generation in this pass. | Pending. |
+| **ARP-01 — Asset and publication integrity** | Verify visible asset identity against filenames, topic IDs, selected-asset register and reader-page references/status; preserve all originals; audit current page inventory and navigation; update handover and evidence. | Verified asset-to-topic-to-reader-page crosswalk and corrected repository integrity records. | **Complete — 29 December 2026.** Two swapped v01 assets are now documented accurately and neither is selected; DNAI-018 reader page is blocked and no longer embeds the wrong-topic image. DNAI-112 remains blocked. No artwork was changed. See [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
+| **ARP-02 — Technical correction briefs** | Prepare precise, blueprint-aligned visual correction briefs for DNAI-018, DNAI-054, DNAI-064 and DNAI-112; verify exact topic/series labels and intended teaching relationships. | Author-reviewable correction briefs; no image generation in this pass. | Pending. |
 | **ARP-03 — Controlled artwork revision and review** | Generate and inspect only the approved correction candidates; preserve all v01 files; keep candidates outside assets/ until author acceptance. | Accepted replacement images, if any. | Pending. |
 | **ARP-04 — Whole-book asset/page integration** | Audit every existing concept page, asset reference, metadata status, TOC/previous/next navigation and asset register against the architecture. | Consistent reader-facing publication inventory. | Pending. |
-| **ARP-05 — Print and cover readiness** | Check selected images at intended physical size; resolve FND-07 resolution based on proof; review cover separately; validate print specifications with a physical prototype. | Evidence-based print/cover readiness decisions. | Pending. |
+| **ARP-05 — Print and cover readiness** | Check selected images at intended physical size; resolve DNAI-007 resolution based on proof; review cover separately; validate print specifications with a physical prototype. | Evidence-based print/cover readiness decisions. | Pending. |
 | **ARP-06 — Independent asset release audit** | Recheck the final selected assets and page integrations against the visual framework, technical accuracy, legibility and publication gates. | Final asset-readiness audit and open-issues list. | Pending. |
 
-**ARP-01 findings carried forward:** algorithms-v01.png visibly contains FND-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains FND-18 Algorithms artwork. Both originals remain unchanged and unselected. Both FND-18 and FND-112 reader pages are publication-blocked until correct, separately reviewed assets exist. FND-54 v02 and FND-64 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for FND-01–08, FND-25, FND-28, FND-37 and FND-44 reference the selected filenames recorded in assets/README.md. FND-09–17 are editorial placeholders without embedded artwork. See the ARP-01 record for the full checked inventory and limitations.
+**ARP-01 findings carried forward:** algorithms-v01.png visibly contains DNAI-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains DNAI-018 Algorithms artwork. Both originals remain unchanged and unselected. Both DNAI-018 and DNAI-112 reader pages are publication-blocked until correct, separately reviewed assets exist. DNAI-054 v02 and DNAI-064 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for DNAI-001–08, DNAI-025, DNAI-028, DNAI-037 and DNAI-044 reference the selected filenames recorded in assets/README.md. DNAI-009–17 are editorial placeholders without embedded artwork. See the ARP-01 record for the full checked inventory and limitations.
 
 
 ## 12. Asset Readiness Programme (ARP)
@@ -247,11 +247,11 @@ Asset Readiness Passes are a separate sequence from editorial Passes 1–15. The
 
 | Pass | Scope | Status |
 |---|---|---|
-| **ARP-01 — Asset and Publication Integrity** | Inventory and verify asset-to-topic mapping; correct the FND-18/FND-112 mismatch in registers and page status. | Complete — see [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
-| **ARP-02 — Technical Correction Briefs** | Specify testable, topic-specific corrections for FND-18, FND-54, FND-64 and FND-112. | Complete — see [ARP-02 record](pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md). Four canonical topic blueprints contain the detailed briefs. Text-only; no artwork touched. |
+| **ARP-01 — Asset and Publication Integrity** | Inventory and verify asset-to-topic mapping; correct the DNAI-018/DNAI-112 mismatch in registers and page status. | Complete — see [ARP-01 record](pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md). |
+| **ARP-02 — Technical Correction Briefs** | Specify testable, topic-specific corrections for DNAI-018, DNAI-054, DNAI-064 and DNAI-112. | Complete — see [ARP-02 record](pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md). Four canonical topic blueprints contain the detailed briefs. Text-only; no artwork touched. |
 | **ARP-03 — Controlled Candidate Generation and Review** | Generate/review only authorised candidates against the approved briefs; keep candidates outside `assets/` until author acceptance. | Pending explicit author instruction. |
 | **ARP-04 — Whole-book Asset and Reader-page Integration** | Reconcile all image references, page statuses, navigation and registers. | Pending |
 | **ARP-05 — Print and Cover Readiness** | Check resolution, legibility, cover and physical production requirements. | Pending |
 | **ARP-06 — Independent Asset Release Audit** | Independently verify release criteria and publication integrity. | Pending |
 
-ARP-02 does not release image generation. Preserve all existing v01 files. FND-18 and FND-112 remain blocked until correctly identified artwork is accepted; FND-54 and FND-64 remain deferred until their specified v02 revisions are accepted. See the ARP-02 record and topic blueprints for exact semantic acceptance criteria.
+ARP-02 does not release image generation. Preserve all existing v01 files. DNAI-018 and DNAI-112 remain blocked until correctly identified artwork is accepted; DNAI-054 and DNAI-064 remain deferred until their specified v02 revisions are accepted. See the ARP-02 record and topic blueprints for exact semantic acceptance criteria.

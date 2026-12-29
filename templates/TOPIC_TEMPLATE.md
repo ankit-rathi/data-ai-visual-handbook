@@ -3,6 +3,8 @@
 > Use one blueprint for one worthwhile concept. It is the source of truth for the page's teaching content; the reader page and visual note serve different purposes.
 
 ## 1. Identity and place in the book
+- Permanent book-wide concept ID: `DNAI-NNN` (three digits; independent of Part)
+- Part / series label (separate from the concept ID):
 - Topic ID and exact title:
 - Part / position:
 - Slug:
@@ -82,7 +84,7 @@ These are prompts, not five mandatory page sections. Address only what is releva
 Keep this section concise. Do not claim a candidate is approved before the author has accepted it and uploaded the correctly named PNG to `assets/`.
 
 ## Files
-- Blueprint: `topics/[topic-id]-[slug].md`
+- Blueprint: `topics/DNAI-NNN-[slug].md`
 - Reader page: `pages/NNN_slug.md` (for example, `pages/018_algorithms.md` or `pages/112_human-centred-ai-applications-and-interaction.md`)
 - Approved image: `assets/[slug]-v01.png`
 

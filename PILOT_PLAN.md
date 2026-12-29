@@ -20,8 +20,8 @@ The original pilot artwork remains preserved:
 - Information: [assets/information-v01.png](assets/information-v01.png)
 
 The current reader pages use the canonical numbered naming convention:
-- [FND-04 — Data](pages/004_data.md)
-- [FND-05 — Information](pages/005_information.md)
+- [DNAI-004 — Data](pages/004_data.md)
+- [DNAI-005 — Information](pages/005_information.md)
 
 Older unnumbered paths such as `pages/data.md` and `pages/information.md` are obsolete and must not be recreated.
 
