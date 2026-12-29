@@ -138,7 +138,7 @@ Check the meaning carried by the drawing, not only the words printed on it. Arro
 
 If the brief leaves a relationship ambiguous in a way that could change the meaning, resolve it in the brief before image generation. Do not ask the image generator to infer technical semantics. Use the existing “must show” and “must not imply” lines to record only the distinctions that materially affect the concept; do not add a new mandatory form or checklist for every simple page.
 
-The practical guidance of two to four supporting annotations and roughly 40–70 meaningful words is flexible, not a quota. Use fewer when the concept is simple; exceed the guide only when the blueprint genuinely needs it. Clarity and accuracy outrank word count.
+There are no word-count, panel-count or annotation-count targets. Clarity and accuracy outrank arbitrary density rules.
 
 ## Production method
 
