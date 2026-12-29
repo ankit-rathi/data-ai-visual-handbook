@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-052 — Data Lineage and Provenance
 - **Part / position:** Part 4; ninth concept.
 - **Slug:** data-lineage-and-provenance
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • DNAI-052`.
 - **Prerequisites:** DNAI-033 Data Ingestion; DNAI-034 Data Transformation; DNAI-038 Data Pipelines and Orchestration; DNAI-051 Data Catalogues and Business Glossaries.
 - **Previous and next concepts:** DNAI-051 → DNAI-052 → DNAI-053 Data Quality and Validation.
 
