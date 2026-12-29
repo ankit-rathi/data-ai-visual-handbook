@@ -93,9 +93,9 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved; selected for published reader page. |
 | DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved; selected for published reader page. |
 | DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved; selected for published reader page. |
+| DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-candidate-v01.png` | candidate v01 | Unapproved candidate retained for author decision; not embedded or selected. |
 | DNAI-014 | Part 2 · COMPUTERS & SOFTWARE | `computer-hardware-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
 | DNAI-015 | Part 2 · COMPUTERS & SOFTWARE | `memory-and-storage-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
-| DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-candidate-v01.png` | candidate v01 | Unapproved candidate retained for author decision; not embedded or selected. |
 | DNAI-018 | Part 2 · COMPUTERS & SOFTWARE | `algorithms-v01.png` | v01 | Integrity exception: actually depicts DNAI-112; preserve unchanged; not valid or selected for DNAI-018. |
 | DNAI-025 | Part 2 · COMPUTERS & SOFTWARE | `containers-and-serverless-computing-v01.png` | v01 | Author-approved; selected for the published reader page. |
 | DNAI-028 | Part 3 · WORKING WITH DATA | `databases-and-database-management-systems-v01.png` | v01 | Author-approved; selected for the published reader page. |
