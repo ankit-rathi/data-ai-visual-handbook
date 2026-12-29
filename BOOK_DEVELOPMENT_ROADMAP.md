@@ -447,3 +447,17 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - **Open gates:** full claim-by-claim source matching, complete companion-page bibliography check, line proof, glossary/acronym index, formal machine-readable DAG/cycle check, fresh 31-PNG binary QA, corrected v02 art/review, whole-repo automated path/anchor/nav validation, print prototype and beginner study.
 - Accurate status: whole-book editorial and audit integration completed; final claim verification, line proof, actual artwork QA, automated publication integrity, print proof and beginner validation remain open.
 - **Next recommended work:** author-approved G1 editorial clarification list plus G2 high-risk claim-source ledger; do not declare final publication readiness before required gates are evidenced or accepted as exceptions.
+
+
+## 27. Whole-Book Readiness Pass 21 — Editorial Clarification Queue and Author Decision Register (DNAI-001–132, 30 December 2026)
+
+**Pass 21 complete.** Report: [Pass 21 — Editorial Clarification Queue and Author Decision Register](pilot/WHOLE_BOOK_READINESS_PASS_21_EDITORIAL_CLARIFICATION_QUEUE_AND_AUTHOR_DECISION_REGISTER_DNAI_001_132.md).
+
+- Reconciled live standards, architecture, Roadmap/Handoff, Pass 20 closeout and all 132 concept blueprint identities, purposes and core-teaching summaries into an author decision queue.
+- Preserved 9 Parts / 132 concepts; no add/remove/merge/split/renumber/reorder recommendation.
+- Created 20 clarification clusters and individually routed all 132 concept IDs. Topics include foundational distinctions, data systems, organisational data, statistics/analytics, ML, GenAI retrieval/adaptation/limitations, agents/tools/state/permissions, and trust/legal scope.
+- Priority decisions include DNAI-075 calculus helpful vs essential; DNAI-076 prerequisite depth; DNAI-105 embeddings not universal retrieval prerequisite; DNAI-107 vector search one RAG method; Part 9 progressive framework not serial DAG; DNAI-127 feature importance definition; DNAI-047/049 boundary; source/date/jurisdiction scope for claims.
+- Author dispositions recorded: approve edit, approve no change, defer to source verification, defer to line proof, or reject with rationale. No approval inferred.
+- No approved blueprint text, prerequisite, visual brief, Part page, artwork, selected asset, approval or reader publication state changed. No image generated/edited/released.
+- **Limitations:** not line proof, external fact-check, source-ledger completion, legal/SME certification, binary visual QA, automated whole-repo link validation, print proof or beginner study.
+- **Next:** Pass 22 — High-Risk Claim Extraction and Primary-Source Evidence Ledger, starting with DNAI-123–132 and DNAI-094–122. Preserve author approval before content revision.
