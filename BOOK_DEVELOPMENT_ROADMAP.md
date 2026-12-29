@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026 (Integration Pass 02 reconciled)  
+**Status:** Active editorial and production roadmap — updated 29 December 2026 (Integration Pass 03 completed)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md).
@@ -146,14 +146,14 @@ Book-wide visual production remains separately gated by `VISUAL_PRODUCTION_PLAN.
 
 ## 8. Immediate next work
 
-**Repository integration checkpoint (29 December 2026):** Integration Pass 02 reconciled the live reader-page and Part-page status metadata with recorded author decisions. The current tree has 23 concept reader-page files: 12 published, 9 editorial placeholders and 2 blocked; 14 Part overview/recap files for Parts 1–7; and 26 PNG assets including the separate cover exploration. Parts 2 and 3 overview/recap front matter now records their author-approved state, consistent with the accepted Pass 3/4 decisions. The selected-artwork index now includes DNAI-044. See [Integration Pass 02](pilot/INTEGRATION_PASS_02_REPOSITORY_REFERENCE_AND_STATUS_VALIDATION.md). This was a focused reader/Part integration check, not a full 212-Markdown-file link scan or a fresh visual inspection of all PNGs.
+**Repository integration checkpoint (29 December 2026):** Integration Pass 02 reconciled reader-page and Part-page status metadata. Integration Pass 03 scanned all 213 Markdown files against the complete repository tree for standard relative Markdown links and embedded image paths; no missing local targets were detected. The current tree contains 112 topic blueprints, 23 reader-page files (12 published, 9 editorial placeholders and 2 blocked), 15 Part files, 48 pilot records, 5 templates, 8 root-level Markdown documents, and 27 PNG assets including the separate cover exploration. A newly uploaded `metadata-v01.png` is a correctly named DNAI-011 asset path but is not yet recorded in the asset register or embedded in the DNAI-011 evaluation page; it is an integration follow-up, not a broken link. DNAI-009/010 visuals remain evaluation-only. See [Integration Pass 02](pilot/INTEGRATION_PASS_02_REPOSITORY_REFERENCE_AND_STATUS_VALIDATION.md) and [Integration Pass 03](pilot/INTEGRATION_PASS_03_EXHAUSTIVE_REPOSITORY_LINK_AND_ASSET_PATH_VALIDATION.md). Path existence does not establish visual correctness, selected status or print readiness.
 
 
 1. **Next editorial action:** Review Pass 12 DNAI-103–110 as one connected sequence, together with the Part 7 overview and recap. Preserve the existing approval of DNAI-111.
 2. After Pass 12 acceptance, proceed to Pass 13 — Part 8 (DNAI-112–122), integrating the already approved DNAI-112 blueprint and authoring DNAI-113–122.
 3. Complete the Part 8 overview and recap after its concept sequence is reviewed. VCA-04 is complete; VCA-05 follows Pass 14.
 4. Resume DNAI-054/DNAI-064 image revisions when the separate image-generation account is available; DNAI-044 refinement remains optional. See the [RCA and rework register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
-5. **Next repository pass:** run a genuinely exhaustive automated relative-link, image-reference and canonical-path scan across all Markdown files (including all 112 topic blueprints, pilot records, templates and registers). Fix only confirmed broken references and record exact counts. Do not conflate this with the focused page/Part check in Integration Pass 02.
+5. **Next repository pass:** reconcile asset-to-topic-to-page coverage, beginning with the newly uploaded DNAI-011 `metadata-v01.png`, then audit all 132 canonical concepts against the 112 existing blueprints, 23 reader pages, Part navigation, statuses and asset register. Path validation is complete in Integration Pass 03; the remaining work is semantic and publication-state alignment.
 
 
 ## 9. Whole-book page production is part of every pass
@@ -242,7 +242,7 @@ Asset-readiness work has its own ARP identifiers. These do **not** renumber, rep
 | **ARP-05 — Print and cover readiness** | Check selected images at intended physical size; resolve DNAI-007 resolution based on proof; review cover separately; validate print specifications with a physical prototype. | Evidence-based print/cover readiness decisions. | Pending. |
 | **ARP-06 — Independent asset release audit** | Recheck the final selected assets and page integrations against the visual framework, technical accuracy, legibility and publication gates. | Final asset-readiness audit and open-issues list. | Pending. |
 
-**ARP-01 findings carried forward:** algorithms-v01.png visibly contains DNAI-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains DNAI-018 Algorithms artwork. Both originals remain unchanged and unselected. Both DNAI-018 and DNAI-112 reader pages are publication-blocked until correct, separately reviewed assets exist. DNAI-054 v02 and DNAI-064 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for DNAI-001–08, DNAI-025, DNAI-028, DNAI-037 and DNAI-044 reference the selected filenames recorded in assets/README.md. DNAI-009–17 are editorial placeholders without embedded artwork. See the ARP-01 record for the full checked inventory and limitations.
+**ARP-01 findings carried forward:** algorithms-v01.png visibly contains DNAI-112 artwork; human-centred-ai-applications-and-interaction-v01.png visibly contains DNAI-018 Algorithms artwork. Both originals remain unchanged and unselected. Both DNAI-018 and DNAI-112 reader pages are publication-blocked until correct, separately reviewed assets exist. DNAI-054 v02 and DNAI-064 v02 remain required corrections; this pass did not modify their artwork or briefs. The existing published pages for DNAI-001–08, DNAI-025, DNAI-028, DNAI-037 and DNAI-044 reference the selected filenames recorded in assets/README.md. DNAI-009 and DNAI-010 remain editorial placeholders with author-approved evaluation-only visuals embedded; neither is selected for publication. DNAI-011–017 remain placeholders without embedded artwork; DNAI-011 now has an uploaded `metadata-v01.png` awaiting reader-page and asset-register integration. See the ARP-01 record for the full checked inventory and limitations.
 
 
 ## 12. Asset Readiness Programme (ARP)
