@@ -3,7 +3,7 @@
 ## 1. Identity and place in the book
 - **Part / position:** Part 5; fourth concept and first mathematical foundation.
 - **Slug:** mathematical-thinking-algebra-and-notation
-- **Required visual header label:** Part 5 series label unconfirmed; do not invent.
+- **Required visual header label:** `LEARNING FROM DATA • DNAI-061`.
 - **Prerequisites:** DNAI-008 Data Types, Values and Units; DNAI-059 Measurement, Metrics and KPIs; DNAI-060 Data Visualisation.
 - **Previous and next:** DNAI-060 → DNAI-061 → DNAI-062 Functions, Graphs and Change.
 
