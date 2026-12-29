@@ -12,10 +12,10 @@
 **Pass 06 — Part 7 Completion and Author-Review Checkpoint** is complete as an integrated editorial review of DNAI-103–110, the Part 7 overview/recap, and the hand-off to already-approved DNAI-111. Report: `pilot/WHOLE_BOOK_READINESS_PASS_06_PART_7_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.
 
 - The Part 7 sequence and concept boundaries remain coherent; no architecture change is recommended.
-- DNAI-103–110 teaching drafts and both Part 7 synthesis pages remain **pending explicit author review/approval**. AI review is not author acceptance.
-- Main author decisions: classify essential vs helpful prerequisites; in particular DNAI-105 semantic search should not require embeddings, and DNAI-107 RAG should not require vector search. Also preserve task-specific prompting, implementation caveats for temperature, conceptual 2D vector diagrams, and source/permission/factuality limits for RAG.
-- DNAI-111's 27 December teaching-text and visual-brief approval is preserved. No artwork, image-generation release, reader-page publication or approval status was changed by Pass 06.
-- **Next:** author review and decisions for Pass 06. Only after those are reconciled should Pass 07 — Part 8 Completion and Author-Review Checkpoint begin.
+- The author explicitly accepted Pass 06 on 29 December 2026. DNAI-103–110 teaching text and visual briefs, plus both Part 7 synthesis pages, are now **author-approved**. AI review became author acceptance through this explicit instruction.
+- Decisions recorded: DNAI-105 embeddings and DNAI-107 vector search are helpful context, not strict prerequisites for the general concepts; preserve task-specific prompting, implementation caveats for temperature, conceptual 2D vector diagrams, and source/permission/factuality limits for RAG.
+- DNAI-111's 27 December teaching-text and visual-brief approval is preserved. No artwork, image-generation release or reader-page publication changed with Pass 06 approval.
+- Pass 07 was then authorised and completed; see the current checkpoint above.
 
 
 This is the continuation brief for this project. If work moves to another ChatGPT account, read this file and the current Roadmap before doing anything. Do not restart the project, redesign the architecture, or ask the author to repeat decisions already recorded here. The Roadmap is the single live status source; this handover preserves the durable context, working rules and immediate continuation instructions.
