@@ -3,7 +3,7 @@
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 01 completed)  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 03 completed)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -283,4 +283,15 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Full remote review did not execute a local all-file automated Markdown link/anchor/image-path validation; report explicitly states this limit. A read-only validator/report is recommended as a later recurring tool, not a new dashboard.
 - No teaching content, concept sequence, artwork binary, approval or publication status was changed by Pass 02 itself. Image generation remains gated.
 
+
+
+
+## Whole-Book Readiness Pass 03 — Production Framework and Workflow Integrity (29 December 2026)
+
+- **Pass 03:** complete. Report: `pilot/WHOLE_BOOK_READINESS_PASS_03_PRODUCTION_FRAMEWORK_AND_WORKFLOW_INTEGRITY.md`.
+- Revalidated the eight-stage visual workflow, editorial vs illustration readiness, identity/prompt v1.1 alignment, evaluation vs production, candidate/approval/selection/publication states, controlled batch release, manual-upload approval rule, QA, defect routing, version preservation and historical status handling.
+- Framework retained; no new generation batch released; no candidate image generated or edited; no teaching text, visual brief, artwork, selected image, approval or reader-page publication state changed.
+- Current first controlled batch DNAI-009–012 remains gated pending candidate generation/review and the author checkpoint. Earlier approved topic briefs or image permissions do not bypass the book-wide gate. Correctly named author-reviewed manual uploads remain covered by the established approval rule, subject to mismatch/defect exceptions.
+- VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 remain the released aligned standard. Project Bible is policy authority; prompt is operational instruction; Visual Production Plan owns batch gates and image QA; Roadmap is live status authority; `pilot/` preserves dated evidence.
+- **Next:** Whole-Book Readiness Pass 04 — Knowledge Architecture and Learning Journey. Revalidate the 132-concept sequence, Part transitions, prerequisites, concept boundaries and reader journey. Stop for author review after the pass.
 
