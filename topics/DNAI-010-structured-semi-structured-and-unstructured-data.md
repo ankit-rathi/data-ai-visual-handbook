@@ -114,7 +114,7 @@ Structured, semi-structured and unstructured data differ mainly in how explicitl
 
 The author-uploaded `assets/structured-semi-structured-and-unstructured-data-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
 
-- **Selected image:** `assets/structured-semi-structured-and-unstructured-data-v01.png`
+- **Selected image:** [`structured-semi-structured-and-unstructured-data-v01.png`](../assets/structured-semi-structured-and-unstructured-data-v01.png)
 - **Series label:** `FOUNDATIONS • DNAI-010`
 - **Reader page:** `pages/010_structured-semi-structured-and-unstructured-data.md`
 - **Status:** Published with author-approved artwork.
