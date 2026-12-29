@@ -4,7 +4,7 @@
 - **Topic ID and exact title:** DNAI-053 — Data Quality and Validation
 - **Part / position:** Part 4; tenth concept.
 - **Slug:** data-quality-and-validation
-- **Required visual header label:** Part 4 series label not yet confirmed in PROJECT_BIBLE.md. Do not invent.
+- **Required visual header label:** `ORGANISING DATA • DNAI-053`.
 - **Prerequisites:** DNAI-008 Data Types, Values and Units; DNAI-012 Schemas, Semantics and Vocabularies; DNAI-030 Relational Data, Tables, Keys and Constraints; DNAI-046 Data Products; DNAI-050 Data Contracts and Interoperability.
 - **Previous and next concepts:** DNAI-052 → DNAI-053 → DNAI-054 Data Observability.
 
