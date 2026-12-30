@@ -3,7 +3,7 @@ topic_id: DNAI-001
 title: "Reality, Events and Observations"
 page_status: published
 visual_status: author-approved
-image: ../assets/reality-events-and-observations-v03.png
+image: ../assets/DNAI-001-reality-events-and-observations-v01.png
 blueprint: ../topics/DNAI-001-reality-events-and-observations.md
 ---
 
