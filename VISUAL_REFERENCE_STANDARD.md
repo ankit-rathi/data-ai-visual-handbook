@@ -4,7 +4,7 @@
 **Status:** Operational control approved for implementation; master image selection is **PENDING AUTHOR VISUAL CONFIRMATION**.  
 **Version:** VISUAL-REFERENCE-LOCK v1.0  
 **Applies to:** Every new or revised concept visual note, regardless of image model, ChatGPT account, chat, operator or generation interface.  
-**Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1.
+**Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2.
 
 ## 1. Purpose and governing rule
 

@@ -6,7 +6,7 @@
 
 ## 1. Finding
 
-The existing Project Bible and VISUAL-PROMPT v1.1 described the intended notebook identity and warned against corporate infographic layouts. They did not make an actual approved PNG a mandatory generator input, identify a single master reference, define a portable cross-account hand-off, or make direct image comparison an auditable acceptance gate. A text-only prompt cannot guarantee that an image model has seen or reproduced the approved visual language.
+The existing Project Bible and VISUAL-PROMPT v1.2 described the intended notebook identity and warned against corporate infographic layouts. They did not make an actual approved PNG a mandatory generator input, identify a single master reference, define a portable cross-account hand-off, or make direct image comparison an auditable acceptance gate. A text-only prompt cannot guarantee that an image model has seen or reproduced the approved visual language.
 
 ## 2. Changes made
 

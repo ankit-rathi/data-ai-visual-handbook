@@ -1,6 +1,6 @@
 # Reusable prompt: create one aligned visual sketch note
 
-**Prompt version:** VISUAL-PROMPT v1.1  
+**Prompt version:** VISUAL-PROMPT v1.2  
 **Required identity standard:** VISUAL-IDENTITY v1.1 (author-approved 29 December 2026)
 
 Create one finished visual sketch-note page for **The Visual Handbook of Data & AI**, under the brand **FROM DATA TO DECISIONS**.
@@ -12,7 +12,7 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 **Production type:** [NEW TOPIC / REVISION]  
 **Execution mode:** [CONTROLLED PRODUCTION CANDIDATE / EVALUATION PILOT]  
 **Identity standard:** VISUAL-IDENTITY v1.1  
-**Prompt version:** VISUAL-PROMPT v1.1  
+**Prompt version:** VISUAL-PROMPT v1.2  
 **Output filename:** [DESCRIPTIVE TOPIC SLUG-vNN.png; candidate remains outside assets/ until approval]
 
 ## Read before creating
