@@ -40,3 +40,11 @@ No existing PNG, archived version, selected image, topic teaching text, visual b
 
 The implementation is not considered fully validated until the GitHub Actions workflow has run against the committed `main` revision. Record the workflow result, commit SHA and any corrective follow-up below; do not infer a green result from a successful commit.
 
+
+
+## First CI execution and corrective action
+
+- First workflow run: `52773713248` on commit `cd565081eb0b620adafd7114254b34a51fe20482`.
+- The validator successfully inventoried 132 topic blueprints, 23 reader pages (19 published), 19 selected-artwork register entries and seven active PNGs. It reported 36 path errors because 12 already-selected PNGs existed only in `assets/archive/`, while their published reader pages and register referenced the active `assets/` paths.
+- Corrective action: restore the exact same Git blob for each of the 12 selected images to its active root path; do not modify or delete the archive copies. This is a path restoration only, not a new selection, image revision or approval.
+- The initial run failed as expected; final pass status is pending the workflow run on the corrective commit.

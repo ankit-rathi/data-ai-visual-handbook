@@ -518,3 +518,8 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - The validator intentionally does not assess artwork aesthetics, visual-reference fidelity, OCR, teaching accuracy, evidence/source validity, beginner comprehension or print readiness. `VISUAL_ACCEPTANCE_RUBRIC.md` remains the human visual-review authority.
 - Historical archive files are excluded from active-asset naming and publication checks. DNAI-018/112 remain blocked; DNAI-054/064 remain outside published-page selection pending targeted corrections. Existing binaries and author approvals are to remain unchanged.
 - **Next validation:** inspect the first GitHub Actions run on the resulting commit; any failure must be corrected at source and re-run. A passing structural check is not publication sign-off.
+
+
+### Pass 5 CI finding and path-only restoration
+
+The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found 12 selected images referenced by published pages/register but present only under `assets/archive/`. The exact archived Git blobs were restored to the matching `assets/<filename>` active paths; archive copies were retained unchanged. This repairs the paths already recorded as selected and does not alter artwork bytes, versions, approvals or page publication state. The CI run must be rechecked after this repair.
