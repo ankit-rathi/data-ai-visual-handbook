@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 6  
-**Selected image:** assets/context-and-meaning-v02.png  
-**Status:** Selected v02 visual note is author-approved by manual upload; v01 is preserved as an earlier approved version.
+**Selected image:** assets/context-and-meaning-v03.png  
+**Status:** v01, v02 and v03 visual notes are author-approved; v03 is selected. Preserve v01 and v02 as earlier versions.
 
 ## Purpose
 
@@ -99,6 +99,6 @@ A value, word or observation does not always explain itself. The surrounding cir
 
 Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
-- **Selected filename:** context-and-meaning-v02.png
-- **Selected path:** assets/context-and-meaning-v02.png (uploaded and author-approved; preserve v01)
+- **Selected filename:** context-and-meaning-v03.png
+- **Selected path:** assets/context-and-meaning-v03.png (author-uploaded and approved; preserve v01 and v02)
 - **Format:** PNG, landscape, exactly 16:9.

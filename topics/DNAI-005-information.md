@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 5  
-**Selected image:** assets/information-v02.png  
-**Status:** Teaching plan and selected v02 visual note are author-approved by manual upload; v01 is preserved as an earlier approved version.
+**Selected image:** assets/information-v03.png  
+**Status:** v01, v02 and v03 visual notes are author-approved; v03 is selected. Preserve v01 and v02 as earlier versions.
 
 ## Purpose
 
@@ -114,6 +114,6 @@ Information emerges when recorded data is interpreted in context to answer a que
 
 Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
-- **Selected filename:** information-v02.png
-- **Selected path:** assets/information-v02.png (uploaded and author-approved; preserve v01)
+- **Selected filename:** information-v03.png
+- **Selected path:** assets/information-v03.png (author-uploaded and approved; preserve v01 and v02)
 - **Format:** PNG, landscape, exactly 16:9.
