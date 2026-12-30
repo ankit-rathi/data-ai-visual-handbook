@@ -1,5 +1,7 @@
 # Approved visual notes
 
+The seven-image [Foundational Visual Reference Set](FOUNDATIONAL_REFERENCE_SET.md) is the current approved foundational style corpus. Its primary master anchor remains pending author selection.
+
 This folder contains the selected and retained topic visual-note images. Earlier approved versions and provenance-only files may be kept in `archive/` for traceability; the currently selected approved image for each published topic belongs directly in this folder. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
 
 Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
