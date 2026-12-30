@@ -523,3 +523,11 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 ### Pass 5 CI finding and path-only restoration
 
 The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found 12 selected images referenced by published pages/register but present only under `assets/archive/`. The exact archived Git blobs were restored to the matching `assets/<filename>` active paths; archive copies were retained unchanged. This repairs the paths already recorded as selected and does not alter artwork bytes, versions, approvals or page publication state. The CI run must be rechecked after this repair.
+
+
+### Pass 5 final validation result
+
+- The first CI run exposed the 12 archive/active-path mismatches; exact same-blob copies were restored to `assets/` and archive originals retained.
+- Strengthened the validator to require topic blueprint/page title agreement and a selected-image filename reference in the topic blueprint, in addition to frontmatter/embed/register agreement.
+- The corrective CI run on the path-restoration commit `7414197354a7bf07b75d29b0528bf55585112320` completed successfully: 132 topic blueprints, 23 reader pages, 19 published pages, 19 selected-artwork register entries, 19 active PNGs; 408 structural checks, zero warnings, zero errors.
+- Final validator enhancement is being re-run on its own committed revision; the latest green result must be recorded separately if it changes the code.

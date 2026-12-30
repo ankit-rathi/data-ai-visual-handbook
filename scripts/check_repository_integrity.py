@@ -187,6 +187,8 @@ def main() -> int:
             heading = HEADING.search(blueprint_text)
             if topic_id and (not heading or f"DNAI-{heading.group(1)}" != topic_id):
                 audit.fail(f"{rel(path)}: blueprint identity does not match {topic_id}")
+            elif heading and meta.get("title") and heading.group(2).strip() != meta["title"].strip():
+                audit.fail(f"{rel(path)}: blueprint title and reader-page title disagree")
             if blueprint_path.parent != TOPICS:
                 audit.fail(f"{rel(path)}: blueprint must resolve inside topics/")
             audit.ok()
@@ -234,6 +236,8 @@ def main() -> int:
                     audit.fail(f"{rel(path)}: embedded image and frontmatter image do not match")
                 else:
                     audit.ok()
+            if image_path and blueprint_text and image_path.name not in blueprint_text:
+                audit.fail(f"{rel(path)}: selected image is not referenced in its topic blueprint")
             register_image = selected.get(topic_id, "")
             expected_register_path = (ASSETS / register_image).resolve() if register_image else None
             if not register_image:

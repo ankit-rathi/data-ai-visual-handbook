@@ -48,3 +48,11 @@ The implementation is not considered fully validated until the GitHub Actions wo
 - The validator successfully inventoried 132 topic blueprints, 23 reader pages (19 published), 19 selected-artwork register entries and seven active PNGs. It reported 36 path errors because 12 already-selected PNGs existed only in `assets/archive/`, while their published reader pages and register referenced the active `assets/` paths.
 - Corrective action: restore the exact same Git blob for each of the 12 selected images to its active root path; do not modify or delete the archive copies. This is a path restoration only, not a new selection, image revision or approval.
 - The initial run failed as expected; final pass status is pending the workflow run on the corrective commit.
+
+
+## Successful corrective CI run
+
+- Workflow run: `52773966468` — [GitHub Actions run](https://github.com/ankit-rathi/data-ai-visual-handbook/actions/runs/52773966468).
+- Tested commit: `7414197354a7bf07b75d29b0528bf55585112320`.
+- Result: **PASS**. 132 topic blueprints; 23 reader pages; 19 published pages; 19 selected-artwork register entries; 19 active PNG assets; 408 structural checks; zero warnings; zero errors.
+- The validator was then strengthened to check that the selected image is also referenced by its topic blueprint and that the topic blueprint title agrees with the reader-page title. This final enhancement requires one further CI run before Pass 5 can be marked fully validated.
