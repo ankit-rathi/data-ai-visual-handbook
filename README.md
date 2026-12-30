@@ -14,7 +14,7 @@ Published reader pages combine an author-approved visual note with a supporting 
 
 ### Published reader pages
 
-The following 19 reader pages are published with author-approved artwork.
+The following 19 reader pages are published with author-approved artwork. Their selected image versions and retained history are tracked in the [visual asset register](assets/README.md).
 
 1. [Reality, Events and Observations](pages/001_reality-events-and-observations.md)
 2. [Observation and Measurement](pages/002_observation-and-measurement.md)

@@ -3,7 +3,7 @@ topic_id: DNAI-009
 title: "Representation, Formats and Encoding"
 page_status: published
 visual_status: author-approved
-image: ../assets/representation-formats-and-encoding-v01.png
+image: ../assets/representation-formats-and-encoding-v02.png
 blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 ---
 
@@ -11,7 +11,7 @@ blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Representation, Formats and Encoding — approved visual note](../assets/representation-formats-and-encoding-v01.png)
+![Representation, Formats and Encoding — approved visual note](../assets/representation-formats-and-encoding-v02.png)
 
 The same information can often be expressed in more than one way. The content we mean, the representation we use, the format that organises it and the encoding rules that map it into a form are related—but they are not the same thing.
 

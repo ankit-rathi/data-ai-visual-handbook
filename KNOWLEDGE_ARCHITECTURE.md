@@ -22,25 +22,25 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 ### Part 1 — Understanding the world and data
 [Part 1 overview](parts/part-01-overview.md) · [Part 1 recap](parts/part-01-recap.md) *(author-approved)*
 
-1. Reality, events and observations
-2. Observation and measurement
-3. Entities, attributes and relationships
-4. Data
-5. Information
-6. Context and meaning
-7. Knowledge
-8. Data types, values and units
-9. Representation, formats and encoding
-10. Structured, semi-structured and unstructured data
-11. Metadata
-12. Schemas, semantics and vocabularies
+1. [Reality, events and observations](pages/001_reality-events-and-observations.md)
+2. [Observation and measurement](pages/002_observation-and-measurement.md)
+3. [Entities, attributes and relationships](pages/003_entities-attributes-and-relationships.md)
+4. [Data](pages/004_data.md)
+5. [Information](pages/005_information.md)
+6. [Context and meaning](pages/006_context-and-meaning.md)
+7. [Knowledge](pages/007_knowledge.md)
+8. [Data types, values and units](pages/008_data-types-values-and-units.md)
+9. [Representation, formats and encoding](pages/009_representation-formats-and-encoding.md)
+10. [Structured, semi-structured and unstructured data](pages/010_structured-semi-structured-and-unstructured-data.md)
+11. [Metadata](pages/011_metadata.md)
+12. [Schemas, semantics and vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
 
 ### Part 2 — Understanding computers and software
 [Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(author-approved)*
 
-13. Bits, bytes and binary
-14. Computer hardware
-15. Memory and storage
+13. [Bits, bytes and binary](pages/013_bits-bytes-and-binary.md)
+14. [Computer hardware](pages/014_computer-hardware.md)
+15. [Memory and storage](pages/015_memory-and-storage.md)
 16. Operating systems and processes
 17. Programming languages
 18. Algorithms
@@ -50,14 +50,14 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 22. APIs and interfaces
 23. Distributed systems and failure
 24. Cloud computing
-25. Containers and serverless computing
+25. [Containers and serverless computing](pages/025_containers-and-serverless-computing.md)
 26. Identity, authentication and authorisation
 
 ### Part 3 — Working with data
 [Part 3 overview](parts/part-03-overview.md) · [Part 3 recap](parts/part-03-recap.md) *(author-approved)*
 
 27. Files and object storage
-28. Databases and database management systems
+28. [Databases and database management systems](pages/028_databases-and-database-management-systems.md)
 29. Data modelling
 30. Relational data, tables, keys and constraints
 31. Non-relational databases
@@ -66,7 +66,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 34. Data transformation
 35. ETL and ELT
 36. Batch processing
-37. Streaming, events and change data capture
+37. [Streaming, events and change data capture](pages/037_streaming-events-and-change-data-capture.md)
 38. Data pipelines and orchestration
 39. Warehouses, data lakes and lakehouses
 40. Data formats, partitioning and compression
@@ -75,7 +75,7 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 43. Deploying and operating data systems
 
 ### Part 4 — Organising data
-44. Data architecture
+44. [Data architecture](pages/044_data-architecture.md)
 45. Data domains and ownership
 46. Data products
 47. Data Mesh

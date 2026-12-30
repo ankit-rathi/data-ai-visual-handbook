@@ -3,7 +3,7 @@ topic_id: DNAI-010
 title: "Structured, Semi-Structured and Unstructured Data"
 page_status: published
 visual_status: author-approved
-image: ../assets/structured-semi-structured-and-unstructured-data-v01.png
+image: ../assets/structured-semi-structured-and-unstructured-data-v02.png
 blueprint: ../topics/DNAI-010-structured-semi-structured-and-unstructured-data.md
 ---
 
@@ -11,7 +11,7 @@ blueprint: ../topics/DNAI-010-structured-semi-structured-and-unstructured-data.m
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Structured, Semi-Structured and Unstructured Data — approved visual note](../assets/structured-semi-structured-and-unstructured-data-v01.png)
+![Structured, Semi-Structured and Unstructured Data — approved visual note](../assets/structured-semi-structured-and-unstructured-data-v02.png)
 
 Data can describe the same subject while being organised in different ways. The useful distinction between structured, semi-structured and unstructured data is how explicitly its organisation is defined—not whether it is meaningful, useful or good quality.
 

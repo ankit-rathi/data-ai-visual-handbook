@@ -3,7 +3,7 @@ topic_id: DNAI-008
 title: "Data Types, Values and Units"
 page_status: published
 visual_status: author-approved
-image: ../assets/data-types-values-and-units-v02.png
+image: ../assets/data-types-values-and-units-v03.png
 blueprint: ../topics/DNAI-008-data-types-values-and-units.md
 ---
 
@@ -11,7 +11,7 @@ blueprint: ../topics/DNAI-008-data-types-values-and-units.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Data Types, Values and Units — approved visual note](../assets/data-types-values-and-units-v02.png)
+![Data Types, Values and Units — approved visual note](../assets/data-types-values-and-units-v03.png)
 
 A type, a value and a unit answer different questions. A **data type** tells us what kind of value we are dealing with. A **value** is the particular content. A **unit** expresses a measured quantity.
 

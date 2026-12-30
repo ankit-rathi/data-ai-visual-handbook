@@ -3,7 +3,7 @@ topic_id: DNAI-011
 title: "Metadata"
 page_status: published
 visual_status: author-approved
-image: ../assets/metadata-v01.png
+image: ../assets/metadata-v02.png
 blueprint: ../topics/DNAI-011-metadata.md
 ---
 
@@ -11,7 +11,7 @@ blueprint: ../topics/DNAI-011-metadata.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Metadata — approved visual note](../assets/metadata-v01.png)
+![Metadata — approved visual note](../assets/metadata-v02.png)
 
 A photograph shows the content it captures. Descriptive details around it can tell us what the photograph is, when it was created, where it came from and how it may be used. Those details are **metadata**: information that describes other data or a data resource.
 

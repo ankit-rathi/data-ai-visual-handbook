@@ -27,10 +27,10 @@ The following is the currently selected image for each published page. Earlier v
 | DNAI-005 — Information | [information-v03.png](information-v03.png) |
 | DNAI-006 — Context and Meaning | [context-and-meaning-v03.png](context-and-meaning-v03.png) |
 | DNAI-007 — Knowledge | [knowledge-v03.png](knowledge-v03.png) |
-| DNAI-008 — Data Types, Values and Units | [data-types-values-and-units-v02.png](data-types-values-and-units-v02.png) |
-| DNAI-009 — Representation, Formats and Encoding | [representation-formats-and-encoding-v01.png](representation-formats-and-encoding-v01.png) |
-| DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v01.png](structured-semi-structured-and-unstructured-data-v01.png) |
-| DNAI-011 — Metadata | [metadata-v01.png](metadata-v01.png) |
+| DNAI-008 — Data Types, Values and Units | [data-types-values-and-units-v03.png](data-types-values-and-units-v03.png) |
+| DNAI-009 — Representation, Formats and Encoding | [representation-formats-and-encoding-v02.png](representation-formats-and-encoding-v02.png) |
+| DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v02.png](structured-semi-structured-and-unstructured-data-v02.png) |
+| DNAI-011 — Metadata | [metadata-v02.png](metadata-v02.png) |
 | DNAI-012 — Schemas, Semantics and Vocabularies | [schemas-semantics-and-vocabularies-v01.png](schemas-semantics-and-vocabularies-v01.png) |
 | DNAI-013 — Bits, Bytes and Binary | [bits-bytes-and-binary-v01.png](bits-bytes-and-binary-v01.png) |
 | DNAI-014 — Computer Hardware | [computer-hardware-v01.png](computer-hardware-v01.png) |
@@ -106,10 +106,14 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page and foundational reference set. |
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
-| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; selected for the published reader page. |
-| DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved; selected for published reader page. |
-| DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved; selected for published reader page. |
-| DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved; selected for published reader page. |
+| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page. |
+| DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v02.png` | v02 | Latest author-uploaded and approved image; selected for the published reader page. |
+| DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-010 | Part 1 · FOUNDATIONS | `structured-semi-structured-and-unstructured-data-v02.png` | v02 | Latest author-uploaded and approved image; selected for the published reader page. |
+| DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v02.png` | v02 | Latest author-uploaded and approved image; selected for the published reader page. |
 | DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-v01.png` | v01 | Author-approved; selected for published reader page. |
 | DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v01.png` | v01 | Author-approved; selected for the published reader page. |
 | DNAI-014 | Part 2 · COMPUTERS & SOFTWARE | `computer-hardware-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |

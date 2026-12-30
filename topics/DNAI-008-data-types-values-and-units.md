@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 8  
-**Planned image:** assets/data-types-values-and-units-v02.png  
-**Status:** v01 and v02 visual notes are present and author-approved. v02 is the selected image; preserve v01.
+**Selected image:** [`data-types-values-and-units-v03.png`](../assets/data-types-values-and-units-v03.png)  
+**Status:** v01, v02 and v03 visual notes are present and author-approved. v03 is selected for the published reader page; preserve v01 and v02 unchanged.
 
 ## Purpose
 
@@ -111,11 +111,13 @@ A type classifies the kind of value, a value is the particular content, and a un
 
 ## Image generation
 
-The v02 image has been uploaded and is author-approved. Preserve the author-approved v01 image; do not regenerate unless the author requests a revision.
+The v03 image has now been uploaded and is author-approved as the selected production image. Preserve the earlier author-approved v01 and v02 images unchanged.
 
-- **Filename:** data-types-values-and-units-v02.png
-- **Selected asset:** assets/data-types-values-and-units-v02.png (uploaded and author-approved)
+- **Filename:** data-types-values-and-units-v03.png
+- **Selected asset:** assets/data-types-values-and-units-v03.png (uploaded and author-approved)
 - **Format:** PNG, landscape, exactly 16:9.
+
+The v02 composition brief below is retained as historical production evidence for v02. The current brand-only identity rules in the Visual Reference Standard govern all future artwork and revisions.
 
 
 ## Approved v02 visual composition brief

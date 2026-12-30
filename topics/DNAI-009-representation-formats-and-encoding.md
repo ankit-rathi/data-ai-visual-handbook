@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 9  
-**Planned image:** `assets/representation-formats-and-encoding-v01.png`  
-**Status:** Teaching text and visual brief author-approved. The correctly named, manually uploaded v01 visual is author-approved for production and selected for the published reader page.
+**Selected image:** [`representation-formats-and-encoding-v02.png`](../assets/representation-formats-and-encoding-v02.png)  
+**Status:** Teaching text and visual brief author-approved. The manually uploaded v02 visual is author-approved and selected for the published reader page; v01 remains preserved as an earlier approved version.
 
 ## Purpose
 
@@ -111,9 +111,9 @@ A value or piece of content is not identical to the form in which it is expresse
 
 ## Image and publication status
 
-The author-uploaded `assets/representation-formats-and-encoding-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
+The author-uploaded `assets/representation-formats-and-encoding-v02.png` is the latest author-approved production image and is selected for the published reader page. Preserve v01 unchanged as an earlier approved version; any future revision must use the next version number and retain all earlier versions.
 
-- **Selected image:** [`representation-formats-and-encoding-v01.png`](../assets/representation-formats-and-encoding-v01.png)
+- **Selected image:** [`representation-formats-and-encoding-v02.png`](../assets/representation-formats-and-encoding-v02.png)
 - **Series label:** `FOUNDATIONS • DNAI-009`
 - **Reader page:** `pages/009_representation-formats-and-encoding.md`
 - **Status:** Published with author-approved artwork.

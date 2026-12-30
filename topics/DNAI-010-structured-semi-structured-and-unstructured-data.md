@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 10  
-**Planned image:** `assets/structured-semi-structured-and-unstructured-data-v01.png`  
-**Status:** Teaching text and visual brief author-approved. The correctly named, manually uploaded v01 visual is author-approved for production and selected for the published reader page.
+**Selected image:** [`structured-semi-structured-and-unstructured-data-v02.png`](../assets/structured-semi-structured-and-unstructured-data-v02.png)  
+**Status:** Teaching text and visual brief author-approved. The manually uploaded v02 visual is author-approved and selected for the published reader page; v01 remains preserved as an earlier approved version.
 
 ## Purpose
 
@@ -112,9 +112,9 @@ Structured, semi-structured and unstructured data differ mainly in how explicitl
 
 ## Image and publication status
 
-The author-uploaded `assets/structured-semi-structured-and-unstructured-data-v01.png` is the approved production image and is selected for the published reader page. Preserve it unchanged; any future revision must use the next version number and retain the previous version.
+The author-uploaded `assets/structured-semi-structured-and-unstructured-data-v02.png` is the latest author-approved production image and is selected for the published reader page. Preserve v01 unchanged as an earlier approved version; any future revision must use the next version number and retain all earlier versions.
 
-- **Selected image:** [`structured-semi-structured-and-unstructured-data-v01.png`](../assets/structured-semi-structured-and-unstructured-data-v01.png)
+- **Selected image:** [`structured-semi-structured-and-unstructured-data-v02.png`](../assets/structured-semi-structured-and-unstructured-data-v02.png)
 - **Series label:** `FOUNDATIONS • DNAI-010`
 - **Reader page:** `pages/010_structured-semi-structured-and-unstructured-data.md`
 - **Status:** Published with author-approved artwork.
