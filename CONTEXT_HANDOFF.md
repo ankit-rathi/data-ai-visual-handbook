@@ -536,3 +536,6 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 ### Pass 5 final closeout
 
 **Pass 5 — Automated Repository Integrity Checks is complete.** Final validator revision was tested by GitHub Actions run `52774249495` on commit `299c7205b1aee97716cbab2510b58d60574d5824`: PASS — 132 topic blueprints, 23 reader pages, 19 published pages, 19 selected-artwork register entries, 19 active PNG assets, 408 structural checks, zero warnings and zero errors. Validator checks blueprint/page identity and title, selected-image mention in blueprint, page frontmatter/embed/register agreement, local reader links/navigation, active asset naming and selected PNG readability/dimensions/aspect ratio. It does not judge artistic or teaching quality. The initial 12 selected-image path errors were fixed by restoring exact same Git blobs from archive to active paths; all archive copies remain unchanged.
+
+
+**Final branch confirmation:** Pass 5 documentation closeout is on `main` at `16929ec9f855225bf4556749eb573b151981ed2e`. The workflow also passed on this final branch revision in run `52774445419` (408 checks, zero warnings/errors). Pass 5 is complete.
