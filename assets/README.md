@@ -105,7 +105,7 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page and foundational reference set. |
-| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page. |
 | DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
