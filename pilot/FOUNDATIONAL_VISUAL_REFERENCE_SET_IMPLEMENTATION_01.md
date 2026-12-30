@@ -146,7 +146,7 @@ Automated checks validate repository integrity, not artistic quality. Human visu
 
 ## Current blockers and next action
 
-The seven-image corpus is now established, but the single primary style anchor has not yet been chosen. The next action is **Pass 2 — Visual Review and Primary Master Selection**. Do not generate DNAI-008 or later images under the locked-reference workflow until Pass 2 is approved and the master register is complete.
+The primary style master is DNAI-002, selected by the author and locked in `VISUAL_REFERENCE_STANDARD.md`. Passes 0–4 are complete. The next action is **Pass 5 — Automated Repository Integrity Checks**. The master-selection and visual-acceptance systems do not by themselves release a production batch; existing editorial, brief, reference-attachment and batch-release gates remain in force.
 
 
 ## Execution commits and final validation
@@ -171,4 +171,4 @@ Final validation at main head `e1c7f832632e19d5cffdac3b15149d562fdae525` confirm
 - Pages 001–007 have valid Contents links; page 001 has Next only, pages 002–007 have Previous and Next links, and page 007 points to page 008.
 - DNAI-005–007 topic blueprints, selected-image table and binary register identify v03 as selected; previous approved versions remain preserved.
 - The reference-set index contains seven immutable raw GitHub links pinned to the asset-integration commit.
-- The primary style anchor remains pending author visual selection; no new image generation is released by this integration.
+- At that historical integration checkpoint, primary-master selection was pending. This status was superseded by the author's DNAI-002 selection recorded in Pass 2; see the current master register in `VISUAL_REFERENCE_STANDARD.md`.
