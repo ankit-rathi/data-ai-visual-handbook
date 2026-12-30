@@ -3,15 +3,13 @@ topic_id: DNAI-005
 title: "Information"
 page_status: published
 visual_status: author-approved
-image: ../assets/information-v02.png
+image: ../assets/information-v03.png
 blueprint: ../topics/DNAI-005-information.md
 ---
 
 # Information
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Information — approved visual note](../assets/information-v02.png)
+![Information — approved visual note](../assets/information-v03.png)
 
 **Information is data interpreted in context to address a question or purpose.**
 

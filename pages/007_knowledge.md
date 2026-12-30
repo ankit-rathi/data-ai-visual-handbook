@@ -3,15 +3,13 @@ topic_id: DNAI-007
 title: "Knowledge"
 page_status: published
 visual_status: author-approved
-image: ../assets/knowledge-v02.png
+image: ../assets/knowledge-v03.png
 blueprint: ../topics/DNAI-007-knowledge.md
 ---
 
 # Knowledge
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Knowledge — approved visual note](../assets/knowledge-v02.png)
+![Knowledge — approved visual note](../assets/knowledge-v03.png)
 
 Knowledge is an organised understanding of something, built by interpreting information and relating it to evidence, experience and what is already understood. It is more than simply possessing or collecting facts.
 

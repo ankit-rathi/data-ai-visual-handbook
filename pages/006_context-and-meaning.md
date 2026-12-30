@@ -3,15 +3,13 @@ topic_id: DNAI-006
 title: "Context and Meaning"
 page_status: published
 visual_status: author-approved
-image: ../assets/context-and-meaning-v02.png
+image: ../assets/context-and-meaning-v03.png
 blueprint: ../topics/DNAI-006-context-and-meaning.md
 ---
 
 # Context and Meaning
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Context and Meaning — approved visual note](../assets/context-and-meaning-v02.png)
+![Context and Meaning — approved visual note](../assets/context-and-meaning-v03.png)
 
 Context is the relevant situation surrounding something. Meaning is what a word, symbol, observation or piece of data signifies in that situation.
 
