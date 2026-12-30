@@ -1,0 +1,133 @@
+# Foundational Visual Reference Set — Implementation and Sequential Pass Plan
+
+**Date:** 30 December 2026  
+**Repository:** `ankit-rathi/data-ai-visual-handbook`  
+**Branch:** `main`  
+**Current state:** Pass 0 and Pass 1 complete; remaining passes are sequenced below.
+
+## Objective
+
+Make the seven author-supplied foundational images available under canonical filenames, ensure reader pages resolve to the intended images and have consistent navigation, and establish a repeatable visual-consistency system that works across accounts, chats, operators and image-generation interfaces.
+
+## Pass 0 — Repository discovery and impact audit
+
+**Status: COMPLETE**
+
+- Inspected the live `main` tree, seven active PNGs, archive, asset register, topic blueprints, reader pages and visual-reference standard.
+- Found seven active PNGs using non-canonical DNAI-prefixed names while reader pages referenced canonical descriptive filenames.
+- Found that DNAI-001–004 uploaded binaries matched the previously selected image versions; DNAI-005–007 were distinct from the registered v02 versions.
+- Identified the need to preserve all prior versions and avoid treating a filename change as a reason to archive an author-approved image.
+
+**Gate:** Source/target mapping and impact scope documented before mutation.
+
+## Pass 1 — Canonical asset restoration and reader integration
+
+**Status: COMPLETE**
+
+| Concept | Active canonical file | Result |
+|---|---|---|
+| DNAI-001 | `reality-events-and-observations-v04.png` | Original binary preserved; canonical name |
+| DNAI-002 | `observation-and-measurement-v02.png` | Original binary preserved; canonical name |
+| DNAI-003 | `entities-attributes-and-relationships-v03.png` | Original binary preserved; canonical name |
+| DNAI-004 | `data-v02.png` | Original binary preserved; canonical name |
+| DNAI-005 | `information-v03.png` | New v03 registered; v01/v02 retained |
+| DNAI-006 | `context-and-meaning-v03.png` | New v03 registered; v01/v02 retained |
+| DNAI-007 | `knowledge-v03.png` | New v03 registered; v01/v02 retained |
+
+Completed:
+- Moved all seven PNGs by Git tree path only; no image bytes were modified.
+- Removed the seven DNAI-prefixed paths from the active folder.
+- Updated DNAI-005–007 page frontmatter and image embeds to v03.
+- Normalised page 005–007 footer navigation to Previous / Contents / Next.
+- Updated DNAI-005–007 topic blueprints, selected-image register and binary register.
+- Recorded original filenames and Git blob SHAs in `assets/archive/README.md`.
+- Established the seven-image reference corpus and updated the reference standard to v1.1.
+
+**Gate:** All seven selected paths exist in active `assets/`; each page frontmatter and image embed must point to the same file; previous/contents/next links must resolve; all prior binaries remain preserved.
+
+## Pass 2 — Visual review and primary master selection
+
+**Status: PENDING AUTHOR VISUAL CONFIRMATION**
+
+- Compare all seven reference images side by side at full resolution, normal page size and thumbnail.
+- Score paper/texture, lettering hierarchy, pencil/fineliner line quality, palette, illustration character, organic composition, whitespace/density, brand treatment and readability.
+- Identify one image as the primary style anchor; identify one or two secondary exemplars only if they add a distinct useful quality.
+- Record why the selected anchor is representative and what weaknesses should not be copied.
+- Lock exact path, concept ID, version, immutable Git commit and Git blob SHA. Calculate SHA-256 from the actual bytes if required by the generation interface.
+
+**Gate:** Author explicitly approves the primary master; the standard's master register is complete. Until then, new image generation remains blocked.
+
+## Pass 3 — Cross-account generation kit
+
+**Status: PLANNED**
+
+Create a compact, self-contained session kit that every new account/chat can use without relying on memory:
+- One-page start-here checklist.
+- Exact standard, prompt and topic-blueprint links.
+- Immutable master download link and current neighbour-image links.
+- Attachment manifest identifying which file is the master and which are continuity references.
+- A short session declaration: confirm actual image attachments, reference roles, model/interface and topic.
+- Explicit stop condition when a required image cannot be attached.
+
+**Gate:** A fresh, context-free chat can follow the kit and correctly identify/supply the references without relying on prior conversation history.
+
+## Pass 4 — Visual acceptance and drift-control rubric
+
+**Status: PLANNED**
+
+Create a repeatable candidate review rubric with separate scores for:
+- Shared identity fidelity.
+- Concept-specific composition and visual storytelling.
+- Typography/lettering and normal-size readability.
+- Paper, palette, line and illustration consistency.
+- Whitespace, density and safe margins.
+- Technical/teaching accuracy.
+- Neighbouring-page continuity.
+
+Define blocking failures (corporate infographic/card-grid drift, illegible text, incorrect brand/title, missing reference evidence, wrong concept relationships) and review outcomes (Approve, Minor correction, Revise, Reject). Prompt compliance alone must never pass the visual gate.
+
+**Gate:** A candidate cannot be accepted without a recorded direct comparison against the locked master and available neighbours.
+
+## Pass 5 — Automated repository integrity checks
+
+**Status: PLANNED**
+
+Add a lightweight validator (and CI execution if repository workflow conventions support it) to check:
+- Canonical asset naming and no DNAI-prefixed active topic PNGs.
+- Every published page's frontmatter image path and Markdown image embed resolve to the same existing PNG.
+- Each selected image in the asset register agrees with the topic blueprint and reader page.
+- Previous/contents/next links resolve to existing reader pages or the canonical learning map.
+- PNG dimensions are 16:9 and safe minimum resolution is met.
+- No selected image path points into `archive/` or to an evaluation candidate.
+
+Automated checks validate repository integrity, not artistic quality. Human visual comparison remains mandatory.
+
+**Gate:** Validator passes on the complete repository and its output is reproducible from a fresh checkout.
+
+## Pass 6 — Controlled visual calibration pilot
+
+**Status: PLANNED**
+
+- Select a small set of ungenerated concepts with different visual demands.
+- Supply the exact locked master and immediate approved neighbours to the generator.
+- Generate evaluation candidates outside `assets/`.
+- Compare each candidate with the reference set and one another; record drift and failure patterns.
+- Adjust only the prompt operational details or concept brief where appropriate. A global identity change requires a new identity version and author approval.
+
+**Gate:** The pilot demonstrates repeatable style fidelity across more than one concept type and generation session before broad production resumes.
+
+## Pass 7 — Book-wide rollout and recurring audit
+
+**Status: PLANNED**
+
+- Release batches only after editorial, brief and reference-supply gates pass.
+- Maintain a reference manifest and production record for every candidate.
+- Audit each batch for visual drift, repeated compositions, palette/lettering changes and legibility.
+- Re-audit after a model/interface change, master change or material prompt revision.
+- Preserve every approved version and update page/blueprint/register references atomically.
+
+**Gate:** Every released image has traceable reference inputs, visual acceptance evidence and consistent repository links.
+
+## Current blockers and next action
+
+The seven-image corpus is now established, but the single primary style anchor has not yet been chosen. The next action is **Pass 2 — Visual Review and Primary Master Selection**. Do not generate DNAI-008 or later images under the locked-reference workflow until Pass 2 is approved and the master register is complete.

@@ -1,0 +1,42 @@
+# Foundational Visual Reference Set v1.0
+
+**Purpose:** The approved foundational visual corpus for the book-wide visual identity and future image-generation reference selection.  
+**Status:** Seven assets are integrated in the active `assets/` folder. The single primary style anchor is still pending author selection.  
+**Governing standard:** [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), VISUAL-REFERENCE-LOCK v1.1.
+
+## Canonical reference images
+
+Open each image at full resolution and compare it at normal reading size and thumbnail size. The first four files are byte-identical to their previously selected artwork versions. DNAI-005–007 are new v03 uploads; their v01/v02 versions remain preserved in the archive.
+
+| Concept | Open image | Role in the reference set |
+|---|---|---|
+| DNAI-001 — Reality, Events and Observations | [reality-events-and-observations-v04.png](reality-events-and-observations-v04.png) | Foundational notebook-style exemplar |
+| DNAI-002 — Observation and Measurement | [observation-and-measurement-v02.png](observation-and-measurement-v02.png) | Observation, measurement and annotation exemplar |
+| DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v03.png](entities-attributes-and-relationships-v03.png) | Relationship and diagram exemplar |
+| DNAI-004 — Data | [data-v02.png](data-v02.png) | Recorded-representation exemplar |
+| DNAI-005 — Information | [information-v03.png](information-v03.png) | Interpretation and reading-path exemplar |
+| DNAI-006 — Context and Meaning | [context-and-meaning-v03.png](context-and-meaning-v03.png) | Conceptual contrast exemplar |
+| DNAI-007 — Knowledge | [knowledge-v03.png](knowledge-v03.png) | Narrative/process teaching exemplar |
+
+## How to use the set
+
+- Treat these seven pages as a comparative style corpus, not as seven equally authoritative masters.
+- Select one primary style anchor only after visual comparison and author confirmation.
+- For each future generation, attach the locked primary anchor and the immediate approved previous/next topic images when available.
+- Add at most one other image from this set when a specific quality (for example, lettering, organic illustration or whitespace) needs reinforcement.
+- Do not ask the image model to copy a reference page's composition, subject, labels or story.
+- Do not rely on repository URLs or filenames alone: download and attach the actual PNG files to the image-generation session.
+
+## Reference lock status
+
+| Decision | Status |
+|---|---|
+| Seven-image corpus | Established as Foundational Reference Set v1.0 |
+| Primary style anchor | Pending author visual selection |
+| Immutable reference commit | `a2ad8facc687ca5826ad94e05d26596d68bfe69a` |
+| Cross-account supply procedure | Defined in the Visual Reference Standard |
+| New generation gate | Blocked until primary style anchor is selected and locked |
+
+## Preservation
+
+Never overwrite these seven binaries. A later approved revision receives a new version number and requires an explicit update to the reference-set register if it is intended to replace a current exemplar. Changing the primary anchor requires a new reference-lock version and documented impact review.
