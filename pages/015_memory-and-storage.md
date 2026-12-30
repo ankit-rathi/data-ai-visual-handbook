@@ -7,7 +7,7 @@ image: ../assets/memory-and-storage-v01.png
 blueprint: ../topics/DNAI-015-memory-and-storage.md
 ---
 
-# DNAI-015 — Memory and Storage
+# Memory and Storage
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -45,7 +45,7 @@ Memory capacity, storage capacity and processing speed describe different charac
 
 **Remember:** Memory helps a computer work now; storage keeps information for later.
 
+
 ---
 
-[← Previous: DNAI-014 — Computer Hardware](./014_computer-hardware.md) | [Next concept: DNAI-016 — Operating Systems and Processes](../KNOWLEDGE_ARCHITECTURE.md)
-
+[← Previous reader page: Computer Hardware](./014_computer-hardware.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Containers and Serverless Computing →](./025_containers-and-serverless-computing.md)

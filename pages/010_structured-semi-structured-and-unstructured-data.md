@@ -7,7 +7,7 @@ image: ../assets/structured-semi-structured-and-unstructured-data-v01.png
 blueprint: ../topics/DNAI-010-structured-semi-structured-and-unstructured-data.md
 ---
 
-# DNAI-010 — Structured, Semi-Structured and Unstructured Data
+# Structured, Semi-Structured and Unstructured Data
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -45,7 +45,7 @@ DNAI-009 explains representation and format; DNAI-011 introduces metadata that d
 
 **Remember:** Different organisation; the same subject can still be described.
 
+
 ---
 
-[← Previous: DNAI-009 — Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [Next: DNAI-011 — Metadata](./011_metadata.md)
-
+[← Previous reader page: Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Metadata →](./011_metadata.md)

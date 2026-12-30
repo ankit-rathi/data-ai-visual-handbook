@@ -7,7 +7,7 @@ image: ../assets/databases-and-database-management-systems-v01.png
 blueprint: ../topics/DNAI-028-databases-and-database-management-systems.md
 ---
 
-# DNAI-028 — Databases and Database Management Systems
+# Databases and Database Management Systems
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -44,8 +44,7 @@ The next concepts build on this foundation: data modelling explains how to repre
 
 **Remember:** A database is the organised collection of data; a DBMS is the software that manages it.
 
+
 ---
 
-[Part 3 overview](../parts/part-03-overview.md) | [Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Previous concept: DNAI-027 — Files and Object Storage (reader page not yet published) · Next concept: DNAI-029 — Data Modelling (reader page not yet published)
+[← Previous reader page: Containers and Serverless Computing](./025_containers-and-serverless-computing.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Streaming, Events and Change Data Capture →](./037_streaming-events-and-change-data-capture.md)

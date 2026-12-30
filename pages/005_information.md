@@ -7,7 +7,7 @@ image: ../assets/information-v02.png
 blueprint: ../topics/DNAI-005-information.md
 ---
 
-# DNAI-005 — Information
+# Information
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -36,6 +36,7 @@ The same data may help answer different questions. An interpretation can also be
 **Remember:** Context helps us interpret a record; evidence supports or weakens a claim.
 
 
+
 ---
 
-[← Previous: DNAI-004 — Data](./004_data.md) | [Next: DNAI-006 — Context and Meaning](./006_context-and-meaning.md)
+[← Previous reader page: Data](./004_data.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Context and Meaning →](./006_context-and-meaning.md)

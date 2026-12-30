@@ -7,7 +7,7 @@ image: ../assets/streaming-events-and-change-data-capture-v01.png
 blueprint: ../topics/DNAI-037-streaming-events-and-change-data-capture.md
 ---
 
-# DNAI-037 — Streaming, Events and Change Data Capture
+# Streaming, Events and Change Data Capture
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -40,8 +40,7 @@ An application can emit business events directly into a stream. A separate CDC p
 **Remember:** Streaming handles an ongoing flow of events; CDC captures changes in a source database and makes them available as events. They are related, not synonyms. Batch and streaming approaches can also coexist in one data environment.
 
 
+
 ---
 
-[Part 3 overview](../parts/part-03-overview.md) | [Part 3 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Previous concept: DNAI-036 — Batch Processing (reader page not yet published) · Next concept: DNAI-038 — Data Pipelines and Orchestration (reader page not yet published)
+[← Previous reader page: Databases and Database Management Systems](./028_databases-and-database-management-systems.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Data Architecture →](./044_data-architecture.md)

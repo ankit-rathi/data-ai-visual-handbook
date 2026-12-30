@@ -7,7 +7,7 @@ image: ../assets/knowledge-v02.png
 blueprint: ../topics/DNAI-007-knowledge.md
 ---
 
-# DNAI-007 — Knowledge
+# Knowledge
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -34,6 +34,7 @@ Information can tell us something; knowledge helps us understand how ideas and r
 **Remember:** Knowledge is not just having information; it is understanding how it fits and when it applies.
 
 
+
 ---
 
-[← Previous: DNAI-006 — Context and Meaning](./006_context-and-meaning.md) | [Next: DNAI-008 — Data Types, Values and Units](./008_data-types-values-and-units.md)
+[← Previous reader page: Context and Meaning](./006_context-and-meaning.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Data Types, Values and Units →](./008_data-types-values-and-units.md)

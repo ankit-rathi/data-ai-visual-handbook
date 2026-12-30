@@ -7,7 +7,7 @@ image: ../assets/data-v01.png
 blueprint: ../topics/DNAI-004-data.md
 ---
 
-# DNAI-004 — Data
+# Data
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -37,6 +37,7 @@ Recording makes it possible to revisit information after the original event or o
 **Remember:** Data are what we record about the world—not the world itself.
 
 
+
 ---
 
-[← Previous: DNAI-003 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [Next: DNAI-005 — Information](./005_information.md)
+[← Previous reader page: Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Information →](./005_information.md)

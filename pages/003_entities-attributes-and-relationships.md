@@ -7,7 +7,7 @@ image: ../assets/entities-attributes-and-relationships-v02.png
 blueprint: ../topics/DNAI-003-entities-attributes-and-relationships.md
 ---
 
-# DNAI-003 — Entities, Attributes and Relationships
+# Entities, Attributes and Relationships
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -32,6 +32,7 @@ Before information can be organised consistently, we need to be clear about the 
 **Remember:** Entities are the things; attributes describe them; relationships connect them.
 
 
+
 ---
 
-[← Previous: DNAI-002 — Observation and Measurement](./002_observation-and-measurement.md) | [Next: DNAI-004 — Data](./004_data.md)
+[← Previous reader page: Observation and Measurement](./002_observation-and-measurement.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Data →](./004_data.md)

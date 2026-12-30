@@ -6,11 +6,11 @@ visual_status: asset-mismatch
 blueprint: ../topics/DNAI-018-algorithms.md
 ---
 
-# DNAI-018 — Algorithms
+# Algorithms
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
- > **Publication blocked — asset filename/content mismatch identified 29 December 2026.** The file `algorithms-v01.png` visibly contains DNAI-112 Human-Centred AI Applications and Interaction artwork, not Algorithms. It is preserved unchanged and is not embedded here. The Algorithms teaching text remains available for editorial reference; restore publication only after a correctly named DNAI-018 visual has been reviewed and selected.
+ > **Publication blocked — asset filename/content mismatch identified 29 December 2026.** The file `algorithms-v01.png` depicts Human-Centred AI Applications and Interaction artwork, not Algorithms. It is preserved unchanged and is not embedded here. The Algorithms teaching text remains available for editorial reference; restore publication only after a correctly named visual has been reviewed and selected.
 
 An **algorithm** is a clear, finite procedure for solving a problem. It describes what information is needed, what steps to follow, what decisions to make and when to stop. Its purpose is to produce an intended result—not simply to list actions.
 
@@ -54,6 +54,7 @@ An **algorithm** is the procedure. A **program** expresses instructions in a pro
 A **data structure** is a way of organising data. Algorithms and data structures work together, but they answer different questions: how is the information organised, and what procedure should operate on it?
 
 
+
 ---
 
-[Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-017 — Programming Languages](../topics/DNAI-017-programming-languages.md) | [Next concept: DNAI-019 — Data Structures](../topics/DNAI-019-data-structures.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)

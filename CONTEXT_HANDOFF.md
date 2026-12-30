@@ -7,6 +7,15 @@
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
+## Latest repository update — 30 December 2026
+
+**Brand-only asset identity and reader-navigation integration** is complete on `main`. The current visual identity is the exact `FROM DATA TO DECISIONS` brand plus the concept title only: no DNAI identifier, Part/series label, sequence number or page number on concept artwork. The active asset filename convention is `<topic-slug>-vNN.png`; four unselected prefixed PNGs were moved byte-for-byte to `assets/archive/legacy-prefixed/` and documented. No image binary was edited or deleted.
+
+All 23 existing reader-page files now have clean concept-title H1 headings without visible DNAI prefixes. The 19 published pages use a consistent previous published page / Table of Contents / next published page footer. The two editorial placeholders and two blocked pages retain their status and only expose the Table of Contents navigation. Internal `topic_id` metadata and sequence-based page paths remain unchanged. Existing image references were deliberately retained because they point to current, present assets; they will be switched together with the frontmatter and asset register when the author uploads the brand-only replacement images.
+
+Report: `pilot/ASSET_IDENTITY_AND_READER_NAVIGATION_MIGRATION_01.md`. The current canonical asset rules are in `assets/README.md`; the legacy file inventory is in `assets/archive/README.md`.
+
+
 ## Previous Whole-Book Readiness checkpoint — Pass 06
 
 **Pass 06 — Part 7 Completion and Author-Review Checkpoint** is complete as an integrated editorial review of DNAI-103–110, the Part 7 overview/recap, and the hand-off to already-approved DNAI-111. Report: `pilot/WHOLE_BOOK_READINESS_PASS_06_PART_7_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.

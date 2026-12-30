@@ -1,16 +1,16 @@
 # Approved visual notes
 
-This folder contains author-approved topic visual-note images, retained earlier approved versions, and any explicitly documented asset-integrity exceptions preserved for traceability. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
+This folder contains the selected and retained topic visual-note images. Older files that violate the current filename convention are kept in `archive/` for traceability, not as active production assets. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
 
 Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
 
 ## Filename convention
 
-Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. Concept IDs and Part membership are repository metadata; neither is required on the artwork. The current visual identity requires the brand mark `FROM DATA TO DECISIONS` and the exact concept title, with no DNAI ID or Part/series label displayed. Existing PNG binaries are preserved as authored historical assets; their embedded legacy identifiers or labels are not a reason to alter them automatically. Any future artwork revision must be justified by a concept-specific accuracy, comprehension, identity or production defect and must use the next version while preserving prior files.
+Asset filenames remain descriptive and versioned (`<topic-slug>-vNN.png`) and do not embed the concept ID. Concept IDs and Part membership are repository metadata; neither is required on the artwork. The current visual identity requires the brand mark `FROM DATA TO DECISIONS` and the exact concept title, with no DNAI ID or Part/series label displayed. Existing PNG binaries are not overwritten. The author is transitioning the visual notes to the brand-only identity; when a replacement is uploaded, preserve the earlier file, increment the version, review the new image and update all references together.
 
 `<topic-slug>-v01.png`
 
-Use lowercase, hyphen-separated topic names and a zero-padded version number, for example `data-v01.png`. Increment the version only when a revised image is manually uploaded as the newly approved version.
+Use lowercase, hyphen-separated topic names and a zero-padded version number, for example `data-v01.png`. Increment the version when a revised image is uploaded. Never add DNAI identifiers, Part labels, sequence numbers or page numbers to asset filenames.
 
 ## Selected artwork used by published reader pages
 
@@ -64,7 +64,13 @@ The author explicitly approved the manually uploaded DNAI-012 visual note for pr
 
 ## Display and navigation
 
-Every selected visual note must be embedded in its reader-facing Markdown page under `pages/`. Published pages link to the canonical Table of Contents and provide previous/next navigation within the published reading experience. Do not link readers directly to raw PNGs from the Table of Contents.
+Every selected visual note is embedded in its reader-facing Markdown page under `pages/`. Published pages use a consistent previous-page / Table of Contents / next-page footer. Navigation moves between available published reader pages only; the canonical Table of Contents remains the complete concept sequence. Do not link readers directly to raw PNGs from the Table of Contents.
+
+## Brand-only artwork transition
+
+The current production identity is **FROM DATA TO DECISIONS** plus the exact concept title. New and replacement concept images must not display DNAI identifiers, Part/series labels, sequence numbers, page numbers or repository metadata. Existing images remain available until their replacements are uploaded and reviewed; reader pages continue to reference the currently selected valid image rather than a not-yet-uploaded filename. When a replacement is available, update the topic blueprint, selected-artwork table, binary register and both reader-page image references (frontmatter and embed) in one integration change.
+
+Four legacy files whose filenames began with `DNAI-001` through `DNAI-004` are not selected by reader pages and have been moved unchanged to [`archive/README.md`](archive/README.md). They are preserved outside the active asset collection because their filenames do not follow the current convention.
 
 Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJECT_BIBLE.md).
 

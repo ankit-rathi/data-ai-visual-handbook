@@ -7,7 +7,7 @@ image: ../assets/representation-formats-and-encoding-v01.png
 blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 ---
 
-# DNAI-009 — Representation, Formats and Encoding
+# Representation, Formats and Encoding
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -39,7 +39,7 @@ This page introduces the idea without teaching the mechanics of digital encoding
 
 **Remember:** The same content can be represented in different ways; shared conventions help us interpret it correctly.
 
+
 ---
 
-[← Previous: DNAI-008 — Data Types, Values and Units](./008_data-types-values-and-units.md) | [Next: DNAI-010 — Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md)
-
+[← Previous reader page: Data Types, Values and Units](./008_data-types-values-and-units.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Structured, Semi-Structured and Unstructured Data →](./010_structured-semi-structured-and-unstructured-data.md)

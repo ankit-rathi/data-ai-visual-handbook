@@ -7,7 +7,7 @@ image: ../assets/context-and-meaning-v02.png
 blueprint: ../topics/DNAI-006-context-and-meaning.md
 ---
 
-# DNAI-006 — Context and Meaning
+# Context and Meaning
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -33,6 +33,7 @@ Without context, we can misread a message, misunderstand a measurement or draw a
 **Remember:** Context is the surrounding frame; meaning is what we understand within it.
 
 
+
 ---
 
-[← Previous: DNAI-005 — Information](./005_information.md) | [Next: DNAI-007 — Knowledge](./007_knowledge.md)
+[← Previous reader page: Information](./005_information.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Knowledge →](./007_knowledge.md)

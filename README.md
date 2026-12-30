@@ -10,45 +10,45 @@ A first-principles visual journey from data to modern AI.
 
 The learning architecture is the canonical reading sequence for all nine Parts and 132 planned concepts. Permanent `DNAI-NNN` keys identify concepts independently of Part membership, reading order and page number. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
 
-Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md).
+Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md). Each published page has consistent previous-page, Table of Contents and next-page navigation. The page-to-page links move through available published reader pages; the full concept sequence remains in the canonical learning map.
 
 ### Published reader pages
 
 The following 19 reader pages are published with author-approved artwork.
 
-1. [DNAI-001 — Reality, Events and Observations](pages/001_reality-events-and-observations.md)
-2. [DNAI-002 — Observation and Measurement](pages/002_observation-and-measurement.md)
-3. [DNAI-003 — Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
-4. [DNAI-004 — Data](pages/004_data.md)
-5. [DNAI-005 — Information](pages/005_information.md)
-6. [DNAI-006 — Context and Meaning](pages/006_context-and-meaning.md)
-7. [DNAI-007 — Knowledge](pages/007_knowledge.md)
-8. [DNAI-008 — Data Types, Values and Units](pages/008_data-types-values-and-units.md)
-9. [DNAI-009 — Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
-10. [DNAI-010 — Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
-11. [DNAI-011 — Metadata](pages/011_metadata.md)
-12. [DNAI-012 — Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
-13. [DNAI-013 — Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
-14. [DNAI-014 — Computer Hardware](pages/014_computer-hardware.md)
-15. [DNAI-015 — Memory and Storage](pages/015_memory-and-storage.md)
-16. [DNAI-025 — Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
-17. [DNAI-028 — Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
-18. [DNAI-037 — Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
-19. [DNAI-044 — Data Architecture](pages/044_data-architecture.md)
+1. [Reality, Events and Observations](pages/001_reality-events-and-observations.md)
+2. [Observation and Measurement](pages/002_observation-and-measurement.md)
+3. [Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
+4. [Data](pages/004_data.md)
+5. [Information](pages/005_information.md)
+6. [Context and Meaning](pages/006_context-and-meaning.md)
+7. [Knowledge](pages/007_knowledge.md)
+8. [Data Types, Values and Units](pages/008_data-types-values-and-units.md)
+9. [Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+10. [Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+11. [Metadata](pages/011_metadata.md)
+12. [Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+13. [Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+14. [Computer Hardware](pages/014_computer-hardware.md)
+15. [Memory and Storage](pages/015_memory-and-storage.md)
+16. [Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+17. [Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+18. [Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+19. [Data Architecture](pages/044_data-architecture.md)
 
 ### Editorial placeholders
 
 The following two files reserve positions in the reading sequence and remain unpublished. DNAI-016 and DNAI-017 do not yet have selected production artwork.
 
-- [DNAI-016 — Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
-- [DNAI-017 — Programming Languages](pages/017_programming-languages.md)
+- [Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
+- [Programming Languages](pages/017_programming-languages.md)
 
 ### Blocked reader pages
 
 These two pages retain their blocked publication status because the corresponding v01 artwork files contain the opposite concept. Both original image files remain preserved and unselected.
 
-- [DNAI-018 — Algorithms](pages/018_algorithms.md)
-- [DNAI-112 — Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
+- [Algorithms](pages/018_algorithms.md)
+- [Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
 ## Repository integrity and current status
 
@@ -95,7 +95,7 @@ The image and companion text are one learning unit. Keep each as simple as possi
 topics/       Concept teaching blueprints and visual briefs
 pages/        Published reader pages and clearly marked placeholders
 parts/        Part-level overview and recap pages
-assets/       Author-approved visual-note images and retained versions
+assets/       Selected visual-note images, retained versions and a separate legacy archive
 templates/    Reusable authoring and production templates
 book-pages/   Non-concept publication-page register
 pilot/        Historical review, approval, evaluation and decision records
@@ -110,5 +110,5 @@ The `pilot/` directory preserves the evidence and decisions from earlier work. I
 - Preserve learning depth while removing repetition, jargon, filler and unnecessary process.
 - Keep visual notes concept-led; do not impose fixed word counts, panel counts or visual density.
 - Approve teaching text and visual direction before image generation.
-- Preserve all approved artwork and earlier versions. A correctly named PNG manually uploaded to `assets/` is author-approved.
+- Preserve existing artwork and earlier versions; never overwrite a historical image. New and replacement concept artwork must show only the exact `FROM DATA TO DECISIONS` brand and concept title—no concept ID, Part/series label, sequence number or page number. When a replacement image is uploaded, update the topic blueprint, asset register and reader-page image reference together.
 - Commit repository changes directly to `main`, then verify the resulting commit and links.

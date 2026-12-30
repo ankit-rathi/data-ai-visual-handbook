@@ -7,7 +7,7 @@ image: ../assets/computer-hardware-v01.png
 blueprint: ../topics/DNAI-014-computer-hardware.md
 ---
 
-# DNAI-014 — Computer Hardware
+# Computer Hardware
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -45,9 +45,7 @@ The point is not to memorise a catalogue of components. It is to understand that
 
 **Remember:** A computer works because physical components cooperate to receive, process, hold and present information.
 
+
 ---
 
-[Part 2 overview](../parts/part-02-overview.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Previous concept: DNAI-013 — Bits, Bytes and Binary (reader page not yet published) · [Next: DNAI-015 — Memory and Storage](./015_memory-and-storage.md)
-
+[← Previous reader page: Bits, Bytes and Binary](./013_bits-bytes-and-binary.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Memory and Storage →](./015_memory-and-storage.md)

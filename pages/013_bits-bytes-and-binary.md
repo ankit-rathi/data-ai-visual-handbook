@@ -7,7 +7,7 @@ image: ../assets/bits-bytes-and-binary-v01.png
 blueprint: ../topics/DNAI-013-bits-bytes-and-binary.md
 ---
 
-# DNAI-013 — Bits, Bytes and Binary
+# Bits, Bytes and Binary
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -43,10 +43,7 @@ Bits and bytes give us a basic way to describe digital representation and data s
 
 **Remember:** A bit is one binary digit, eight bits form a byte, and digital content is represented by patterns of bits interpreted using appropriate rules.
 
+
 ---
 
-[← Previous: DNAI-012 — Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md) | [Next concept: DNAI-014 — Computer Hardware](../KNOWLEDGE_ARCHITECTURE.md)
-
-[Part 2 overview](../parts/part-02-overview.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Next concept: DNAI-014 — Computer Hardware (reader page available)
+[← Previous reader page: Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Computer Hardware →](./014_computer-hardware.md)

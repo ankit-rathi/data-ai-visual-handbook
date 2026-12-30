@@ -7,7 +7,7 @@ image: ../assets/containers-and-serverless-computing-v01.png
 blueprint: ../topics/DNAI-025-containers-and-serverless-computing.md
 ---
 
-# DNAI-025 — Containers and Serverless Computing
+# Containers and Serverless Computing
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -39,8 +39,7 @@ Neither approach guarantees security, portability, lower cost or unlimited scali
 
 **Remember:** Containers package an application with its dependencies; serverless platforms manage much of the execution infrastructure. The two approaches can coexist.
 
+
 ---
 
-[Part 2 overview](../parts/part-02-overview.md) | [Part 2 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Previous concept: DNAI-024 — Cloud Computing (reader page not yet published) · Next concept: DNAI-026 — Identity, Authentication and Authorisation (reader page not yet published)
+[← Previous reader page: Memory and Storage](./015_memory-and-storage.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Databases and Database Management Systems →](./028_databases-and-database-management-systems.md)

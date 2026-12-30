@@ -6,11 +6,11 @@ visual_status: asset-mismatch
 blueprint: ../topics/DNAI-112-human-centred-ai-applications-and-interaction.md
 ---
 
-# DNAI-112 — Human-Centred AI Applications and Interaction
+# Human-Centred AI Applications and Interaction
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-> **Publication blocked — visual asset mismatch identified 28 December 2026.** The file currently stored under the DNAI-112 image filename displays DNAI-018 — Algorithms artwork. It is preserved unchanged for traceability, but is not used as the DNAI-112 visual. The approved teaching text below remains available for editorial reference; restore publication only after a correct DNAI-112 visual has been reviewed and selected.
+> **Publication blocked — visual asset mismatch identified 28 December 2026.** The file currently stored under the Human-Centred AI Applications and Interaction image filename depicts Algorithms artwork. It is preserved unchanged for traceability, but is not used as the visual for this topic. The approved teaching text below remains available for editorial reference; restore publication only after a correct visual has been reviewed and selected.
 
 A useful AI application is not successful simply because a model can produce an answer. It must help a person accomplish a real task through an interaction that is understandable, useful, accessible and appropriately controlled.
 
@@ -47,6 +47,7 @@ Human review does not automatically make an AI system safe or correct. Sources d
 The application should support human judgement—not quietly transfer every responsibility for detecting system failures to the user.
 
 
+
 ---
 
-[Part 8 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Previous concept: DNAI-111 — Deploying and Operating Generative AI Systems](../topics/DNAI-111-deploying-and-operating-generative-ai-systems.md) | Next planned concept: DNAI-113 — AI Agents and Agentic Systems (blueprint not yet authored)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)

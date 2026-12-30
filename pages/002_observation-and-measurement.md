@@ -7,7 +7,7 @@ image: ../assets/observation-and-measurement-v01.png
 blueprint: ../topics/DNAI-002-observation-and-measurement.md
 ---
 
-# DNAI-002 — Observation and Measurement
+# Observation and Measurement
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -35,6 +35,7 @@ Observation helps us notice. Measurement gives us a defined way to describe sele
 **Remember:** Measurement is one way to make an observation more specific—not a replacement for every kind of observation.
 
 
+
 ---
 
-[← Previous: DNAI-001 — Reality, Events and Observations](./001_reality-events-and-observations.md) | [Next: DNAI-003 — Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md)
+[← Previous reader page: Reality, Events and Observations](./001_reality-events-and-observations.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Entities, Attributes and Relationships →](./003_entities-attributes-and-relationships.md)

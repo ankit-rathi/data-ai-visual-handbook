@@ -7,7 +7,7 @@ image: ../assets/reality-events-and-observations-v03.png
 blueprint: ../topics/DNAI-001-reality-events-and-observations.md
 ---
 
-# DNAI-001 — Reality, Events and Observations
+# Reality, Events and Observations
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -32,6 +32,7 @@ Every later step—from measuring and recording to interpreting data—begins wi
 **Remember:** The world is bigger than what any one of us observes.
 
 
+
 ---
 
-[Part 1 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next: DNAI-002 — Observation and Measurement](./002_observation-and-measurement.md)
+[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Observation and Measurement →](./002_observation-and-measurement.md)

@@ -7,7 +7,7 @@ image: ../assets/metadata-v01.png
 blueprint: ../topics/DNAI-011-metadata.md
 ---
 
-# DNAI-011 — Metadata
+# Metadata
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -49,7 +49,7 @@ Metadata is also distinct from the content it describes. The photograph remains 
 
 **Remember:** Metadata helps us understand, find and use data by describing it.
 
+
 ---
 
-[← Previous: DNAI-010 — Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [Next concept: DNAI-012 — Schemas, Semantics and Vocabularies](../KNOWLEDGE_ARCHITECTURE.md)
-
+[← Previous reader page: Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Schemas, Semantics and Vocabularies →](./012_schemas-semantics-and-vocabularies.md)

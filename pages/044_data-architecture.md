@@ -7,11 +7,11 @@ image: ../assets/data-architecture-v01.png
 blueprint: ../topics/DNAI-044-data-architecture.md
 ---
 
-# DNAI-044 — Data Architecture
+# Data Architecture
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![DNAI-044 — Data Architecture](../assets/data-architecture-v01.png)
+![Data Architecture — approved visual note](../assets/data-architecture-v01.png)
 
 **Data architecture** is the deliberate arrangement of the data capabilities, systems, flows and decisions an organisation needs to create, move, store, understand, govern and use data.
 
@@ -51,8 +51,7 @@ The next concept moves from this system-wide view to the business domains that c
 
 **Remember:** Data architecture connects organisational needs to data capabilities, flows, consumers and shared controls through deliberate design decisions.
 
+
 ---
 
-[Part 4 overview](../parts/part-04-overview.md) | [Part 4 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Previous concept: DNAI-043 — Deploying and Operating Data Systems (reader page not yet published) · Next concept: DNAI-045 — Data Domains and Ownership (reader page not yet published)
+[← Previous reader page: Streaming, Events and Change Data Capture](./037_streaming-events-and-change-data-capture.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)

@@ -7,7 +7,7 @@ image: ../assets/schemas-semantics-and-vocabularies-v01.png
 blueprint: ../topics/DNAI-012-schemas-semantics-and-vocabularies.md
 ---
 
-# DNAI-012 — Schemas, Semantics and Vocabularies
+# Schemas, Semantics and Vocabularies
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -45,10 +45,7 @@ None of these agreements guarantees that the data is true, complete or high qual
 
 **Remember:** Schemas describe expected structure, semantics concerns meaning, and vocabularies help people use shared terms consistently.
 
+
 ---
 
-[← Previous: DNAI-011 — Metadata](./011_metadata.md) | [Next concept: DNAI-013 — Bits, Bytes and Binary](../KNOWLEDGE_ARCHITECTURE.md)
-
-[Part 1 overview](../parts/part-01-overview.md) | [Part 1 — Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-Next concept: DNAI-013 — Bits, Bytes and Binary (reader page not yet published)
+[← Previous reader page: Metadata](./011_metadata.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Bits, Bytes and Binary →](./013_bits-bytes-and-binary.md)

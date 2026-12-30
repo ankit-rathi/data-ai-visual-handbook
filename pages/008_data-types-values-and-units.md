@@ -7,7 +7,7 @@ image: ../assets/data-types-values-and-units-v02.png
 blueprint: ../topics/DNAI-008-data-types-values-and-units.md
 ---
 
-# DNAI-008 — Data Types, Values and Units
+# Data Types, Values and Units
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
@@ -36,6 +36,7 @@ A value can be misread if we do not know what kind of thing it represents. A mea
 **Remember:** Type tells us what kind; value tells us which one; unit tells us how a measured quantity is expressed.
 
 
+
 ---
 
-[← Previous: DNAI-007 — Knowledge](./007_knowledge.md) | [Next concept: DNAI-009 — Representation, Formats and Encoding](../KNOWLEDGE_ARCHITECTURE.md)
+[← Previous reader page: Knowledge](./007_knowledge.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Representation, Formats and Encoding →](./009_representation-formats-and-encoding.md)
