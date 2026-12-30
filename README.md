@@ -1,69 +1,120 @@
-# Reusable prompt: create one aligned visual sketch note
+# The Visual Handbook of Data & AI
 
-**Prompt version:** VISUAL-PROMPT v1.2  
-**Required identity standard:** VISUAL-IDENTITY v1.1 (author-approved 29 December 2026)
+**From Data To Decisions**
 
-Create one finished visual sketch-note page for **The Visual Handbook of Data & AI**, under the brand **FROM DATA TO DECISIONS**.
+A first-principles visual journey from data to modern AI.
 
-**Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
-**Internal concept key (metadata only; do not render):** [DNAI-NNN]  
-**Exact concept title (render verbatim):** [EXACT TITLE]  
-**Part / sequence context (metadata only; do not render):** [PART AND NEIGHBOURING CONCEPTS]  
-**Production type:** [NEW TOPIC / REVISION]  
-**Execution mode:** [CONTROLLED PRODUCTION CANDIDATE / EVALUATION PILOT]  
-**Identity standard:** VISUAL-IDENTITY v1.1  
-**Prompt version:** VISUAL-PROMPT v1.2  
-**Output filename:** [DESCRIPTIVE TOPIC SLUG-vNN.png; candidate remains outside assets/ until approval]
+## Read the book
 
-## Read before creating
+[**Open the complete learning map and Table of Contents**](KNOWLEDGE_ARCHITECTURE.md)
 
-Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), including its Foundational Reference Set v1.0 register, and [Cross-account Visual Generation Session Kit](../VISUAL_GENERATION_SESSION_KIT.md). Before generation, follow the Cross-account Visual Generation Session Kit: actually attach the locked DNAI-002 master PNG and available previous/next approved concept PNGs to the image-generation session. A repository link, filename or text description does not count as supplying an image reference. If the required images cannot be supplied to the generator, stop; do not generate. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
+The learning architecture is the canonical reading sequence for all nine Parts and 132 planned concepts. Permanent `DNAI-NNN` keys identify concepts independently of Part membership, reading order and page number. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
 
-## Release checks
+Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md). Each published page has consistent previous-page, Table of Contents and next-page navigation. The page-to-page links move through available published reader pages; the full concept sequence remains in the canonical learning map.
 
-Before generating, verify that the teaching text and topic-specific visual brief are author-approved; the topic belongs to an explicitly released batch; previous/next and related concepts have been inspected; and the current Project Bible and prompt versions are being used. A candidate is not approved artwork. Return it for independent technical, editorial and visual review; do not upload it to `assets/` until the author accepts it.
+### Published reader pages
 
-For a revision, use the specified previous approved image as a composition reference. Preserve what works and make only the changes authorised by the revised brief. Never overwrite or delete an earlier approved version. Evaluation-only candidates use a clearly marked evaluation filename and do not consume a production asset version.
+The following 19 reader pages are published with author-approved artwork.
 
-## Page identity — mandatory
+1. [Reality, Events and Observations](pages/001_reality-events-and-observations.md)
+2. [Observation and Measurement](pages/002_observation-and-measurement.md)
+3. [Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
+4. [Data](pages/004_data.md)
+5. [Information](pages/005_information.md)
+6. [Context and Meaning](pages/006_context-and-meaning.md)
+7. [Knowledge](pages/007_knowledge.md)
+8. [Data Types, Values and Units](pages/008_data-types-values-and-units.md)
+9. [Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+10. [Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+11. [Metadata](pages/011_metadata.md)
+12. [Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+13. [Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+14. [Computer Hardware](pages/014_computer-hardware.md)
+15. [Memory and Storage](pages/015_memory-and-storage.md)
+16. [Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+17. [Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+18. [Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+19. [Data Architecture](pages/044_data-architecture.md)
 
-- Display the exact book-wide brand mark **FROM DATA TO DECISIONS** in a restrained, consistent treatment.
-- Display the full, exact concept title prominently as the main heading. Do not abbreviate, paraphrase, replace “and” with “&”, or hide the title in a diagram.
-- **Do not display** the internal `DNAI-NNN` key, Part number, Part title, series label, sequence number, page number or other repository/navigation metadata anywhere on the artwork.
-- Do not invent a subtitle. Include a concise approved takeaway only when it serves the concept and is present in the approved brief.
+### Editorial placeholders
 
-The concept identity on the artwork is the brand plus the concept title. Repository identifiers and Part classifications are metadata used to organise and navigate the book; they are not visual-header content.
+The following two files reserve positions in the reading sequence and remain unpublished. DNAI-016 and DNAI-017 do not yet have selected production artwork.
 
-## Teach the central idea — no more, no less
+- [Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
+- [Programming Languages](pages/017_programming-languages.md)
 
-Make the central idea understandable to a beginner at a glance. The main visual must explain the idea, not decorate it. Preserve all facts, distinctions, values, units and qualifications essential to accuracy. The image need not contain the entire blueprint: supporting reasoning, secondary examples, nuance and exceptions belong on the companion page when the visual remains accurate without them.
+### Blocked reader pages
 
-## Preserve the meaning of visual relationships
+These two pages retain their blocked publication status because the corresponding v01 artwork files contain the opposite concept. Both original image files remain preserved and unselected.
 
-Arrows, direction, signs, axes, boundaries, grouping, containment, sequence, feedback and spatial placement make factual claims. Check that each relationship matches the approved blueprint. In particular, direction and polarity must be correct (for example, gradient versus the opposite negative-gradient descent direction); operational measurements/signals must be distinguished from metadata or context used to investigate them; association or comparison must not be depicted as proof of causation; and a linear sequence must be distinguished from an interconnected system with feedback. Resolve meaning-changing ambiguity in the blueprint or brief before generation; do not guess.
+- [Algorithms](pages/018_algorithms.md)
+- [Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
-## Composition and simplicity
+## Repository integrity and current status
 
-Use one dominant concept-led visual or visual story and a natural reading path. Include only labels and details that improve understanding. Let the concept determine composition; do not force a fixed grid, panel count or recurring layout. Use concise, precise wording; avoid repeated definitions, duplicate diagrams and premature content. Keep whitespace purposeful. If crowded, remove secondary content before shrinking text. If sparse, strengthen or enlarge the main visual before adding material. Do not add examples, icons, decorations or labels merely to fill space. There are no word-count, panel-count, annotation-count or text/artwork-ratio targets.
+The Whole-Book Readiness Pass 02 repository integrity and status reconciliation is complete. The live status source remains the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); historical audit records preserve checkpoint evidence. The folder structure and permanent DNAI concept IDs are retained. Reader-page filenames `pages/NNN_slug.md` remain sequence locators, not identity; broad renaming is deferred. Pass 02 reviewed current status and selected cross-references but did not claim a complete automated local link/anchor/path validation. See [Pass 02 report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md).
 
-**Simplicity test:** if removing an element does not reduce understanding or accuracy, remove it. Never simplify so far that the concept becomes vague, false or incomplete.
+## Current development
 
-## Shared book style
+As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.
 
-Create an original hand-drawn educator's-notebook page: warm off-white/cream paper with subtle texture; natural pencil and fineliner strokes; charcoal/navy linework; restrained harmonious pastel colours; consistent readable hand-lettering; meaningful diagrams, illustrations and organic arrows; adult-friendly, approachable and technically accurate. Avoid corporate infographics, PowerPoint layouts, rigid card grids, dashboards, stock icons, childish clip art, decorative filler and irrelevant props. Consistency comes from the shared brand, paper, line quality, palette and lettering—not identical composition.
+Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 
-## Visual consistency lock — mandatory
+## Visual production reference kit
 
-Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.1. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
+DNAI-002 — Observation and Measurement is the locked primary visual master. Every new generation session must use the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md) to download and attach the actual master PNG and available approved neighbouring images, regardless of account or image model. See the [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) for the governing policy and [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) for the seven approved exemplars.
 
-**The actual PNG reference files must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master and neighbour attachments explicitly. If the master cannot be supplied as an image input, generation is blocked.
+## Identifier migration
 
-Preserve the master's paper, lettering, line quality, palette, illustration character, brand treatment, whitespace, visual density and overall organic educator's-notebook character. Use neighbours to maintain continuity, not to copy their subject or composition.
+The permanent internal concept key is `DNAI-NNN`; it is not a sequence number and is never displayed on concept artwork under the current brand-only identity. The earlier identifier migration updated repository text while preserving image binaries. Historical embedded labels remain untouched unless a future concept-specific image revision is justified. See `pilot/IDENTIFIER_MIGRATION_01.md` for the historical migration record.
 
-Avoid corporate infographic/card-grid/dashboard conventions, multiple competing callout boxes and rigid arrangements unless the concept genuinely requires structure. The concept determines composition; the master determines visual language.
+## Project guide
 
-Before presenting a candidate, compare it directly with the supplied master and available neighbour images at full resolution, normal page size and thumbnail. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
+Each document has one main responsibility. Read only the documents relevant to the work at hand.
 
-## Output and inspection
+| Document | Use it for |
+|---|---|
+| [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md) | The canonical Table of Contents, learning sequence, concept boundaries and Part hand-offs |
+| [Project Bible](PROJECT_BIBLE.md) | Enduring teaching principles, shared visual identity and quality standards |
+| [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) | Current editorial progress, next passes, author checkpoints and recurring audits |
+| [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |
+| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) / [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) | Cross-account image-reference procedure, seven-image corpus and visual acceptance gate |
+| [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) | Requirements for non-concept publication pages and complete-publication integration |
+| [Book Page Register](book-pages/README.md) | Inventory and status of cover, front matter and back matter |
+| [Part-page index](parts/README.md) | Part overview/recap pages and their status |
+| [Context Handoff](CONTEXT_HANDOFF.md) | Concise operating instructions for continuing repository work |
+| [Reusable templates](templates/) | Topic, visual-note, Part-page and publication-page templates |
 
-Create one high-resolution PNG, landscape, exactly 16:9, with essential content inside a visible safe inset. Generate one final candidate, not exploratory variations. Check exact brand mark and full title; no internal IDs or Part/sequence metadata on artwork; beginner comprehension; technical accuracy; exact wording, values and units; semantic correctness of all diagram relationships; essential qualifications; clear reading path; legibility; spelling; shared identity; direct master/neighbour comparison; and 16:9 format. Record identity/prompt versions in production metadata, not on artwork. Inspect at full resolution, normal page size and thumbnail; compare with previous/next concepts and the companion reader page. Report wording that needs precise editable typesetting. Keep the candidate outside `assets/` until the author has reviewed and accepted it.
+## How the learning material fits together
+
+- **Topic blueprints** in `topics/` define teaching scope, prerequisites, examples, boundaries and visual intent. They are the editorial source of truth for each concept.
+- **Visual notes** in `assets/` establish the central mental model and its most useful visual relationships.
+- **Reader pages** in `pages/` add explanation, examples, qualifications, limitations and connections without merely repeating the image.
+- **Part pages** in `parts/` orient the reader before a Part and synthesise learning after it.
+
+The image and companion text are one learning unit. Keep each as simple as possible, but never remove a relationship, explanation or qualification that a beginner needs for accurate understanding.
+
+## Repository layout
+
+```text
+topics/       Concept teaching blueprints and visual briefs
+pages/        Published reader pages and clearly marked placeholders
+parts/        Part-level overview and recap pages
+assets/       Selected visual-note images, retained versions and a separate legacy archive
+templates/    Reusable authoring and production templates
+VISUAL_REFERENCE_STANDARD.md  Cross-account visual-reference lock and acceptance controls
+book-pages/   Non-concept publication-page register
+pilot/        Historical review, approval, evaluation and decision records
+```
+
+The `pilot/` directory preserves the evidence and decisions from earlier work. It is an archive, not a second current-status dashboard; use the Roadmap for current progress.
+
+## Working principles
+
+- Follow first principles and the canonical learning sequence; do not add concepts merely to increase page count.
+- Give each worthwhile concept one clear teaching responsibility and one home.
+- Preserve learning depth while removing repetition, jargon, filler and unnecessary process.
+- Keep visual notes concept-led; do not impose fixed word counts, panel counts or visual density.
+- Approve teaching text and visual direction before image generation.
+- Preserve existing artwork and earlier versions; never overwrite a historical image. New and replacement concept artwork must show only the exact `FROM DATA TO DECISIONS` brand and concept title—no concept ID, Part/series label, sequence number or page number. When a replacement image is uploaded, update the topic blueprint, asset register and reader-page image reference together.
+- Commit repository changes directly to `main`, then verify the resulting commit and links.

@@ -1,171 +1,497 @@
-# Foundational Visual Reference Set — Implementation and Sequential Pass Plan
+# Working Context Handoff
 
-**Date:** 30 December 2026  
-**Repository:** `ankit-rathi/data-ai-visual-handbook`  
-**Branch:** `main`  
-**Current state:** Passes 0–3 complete; remaining passes are sequenced below.
+## Critical visual-production handover — 30 December 2026
 
-## Objective
-
-Make the seven author-supplied foundational images available under canonical filenames, ensure reader pages resolve to the intended images and have consistent navigation, and establish a repeatable visual-consistency system that works across accounts, chats, operators and image-generation interfaces.
-
-## Pass 0 — Repository discovery and impact audit
-
-**Status: COMPLETE**
-
-- Inspected the live `main` tree, seven active PNGs, archive, asset register, topic blueprints, reader pages and visual-reference standard.
-- Found seven active PNGs using non-canonical DNAI-prefixed names while reader pages referenced canonical descriptive filenames.
-- Found that DNAI-001–004 uploaded binaries matched the previously selected image versions; DNAI-005–007 were distinct from the registered v02 versions.
-- Identified the need to preserve all prior versions and avoid treating a filename change as a reason to archive an author-approved image.
-
-**Gate:** Source/target mapping and impact scope documented before mutation.
-
-## Pass 1 — Canonical asset restoration and reader integration
-
-**Status: COMPLETE**
-
-| Concept | Active canonical file | Result |
-|---|---|---|
-| DNAI-001 | `reality-events-and-observations-v04.png` | Original binary preserved; canonical name |
-| DNAI-002 | `observation-and-measurement-v02.png` | Original binary preserved; canonical name |
-| DNAI-003 | `entities-attributes-and-relationships-v03.png` | Original binary preserved; canonical name |
-| DNAI-004 | `data-v02.png` | Original binary preserved; canonical name |
-| DNAI-005 | `information-v03.png` | New v03 registered; v01/v02 retained |
-| DNAI-006 | `context-and-meaning-v03.png` | New v03 registered; v01/v02 retained |
-| DNAI-007 | `knowledge-v03.png` | New v03 registered; v01/v02 retained |
-
-Completed:
-- Moved all seven PNGs by Git tree path only; no image bytes were modified.
-- Removed the seven DNAI-prefixed paths from the active folder.
-- Updated DNAI-005–007 page frontmatter and image embeds to v03.
-- Normalised page 005–007 footer navigation to Previous / Contents / Next.
-- Updated DNAI-005–007 topic blueprints, selected-image register and binary register.
-- Recorded original filenames and Git blob SHAs in `assets/archive/README.md`.
-- Established the seven-image reference corpus and updated the reference standard to v1.1.
-
-**Gate:** All seven selected paths exist in active `assets/`; each page frontmatter and image embed must point to the same file; previous/contents/next links must resolve; all prior binaries remain preserved.
-
-## Pass 2 — Visual review and primary master selection
-
-**Status: COMPLETE — AUTHOR MASTER SELECTION RECORDED (30 December 2026)**
-
-**Primary master selected:** DNAI-002 — Observation and Measurement  
-**Canonical asset:** `assets/observation-and-measurement-v02.png`  
-**Immutable asset commit:** `a2ad8facc687ca5826ad94e05d26596d68bfe69a`  
-**Git blob SHA-1:** `af71f4889f0915c73d85a17c76d7fa67677f65d5`
-
-The author explicitly selected DNAI-002 as the image that best represents the original **educator's-notebook identity**. This is the authoritative primary style anchor for future production. The selection is an author decision; this record does not claim a fresh independent pixel-level comparison of all seven images during this repository update.
-
-The remaining six images in Foundational Reference Set v1.0 remain approved secondary exemplars and may be used selectively to clarify a particular visual characteristic or provide neighbouring-page continuity. They do not have equal authority with the primary master.
-
-**Locked reference invariants:** warm notebook-paper character; natural educator-like hand lettering and hierarchy; organic pencil/fineliner drawing; restrained colour; meaningful explanatory illustration; relaxed composition and whitespace; approachable teaching-page character rather than corporate infographic/card-grid design. DNAI-002's exact composition, diagram, labels and subject matter must not be copied mechanically.
-
-**Limitations recorded:** no SHA-256 checksum was calculated in this pass; the Git blob SHA-1 above is an integrity identifier, not a SHA-256. No new artwork was generated or visually certified.
-
-**Gate: PASSED.** The author-selected master, canonical path, immutable commit and blob SHA are recorded in `VISUAL_REFERENCE_STANDARD.md`. The master-selection blocker is lifted. The separate generation-session evidence gate remains mandatory: actual master PNG and available required neighbouring PNGs must be attached to the image model, not merely linked or described.
-
-## Pass 3 — Cross-account generation kit
-
-**Status: COMPLETE — 30 December 2026**
-
-Created the repository-root [Cross-account Visual Generation Session Kit](../VISUAL_GENERATION_SESSION_KIT.md), a portable, account- and model-agnostic start-here procedure.
-
-Completed:
-- Exact governing-document and target-topic reading checklist.
-- Immutable DNAI-002 v02 primary-master download link, asset path and commit identity.
-- Method to identify immediate previous/next concepts from canonical learning order and select their currently approved artwork from the asset register.
-- Immutable commit-pinned raw URL rule for neighbouring artwork.
-- Clear separation of master style authority, neighbour continuity references and optional secondary exemplars.
-- Attachment manifest, copy/paste session declaration and visibility preflight.
-- Stop conditions, candidate naming/handling, evidence capture and quick checklist.
-- Updated visual prompt, Project README, reference index, asset README and production plan to link to the kit and reflect the locked master.
-
-**Gate: PASSED.** A fresh account/session can follow one repository document to identify the master, determine and attach relevant neighbours, declare reference roles and stop when evidence is missing. No reliance on chat memory is required.
-
-**Limitations:** The procedure has not been tested in a genuinely fresh external account or against a specific model's attachment UI. It cannot guarantee pixel-identical outputs across models. No new artwork was generated or approved.
-
-## Pass 4 — Visual acceptance and drift-control rubric
-
-**Status: PLANNED**
-
-Create a repeatable candidate review rubric with separate scores for:
-- Shared identity fidelity.
-- Concept-specific composition and visual storytelling.
-- Typography/lettering and normal-size readability.
-- Paper, palette, line and illustration consistency.
-- Whitespace, density and safe margins.
-- Technical/teaching accuracy.
-- Neighbouring-page continuity.
-
-Define blocking failures (corporate infographic/card-grid drift, illegible text, incorrect brand/title, missing reference evidence, wrong concept relationships) and review outcomes (Approve, Minor correction, Revise, Reject). Prompt compliance alone must never pass the visual gate.
-
-**Gate:** A candidate cannot be accepted without a recorded direct comparison against the locked master and available neighbours.
-
-## Pass 5 — Automated repository integrity checks
-
-**Status: PLANNED**
-
-Add a lightweight validator (and CI execution if repository workflow conventions support it) to check:
-- Canonical asset naming and no DNAI-prefixed active topic PNGs.
-- Every published page's frontmatter image path and Markdown image embed resolve to the same existing PNG.
-- Each selected image in the asset register agrees with the topic blueprint and reader page.
-- Previous/contents/next links resolve to existing reader pages or the canonical learning map.
-- PNG dimensions are 16:9 and safe minimum resolution is met.
-- No selected image path points into `archive/` or to an evaluation candidate.
-
-Automated checks validate repository integrity, not artistic quality. Human visual comparison remains mandatory.
-
-**Gate:** Validator passes on the complete repository and its output is reproducible from a fresh checkout.
-
-## Pass 6 — Controlled visual calibration pilot
-
-**Status: PLANNED**
-
-- Select a small set of ungenerated concepts with different visual demands.
-- Supply the exact locked master and immediate approved neighbours to the generator.
-- Generate evaluation candidates outside `assets/`.
-- Compare each candidate with the reference set and one another; record drift and failure patterns.
-- Adjust only the prompt operational details or concept brief where appropriate. A global identity change requires a new identity version and author approval.
-
-**Gate:** The pilot demonstrates repeatable style fidelity across more than one concept type and generation session before broad production resumes.
-
-## Pass 7 — Book-wide rollout and recurring audit
-
-**Status: PLANNED**
-
-- Release batches only after editorial, brief and reference-supply gates pass.
-- Maintain a reference manifest and production record for every candidate.
-- Audit each batch for visual drift, repeated compositions, palette/lettering changes and legibility.
-- Re-audit after a model/interface change, master change or material prompt revision.
-- Preserve every approved version and update page/blueprint/register references atomically.
-
-**Gate:** Every released image has traceable reference inputs, visual acceptance evidence and consistent repository links.
-
-## Current blockers and next action
-
-The seven-image corpus is now established, but the single primary style anchor has not yet been chosen. The next action is **Pass 2 — Visual Review and Primary Master Selection**. Do not generate DNAI-008 or later images under the locked-reference workflow until Pass 2 is approved and the master register is complete.
+The repository now has a seven-image Foundational Visual Reference Set v1.0 for DNAI-001–007, normalised under canonical filenames in `assets/`; see `assets/FOUNDATIONAL_REFERENCE_SET.md`. The images are registered with Git blob SHAs and their original prefixed paths are retained as provenance. DNAI-005–007 use new v03 versions; their earlier v01/v02 files remain preserved. Reader pages 001–007 embed the selected active assets and use consistent Previous / Contents / Next navigation. The repository also has a cross-account visual-reference control: read `VISUAL_REFERENCE_STANDARD.md` before any image generation. It requires the actual master PNG and available previous/next approved PNGs to be attached as image inputs in the generation session; a URL, filename, prompt or repository access alone is insufficient. The seven-image reference corpus is established, but the single primary master image is deliberately **NOT YET LOCKED** pending the author's side-by-side visual selection. DNAI-008 v02 remains approved and preserved, but is not automatically the master. Do not generate new images under this standard until the master is selected and its exact path, immutable commit and Git blob SHA are recorded. A SHA-256 checksum may be added after calculating it from the actual PNG bytes. This is a style-control gate only; editorial work may continue. The standard supplements VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.2 and does not change teaching rules or approved assets.
 
 
-## Execution commits and final validation
+**Project:** The Visual Handbook of Data & AI  
+**Author:** Ankit Rathi  
+**Brand:** From Data To Decisions  
+**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 09 completed; author-approved teaching/brief coverage through DNAI-132)  
+**Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
+**Working branch:** `main` only
 
-The integration was committed directly to `main` in these sequential commits:
+## Latest repository update — 30 December 2026
 
-- Asset path normalisation (seven PNG blobs unchanged): `a2ad8facc687ca5826ad94e05d26596d68bfe69a`
-- Reader image links: `18cc79cc7c0ede022be69ab5a4fb8d573eaf38a3`
-- Topic blueprint image selections: `ec999ba499acd852a4479ff616a518a40062ca6e`
-- Asset register and archive provenance: `bd7cfc98a926df22e5ded91f8a1b4fe33a71d976`
-- Reference standard v1.1 and prompt/production-plan references: `92e86dde37fc6baa388c0928718f1aa42ca3f1bf`
-- Reference-set index and pass plan: `f18775abe02bfffeb744994cc1aee12ffcd13d28`
-- README and handover links: `73e326b530cbd980dc5cca18897e3496a01e5fa4`
-- Reader navigation footer correction: `3551633518601fc1c5415c89d261e8ea76d5883c`
-- Immutable raw-reference links: `e1c7f832632e19d5cffdac3b15149d562fdae525`
+**Foundational visual reference set integration:** seven author-supplied images DNAI-001–007 are now active under canonical topic-slug filenames. DNAI-005–007 are v03; previous approved versions are preserved. Reader pages 001–007 link to their selected active images and have consistent footer navigation. The reference set index and sequential implementation plan are in `assets/FOUNDATIONAL_REFERENCE_SET.md` and `pilot/FOUNDATIONAL_VISUAL_REFERENCE_SET_IMPLEMENTATION_01.md`. Pass 0 and Pass 1 are complete; Pass 2 must select and lock one primary style anchor before new image generation. Latest integration head: `e1c7f832632e19d5cffdac3b15149d562fdae525`.
 
-Final validation at main head `e1c7f832632e19d5cffdac3b15149d562fdae525` confirmed:
-- Exactly seven active topic PNGs remain in `assets/`; all seven use the canonical `<topic-slug>-vNN.png` convention.
-- No DNAI-prefixed PNG remains active in the root asset folder.
-- All seven active image blob SHAs match the original uploaded PNG blobs exactly.
-- Pages 001–007 have frontmatter image paths and Markdown image embeds that match and resolve to active assets.
-- Pages 001–007 have valid Contents links; page 001 has Next only, pages 002–007 have Previous and Next links, and page 007 points to page 008.
-- DNAI-005–007 topic blueprints, selected-image table and binary register identify v03 as selected; previous approved versions remain preserved.
-- The reference-set index contains seven immutable raw GitHub links pinned to the asset-integration commit.
-- The primary style anchor remains pending author visual selection; no new image generation is released by this integration.
+**Brand-only asset identity and reader-navigation integration** and the subsequent approved-artwork correction are complete on `main`. The active filename convention is `<topic-slug>-vNN.png`; DNAI identifiers remain repository metadata, not asset filename prefixes. The four images previously archived under `assets/archive/legacy-prefixed/` were confirmed by the author as the latest approved artwork for DNAI-001–004. They have been restored byte-for-byte under the next available canonical filenames: Reality v04, Observation v02, Entities v03 and Data v02. Earlier unprefixed versions remain preserved. Topic blueprints, selected-artwork register and reader-page frontmatter/embeds now point to these four restored images.
+
+All 23 existing reader-page files retain clean concept-title H1 headings without visible DNAI prefixes. The 19 published pages use a consistent previous published page / Table of Contents / next published page footer. The two editorial placeholders and two blocked pages retain their status and only expose the Table of Contents navigation. Internal `topic_id` metadata and sequence-based page paths remain unchanged. No image binary was edited, recompressed, regenerated or deleted.
+
+The original migration incorrectly treated the four prefixed uploads as unapproved legacy files; this was corrected in the approved-artwork restoration pass. See the correction addendum in `pilot/ASSET_IDENTITY_AND_READER_NAVIGATION_MIGRATION_01.md`. Current asset rules and selection are in `assets/README.md`; provenance and original blob SHAs are in `assets/archive/README.md`.
+
+
+## Previous Whole-Book Readiness checkpoint — Pass 06
+
+**Pass 06 — Part 7 Completion and Author-Review Checkpoint** is complete as an integrated editorial review of DNAI-103–110, the Part 7 overview/recap, and the hand-off to already-approved DNAI-111. Report: `pilot/WHOLE_BOOK_READINESS_PASS_06_PART_7_COMPLETION_AND_AUTHOR_REVIEW_CHECKPOINT.md`.
+
+- The Part 7 sequence and concept boundaries remain coherent; no architecture change is recommended.
+- The author explicitly accepted Pass 06 on 29 December 2026. DNAI-103–110 teaching text and visual briefs, plus both Part 7 synthesis pages, are now **author-approved**. AI review became author acceptance through this explicit instruction.
+- Decisions recorded: DNAI-105 embeddings and DNAI-107 vector search are helpful context, not strict prerequisites for the general concepts; preserve task-specific prompting, implementation caveats for temperature, conceptual 2D vector diagrams, and source/permission/factuality limits for RAG.
+- DNAI-111's 27 December teaching-text and visual-brief approval is preserved. No artwork, image-generation release or reader-page publication changed with Pass 06 approval.
+- Pass 07 was then authorised and completed; see the current checkpoint above.
+
+
+This is the continuation brief for this project. If work moves to another ChatGPT account, read this file and the current Roadmap before doing anything. Do not restart the project, redesign the architecture, or ask the author to repeat decisions already recorded here. The Roadmap is the single live status source; this handover preserves the durable context, working rules and immediate continuation instructions.
+
+## Latest completed repository update — 29 December 2026
+
+**Manual Asset Approval and Reader Integration Pass 03** published DNAI-013 after explicit author approval. DNAI-012's publication was completed in Pass 02; DNAI-013's image and companion text are now both author-approved and its reader page is published. DNAI-012's previously candidate-named upload was explicitly approved by the author and its repository path was normalised to `schemas-semantics-and-vocabularies-v01.png`, reusing the exact existing Git blob so the PNG binary is unchanged. DNAI-012 now has a selected-artwork link in its topic blueprint and a complete published reader page. DNAI-013's `bits-bytes-and-binary-v01.png` and companion teaching text are author-approved and published. Its topic blueprint, reader page, selected-artwork index, binary register, root README and roadmap are reconciled.
+
+Current reader-page status: **19 published, 2 editorial placeholders (DNAI-016/017) and 2 blocked (DNAI-018/112)**; 23 reader-page files total. The live `assets/` folder contains 31 PNGs.
+
+Standing rule: a correctly named topic PNG manually uploaded by the author after their own review is author-approved production artwork. If a file is explicitly named as a candidate, a later explicit author approval overrides that designation; normalise its path to the production naming convention without changing its binary. Known filename/content mismatches, corruption or technical defects remain exceptions. Do not ask for duplicate approval. Integrate approved uploads into the topic blueprint, asset register, reader page and navigation. This does not release new image generation beyond the named controlled batch.
+
+The integration relied on the author's confirmation that the newly uploaded visual notes had already undergone visual review; it did not independently reopen those PNGs at full resolution or perform print proofs. Publication report: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review baseline: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
+
+
+## Latest Whole-Book Readiness checkpoint — Pass 09
+
+The author explicitly approved work through Pass 08 and authorised Pass 09. DNAI-123–132 teaching text and visual briefs, plus the Part 9 overview/recap, are author-approved 29 December 2026. Pass 07 DNAI-113–122 and Part 8 synthesis pages remain author-approved. Approval covers editorial teaching and briefs, not artwork or publication.
+
+**Pass 09 — Whole-Book Integration and Editorial Completion Checkpoint** is complete. Report: pilot/WHOLE_BOOK_READINESS_PASS_09_WHOLE_BOOK_INTEGRATION_AND_EDITORIAL_COMPLETION_CHECKPOINT.md.
+
+- Canonical architecture retained: nine Parts, 132 permanent DNAI concepts; no add/remove/merge/split/renumber/reorder.
+- Live tree verified: 132 topic blueprint files, 18 Part overview/recap pages, 23 reader-page files and 31 PNG assets; tree was not truncated.
+- Reader status remains 19 published, 2 editorial placeholders (DNAI-016/017) and 2 blocked (DNAI-018/112). Part pages 1–9 now author-approved at the teaching-synthesis level; artwork and publication remain independent.
+- Preserved wrong-topic DNAI-018/DNAI-112 v01 assets and blocked pages; DNAI-054/064 v02 semantic corrections remain known work; DNAI-044 v02 optional. No image or reader page changed.
+- Integration watchpoints: DNAI-064 prerequisite for DNAI-075; broad DNAI-076 prerequisites; embeddings as a possible helpful—not essential—DNAI-105 prerequisite; DNAI-047's later DNAI-049 prerequisite; legacy visual-header fields in older briefs need alignment to VISUAL-IDENTITY v1.1 before production; date/jurisdiction-specific law claims require primary-source review.
+- Pass 09 verified architecture, inventory, status and Part hand-offs; it is not a full sentence-by-sentence audit of all 132 blueprints or 23 pages, external fact/reference audit, pixel-level inspection of 31 PNGs, proof or print/user test. Detailed planned passes remain.
+- **Next:** Passes 10–13 — detailed SME and beginner-teaching audits by concept range; then Pass 14 dependency/boundary, 15 terminology/example continuity, 16 source/evidence, 17–19 visual briefs, 20 companion text, 21 learning-unit integration, 22 supporting publication content, 23 independent readiness, and 24–27 visual production/integration, prototype/testing and release audit.
+
+## Current governing decisions — Whole-Book Readiness Pass 01
+
+- **Concept identifiers:** `DNAI-NNN` is a permanent internal key, independent of Part membership, reading order and page number. Never renumber an existing concept because its position changes.
+- **Artwork identity:** the exact brand mark **FROM DATA TO DECISIONS** plus the exact concept title. No DNAI ID, Part number/title, series label, reading-order number, page number or repository/navigation metadata appears on concept artwork. No Part 9 artwork label is pending.
+- **Current versions:** `VISUAL-IDENTITY v1.1` and `VISUAL-PROMPT v1.2` (30 December 2026; adds mandatory cross-account visual-reference controls). VISUAL-PROMPT v1.1 remains the historical 29 December baseline. The Project Bible is the canonical policy; the reusable prompt operationalises it.
+- **Reader-page filenames:** retain `pages/NNN_slug.md` for now. The prefix is a mutable sequence locator, not identity. A broad rename was deferred until Pass 02 maps inbound links, navigation and publishing dependencies and demonstrates a net benefit.
+- **Asset preservation:** no existing PNG was changed, renamed, deleted or regenerated. Legacy labels visible in existing artwork are historical content, not an automatic rework queue. Revise only when a separate quality review finds a material defect.
+- **Status correction:** DNAI-013 companion text is approved and its page is published; older active-status statements implying it awaits review are stale. Historical audit records remain historical evidence and are not silently rewritten.
+
+Pass report: `pilot/WHOLE_BOOK_READINESS_PASS_01_GOVERNANCE_REALIGNMENT.md`. Next: **Pass 02 — Repository Integrity and Status Reconciliation**. Do not start it until the author has reviewed Pass 01.
+
+## 1. The book and its intended reader experience
+
+The book is **The Visual Handbook of Data & AI**, by Ankit Rathi, under the broader identity **From Data To Decisions**.
+
+It is a beginner-friendly, first-principles visual handbook. The current plan is 132 concepts across nine Parts, with one landscape 16:9 visual sketch note per concept and a supplementary reader-facing explanation/page. The intended visual language is warm paper, natural hand lettering, pencil and fineliner drawing, and restrained pastel colour.
+
+The central product promise is:
+
+> A visual, first-principles guide to understanding how the world becomes data, how data becomes intelligence, and how intelligence informs decisions and AI applications.
+
+The visual note is the primary learning experience and **must be complete in itself**. A reader should be able to understand the central concept without opening the companion text. The companion text deepens and reinforces the visual: fuller reasoning, richer examples, technical qualifications, limitations, applications, links and references. It must not supply an essential explanation missing from the image, and it must not merely repeat the image.
+
+There is no fixed text/artwork percentage. Density is determined by the concept. The page must not be a wall of text or an attractive but empty illustration. Complex concepts receive enough explanation; simple concepts remain simple.
+
+## 2. Non-negotiable editorial principles
+
+1. **Simplicity is the ultimate sophistication**, but simplicity must never become oversimplification. Remove needless jargon, repetition, decoration and process overhead—not the detail needed for accurate understanding.
+2. Teach first principles before technology labels, vendors, frameworks and current trends.
+3. One worthwhile concept has one clear teaching responsibility and one canonical home.
+4. Preserve the nine-Part, 132-concept architecture unless evidence demonstrates a real learning problem. Do not add, split, merge or reorder concepts to create activity or equalise page counts.
+5. Ensure prerequisites, conceptual bridges, examples, limitations and Part hand-offs are sound.
+6. Concepts should build on one another without hidden prerequisite gaps.
+7. Use durable, AI-model- and vendor-agnostic explanations. Date or qualify emerging practices, standards, regulation and vendor-specific examples.
+8. Examples should be useful and natural, not forced into one recurring story.
+9. Consistency without mechanical templates: visual identity is shared, composition responds to the concept.
+10. No fixed word counts, panel counts, annotation counts, image-density quotas or rigid layouts.
+11. The sketch note independently teaches the concept; supplementary text deepens it.
+12. No invented claims, technical relationships, examples, citations, approvals or project status.
+
+## 3. Repository source-of-truth map
+
+Keep the current folder structure; Pass 0 found it fundamentally sound. Minimum structure, maximum clarity.
+
+- `README.md` — repository orientation and starting point.
+- `KNOWLEDGE_ARCHITECTURE.md` — sole canonical contents map, IDs, Part sequence, scope and learning boundaries.
+- `PROJECT_BIBLE.md` — enduring editorial principles and shared visual identity.
+- `BOOK_DEVELOPMENT_ROADMAP.md` — sole live progress/status/next-action source and recurring audit cadence.
+- `VISUAL_PRODUCTION_PLAN.md` — image-generation modes, evaluation and book-wide visual-production gates.
+- `BOOK_PAGE_PRODUCTION_SYSTEM.md` — governance for non-concept publication pages.
+- `topics/` — concept teaching blueprints, examples, prerequisites, boundaries, visual briefs and topic status.
+- `pages/` — reader-facing concept pages and explicitly labelled placeholders.
+- `parts/` — Part overviews and recaps; `parts/README.md` tracks their status.
+- `assets/` — author-approved artwork and retained versions; `assets/README.md` tracks them.
+- `templates/` — reusable templates.
+- `book-pages/README.md` — register for non-concept publication pages.
+- `pilot/` — historical pass records, audits, decisions and evidence; not a live dashboard.
+
+Do not create another dashboard, parallel architecture, duplicate status register, folder, template or process step unless a demonstrated recurring problem requires it. Update the canonical document that owns the information. Preserve historical evidence.
+
+## 4. Critical workflow and approval rules
+
+- Commit directly to `main`; do not create branches for routine project work.
+- Before editing, fetch the current file and branch head. Make targeted edits. Afterward verify the commit, changed files, links and affected statuses.
+- Never claim an external repository edit or commit unless the GitHub operation succeeded and the resulting commit was verified.
+- Do not mark drafts approved on the author's behalf. Author approval must be explicit.
+- A correctly named PNG manually uploaded by the author into `assets/` is author-approved under the established project convention. Preserve all approved images and earlier versions; do not regenerate or overwrite them without a specific reason/request.
+- Keep generated candidates outside `assets/` until author acceptance.
+- A topic's teaching-text/visual-brief approval or evaluation-pilot result does not release book-wide visual production.
+- Do not publish a concept reader page until the approved artwork exists. Keep placeholders visibly marked.
+- Part membership is repository metadata only. Do not add Part/series labels to concept artwork; no Part 9 artwork label is required.
+- Resolve meaning-changing ambiguity in text before image generation.
+- Inspect actual images—not just prompts—at full resolution, normal intended page size and thumbnail, and beside neighbouring concepts.
+- Check arrow direction, polarity, axes, grouping, feedback, signal vs diagnostic context, values, units, spelling and diagram semantics.
+- The author should see the actual candidate and approve it before integration.
+
+## 5. Current architecture and inventory
+
+- 132 planned concepts across nine Parts.
+- 112 topic blueprints exist: DNAI-001–112.
+- 20 blueprints remain: DNAI-113–132.
+- At the 29 December 2026 DNAI migration baseline: 23 reader Markdown files (12 published, 9 editorial placeholders and 2 blocked), 14 Part overview/recap pages, 28 PNG files (including the separate cover exploration), 5 templates and 50 pilot records. The repository contains 215 Markdown files overall and 112 topic blueprints. Recheck the live tree before quoting counts.
+- Current approved Part overview/recap coverage: Parts 1–6. Part 7 overview/recap drafts await author review; Parts 8–9 remain.
+- Reader-page and artwork status is partial. Never imply all 132 visual notes or pages exist.
+- The nine-Part architecture is retained after Readiness Pass 1; no reorder/split/merge/addition was justified.
+
+## 6. Existing approvals and historical work
+
+Historical editorial authoring passes and Readiness Programme passes are different numbering systems. Do not rename or invalidate historical records.
+
+- Historical Passes 1–11 are recorded as author-approved.
+- Historical Pass 12 drafted DNAI-103–110, preserved previously approved DNAI-111, prepared Part 7 overview/recap drafts and completed VCA-04. At the last recorded state DNAI-103–110 and Part 7 synthesis drafts awaited author review. Check current files and Roadmap before changing their statuses.
+- DNAI-111 and DNAI-112 have approved teaching text and visual briefs; DNAI-112's named v01 image file was found to display DNAI-018 Algorithms artwork. Preserve it, exclude it from DNAI-112 publication, and use v02 for the next valid DNAI-112 image.
+- Part 6 DNAI-076–93 and its overview/recap were author-approved after integrated review; key clarifications included gradient vs parameter update, dimensionality reduction not always unsupervised, and validation vs final test.
+- Part 7 DNAI-094–102 was approved after integrated review; attention causal restrictions, transformer wording and absence of a universal LLM size threshold were clarified.
+- Part 1 DNAI-001–08 has approved visual artwork; preserve all versions. DNAI-009–12 teaching text/visual briefs were approved and eligible for isolated visual evaluation, not book-wide production.
+- Part 2 DNAI-013–26, Part 3 DNAI-027–43, Part 4 DNAI-044–57, Part 5 DNAI-058–75 and Part 6 DNAI-076–93 have historical approvals as recorded in the Roadmap and individual files.
+- Existing approved assets include DNAI-018, DNAI-025, DNAI-028, DNAI-037, DNAI-044 v01, DNAI-054 v01 and DNAI-064 v01, among others. DNAI-112's named v01 asset is a wrong-topic image and is not valid DNAI-112 artwork; preserve it and use v02 for the next valid DNAI-112 image. The live assets register and Pass 4 record are authoritative; never infer the complete list from this snapshot.
+
+## Integration Pass 04 — current reconciliation findings
+
+- DNAI-011 `metadata-v01.png` is integrated in the topic blueprint, evaluation-only reader page and asset register. Its reader page remains an editorial placeholder; the image is not selected for publication.
+- DNAI-012 `schemas-semantics-and-vocabularies-candidate-v01.png` is present but explicitly marked as a candidate. It is not treated as approved, is not embedded and remains pending author disposition.
+- Current PNG inventory is 28: 27 topic-related files (including retained versions, evaluation artwork, correction-required artwork, two swapped-content exceptions and the unapproved candidate) plus one separate cover exploration.
+- Integration Pass 04 found DNAI-047 lists DNAI-049 as a prerequisite even though DNAI-049 follows DNAI-047 in the canonical sequence. It also found stale approval and Part 4 series-label metadata in the DNAI-044–057 blueprint group. Resolve these before the next visual production involving those topics.
+- Full report: `pilot/INTEGRATION_PASS_04_ASSET_TOPIC_READER_PAGE_RECONCILIATION.md`.
+
+## 7. Visual-note RCA and required rework
+
+A prior review of DNAI-044, DNAI-054 and DNAI-064 found:
+- DNAI-044: generally sound; optional subtle feedback path only if it genuinely improves clarity.
+- DNAI-054: operational signals (freshness, volume, schema, distribution) must be distinguished from lineage/dependency context used for diagnosis and impact analysis; anomaly is not automatically a defect; alert is not root cause.
+- DNAI-064: gradient direction and descent direction must not be confused. The gradient points toward steepest local increase; minimisation follows the opposite direction (negative gradient).
+
+Required revisions: DNAI-054 v02 and DNAI-064 v02. DNAI-044 v02 optional. Preserve v01 images. See `pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md`.
+
+The evaluation set DNAI-044/54/64/74/84 was separate from book-wide release. DNAI-044/54/64 v01 exist and are author-approved; DNAI-074/84 were not yet generated at the recorded checkpoint. Recheck live status.
+
+## 8. Readiness Programme status
+
+- **Pass 0 — Repository and Production Baseline:** complete. Record: `pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md`. Corrected stale teaching-blueprint inventory from 104 to 112; added recurring repository-quality checks.
+- **Pass 1 — Editorial Architecture Audit:** complete. Record: `pilot/READINESS_PASS_1_EDITORIAL_ARCHITECTURE_AUDIT.md`. Nine-Part/132-concept architecture retained; two architecture-document clarifications made.
+- **Pass 2 — Concept-Level Teaching Quality Audit:** complete as a first-pass teaching-design/dependency audit of all 112 existing blueprint files. Record: `pilot/READINESS_PASS_2_TEACHING_QUALITY_AUDIT.md`. It reviewed each file's identity, position, prerequisites, purpose, central teaching responsibility and available boundary/visual-intent sections. It is **not** a final line-by-line copy-edit, fact-check of every sentence/example/equation, external source audit or new author approval. Existing approvals remain unchanged.
+- **Pass 3 — Visual Independence and Storytelling Audit:** complete at blueprint level for DNAI-001–112. Record: `pilot/READINESS_PASS_3_VISUAL_INDEPENDENCE_AND_STORYTELLING_AUDIT.md`. It contains the concept-by-concept standalone visual teaching job and companion-text depth register, cross-book storytelling findings, carry-forward artwork issues, scope limits and repository audit. It does not inspect 112 rendered images, audit every published companion page line by line, grant new approvals or release image production.
+- **Pass 4 — Visual Identity and Production Pilot:** complete as an evidence-based six-type assessment. Record: `pilot/READINESS_PASS_4_VISUAL_IDENTITY_AND_PRODUCTION_PILOT.md`. Six representative types were assessed using existing approved exemplars and evaluation-only candidates. A provisional identity recommendation is documented; it is not frozen or versioned until explicit author acceptance. DNAI-019 candidate remains unapproved; the existing DNAI-111 Library candidate was re-opened, not regenerated. DNAI-112's named asset was found to contain DNAI-018 Algorithms artwork; it is preserved but excluded from the DNAI-112 page, which is publication-blocked until a correct visual is supplied.
+- **Passes 5–7 — Controlled visual production by Part groups:** planned, small batches (initially 4–6), inspect every actual candidate and obtain author approval.
+- **Pass 8 — Companion-text alignment:** planned.
+- **Pass 9 — Cross-concept visual consistency:** planned.
+- **Pass 10 — Reader journey/navigation:** planned.
+- **Pass 11 — Technical accuracy and sources:** planned.
+- **Pass 12 — Publication design and physical prototype:** planned.
+- **Pass 13 — Complete book integration:** planned.
+- **Pass 14 — Final independent quality audit:** planned.
+
+Every readiness pass includes a recurring repository audit: findability, single source of truth, structural simplicity, inventory completeness, status integrity, navigation, production traceability, maintainability, reader usability and direct-main commit verification.
+
+## 9. Pass 2 findings to carry forward
+
+1. Prerequisite lists must distinguish essential knowledge from helpful context; do not overstate dependencies.
+2. Specifically review whether DNAI-076's broad prerequisite list is all essential and whether DNAI-075 genuinely needs DNAI-064 optimisation.
+3. DNAI-105 semantic retrieval must not imply that semantic search always requires vector search.
+4. Check mathematical sufficiency in DNAI-061–64 against probability/statistics and later ML use; teach the minimum needed accurately.
+5. Preserve distinctions among data representation vs organisation; metadata vs schema/semantics/vocabulary; ingestion vs transformation vs ETL/ELT; batch vs streaming/CDC; quality vs observability; lineage vs provenance; Data Mesh vs Data Fabric; statistics vs causal inference; model evaluation vs generative/agent evaluation; model context vs application state; tool use vs MCP; agents vs workflows/orchestration.
+6. DNAI-080's reinforcement-learning agent is not synonymous with a tool-using agentic application in Part 8.
+7. DNAI-046 Data Products must remain consumer-centred: useful outcome, ownership, quality expectations, access, documentation and support—not merely a dataset or pipeline.
+8. Time-sensitive topics (Data Mesh/Fabric, MCP, agent frameworks, model adaptation and operations) need durable framing and dated/qualified examples where appropriate.
+9. Part 4 and Part 5 topic headers have a repository inconsistency: some files still say the series label is pending/unconfirmed although the Roadmap records later confirmation and other topic files use the label. Reconcile exact labels from `PROJECT_BIBLE.md` before visual production. Do not invent labels.
+10. Do not mass-convert older blueprints to a newer template merely for cosmetic uniformity. Add missing teaching information only when needed.
+
+## 10. Physical publication and whole-book design considerations
+
+The plan includes 132 concept pages plus 18 Part overview/recap pages = 150 core learning pages, before covers, front matter and back matter. This conflicts with an earlier idea of approximately 150 total printed pages inclusive of preliminaries. Resolve the print/digital division and physical prototype before final pagination, spine, paper and binding decisions.
+
+The author has discussed a coloured, landscape, photo-like paper, spiral-bound product. Test physical print samples and binding comfort rather than assuming the final format. A possible model is visual notes in print with deeper companion explanations online, but this is not yet a confirmed final product decision.
+
+Non-concept publication pages are governed by `BOOK_PAGE_PRODUCTION_SYSTEM.md` and `book-pages/README.md`. Planned front matter includes title/copyright, preface/how-to-use/book overview and TOC; back matter may include conclusion, glossary, references, index, author bio and colophon. Do not invent ISBN, publisher, legal or pagination details.
+
+## 11. How to continue from another account
+
+At the start of the next account/session:
+
+1. Open this handover and `BOOK_DEVELOPMENT_ROADMAP.md`.
+2. Verify the current `main` tree and latest commit; this handover is a snapshot, not a substitute for live verification.
+3. Read `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md` and `VISUAL_PRODUCTION_PLAN.md` as needed.
+4. Read the Pass 0, Pass 1, Pass 2, Pass 3 and Pass 4 records before continuing.
+5. Use the author-approved VISUAL-IDENTITY v1.1 and matching VISUAL-PROMPT v1.1. Follow the 27-pass Whole-Book Readiness Programme in the Roadmap, one pass at a time, beginning with Pass 02 only after the author requests it. Passes 01–23 are textual/editorial and do not authorise image generation. Do not restart historical passes.
+6. Preserve existing approvals and earlier versions. The DNAI-112 asset mismatch and required DNAI-054/DNAI-064 corrections remain open. Continue in small, evidence-based batches and preserve the canonical nine-Part architecture.
+7. Include the recurring repository usability audit in every pass and update this handover when durable decisions or next actions change.
+
+Suggested continuation instruction for a new account:
+
+> Continue The Visual Handbook of Data & AI using CONTEXT_HANDOFF.md and BOOK_DEVELOPMENT_ROADMAP.md as the project handover and live status source. Verify live `main`, read the latest pass report and complete only the next explicitly requested pass in the 27-pass Whole-Book Readiness Programme. The current artwork identity is VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.1: brand mark plus exact concept title; no concept ID or Part label on artwork. Preserve existing images and approvals. Do not generate images during Passes 01–23. Commit directly to `main`, update the Roadmap and handoff, verify the commit and stop for author review.
+
+## 12. Core quality question
+
+At every stage ask:
+
+**Can a beginner learn the central concept from the visual note alone, then use the companion text to deepen that understanding, and progress through the book without missing prerequisites or encountering unnecessary repetition?**
+
+If the answer is no, fix the teaching design before scaling image production.
+
+
+### Asset Readiness Programme (ARP)
+
+Asset Readiness Passes are a separate sequence from editorial Passes 1–15. **ARP-01 — Asset and Publication Integrity is complete (29 December 2026)**. It corrected the assets/README.md mapping for the two swapped DNAI-018/DNAI-112 files, blocked the DNAI-018 page and removed its wrong-topic image embed, confirmed DNAI-112 remains blocked, and preserved both originals. No artwork was generated, edited, renamed or deleted. Full crosswalk, page inventory, scope and limitations: pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md. Next: ARP-02 technical correction briefs; do not start artwork work until separately directed.
+
+
+## 13. Asset Readiness Pass continuation (29 December 2026)
+
+- **ARP-01 — Asset and Publication Integrity:** complete. See `pilot/ARP_01_ASSET_AND_PUBLICATION_INTEGRITY.md`. Both swapped DNAI-018/DNAI-112 v01 images remain unchanged and unselected; both reader pages are blocked.
+- **ARP-02 — Technical Correction Briefs:** complete. See `pilot/ARP_02_TECHNICAL_CORRECTION_BRIEFS.md` and the ARP-02 sections in the four canonical topic blueprints. DNAI-018 and DNAI-112 require correctly identified new artwork; DNAI-054 and DNAI-064 require semantic v02 corrections (signals vs diagnostic context; gradient vs negative-gradient descent).
+- **ARP-03 — Controlled Candidate Generation and Review:** not started; requires explicit author instruction. The four correction briefs are ready to use. Generate candidates separately or in a tightly controlled batch; keep them outside `assets/`; inspect at full resolution, intended page size and thumbnail; compare relevant neighbours; do not integrate until author acceptance.
+- **No artwork was touched in ARP-02.** Do not infer that image generation or production release has been authorised by completion of the text briefs.
+
+Recommended next action: when the author authorises ARP-03, use the four canonical correction briefs as the sole topic-specific visual authority. Preserve all v01 files and use the exact next-version candidate filenames recorded in the briefs.
+
+
+## 14. DNAI identifier migration — non-image stage
+
+**Canonical decision:** all concepts use permanent `DNAI-NNN` identifiers, exactly three digits, based on the canonical sequence in `KNOWLEDGE_ARCHITECTURE.md`. Part/series labels remain separate. The 132-concept architecture is unchanged; topic blueprints currently exist for DNAI-001–112, with DNAI-113–132 still planned and without topic files.
+
+**Migration baseline:** remote `main` was fetched at `54f74aa720e157f315f4e7fa8a37e9e7b90bcf0a` (29 December 2026). The uploaded ZIP matched the remote tree's file count and key governing-file Git blob hashes before editing. The non-image migration was prepared against that baseline.
+
+**Changes prepared:**
+- Renamed all 112 topic blueprints to `topics/DNAI-NNN-[slug].md`.
+- Updated topic IDs, headings, metadata, Part labels, prerequisites, previous/next links, related-concept references and cross-file paths.
+- Updated all 23 reader pages, front matter and blueprint links without renaming reader-page files.
+- Updated Part pages, templates, indexes, historical records, audit records and production documentation.
+- Renamed the evaluation pilot filename to `EVALUATION_PILOT_DNAI-044-054-064-074-084.md`; other historical record filenames remain stable.
+- Updated `assets/README.md` with the permanent-ID / Part-label / asset-filename / version / approval distinction and a 26-file binary inventory.
+- Corrected the root README lists to distinguish 12 published pages, 9 editorial placeholders and 2 blocked pages.
+
+**Preservation boundary:** no teaching prose, examples, concept sequence, page status, visual approval decision, image filename, image binary or embedded image label is intentionally changed. All 26 PNG binaries remain unchanged. Their visible embedded concept labels still use the legacy FND form and require a later artwork-only pass. The two swapped-content v01 assets for DNAI-018 and DNAI-112 remain preserved and unselected.
+
+**Validation performed locally:** all 112 topic filenames agree with their in-file DNAI IDs; all 23 reader-page topic IDs and blueprint paths resolve; all local Markdown links and image references were checked after renames; duplicate/missing topic IDs were checked against the canonical 1–112 sequence; page statuses and all 26 image hashes were compared with the pre-migration snapshot. The full repository stale-ID scan should leave no current `FND-N` references; `FND-SP-01` is a separate historical pilot-record code, not a permanent concept identifier.
+
+**GitHub status:** the baseline was verified on remote `main`. Do not claim this migration is committed until the transformed files have been committed and the resulting commit SHA and remote tree are independently verified. If this handoff is read before that push, complete the GitHub write/commit step first; do not replace the repository from the ZIP or overwrite a newer remote head.
+
+**Next artwork stage:** when the full asset binaries are available for visual inspection, update only the visible concept-ID labels to the corresponding `DNAI-NNN` values, retaining Part labels, illustration, composition, wording, aspect ratio, resolution, approval history and version traceability. Do not silently repair the DNAI-018 / DNAI-112 content swap during label-only work; handle it under the separate asset correction process.
+
+
+## Published reader-page completeness audit 01 — 29 December 2026
+
+- All 12 published pages (DNAI-001–008, 025, 028, 037 and 044) were reconciled against their topic blueprint, selected image in `assets/README.md`, image path and live asset inventory.
+- Every published page uses the latest selected image version currently recorded in the repository. Older versions remain preserved and unselected.
+- Textual coverage was checked against each blueprint's central teaching responsibility, examples, distinctions and limits. DNAI-001–008 are concise (about 210–264 words); DNAI-025/028/037/044 are longer (about 309–495 words) because their concepts carry more technical relationships. This is intentional; do not force a fixed word count.
+- Fixed reader navigation on DNAI-025, 028, 037 and 044: removed links to internal topic-blueprint files, added Part overview and canonical TOC links, named adjacent concepts as not-yet-published reader pages, and added concise Remember takeaways.
+- No artwork, concept sequence, page publication status or author approval was changed. No fresh pixel-level image inspection or print-resolution test was performed.
+- Full report: `pilot/PUBLISHED_READER_PAGE_COMPLETENESS_AUDIT_01.md`.
+
+
+## DNAI-013 publication — 29 December 2026
+
+The author approved the companion teaching text and instructed publication. DNAI-013 is now `page_status: published`, with `visual_status: author-approved`. The selected image is `assets/bits-bytes-and-binary-v01.png`. Its topic blueprint, reader page, selected-artwork table, binary asset register, root README, roadmap and this handoff are aligned. Current inventory: 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 reader-page files and 31 PNG assets.
+
+Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. Holistic review is proceeding in separate passes; Pass 01 establishes the current publication/control baseline and does not imply the whole repository has already passed all editorial, technical or visual checks.
+
+
+## Holistic review progress — 29 December 2026
+
+- **Pass 01 — Publication and Repository Control Baseline:** complete. DNAI-013 was published after explicit author approval; current inventory is 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112), 23 reader-page files and 31 PNGs. Report: `pilot/HOLISTIC_REVIEW_PASS_01_PUBLICATION_AND_CONTROL_BASELINE.md`.
+- **Pass 02 — Knowledge Architecture and Learning Journey Revalidation:** complete. The nine-Part/132-concept architecture is retained. Corrected confirmed Part 4 labels in DNAI-045–053 and DNAI-055–057, and Part 5 labels in DNAI-058–075, against the Project Bible; aligned DNAI-075's Part title. No teaching text or approval state was changed. Report: `pilot/HOLISTIC_REVIEW_PASS_02_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md`.
+- **Open prerequisite-classification questions:** DNAI-064 in DNAI-075's prerequisite list; broad prerequisite set for DNAI-076; DNAI-091 in DNAI-105's prerequisite list. Reassess essential versus helpful context in detailed SME review; preserve the distinction between decision analysis and mathematical optimisation, and between semantic retrieval and vector search.
+- **Whole-Book Readiness Passes 10–13 — SME and Beginner-Teaching Audits, DNAI-001–132: COMPLETE (29 December 2026).** Four live-repository audit reports are committed: Pass 10 DNAI-001–033; Pass 11 DNAI-034–066; Pass 12 DNAI-067–099; Pass 13 DNAI-100–132. All 132 blueprint topics have audit coverage. Architecture and approval states were retained; no image generation, artwork edits or reader-page publication occurred. Findings include essential-vs-helpful prerequisite classification for Pass 14, terminology/example continuity for Pass 15, external evidence review for Pass 16, and a proposal to improve compact Part 8/9 beginner-explanation fields during Pass 20 rather than edit author-approved drafts silently. Reports: `pilot/WHOLE_BOOK_READINESS_PASS_10_SME_AND_BEGINNER_TEACHING_AUDIT_DNAI_001_033.md`, `...PASS_11...DNAI_034_066.md`, `...PASS_12...DNAI_067_099.md`, `...PASS_13...DNAI_100_132.md`. **Whole-Book Readiness Pass 14 — Dependency and Boundary Audit, DNAI-001–132: COMPLETE (29 December 2026).** Reviewed prerequisite declarations and cross-concept boundaries for all 132 live blueprints. Architecture retained. Key classifications: DNAI-064 helpful rather than essential to DNAI-075; DNAI-076's prerequisites should be separated into essential conceptual base vs helpful analytics/math/probability/sampling/decision context; DNAI-091 embeddings are not essential for general retrieval DNAI-105; DNAI-106 vector search is one retrieval option, not a universal RAG prerequisite; Part 9 DNAI-123–132 trust topics form an interacting framework, not a strict serial prerequisite chain; DNAI-127 should define or properly reference “feature importance.” DNAI-047 current prerequisites remain correct and DNAI-049 is later context. No approved blueprint, prerequisite field, teaching text, visual brief, artwork, reader page or status was edited. Report: `pilot/WHOLE_BOOK_READINESS_PASS_14_DEPENDENCY_AND_BOUNDARY_AUDIT_DNAI_001_132.md`. **Next: Pass 15 — Terminology and Example Continuity Audit across all 132 concepts.**
+
+
+## Holistic review progress — Pass 03 completed
+
+- **Pass 03 — SME and Beginner-Teaching Audit, DNAI-001–026:** complete. Reviewed the first two Parts. Corrected DNAI-002 measurement wording, DNAI-018 prerequisite/context contradiction and DNAI-025 stale publication status. No concept sequence changes or artwork changes. Report: `pilot/HOLISTIC_REVIEW_PASS_03_SME_AUDIT_DNAI_001_026.md`.
+- **Prerequisite watchlist:** classify essential versus helpful context in DNAI-017, DNAI-019, DNAI-020, DNAI-021 and DNAI-026. Do not silently alter author-approved teaching content.
+- **Next:** Whole-Book Readiness Pass 03 — Production Framework and Workflow Integrity. Read the Roadmap and [Pass 02 repository integrity report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md) first; keep historical reports as checkpoint evidence, preserve approvals and do not authorise image generation unless separately released.
+
+
+## Whole-Book Readiness Pass 02 — Repository Integrity and Status Reconciliation (29 December 2026)
+
+- **Pass 02:** complete as a repository structure, source-of-truth, status reconciliation, navigation model and usability review. Report: `pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md`.
+- Live tree baseline: `3174b9458a378ad13df9a8baa5a73adf3e9acd3c`; 261 tree entries, 215 Markdown files, 46 PNGs; tree response was not truncated.
+- Current status snapshot: 132 planned concepts; 112 topic blueprints; 20 concepts DNAI-113–132 remain un-authored; 23 reader pages (19 published, 2 editorial placeholders DNAI-016/017, 2 blocked DNAI-018/112); 31 PNGs reported in the live asset inventory; 14 Part overview/recap files (Parts 1–6 accepted, Part 7 drafts, Parts 8–9 planned).
+- Governing-source map reaffirmed: Knowledge Architecture = sequence/IDs/Part placement; Project Bible = enduring policy/identity; Roadmap = sole live status/next action; topic blueprint = concept teaching/visual brief; Visual Production Plan = image gates; assets/README = selected image register; parts/README = Part-page status; book-pages/README = publication-page inventory; pilot/ = historical evidence archive.
+- Recommendation: retain `pages/NNN_slug.md` for now. Numeric prefix is a mutable locator, not concept identity. No broad rename is justified without a demonstrated publishing/link benefit and a full inbound-reference migration plan.
+- Current governing docs reconcile DNAI-013 publication, DNAI-012 path normalisation, DNAI-025 publication status and confirmed Part-label corrections. Historical reports retain their dated counts/names/statuses.
+- Full remote review did not execute a local all-file automated Markdown link/anchor/image-path validation; report explicitly states this limit. A read-only validator/report is recommended as a later recurring tool, not a new dashboard.
+- No teaching content, concept sequence, artwork binary, approval or publication status was changed by Pass 02 itself. Image generation remains gated.
+
+
+
+
+## Whole-Book Readiness Pass 03 — Production Framework and Workflow Integrity (29 December 2026)
+
+- **Pass 03:** complete. Report: `pilot/WHOLE_BOOK_READINESS_PASS_03_PRODUCTION_FRAMEWORK_AND_WORKFLOW_INTEGRITY.md`.
+- Revalidated the eight-stage visual workflow, editorial vs illustration readiness, identity/prompt v1.1 alignment, evaluation vs production, candidate/approval/selection/publication states, controlled batch release, manual-upload approval rule, QA, defect routing, version preservation and historical status handling.
+- Framework retained; no new generation batch released; no candidate image generated or edited; no teaching text, visual brief, artwork, selected image, approval or reader-page publication state changed.
+- Current first controlled batch DNAI-009–012 remains gated pending candidate generation/review and the author checkpoint. Earlier approved topic briefs or image permissions do not bypass the book-wide gate. Correctly named author-reviewed manual uploads remain covered by the established approval rule, subject to mismatch/defect exceptions.
+- VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.1 remain the released aligned standard. Project Bible is policy authority; prompt is operational instruction; Visual Production Plan owns batch gates and image QA; Roadmap is live status authority; `pilot/` preserves dated evidence.
+- **Next:** Whole-Book Readiness Pass 04 — Knowledge Architecture and Learning Journey. Revalidate the 132-concept sequence, Part transitions, prerequisites, concept boundaries and reader journey. Stop for author review after the pass.
+
+
+
+## Whole-Book Readiness Pass 04 — Knowledge Architecture and Learning Journey (29 December 2026)
+
+- **Pass 04:** complete as a live architecture and learning-journey revalidation. Report: `pilot/WHOLE_BOOK_READINESS_PASS_04_KNOWLEDGE_ARCHITECTURE_AND_LEARNING_JOURNEY.md`.
+- Retain the canonical nine-Part / 132-concept sequence. The journey from reality/data foundations through computing, data systems, organisation, analytics/decision-making, ML, generative AI, applications/agents and trustworthy use remains coherent. No Part reorder or concept addition/removal/merge/split/renumbering is justified.
+- Boundary contracts remain important: preserve distinct concept responsibilities and link/recall rather than repeat. DNAI-111 system operations and DNAI-112 human-centred interaction remain justified additions with distinct teaching jobs. Part 9 consolidates trust but earlier Parts must also introduce security, privacy, fairness, human control and accountability in context.
+- Carry prerequisite-classification watchpoints into detailed SME review: DNAI-075's DNAI-064 calculus/optimisation prerequisite; DNAI-076's broad prerequisite list; DNAI-105's DNAI-091 embeddings prerequisite. Classify essential vs helpful context; do not silently change approved blueprints.
+- Live DNAI-047 blueprint lists DNAI-044–046 as prerequisites; DNAI-049 self-service platform is introduced briefly as a Data Mesh principle and developed later. Prior forward-prerequisite concern is a historical watchpoint, not a current live error.
+- Topic blueprints exist for DNAI-001–112; DNAI-113–132 remain unwritten. Part overview/recap files exist for Parts 1–7; Part 7 pages remain drafts, Parts 8–9 are planned. Full Part 8/9 synthesis cannot yet be validated from finished teaching content.
+- No teaching content, concept sequence, Part membership, author approval, visual brief, artwork, reader-page publication status or production release changed in Pass 04.
+- **Next:** Whole-Book Readiness Pass 05 — Editorial Completion Plan (historical handoff; completed in the later project sequence). Plan completion/review of DNAI-103–110 and Part 7 closure, authoring DNAI-113–122 and DNAI-123–132, and Part 8/9 overview/recap work with prerequisite-aware sequencing and explicit author checkpoints. No image generation is authorised by this pass.
+
+
+## Whole-Book Readiness Pass 05 — Editorial Completion Plan (29 December 2026)
+
+- **Pass 05:** complete as an editorial completion planning/dependency audit. Report: `pilot/WHOLE_BOOK_READINESS_PASS_05_EDITORIAL_COMPLETION_PLAN.md`.
+- Plan sequence: **Part 7 close-out** (integrated DNAI-103–110 + Part 7 overview/recap; preserve DNAI-111 approval) → **Part 8 authoring/closure** (preserve DNAI-112 approval; author DNAI-113–122; then overview/recap) → **Part 9 authoring/closure** (DNAI-123–132; then overview/recap) → **whole-book integration** of all 132 concepts and 18 Part pages.
+- Part 8 blueprint boundary guide: DNAI-113 agent system; 114 observe–reason–act loop; 115 tool use/function calling; 116 planning/task decomposition; 117 state/context/memory; 118 workflow orchestration; 119 multi-agent systems; 120 MCP/tool connections; 121 permissions/sandboxes/human approval; 122 agent evaluation/reliability/recovery. Preserve distinctions from RL, model context windows, data pipelines, APIs, generic identity/access, prompting, RAG and generative evaluation. Treat these as planning guidance, not author-approved topic content.
+- Part 9 blueprint boundary guide: 123 security/threat modelling; 124 privacy/consent/minimisation; 125 AI governance; 126 fairness/bias; 127 transparency/interpretability/explainability; 128 provenance/auditability/reproducibility; 129 robustness/reliability/resilience; 130 AI safety/misuse/oversight; 131 risk assessment/controls; 132 regulation/compliance. Keep governance, risk controls and external compliance distinct; qualify time-sensitive/jurisdictional claims.
+- Whole-book exit: all 132 blueprints have author-approved teaching and visual briefs; all 18 Part pages author-approved; prerequisites, boundaries, terminology, examples, links/status and trust-throughout-the-book pass integration. Editorial completion does not imply artwork or reader-page publication complete.
+- No new concept or sequence change authorised; no topic text drafted or approved; no image generation or approval/publication state changed in Pass 05.
+- **Next:** Whole-Book Readiness Pass 06 — Part 7 Completion and Author-Review Checkpoint. Review DNAI-103–110 plus Part 7 overview/recap as one connected batch, preserve DNAI-111's approval, record author decisions, then stop for author review. Do not treat AI review as author acceptance.
+
+
+## Whole-Book Readiness Pass 15 — Terminology and Example Continuity (29 December 2026)
+
+**Pass 15 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_15_TERMINOLOGY_AND_EXAMPLE_CONTINUITY_AUDIT_DNAI_001_132.md`. Reviewed shared terminology, first-use definitions, acronym expansion, example assumptions/continuity, diagram labels and boundaries across all 132 canonical concept blueprints, carrying forward SME audits and Pass 14 dependency/boundary classifications.
+
+- Retain the nine-Part / 132-concept architecture. No concept addition/removal/split/merge/renumber/reorder recommended.
+- Editorial principle: consistent terms where meanings match, explicit qualifiers where meanings differ, and selective example reuse as a learning anchor rather than a forced one-story template.
+- Main continuity watchpoints: observation/measurement/data/information; program/process/algorithm/workflow/agent loop; database/DBMS/model/schema; ETL/ELT, batch/stream/CDC, quality/observability/lineage; metric/KPI/forecast/decision; ML data splits, loss/training/evaluation/calibration/drift; retrieval/vector search/RAG, context vs memory, tools vs MCP and permissions/approval; Part 9 trust terms are related but non-interchangeable.
+- DNAI-117 “memory” and DNAI-127 “feature importance” remain explicit wording watchpoints. Proposed lightweight term/acronym index and editorial checklist deferred to Pass 20; visual label and arrow-semantic check to Passes 17–19. No approved teaching text silently changed.
+- No artwork, visual brief, approval, selected asset or reader-page status changed; no image generated or released.
+- Audit limitation: no exhaustive automated term-frequency report, line-by-line proof, external fact/legal source audit, pixel-level inspection, print proof or reader study.
+- **Next:** Pass 16 — Source and Evidence Audit across all 132 concepts.
+
+
+## Whole-Book Readiness Pass 16 — Source and Evidence Audit (29 December 2026)
+
+**Pass 16 complete at source-readiness/evidence-risk classification level.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_16_SOURCE_AND_EVIDENCE_AUDIT_DNAI_001_132.md`. Coverage: canonical DNAI-001–132; live blueprint inventory, Project Bible/Architecture, prior SME audits and representative direct review across stable foundations, data systems, analytics/statistics, ML, GenAI, agents and trust topics.
+
+- Main gap: consistent claim-to-source traceability. Blueprints often use assumptions, caveats and limits responsibly, but this pass is **not** an exhaustive external fact-check or complete 132-topic bibliography. No claim is labelled independently externally verified solely because it appears in a blueprint or earlier audit.
+- Priority 1: legal, standards and high-stakes security/privacy/governance/fairness/safety/risk/compliance claims DNAI-123–132, plus identity/access and agent permissions.
+- Priority 2: fast-changing model/service/protocol/MCP, GenAI, RAG, agent capability, context, pricing, cost and benchmark claims DNAI-094–122; cloud/platform implementation claims.
+- Priority 3: quantitative/statistical/empirical claims DNAI-061–093.
+- Priority 4: stable technical definitions and implementation-specific protocol/format claims across remaining concepts.
+- Recommended lightweight evidence ledger: concept and exact claim; claim type; source/link; authority/source type; version/date/jurisdiction; evidence scope; editorial disposition; review date. Prefer primary standards/specifications, official regulator/docs, peer-reviewed research and established textbooks as appropriate. Put fuller evidence on companion pages or a controlled ledger rather than cluttering visuals.
+- No approved teaching content, examples, prerequisite fields, visual briefs, artwork, approval states, selected assets or reader-page status changed. No image generated or released.
+- **Next:** Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit across all 132 concepts. Compare brief-to-blueprint claims, labels, arrows, values, qualifications and omissions. No art generation/editing without separate author instruction.
+
+
+## 23. Whole-Book Readiness Pass 17 — Visual Brief and Teaching-Claim Fidelity Audit (DNAI-001–132, 29 December 2026)
+
+**Pass 17 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_17_VISUAL_BRIEF_AND_TEACHING_CLAIM_FIDELITY_AUDIT_DNAI_001_132.md`.
+
+- Reviewed all 132 live topic blueprint files and compared teaching responsibilities/core claims, examples, boundaries, brief/composition guidance, labels, reading paths, takeaways, omissions and limitations. Applied the Project Bible, Visual Production Plan, VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.1 and prior Passes 10–16.
+- General finding: briefs are largely concept-led and meaning-preserving, and commonly include explicit boundaries and anti-overclaim instructions. No book-wide brief/teaching contradiction requiring architecture change was found.
+- Key remaining risk is image execution fidelity: actual artwork may reverse or flatten semantic arrows, causal meaning, sign/direction, exact values/units, time cut-offs, uncertainty, role boundaries or adjacent-concept distinctions.
+- Priority visual invariants: DNAI-064/083 gradient and negative-gradient direction; DNAI-069/070 fixed parameter and conditional p-value interpretation; DNAI-071–073 association/causality, sampling/assignment and confounding; DNAI-077/081/086 prediction-time and held-out data boundaries; DNAI-087 input shift vs outcome/performance evidence; DNAI-097 causal attention; DNAI-104 decoding vs learned parameters; DNAI-107–109 retrieval, citation and evaluation limits; DNAI-054 operational signals vs lineage/dependency diagnostic context; DNAI-091/105–107 embedding, vector search and RAG boundaries; DNAI-102/117 context/state/persistent memory; DNAI-115/120/121 tool use/protocol/permission/approval; DNAI-125/131/132 governance/risk/compliance and jurisdiction/date scope.
+- Visual brief formats differ intentionally across earlier composition briefs and later structured briefs. No rigid template migration or blanket status upgrade is recommended.
+- No approved teaching, example, prerequisite, visual brief, image, selected asset, author approval or reader-page status changed. No image generated, edited or released.
+- **Limitations:** no full-resolution inspection, OCR, pixel comparison or rendered proof of the 31 PNGs; no image certified against its brief; no exhaustive external fact-check/source ledger, print proof or beginner user study.
+- **Next:** Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit across all 132 concepts. Establish per-concept expected relationship/diagram grammar and image QA checks, prioritising the known semantic risks. No image generation or editing unless separately authorised.
+
+
+## 24. Whole-Book Readiness Pass 18 — Visual Grammar, Label, Arrow and Diagram-Semantics Audit (DNAI-001–132, 29 December 2026)
+
+**Pass 18 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_18_VISUAL_GRAMMAR_LABEL_ARROW_AND_DIAGRAM_SEMANTICS_AUDIT_DNAI_001_132.md`.
+
+- Established controlled visual grammar for sequence, flow, causality, feedback, request/response, containment, hierarchy, comparison, branching, role boundaries, timeline, uncertainty, data splits, evidence/diagnostic relations, schematic projection and analogy.
+- Recorded expected concept-family grammar and checks across all 132 concepts, plus named high-risk arrow, polarity, label, value, boundary and caveat invariants.
+- Critical checks: DNAI-064/083 gradient vs negative-gradient; DNAI-069/070 interval and p-value interpretation; DNAI-071–073 causality/sampling/assignment/confounding; DNAI-035–037 ETL/ELT, batch/stream and CDC; DNAI-054 signals vs lineage context; DNAI-077/081/086 prediction-time/held-out boundaries; DNAI-087/092/093 shift/calibration/performance/service health; DNAI-097 causal mask; DNAI-104 decoding vs model weights; DNAI-105–109 retrieval/RAG/evaluation limits; DNAI-102/117 context/state/memory; DNAI-115/120/121 tool/protocol/permission/approval; DNAI-123–132 trust/risk/legal scope.
+- Added a 15-point candidate QA checklist: exact identity, correct grammar and arrow direction/polarity, accurate labels/values/units, caveats and uncertainty, concept boundaries, legibility at page/thumbnail, sequence coherence, companion-page complementarity and correct version/approval metadata.
+- Finding: concept-led visual variety is right; consistent semantics are required, but no single page layout/arrow style should be forced across the book. Critical semantic arrow/sign/label errors block acceptance.
+- No approved teaching, examples, prerequisites, visual briefs, artwork, selected assets, approval states or reader-page statuses changed. No image generated, edited, selected or released.
+- **Limitations:** no pixel/OCR/rendered proof of the 31 PNGs; report defines grammar and QA but certifies no existing image. No external fact-check/source ledger, print proof or user study.
+- **Next:** Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit. Inventory existing PNGs and their register/topic/page references, classify image review readiness and known issues; preserve versions and author approval gates.
+
+
+## 25. Whole-Book Readiness Pass 19 — Existing Artwork and Asset Register Reconciliation / Visual QA Readiness Audit (29 December 2026)
+
+**Pass 19 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_19_EXISTING_ARTWORK_ASSET_REGISTER_AND_VISUAL_QA_READINESS_AUDIT.md`.
+
+- Reconciled live recursive tree, `assets/README.md` selected artwork/binary register, all 23 reader-page files and their embeds, prior Integration Pass 04, Manual Asset Approval Pass 03, visual RCA/rework register and Passes 17–18.
+- Live tree baseline: 302 entries, not truncated. 31 PNGs = 30 concept-related versioned files + 1 separate cover exploration. Asset filename/register coverage represents 23 concept IDs; presence is not equal to publication readiness.
+- Reader pages: 23 = 19 published, 2 editorial placeholders (DNAI-016/017), 2 blocked (DNAI-018/112). The 19 selected-image register entries agree with the exact image versions embedded on the published pages.
+- DNAI-018 `algorithms-v01.png` actually depicts DNAI-112; DNAI-112 `human-centred-ai-applications-and-interaction-v01.png` actually depicts DNAI-018. Both historical files remain preserved, explicitly unselected and blocked. Correct v02 assets required; do not rename or reuse wrong binaries.
+- DNAI-054/064 approved v01 assets remain preserved; targeted v02 semantic corrections are still required before reader-page publication. DNAI-044 v01 is approved and published; optional v02 remains optional.
+- Earlier approved versions are retained; cover exploration is separate from concept artwork. File existence, author approval, selected version, page embed and publication are separate status dimensions.
+- No PNG, filename, version, register, topic, reader page, approval or publication state changed. No image generated, edited, selected, released or newly certified.
+- **Limitations:** 31 PNGs were inventoried by path and register only; no fresh binary pixel/OCR/full-resolution/page-size/thumbnail/sequence review. Selected paths were checked on all 19 published pages; no exhaustive whole-repo link scanner, print proof or user study.
+- **Next:** Pass 20 — Whole-Book Final Editorial Integration, Terminology, Evidence and Beginner-Readiness Closeout. Merge Passes 10–19 into an actionable editorial/visual QA queue and reconcile indexes. Do not claim print/image-level sign-off without actual proof review.
+
+
+## 26. Whole-Book Readiness Pass 20 — Final Editorial Integration, Terminology, Evidence and Beginner-Readiness Closeout (29 December 2026)
+
+**Pass 20 complete.** Report: `pilot/WHOLE_BOOK_READINESS_PASS_20_FINAL_EDITORIAL_INTEGRATION_TERMINOLOGY_EVIDENCE_BEGINNER_READINESS_CLOSEOUT.md`.
+
+- Integrated Passes 10–13 (SME/beginner teaching across 132 concepts), 14 (dependency/boundary), 15 (terminology/example continuity), 16 (source/evidence readiness), 17 (visual brief/teaching claim fidelity), 18 (visual grammar/diagram semantics) and 19 (asset/register/page reconciliation).
+- Canonical 9 Parts / 132 concepts retained. Live inventory: 132 topic blueprint files, 19 Part-related Markdown files, 23 reader pages, 31 PNGs (30 concept-related versions + separate cover). No architecture change supported.
+- Verdict: **whole-book editorial design and audit integration readiness**, not complete sentence proof, exhaustive external fact-check, source-ledger completion, image/pixel/print QA or beginner validation.
+- Prioritized gates: G0 status/index integrity; G1 author-approved editorial clarity and essential/helpful prerequisite review; G2 claim-source ledger (E1 legal/trust, E2 fast-changing GenAI/agents/protocols, E3 statistical/quantitative, E4 stable technical); G3 line edit/proof; G4 actual image-to-brief semantic QA; G5 automated links/anchors/image paths/TOC/prev-next; G6 print proof; G7 beginner study; G8 final release decision.
+- Retained dependency/terminology watchpoints: DNAI-075/064 math optional; DNAI-076 essential vs helpful foundations; DNAI-105 embeddings not universal retrieval prerequisite; DNAI-107 vector search one RAG route; Part 9 links are progressive framework, not serial DAG; DNAI-127 feature importance needs local definition/cross-link; DNAI-047/049 dependency distinction; trust is cross-cutting.
+- Pass 15 terminology and Pass 17–18 high-risk visual invariants are carried into final checklists. Pass 19 status preserved: DNAI-018/112 wrong-topic v01 blocked; DNAI-054/064 targeted v02 required; DNAI-044 v02 optional; DNAI-016/017 placeholders; 19 published selected embeds reconcile.
+- No teaching text, prerequisite, visual brief, artwork, selected asset, approval or reader publication state changed. No image generated, edited or released.
+- Open gates: full claim-source matching, companion-page source check, line proof, glossary/acronym index, formal DAG/cycle check, fresh 31-PNG binary QA, corrected v02 art/review, whole-repo automated path/anchor/navigation validation, print prototype and beginner study.
+- Accurate status: whole-book editorial and audit integration completed; final claim verification, line proof, actual artwork QA, automated publication integrity, print proof and beginner validation remain open.
+- **Next recommended work:** author-approved G1 editorial clarification list plus G2 high-risk claim-source ledger. Do not declare final publication readiness before required gates are evidenced or accepted as exceptions.
+
+
+## Latest completed repository update — Whole-Book Readiness Pass 21 (30 December 2026)
+
+**Pass 21 — Editorial Clarification Queue and Author Decision Register DNAI-001–132** is complete. Report: pilot/WHOLE_BOOK_READINESS_PASS_21_EDITORIAL_CLARIFICATION_QUEUE_AND_AUTHOR_DECISION_REGISTER_DNAI_001_132.md.
+
+- Live baseline reconciled: 9 Parts / 132 concepts, 132 topic blueprints; recursive tree before report addition had 304 entries, not truncated.
+- Created 20 clarification clusters and an individually routed 132-concept decision register across concept boundaries, prerequisites, data systems, statistics, ML, GenAI, agent/tool/state/permission and trust/legal topics.
+- No architecture change supported. No approved teaching, prerequisite, visual brief, Part page, artwork, selected asset, approval or reader publication state changed. No image generated, edited or released.
+- Author decisions remain outstanding; this pass is a queue/register, not automatic editing or line-proof certification. Claim-source ledger, sentence-level copy-edit, actual artwork QA, automated link validation, print proof and beginner study remain open.
+- Known status retained: DNAI-018/112 wrong-topic v01 assets blocked; DNAI-054/064 targeted v02 visual fixes open; DNAI-044 v02 optional; DNAI-016/017 placeholders; 19 published reader pages unchanged.
+- **Next:** Pass 22 — High-Risk Claim Extraction and Primary-Source Evidence Ledger, beginning with legal/trust DNAI-123–132 and evolving GenAI/agent/protocol DNAI-094–122. Source records first; proposed teaching changes require author approval.
+
+
+
+## Latest completed repository update — Whole-Book Readiness Pass 23 (30 December 2026)
+
+**Pass 23 — Remaining Claim Verification and Evidence Closure DNAI-001–132** is complete as an evidence-readiness closure audit. Report: `pilot/WHOLE_BOOK_READINESS_PASS_23_REMAINING_CLAIM_VERIFICATION_AND_EVIDENCE_CLOSURE.md`.
+
+- Reconciled live tree, Project Bible, Knowledge Architecture, Roadmap, Pass 21 author decision register and selected blueprint files; current baseline before Pass 23 report was 305 entries, not truncated, with all 132 topic blueprints.
+- Directly checked representative concept files spanning foundations, algorithms/networking, databases, ETL/ELT, data observability, causal reasoning, train/validation/test, model evaluation/calibration and security/threat modelling. These show generally well-bounded concept teaching, but do not establish external verification of all 132 blueprints.
+- Consolidated claim families and primary-source anchors: NIST AI RMF 1.0 and GenAI Profile; official consolidated EU AI Act; India DPDP framework; ISO/IEC 42001; UNESCO/OECD guidance; OWASP LLM and agent security; MCP specs; RFC 9110/1122; NIST container/storage guidance; CERT-In security audit guidance.
+- Claim evidence status must be exact: VERIFIED, SUPPORTED_WITH_SCOPE, NEEDS_QUALIFICATION, VERSION_SENSITIVE, SOURCE_MISSING, CONFLICT_OR_UNCLEAR, SME_OR_LEGAL_REVIEW or AUTHOR_DECISION_REQUIRED. Topic-level source relevance alone is not verification.
+- Pass 22 is not present as a committed report in the live tree; Pass 23 does not imply its high-risk claim extraction was completed.
+- Evidence-readiness inventory and controls are consolidated; full claim-to-source matching across every blueprint and reader page remains an open manuscript gate. No legal opinion, external fact-check, technical certification or publication sign-off is implied.
+- No architecture, approved teaching, examples, prerequisites, visual briefs, Part pages, artwork, selected assets, approval or reader publication state changed. No image generated, edited or released.
+- **Next:** populate the claim-by-claim ledger, first DNAI-123–132 (legal/trust), DNAI-094–122 (fast-changing GenAI/agent/protocol), DNAI-061–093 (statistical/empirical), then stable technical claims; obtain author approval for meaning-changing edits and legal/SME review where warranted.
+
+
+
+## 30 December 2026 — Foundational visual reference Pass 2 complete
+
+- Author selected **DNAI-002 — Observation and Measurement** as the primary master because it best represents the original educator's-notebook identity.
+- Canonical master: `assets/observation-and-measurement-v02.png`; immutable asset commit `a2ad8facc687ca5826ad94e05d26596d68bfe69a`; Git blob SHA-1 `af71f4889f0915c73d85a17c76d7fa67677f65d5`.
+- Pass 2 is complete and the master register is locked in `VISUAL_REFERENCE_STANDARD.md`. The other six DNAI-001–007 images remain approved secondary exemplars, not co-equal master authorities.
+- New generation is no longer blocked by master selection. It remains blocked per session if the actual master PNG and available required neighbouring PNGs are not supplied to the image model.
+- No SHA-256 checksum was calculated; do not represent the Git blob SHA-1 as SHA-256. No new artwork was generated.
+- Next: **Pass 3 — Cross-account generation kit**.
+
+
+## 30 December 2026 — Foundational visual reference Pass 3 complete
+
+- Created root-level `VISUAL_GENERATION_SESSION_KIT.md` as the portable cross-account/model start-here guide.
+- DNAI-002 — Observation and Measurement is the primary style master: `assets/observation-and-measurement-v02.png`; immutable commit `a2ad8facc687ca5826ad94e05d26596d68bfe69a`; Git blob SHA-1 `af71f4889f0915c73d85a17c76d7fa67677f65d5`.
+- Kit includes governing-document checklist, immutable master download, neighbour discovery from canonical learning order and selected asset register, immutable URL pattern, attachment manifest, copy/paste session declaration, stop conditions and candidate evidence checklist.
+- Reconciled stale pending-master statements in the reference standard, foundational reference index, asset README and visual production plan; linked the kit from the reusable prompt and project README.
+- Actual PNG attachment is mandatory. URLs and text descriptions alone do not count. If an existing approved immediate neighbour is unavailable, stop and resolve the reference evidence before generation.
+- Pass 3 complete; next is **Pass 4 — Visual acceptance and drift-control rubric**.
+- No new image generated or approved. Fresh external-account usability and model-specific attachment UI have not been tested.
