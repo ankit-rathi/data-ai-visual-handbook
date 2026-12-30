@@ -131,3 +131,28 @@ Automated checks validate repository integrity, not artistic quality. Human visu
 ## Current blockers and next action
 
 The seven-image corpus is now established, but the single primary style anchor has not yet been chosen. The next action is **Pass 2 — Visual Review and Primary Master Selection**. Do not generate DNAI-008 or later images under the locked-reference workflow until Pass 2 is approved and the master register is complete.
+
+
+## Execution commits and final validation
+
+The integration was committed directly to `main` in these sequential commits:
+
+- Asset path normalisation (seven PNG blobs unchanged): `a2ad8facc687ca5826ad94e05d26596d68bfe69a`
+- Reader image links: `18cc79cc7c0ede022be69ab5a4fb8d573eaf38a3`
+- Topic blueprint image selections: `ec999ba499acd852a4479ff616a518a40062ca6e`
+- Asset register and archive provenance: `bd7cfc98a926df22e5ded91f8a1b4fe33a71d976`
+- Reference standard v1.1 and prompt/production-plan references: `92e86dde37fc6baa388c0928718f1aa42ca3f1bf`
+- Reference-set index and pass plan: `f18775abe02bfffeb744994cc1aee12ffcd13d28`
+- README and handover links: `73e326b530cbd980dc5cca18897e3496a01e5fa4`
+- Reader navigation footer correction: `3551633518601fc1c5415c89d261e8ea76d5883c`
+- Immutable raw-reference links: `e1c7f832632e19d5cffdac3b15149d562fdae525`
+
+Final validation at main head `e1c7f832632e19d5cffdac3b15149d562fdae525` confirmed:
+- Exactly seven active topic PNGs remain in `assets/`; all seven use the canonical `<topic-slug>-vNN.png` convention.
+- No DNAI-prefixed PNG remains active in the root asset folder.
+- All seven active image blob SHAs match the original uploaded PNG blobs exactly.
+- Pages 001–007 have frontmatter image paths and Markdown image embeds that match and resolve to active assets.
+- Pages 001–007 have valid Contents links; page 001 has Next only, pages 002–007 have Previous and Next links, and page 007 points to page 008.
+- DNAI-005–007 topic blueprints, selected-image table and binary register identify v03 as selected; previous approved versions remain preserved.
+- The reference-set index contains seven immutable raw GitHub links pinned to the asset-integration commit.
+- The primary style anchor remains pending author visual selection; no new image generation is released by this integration.
