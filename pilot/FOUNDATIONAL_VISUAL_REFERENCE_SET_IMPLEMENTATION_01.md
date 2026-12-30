@@ -47,15 +47,22 @@ Completed:
 
 ## Pass 2 — Visual review and primary master selection
 
-**Status: PENDING AUTHOR VISUAL CONFIRMATION**
+**Status: COMPLETE — AUTHOR MASTER SELECTION RECORDED (30 December 2026)**
 
-- Compare all seven reference images side by side at full resolution, normal page size and thumbnail.
-- Score paper/texture, lettering hierarchy, pencil/fineliner line quality, palette, illustration character, organic composition, whitespace/density, brand treatment and readability.
-- Identify one image as the primary style anchor; identify one or two secondary exemplars only if they add a distinct useful quality.
-- Record why the selected anchor is representative and what weaknesses should not be copied.
-- Lock exact path, concept ID, version, immutable Git commit and Git blob SHA. Calculate SHA-256 from the actual bytes if required by the generation interface.
+**Primary master selected:** DNAI-002 — Observation and Measurement  
+**Canonical asset:** `assets/observation-and-measurement-v02.png`  
+**Immutable asset commit:** `a2ad8facc687ca5826ad94e05d26596d68bfe69a`  
+**Git blob SHA-1:** `af71f4889f0915c73d85a17c76d7fa67677f65d5`
 
-**Gate:** Author explicitly approves the primary master; the standard's master register is complete. Until then, new image generation remains blocked.
+The author explicitly selected DNAI-002 as the image that best represents the original **educator's-notebook identity**. This is the authoritative primary style anchor for future production. The selection is an author decision; this record does not claim a fresh independent pixel-level comparison of all seven images during this repository update.
+
+The remaining six images in Foundational Reference Set v1.0 remain approved secondary exemplars and may be used selectively to clarify a particular visual characteristic or provide neighbouring-page continuity. They do not have equal authority with the primary master.
+
+**Locked reference invariants:** warm notebook-paper character; natural educator-like hand lettering and hierarchy; organic pencil/fineliner drawing; restrained colour; meaningful explanatory illustration; relaxed composition and whitespace; approachable teaching-page character rather than corporate infographic/card-grid design. DNAI-002's exact composition, diagram, labels and subject matter must not be copied mechanically.
+
+**Limitations recorded:** no SHA-256 checksum was calculated in this pass; the Git blob SHA-1 above is an integrity identifier, not a SHA-256. No new artwork was generated or visually certified.
+
+**Gate: PASSED.** The author-selected master, canonical path, immutable commit and blob SHA are recorded in `VISUAL_REFERENCE_STANDARD.md`. The master-selection blocker is lifted. The separate generation-session evidence gate remains mandatory: actual master PNG and available required neighbouring PNGs must be attached to the image model, not merely linked or described.
 
 ## Pass 3 — Cross-account generation kit
 

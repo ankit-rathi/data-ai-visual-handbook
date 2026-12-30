@@ -474,3 +474,13 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - No architecture, approved teaching, examples, prerequisites, visual briefs, Part pages, artwork, selected assets, approval or reader publication state changed. No image generated, edited or released.
 - **Next:** populate the claim-by-claim ledger, first DNAI-123–132 (legal/trust), DNAI-094–122 (fast-changing GenAI/agent/protocol), DNAI-061–093 (statistical/empirical), then stable technical claims; obtain author approval for meaning-changing edits and legal/SME review where warranted.
 
+
+
+## 30 December 2026 — Foundational visual reference Pass 2 complete
+
+- Author selected **DNAI-002 — Observation and Measurement** as the primary master because it best represents the original educator's-notebook identity.
+- Canonical master: `assets/observation-and-measurement-v02.png`; immutable asset commit `a2ad8facc687ca5826ad94e05d26596d68bfe69a`; Git blob SHA-1 `af71f4889f0915c73d85a17c76d7fa67677f65d5`.
+- Pass 2 is complete and the master register is locked in `VISUAL_REFERENCE_STANDARD.md`. The other six DNAI-001–007 images remain approved secondary exemplars, not co-equal master authorities.
+- New generation is no longer blocked by master selection. It remains blocked per session if the actual master PNG and available required neighbouring PNGs are not supplied to the image model.
+- No SHA-256 checksum was calculated; do not represent the Git blob SHA-1 as SHA-256. No new artwork was generated.
+- Next: **Pass 3 — Cross-account generation kit**.

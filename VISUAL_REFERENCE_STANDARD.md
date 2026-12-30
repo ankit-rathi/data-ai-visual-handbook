@@ -1,7 +1,7 @@
 # Visual Reference Standard
 
 **Project:** The Visual Handbook of Data & AI  
-**Status:** Operational control approved for implementation; master image selection is **PENDING AUTHOR VISUAL CONFIRMATION**.  
+**Status:** Operational control approved for implementation; primary master image selected by author; register locked for implementation.  
 **Version:** VISUAL-REFERENCE-LOCK v1.1  
 **Applies to:** Every new or revised concept visual note, regardless of image model, ChatGPT account, chat, operator or generation interface.  
 **Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2.
@@ -23,9 +23,9 @@ The master is a style reference, not a composition template. Do not copy its sub
 
 ## 2. Master reference register
 
-**Current status: FOUNDATIONAL REFERENCE SET v1.0 ESTABLISHED; PRIMARY MASTER ANCHOR NOT YET LOCKED.** The seven author-supplied images for DNAI-001–007 form the canonical foundational reference corpus. They are approved reference exemplars, not seven interchangeable master authorities. A single primary style anchor must still be selected after side-by-side visual inspection. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
+**Current status: FOUNDATIONAL REFERENCE SET v1.0 ESTABLISHED; PRIMARY MASTER ANCHOR LOCKED BY AUTHOR.** The seven author-supplied images for DNAI-001–007 form the canonical foundational reference corpus. They are approved reference exemplars, not seven interchangeable master authorities. A single primary style anchor must still be selected after side-by-side visual inspection. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
 
-The author must select the master only after actual side-by-side inspection of candidate approved PNGs. The selection should favour the image that best expresses the intended educator's-notebook identity across:
+The author selected DNAI-002 — Observation and Measurement as the primary master because it best represents the original educator's-notebook identity. This author decision is the controlling selection; the remaining six images stay as approved secondary corpus exemplars, not competing master authorities. The selection should favour the image that best expresses the intended educator's-notebook identity across:
 - natural, confident hand-lettering and clear hierarchy;
 - organic pencil/fineliner drawing and line-weight variation;
 - warm paper appearance and restrained, harmonious colour;
@@ -62,7 +62,7 @@ The following seven images are the canonical foundational visual reference set. 
 | DNAI-006 — Context and Meaning | `assets/context-and-meaning-v03.png` | `6ae137a8e3f06cce8e1bf1d36b1a0f3eb3d0035b` |
 | DNAI-007 — Knowledge | `assets/knowledge-v03.png` | `4d2884d8ffa2c1748c5f7c565e1967811a2a9245` |
 
-The seven-image set provides a comparative style corpus for selecting the primary master and for auditing consistency. Do not attach all seven to every generation by default: too many references can create competing signals. Once the primary anchor is locked, supply that same image plus the candidate's immediate approved neighbours; add at most one further exemplar when a specific visual characteristic needs reinforcement. The primary anchor remains a pending author decision until the visual comparison pass is complete.
+The seven-image set provides a comparative style corpus for auditing consistency. DNAI-002 is the sole primary style anchor; the other six are secondary exemplars and continuity references. Do not attach all seven to every generation by default: too many references can create competing signals. Once the primary anchor is locked, supply that same image plus the candidate's immediate approved neighbours; add at most one further exemplar when a specific visual characteristic needs reinforcement. The primary anchor is DNAI-002, locked by explicit author selection on 30 December 2026.
 
 ## 3. Required reference inputs for each generation
 
@@ -157,4 +157,4 @@ This record may be concise. It must distinguish **reference supplied** from **re
 
 ## 9. Current release consequence
 
-The reference-control framework is implemented, but the master register is not yet locked. **New image generation under this standard remains blocked until the author visually selects the master and the register is completed.** This is an intentional quality gate, not a request to change the existing prompt's teaching rules.
+The reference-control framework is implemented, but the master register is not yet locked. **The master-selection gate is complete. New image generation may proceed under this standard only when the actual master PNG and available required neighbouring references are supplied to the image model.** This is an intentional reference-evidence gate, not a request to change the existing prompt's teaching rules.
