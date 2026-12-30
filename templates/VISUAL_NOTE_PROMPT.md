@@ -17,7 +17,7 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 
 ## Read before creating
 
-Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and existing approved visual notes as style/sequence references. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
+Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md). Before generation, actually attach the locked master PNG and available previous/next approved concept PNGs to the image-generation session. A repository link, filename or text description does not count as supplying an image reference. If the master is not locked or the required images cannot be supplied to the generator, stop; do not generate. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
 
 ## Release checks
 
@@ -52,6 +52,18 @@ Use one dominant concept-led visual or visual story and a natural reading path. 
 
 Create an original hand-drawn educator's-notebook page: warm off-white/cream paper with subtle texture; natural pencil and fineliner strokes; charcoal/navy linework; restrained harmonious pastel colours; consistent readable hand-lettering; meaningful diagrams, illustrations and organic arrows; adult-friendly, approachable and technically accurate. Avoid corporate infographics, PowerPoint layouts, rigid card grids, dashboards, stock icons, childish clip art, decorative filler and irrelevant props. Consistency comes from the shared brand, paper, line quality, palette and lettering—not identical composition.
 
+## Visual consistency lock — mandatory
+
+Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.0. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
+
+**The actual PNG reference files must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master and neighbour attachments explicitly. If the master has not been selected and locked, or if it cannot be supplied as an image input, generation is blocked.
+
+Preserve the master's paper, lettering, line quality, palette, illustration character, brand treatment, whitespace, visual density and overall organic educator's-notebook character. Use neighbours to maintain continuity, not to copy their subject or composition.
+
+Avoid corporate infographic/card-grid/dashboard conventions, multiple competing callout boxes and rigid arrangements unless the concept genuinely requires structure. The concept determines composition; the master determines visual language.
+
+Before presenting a candidate, compare it directly with the supplied master and available neighbour images at full resolution, normal page size and thumbnail. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
+
 ## Output and inspection
 
-Create one high-resolution PNG, landscape, exactly 16:9, with essential content inside a visible safe inset. Generate one final candidate, not exploratory variations. Check exact brand mark and full title; no internal IDs or Part/sequence metadata on artwork; beginner comprehension; technical accuracy; exact wording, values and units; semantic correctness of all diagram relationships; essential qualifications; clear reading path; legibility; spelling; shared identity; and 16:9 format. Record identity/prompt versions in production metadata, not on artwork. Inspect at full resolution, normal page size and thumbnail; compare with previous/next concepts and the companion reader page. Report wording that needs precise editable typesetting. Keep the candidate outside `assets/` until the author has reviewed and accepted it.
+Create one high-resolution PNG, landscape, exactly 16:9, with essential content inside a visible safe inset. Generate one final candidate, not exploratory variations. Check exact brand mark and full title; no internal IDs or Part/sequence metadata on artwork; beginner comprehension; technical accuracy; exact wording, values and units; semantic correctness of all diagram relationships; essential qualifications; clear reading path; legibility; spelling; shared identity; direct master/neighbour comparison; and 16:9 format. Record identity/prompt versions in production metadata, not on artwork. Inspect at full resolution, normal page size and thumbnail; compare with previous/next concepts and the companion reader page. Report wording that needs precise editable typesetting. Keep the candidate outside `assets/` until the author has reviewed and accepted it.

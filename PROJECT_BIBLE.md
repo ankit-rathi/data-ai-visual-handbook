@@ -57,7 +57,7 @@ Do not display a DNAI identifier, Part number, Part title, series label, sequenc
 
 This Project Bible is the canonical identity source. The reusable prompt operationalises it and carries a matching version reference; it must not create competing policy. A global identity change requires a new identity version and matching prompt revision, plus an impact review of affected briefs and existing assets. A local concept correction does not change the global version.
 
-## The visual note and its companion page
+## Visual reference lock\n\nThe shared identity is now operationalised by the cross-account [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md). That standard requires the actual locked master PNG—and available previous/next approved topic images—to be supplied to the image generator as visual inputs. A filename, URL or written description alone is not a visual reference. The standard governs how the identity is reproduced; it does not change the teaching rules or impose a fixed composition. The master remains unselected until the author confirms it after inspecting the actual approved artwork.\n\n## The visual note and its companion page
 
 The two formats have complementary responsibilities:
 - **Visual note:** establish the central mental model, show the primary example and communicate the essential distinction or relationship quickly.
