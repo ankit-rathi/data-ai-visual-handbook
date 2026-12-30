@@ -10,13 +10,13 @@ Open each image at full resolution and compare it at normal reading size and thu
 
 | Concept | Open image | Role in the reference set |
 |---|---|---|
-| DNAI-001 — Reality, Events and Observations | [reality-events-and-observations-v04.png](reality-events-and-observations-v04.png) | Foundational notebook-style exemplar |
-| DNAI-002 — Observation and Measurement | [observation-and-measurement-v02.png](observation-and-measurement-v02.png) | Observation, measurement and annotation exemplar |
-| DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v03.png](entities-attributes-and-relationships-v03.png) | Relationship and diagram exemplar |
-| DNAI-004 — Data | [data-v02.png](data-v02.png) | Recorded-representation exemplar |
-| DNAI-005 — Information | [information-v03.png](information-v03.png) | Interpretation and reading-path exemplar |
-| DNAI-006 — Context and Meaning | [context-and-meaning-v03.png](context-and-meaning-v03.png) | Conceptual contrast exemplar |
-| DNAI-007 — Knowledge | [knowledge-v03.png](knowledge-v03.png) | Narrative/process teaching exemplar |
+| DNAI-001 — Reality, Events and Observations | [reality-events-and-observations-v04.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/reality-events-and-observations-v04.png) | Foundational notebook-style exemplar |
+| DNAI-002 — Observation and Measurement | [observation-and-measurement-v02.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/observation-and-measurement-v02.png) | Observation, measurement and annotation exemplar |
+| DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v03.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/entities-attributes-and-relationships-v03.png) | Relationship and diagram exemplar |
+| DNAI-004 — Data | [data-v02.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/data-v02.png) | Recorded-representation exemplar |
+| DNAI-005 — Information | [information-v03.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/information-v03.png) | Interpretation and reading-path exemplar |
+| DNAI-006 — Context and Meaning | [context-and-meaning-v03.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/context-and-meaning-v03.png) | Conceptual contrast exemplar |
+| DNAI-007 — Knowledge | [knowledge-v03.png](https://raw.githubusercontent.com/ankit-rathi/data-ai-visual-handbook/a2ad8facc687ca5826ad94e05d26596d68bfe69a/assets/knowledge-v03.png) | Narrative/process teaching exemplar |
 
 ## How to use the set
 

@@ -74,7 +74,7 @@ Each document has one main responsibility. Read only the documents relevant to t
 | [Project Bible](PROJECT_BIBLE.md) | Enduring teaching principles, shared visual identity and quality standards |
 | [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) | Current editorial progress, next passes, author checkpoints and recurring audits |
 | [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |
-| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) | [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) | Locked visual master, cross-account image-reference procedure and visual acceptance gate |
+| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) / [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) | Cross-account image-reference procedure, seven-image corpus and visual acceptance gate |
 | [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) | Requirements for non-concept publication pages and complete-publication integration |
 | [Book Page Register](book-pages/README.md) | Inventory and status of cover, front matter and back matter |
 | [Part-page index](parts/README.md) | Part overview/recap pages and their status |
