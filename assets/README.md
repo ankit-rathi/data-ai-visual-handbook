@@ -1,6 +1,6 @@
 # Approved visual notes
 
-This folder contains the selected and retained topic visual-note images. Superseded or non-conforming files are kept in `archive/` for traceability, not as active production assets. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
+This folder contains the selected and retained topic visual-note images. Earlier approved versions and provenance-only files may be kept in `archive/` for traceability; the currently selected approved image for each published topic belongs directly in this folder. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
 
 Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
 
@@ -22,9 +22,9 @@ The following is the currently selected image for each published page. Earlier v
 | DNAI-002 — Observation and Measurement | [observation-and-measurement-v02.png](observation-and-measurement-v02.png) |
 | DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v03.png](entities-attributes-and-relationships-v03.png) |
 | DNAI-004 — Data | [data-v02.png](data-v02.png) |
-| DNAI-005 — Information | [information-v02.png](information-v02.png) |
-| DNAI-006 — Context and Meaning | [context-and-meaning-v02.png](context-and-meaning-v02.png) |
-| DNAI-007 — Knowledge | [knowledge-v02.png](knowledge-v02.png) |
+| DNAI-005 — Information | [information-v03.png](information-v03.png) |
+| DNAI-006 — Context and Meaning | [context-and-meaning-v03.png](context-and-meaning-v03.png) |
+| DNAI-007 — Knowledge | [knowledge-v03.png](knowledge-v03.png) |
 | DNAI-008 — Data Types, Values and Units | [data-types-values-and-units-v02.png](data-types-values-and-units-v02.png) |
 | DNAI-009 — Representation, Formats and Encoding | [representation-formats-and-encoding-v01.png](representation-formats-and-encoding-v01.png) |
 | DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v01.png](structured-semi-structured-and-unstructured-data-v01.png) |
@@ -70,7 +70,7 @@ Every selected visual note is embedded in its reader-facing Markdown page under 
 
 The current production identity is **FROM DATA TO DECISIONS** plus the exact concept title. New and replacement concept images must not display DNAI identifiers, Part/series labels, sequence numbers, page numbers or repository metadata. Existing images remain available until their replacements are uploaded and reviewed; reader pages continue to reference the currently selected valid image rather than a not-yet-uploaded filename. When a replacement is available, update the topic blueprint, selected-artwork table, binary register and both reader-page image references (frontmatter and embed) in one integration change.
 
-The four files previously moved to `archive/legacy-prefixed/` were misclassified: the author has confirmed they are the latest approved artwork for DNAI-001–004. Their PNG binaries have been restored unchanged under the next available canonical version names: Reality v04, Observation v02, Entities v03 and Data v02. Earlier unprefixed versions remain preserved. Their original blob SHAs and provenance are recorded in [`archive/README.md`](archive/README.md).
+The seven author-supplied foundational reference images were normalised byte-for-byte into the active folder using canonical topic-slug filenames. DNAI-001–004 retain their already-selected version numbers (v04, v02, v03 and v02); DNAI-005–007 are registered as v03, preserving the previously approved v01/v02 files. Original prefixed paths and blob SHAs are recorded in [`archive/README.md`](archive/README.md).
 
 Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJECT_BIBLE.md).
 
@@ -95,11 +95,14 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-004 | Part 1 · FOUNDATIONS | `data-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-004 | Part 1 · FOUNDATIONS | `data-v02.png` | v02 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
 | DNAI-005 | Part 1 · FOUNDATIONS | `information-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
-| DNAI-005 | Part 1 · FOUNDATIONS | `information-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-005 | Part 1 · FOUNDATIONS | `information-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-005 | Part 1 · FOUNDATIONS | `information-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page and foundational reference set. |
 | DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
-| DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page and foundational reference set. |
 | DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
-| DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v02.png` | v02 | Author-approved; selected for the published reader page. |
+| DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-007 | Part 1 · FOUNDATIONS | `knowledge-v03.png` | v03 | Latest author-uploaded and approved image; selected for the published reader page and foundational reference set. |
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-008 | Part 1 · FOUNDATIONS | `data-types-values-and-units-v02.png` | v02 | Author-approved; selected for the published reader page. |
 | DNAI-009 | Part 1 · FOUNDATIONS | `representation-formats-and-encoding-v01.png` | v01 | Author-approved; selected for published reader page. |
