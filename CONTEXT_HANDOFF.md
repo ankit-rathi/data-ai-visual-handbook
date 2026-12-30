@@ -495,3 +495,16 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Actual PNG attachment is mandatory. URLs and text descriptions alone do not count. If an existing approved immediate neighbour is unavailable, stop and resolve the reference evidence before generation.
 - Pass 3 complete; next is **Pass 4 — Visual acceptance and drift-control rubric**.
 - No new image generated or approved. Fresh external-account usability and model-specific attachment UI have not been tested.
+
+
+## 30 December 2026 — Foundational visual reference Pass 4 complete
+
+- Created `VISUAL_ACCEPTANCE_RUBRIC.md` as the operational candidate-review authority.
+- Mandatory evidence: actual candidate, locked DNAI-002 master and available approved immediate previous/next references; direct side-by-side inspection at full resolution, normal page size and thumbnail.
+- Blocking gates cover reference provenance, teaching/semantic correctness, exact brand/title and prohibited metadata, legibility/format/safe margins, and major publication-identity drift.
+- Seven weighted dimensions total 100: identity 25; concept composition/storytelling 15; typography/legibility 15; paper/palette/line/illustration 15; whitespace/density/balance 10; teaching/semantic accuracy 15; neighbour continuity 5.
+- Outcomes: APPROVE (>=85 with per-dimension minimums, identity >=4, accuracy=5, typography>=4); MINOR CORRECTION (75–84 or bounded defect); REVISE (60–74 or any dimension=2); REJECT (blocking failure or <60); NOT REVIEWABLE (missing evidence/access).
+- Author approval remains final. A score never overrides a blocker.
+- Rubric linked from reference standard, reusable prompt, session kit and production plan.
+- Pass 4 defines review controls; it does not certify existing artwork or release a production batch.
+- Next: **Pass 5 — Automated Repository Integrity Checks**.

@@ -212,11 +212,15 @@ This production-method update does not:
 
 Preserve all author-approved images and earlier versions. DNAI-054 v02 (operational signals versus lineage/dependency context) and DNAI-064 v02 (gradient versus descent direction) are required targeted corrections; DNAI-044 v02 remains optional. The current status of these items is recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). DNAI-074 and DNAI-084 from the earlier five-topic evaluation set have not yet been generated. These image tasks do not block editorial work or release book-wide production.
 
+## Visual acceptance and drift control
+
+The [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) is the operational acceptance authority for every visual candidate. It defines mandatory reference evidence, blocking failures, three-scale inspection, weighted scoring, decision thresholds, drift diagnosis and a reusable review record. No candidate is approved by prompt compliance or numeric score alone; technical accuracy and reference evidence are blocking gates. Author approval remains the final publication decision.
+
 ## Cross-account visual-reference control
 
 [VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md) is the operational authority for image-based style continuity across accounts, chats, models and interfaces. It requires actual PNG references to be supplied to the generator, a locked master image, previous/next approved images where available, candidate comparison and traceable production metadata. A prompt or GitHub URL alone does not satisfy this requirement.
 
-The framework is implemented, but the master image is not yet selected. New image generation is blocked until the author confirms the master after visual inspection and its exact asset path, immutable commit and SHA-256 are recorded. This does not block editorial work or alter existing approvals.
+DNAI-002 — Observation and Measurement is the author-selected primary master. Its asset path, immutable commit and Git blob SHA-1 are recorded in the reference standard; the Git blob SHA-1 is not a SHA-256 checksum. The master-selection gate is complete. Each generation still requires actual master and available-neighbour PNG attachments. This does not block editorial work or alter existing approvals.
 
 ## Relationship to the other project documents
 

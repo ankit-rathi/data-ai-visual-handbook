@@ -108,6 +108,8 @@ Avoid corporate infographic conventions, rigid grids of outlined cards, dashboar
 
 ## 6. Visual acceptance gate
 
+Apply the [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) for mandatory evidence, blocking gates, weighted scoring and recorded outcomes. The summary below does not replace that rubric.
+
 A candidate cannot pass solely because it follows the written prompt. Compare the actual candidate side by side with the master and available neighbouring references at:
 - full resolution;
 - normal intended page size;
@@ -129,6 +131,8 @@ Assess:
 A candidate may retain a different composition when that composition is justified by the concept and still belongs unmistakably to the same visual publication.
 
 Record a short comparison outcome and any material deviations. Do not claim that a pixel-level or side-by-side comparison occurred unless the images were actually inspected together.
+
+The detailed scoring thresholds, hard gates, outcome rules and reusable evidence template are defined in the [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md). Apply that rubric to every candidate.
 
 ## 7. Candidate production record
 

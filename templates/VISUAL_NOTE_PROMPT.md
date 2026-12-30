@@ -54,6 +54,8 @@ Create an original hand-drawn educator's-notebook page: warm off-white/cream pap
 
 ## Visual consistency lock — mandatory
 
+Apply the [Visual Acceptance and Drift-Control Rubric](../VISUAL_ACCEPTANCE_RUBRIC.md) to every candidate. Prompt compliance alone is not acceptance; all evidence, blocking-gate, scoring and author-decision requirements apply.
+
 Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.1. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
 
 **The actual PNG reference files must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master and neighbour attachments explicitly. If the master cannot be supplied as an image input, generation is blocked.
@@ -62,7 +64,7 @@ Preserve the master's paper, lettering, line quality, palette, illustration char
 
 Avoid corporate infographic/card-grid/dashboard conventions, multiple competing callout boxes and rigid arrangements unless the concept genuinely requires structure. The concept determines composition; the master determines visual language.
 
-Before presenting a candidate, compare it directly with the supplied master and available neighbour images at full resolution, normal page size and thumbnail. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
+Before presenting a candidate, compare it directly with the supplied master and available neighbour images at full resolution, normal page size and thumbnail. Complete the review record in the Visual Acceptance and Drift-Control Rubric, apply its blocking gates and scoring thresholds, and record the outcome. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
 
 ## Output and inspection
 

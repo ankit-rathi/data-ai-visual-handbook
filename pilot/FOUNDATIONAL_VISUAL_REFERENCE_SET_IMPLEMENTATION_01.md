@@ -3,7 +3,7 @@
 **Date:** 30 December 2026  
 **Repository:** `ankit-rathi/data-ai-visual-handbook`  
 **Branch:** `main`  
-**Current state:** Passes 0–3 complete; remaining passes are sequenced below.
+**Current state:** Passes 0–4 complete; remaining passes are sequenced below.
 
 ## Objective
 
@@ -86,20 +86,23 @@ Completed:
 
 ## Pass 4 — Visual acceptance and drift-control rubric
 
-**Status: PLANNED**
+**Status: COMPLETE — 30 December 2026**
 
-Create a repeatable candidate review rubric with separate scores for:
-- Shared identity fidelity.
-- Concept-specific composition and visual storytelling.
-- Typography/lettering and normal-size readability.
-- Paper, palette, line and illustration consistency.
-- Whitespace, density and safe margins.
-- Technical/teaching accuracy.
-- Neighbouring-page continuity.
+Created the repository-root [Visual Acceptance and Drift-Control Rubric](../VISUAL_ACCEPTANCE_RUBRIC.md) as the operational review authority for every new or revised candidate.
 
-Define blocking failures (corporate infographic/card-grid drift, illegible text, incorrect brand/title, missing reference evidence, wrong concept relationships) and review outcomes (Approve, Minor correction, Revise, Reject). Prompt compliance alone must never pass the visual gate.
+Completed:
+- Mandatory evidence: actual candidate, DNAI-002 master and available approved immediate neighbours.
+- Three-scale side-by-side inspection: full resolution, normal intended page size and thumbnail.
+- Blocking gates for reference provenance, teaching/semantic correctness, exact brand/title and prohibited metadata, legibility/format/safe margins, and publication identity drift.
+- Seven weighted dimensions, 1–5 rating anchors and transparent score out of 100.
+- Explicit outcomes: APPROVE, MINOR CORRECTION, REVISE, REJECT and NOT REVIEWABLE, with thresholds and hard-gate precedence.
+- Drift classification and correction routing for global identity, concept composition, teaching semantics, typography/export, neighbour continuity and reference evidence.
+- Reusable candidate review record and calibration rules.
+- Linked the rubric from reference standard, reusable prompt, session kit and production plan.
 
-**Gate:** A candidate cannot be accepted without a recorded direct comparison against the locked master and available neighbours.
+**Gate: PASSED.** The rubric defines evidence, blockers, scoring, decision thresholds, correction routing and a reusable review record. Operational documents point to the same rubric. No existing artwork was certified or re-scored, no candidate was generated and no production batch was released.
+
+**Limitations:** This is a documented human-review system, not an automated visual classifier. Consistency depends on actual inspection and recorded evidence. Pass 5 addresses repository-integrity automation, not artistic judgement.
 
 ## Pass 5 — Automated repository integrity checks
 

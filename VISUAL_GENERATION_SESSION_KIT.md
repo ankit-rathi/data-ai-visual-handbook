@@ -103,6 +103,8 @@ Report the missing item and wait. Do not lower the gate to keep production movin
 
 ## 6. Candidate handling and evidence
 
+Use the [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) for the complete review method, blocking gates, weighted score, outcome thresholds and reusable review record. Actual images must be inspected side by side at full resolution, normal intended page size and thumbnail.
+
 - Keep candidates outside `assets/` until author approval.
 - Evaluation candidates use `<topic-slug>-evaluation-vNN.png`; they do not consume a production version number.
 - Never overwrite or delete approved artwork. An approved revision receives a new version.
