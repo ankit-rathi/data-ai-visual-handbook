@@ -9,9 +9,7 @@ blueprint: ../topics/DNAI-002-observation-and-measurement.md
 
 # Observation and Measurement
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Observation and Measurement — approved visual note](../assets/observation-and-measurement-v01.png)
+![Visual note](../assets/observation-and-measurement-v01.png)
 
 An observation is something we notice about the world. A measurement goes further: it determines the value of a particular attribute using an agreed method and, where relevant, a unit.
 
@@ -38,4 +36,4 @@ Observation helps us notice. Measurement gives us a defined way to describe sele
 
 ---
 
-[← Previous reader page: Reality, Events and Observations](./001_reality-events-and-observations.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Entities, Attributes and Relationships →](./003_entities-attributes-and-relationships.md)
+[← Previous](./001_reality-events-and-observations.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./003_entities-attributes-and-relationships.md)

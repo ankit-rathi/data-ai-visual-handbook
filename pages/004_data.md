@@ -9,9 +9,7 @@ blueprint: ../topics/DNAI-004-data.md
 
 # Data
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Data — approved visual note](../assets/data-v01.png)
+![Visual note](../assets/data-v01.png)
 
 **Data are recorded representations of values, observations, events or states.**
 
@@ -40,4 +38,4 @@ Recording makes it possible to revisit information after the original event or o
 
 ---
 
-[← Previous reader page: Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Information →](./005_information.md)
+[← Previous](./003_entities-attributes-and-relationships.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./005_information.md)

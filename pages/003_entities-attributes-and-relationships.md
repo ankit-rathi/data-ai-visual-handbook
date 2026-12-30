@@ -9,9 +9,7 @@ blueprint: ../topics/DNAI-003-entities-attributes-and-relationships.md
 
 # Entities, Attributes and Relationships
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Entities, Attributes and Relationships — approved visual note](../assets/entities-attributes-and-relationships-v02.png)
+![Visual note](../assets/entities-attributes-and-relationships-v02.png)
 
 When we describe a situation, three questions help us organise what we know: **What things are we talking about? What characteristics describe them? How are they connected?**
 
@@ -35,4 +33,4 @@ Before information can be organised consistently, we need to be clear about the 
 
 ---
 
-[← Previous reader page: Observation and Measurement](./002_observation-and-measurement.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Data →](./004_data.md)
+[← Previous](./002_observation-and-measurement.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./004_data.md)

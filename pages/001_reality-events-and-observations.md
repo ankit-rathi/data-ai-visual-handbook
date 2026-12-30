@@ -3,15 +3,13 @@ topic_id: DNAI-001
 title: "Reality, Events and Observations"
 page_status: published
 visual_status: author-approved
-image: ../assets/DNAI-001-reality-events-and-observations-v01.png
+image: ../assets/reality-events-and-observations-v03.png
 blueprint: ../topics/DNAI-001-reality-events-and-observations.md
 ---
 
 # Reality, Events and Observations
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
-
-![Reality, Events and Observations — approved visual note](../assets/DNAI-001-reality-events-and-observations-v01.png)
+![Visual note](../assets/reality-events-and-observations-v03.png)
 
 The world exists whether or not anyone notices it. Things happen in that world, and observers notice some aspects of what is happening. These are three connected ideas, but they are not interchangeable.
 
@@ -35,4 +33,4 @@ Every later step—from measuring and recording to interpreting data—begins wi
 
 ---
 
-[↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Observation and Measurement →](./002_observation-and-measurement.md)
+[Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./002_observation-and-measurement.md)
