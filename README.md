@@ -66,9 +66,9 @@ Book-wide visual production has **not** been released. The targeted DNAI-054 and
 
 ## Visual production reference kit
 
-Use the [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) to assess every candidate against the locked master and approved neighbours. It defines blocking failures, weighted scoring, acceptance outcomes and the evidence record.
+Use the [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) to assess every candidate against the locked master and, when supplied, approved neighbours. It defines blocking failures, weighted scoring, acceptance outcomes and the evidence record.
 
-DNAI-002 — Observation and Measurement is the locked primary visual master. Every new generation session must use the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md) to download and attach the actual master PNG and available approved neighbouring images, regardless of account or image model. See the [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) for the governing policy and [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) for the seven approved exemplars.
+DNAI-002 — Observation and Measurement is the locked primary visual master. Every new generation session must use the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md) to attach the actual master PNG. Approved neighbouring images are optional continuity aids, not routine prerequisites. See the [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) for the governing policy and [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) for the seven approved exemplars.
 
 ## Identifier migration
 

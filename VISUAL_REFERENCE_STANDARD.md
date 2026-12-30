@@ -2,15 +2,15 @@
 
 **Project:** The Visual Handbook of Data & AI  
 **Status:** Operational control approved for implementation; primary master image selected by author; register locked for implementation.  
-**Version:** VISUAL-REFERENCE-LOCK v1.1  
+**Version:** VISUAL-REFERENCE-LOCK v1.2  
 **Applies to:** Every new or revised concept visual note, regardless of image model, ChatGPT account, chat, operator or generation interface.  
-**Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2.
+**Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3.
 
 ## 1. Purpose and governing rule
 
 Text instructions describe the intended style but do not transmit the visual evidence needed to reproduce it. A prompt, repository URL, filename, written description or statement that an image exists in GitHub is **not** proof that the image generator has seen it.
 
-**The generator must receive the actual approved reference image files as visual inputs in the generation session.** If the master image is not attached or otherwise explicitly supplied to the image model as an image reference, generation must stop. Do not substitute a textual description and do not claim visual-reference compliance.
+**The generator must receive the actual locked DNAI-002 master PNG as a visual input in the generation session.** If the master is not attached or otherwise explicitly supplied to the image model as an image reference, generation must stop. Neighbouring approved images are optional supporting references, not routine prerequisites. Do not substitute a textual description for the mandatory master or claim that a linked image was visually supplied.
 
 The priority is:
 
@@ -38,7 +38,7 @@ Do not choose solely because an image is the newest, most polished, most colourf
 
 | Field | Locked value |
 |---|---|
-| Reference standard | VISUAL-REFERENCE-LOCK v1.1 |
+| Reference standard | VISUAL-REFERENCE-LOCK v1.2 |
 | Master concept | DNAI-002 — Observation and Measurement |
 | Master asset path | `assets/observation-and-measurement-v02.png` |
 | Immutable Git commit | `a2ad8facc687ca5826ad94e05d26596d68bfe69a` |
@@ -62,20 +62,17 @@ The following seven images are the canonical foundational visual reference set. 
 | DNAI-006 — Context and Meaning | `assets/context-and-meaning-v03.png` | `6ae137a8e3f06cce8e1bf1d36b1a0f3eb3d0035b` |
 | DNAI-007 — Knowledge | `assets/knowledge-v03.png` | `4d2884d8ffa2c1748c5f7c565e1967811a2a9245` |
 
-The seven-image set provides a comparative style corpus for auditing consistency. DNAI-002 is the sole primary style anchor; the other six are secondary exemplars and continuity references. Do not attach all seven to every generation by default: too many references can create competing signals. Once the primary anchor is locked, supply that same image plus the candidate's immediate approved neighbours; add at most one further exemplar when a specific visual characteristic needs reinforcement. The primary anchor is DNAI-002, locked by explicit author selection on 30 December 2026.
+The seven-image set provides a comparative style corpus for auditing consistency. DNAI-002 is the sole primary style anchor; the other six are secondary exemplars. The locked DNAI-002 master is the only routinely mandatory image input. Attach a neighbouring approved image only when it adds concrete value—for example, a deliberately continued visual motif, a shared multi-page diagram or an explicit cross-page visual sequence. Add at most one further exemplar when a specific visual characteristic needs reinforcement. Avoid reference overload. The primary anchor is DNAI-002, locked by explicit author selection on 30 December 2026.
 
-## 3. Required reference inputs for each generation
+## 3. Reference inputs for each generation
 
-Supply these image files to the image generator itself:
+1. **Master style reference — mandatory.** Supply the exact locked DNAI-002 PNG as an actual image input. It establishes the shared paper, lettering, line quality, palette, illustration character, brand treatment, whitespace and educator's-notebook feel. If it is not visible to the generator, generation is blocked.
+2. **Previous and next concept images — optional.** They can help with sequence continuity, but are not routine prerequisites—even when approved artwork exists. Do not delay a concept merely because a neighbouring PNG is unavailable or has not yet been generated.
+3. **Additional exemplar — optional and selective.** Use only when a concept-specific visual challenge genuinely benefits from another approved page. State why it is included.
 
-1. **Master style reference — mandatory.** The exact locked master PNG. This is the primary authority for paper, lettering, line quality, palette, illustration character, brand treatment, whitespace and overall visual feel.
-2. **Previous approved concept image — mandatory when one exists.** The nearest preceding approved concept in canonical reading order. It is a continuity reference, not a style authority.
-3. **Next approved concept image — mandatory when one exists.** The nearest following approved concept in canonical reading order. It is a continuity reference, not a style authority.
-4. **Additional reference — optional and selective.** Use only when a concept-specific visual challenge genuinely benefits from another approved page. State why it is included.
+Use currently selected author-approved images when choosing optional neighbours or exemplars, not arbitrary historical versions, evaluation candidates, rejected drafts or unapproved artwork. If a neighbouring image is not supplied, use the approved target blueprint, related written briefs and canonical learning order to preserve sequence and concept boundaries. Record it as **not supplied**; do not invent or claim to have inspected its appearance.
 
-Use the currently selected author-approved production images, not arbitrary historical versions, evaluation candidates, rejected images or unapproved drafts. Where a neighbouring concept has no approved artwork, record it as unavailable; never invent a substitute.
-
-If the master or an available required neighbour cannot be supplied to the model, stop and report the missing reference. Do not quietly proceed in text-only mode.
+**Conditional exception:** If the approved target brief explicitly requires an exact visual continuation across pages—such as a shared diagram, a recurring illustrated object whose appearance must match, or a multi-page sequence—check whether the written brief fully specifies that continuity. If it does, the written specification is sufficient. If it does not, resolve that specific ambiguity before generation; request the relevant image only if genuinely necessary. This is a concept-specific clarification, not a blanket neighbour-image gate.
 
 ## 4. Cross-account portable procedure
 
@@ -83,11 +80,11 @@ This procedure is deliberately independent of ChatGPT memory, account history, m
 
 1. Open the repository's `VISUAL_REFERENCE_STANDARD.md`, `PROJECT_BIBLE.md`, current topic blueprint and `templates/VISUAL_NOTE_PROMPT.md`.
 2. Download the exact master PNG from its immutable GitHub commit URL recorded above. Do not rely on a mutable `main` URL once the master is locked.
-3. Download the currently selected approved previous and next concept PNGs from their recorded repository paths, where they exist.
-4. Attach/upload the actual PNG files to the image-generation session as image references. A URL in the text prompt alone is insufficient.
-5. State which attachment is the master and which are neighbouring continuity references. Tell the model to use the master for style and neighbours for continuity, not to blend their compositions.
-6. If the image-generation interface cannot accept the references, do not generate. Move to an interface that can.
-7. Record the reference-lock version, exact master path and commit, neighbour paths/versions, model/interface if known, date, and candidate filename in the candidate's production record.
+3. Read the target blueprint, approved visual brief and relevant previous/next or related written briefs to understand sequence and avoid teaching overlap.
+4. Attach the actual locked DNAI-002 PNG. A URL in the text prompt alone is insufficient.
+5. Decide whether an optional neighbour or secondary exemplar would materially help. If used, verify its selected path/version and identify its role; do not treat it as a competing style authority.
+6. If the image-generation interface cannot accept the mandatory master image, do not generate. Move to an interface that can. Missing optional neighbour images do not block generation.
+7. Record the reference-lock version, exact master path and commit, any optional reference paths/versions and whether they were supplied, model/interface if known, date, and candidate filename.
 
 A new account or chat must follow this same procedure. No step depends on personal memory or an earlier conversation.
 
@@ -161,4 +158,4 @@ This record may be concise. It must distinguish **reference supplied** from **re
 
 ## 9. Current release consequence
 
-The reference-control framework and master register are locked. **New image generation may proceed only when the actual master PNG and available required neighbouring references are supplied to the image model.** This is an intentional reference-evidence gate, not a request to change the existing prompt's teaching rules.
+The reference-control framework and master register are locked. **New image generation requires the actual DNAI-002 master PNG; neighbouring and secondary images are optional unless a specific unresolved visual-continuity requirement makes one genuinely necessary.** This is an evidence-based simplification, not a relaxation of teaching accuracy, visual identity or candidate review.

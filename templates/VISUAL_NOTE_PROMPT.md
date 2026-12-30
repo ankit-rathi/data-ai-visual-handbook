@@ -1,6 +1,6 @@
 # Reusable prompt: create one aligned visual sketch note
 
-**Prompt version:** VISUAL-PROMPT v1.2  
+**Prompt version:** VISUAL-PROMPT v1.3  
 **Required identity standard:** VISUAL-IDENTITY v1.1 (author-approved 29 December 2026)
 
 Create one finished visual sketch-note page for **The Visual Handbook of Data & AI**, under the brand **FROM DATA TO DECISIONS**.
@@ -12,12 +12,12 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 **Production type:** [NEW TOPIC / REVISION]  
 **Execution mode:** [CONTROLLED PRODUCTION CANDIDATE / EVALUATION PILOT]  
 **Identity standard:** VISUAL-IDENTITY v1.1  
-**Prompt version:** VISUAL-PROMPT v1.2  
+**Prompt version:** VISUAL-PROMPT v1.3  
 **Output filename:** [DESCRIPTIVE TOPIC SLUG-vNN.png; candidate remains outside assets/ until approval]
 
 ## Read before creating
 
-Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), including its Foundational Reference Set v1.0 register, and [Cross-account Visual Generation Session Kit](../VISUAL_GENERATION_SESSION_KIT.md). Before generation, follow the Cross-account Visual Generation Session Kit: actually attach the locked DNAI-002 master PNG and available previous/next approved concept PNGs to the image-generation session. A repository link, filename or text description does not count as supplying an image reference. If the required images cannot be supplied to the generator, stop; do not generate. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
+Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete target topic blueprint, relevant previous/next and related topic blueprints, companion reader page if present, [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), [Foundational Reference Set v1.0](../assets/FOUNDATIONAL_REFERENCE_SET.md), and [Cross-account Visual Generation Session Kit](../VISUAL_GENERATION_SESSION_KIT.md). Before generation, attach the actual locked DNAI-002 master PNG as an image input. Previous/next approved PNGs are optional; use them when they add concrete value or when a specific visual-continuity need requires them. Missing neighbour PNGs do not block generation. A repository link, filename or text description does not count as supplying the mandatory master. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Written neighbouring briefs help you understand sequence and avoid premature teaching; they are not authority for adding content.
 
 ## Release checks
 
@@ -56,16 +56,16 @@ Create an original hand-drawn educator's-notebook page: warm off-white/cream pap
 
 Apply the [Visual Acceptance and Drift-Control Rubric](../VISUAL_ACCEPTANCE_RUBRIC.md) to every candidate. Prompt compliance alone is not acceptance; all evidence, blocking-gate, scoring and author-decision requirements apply.
 
-Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.1. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
+Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.2. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
 
-**The actual PNG reference files must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master and neighbour attachments explicitly. If the master cannot be supplied as an image input, generation is blocked.
+**The actual DNAI-002 master PNG must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master attachment explicitly. Previous/next approved PNGs are optional continuity aids, not routine prerequisites. If the master cannot be supplied as an image input, generation is blocked.
 
 Preserve the master's paper, lettering, line quality, palette, illustration character, brand treatment, whitespace, visual density and overall organic educator's-notebook character. Use neighbours to maintain continuity, not to copy their subject or composition.
 
 Avoid corporate infographic/card-grid/dashboard conventions, multiple competing callout boxes and rigid arrangements unless the concept genuinely requires structure. The concept determines composition; the master determines visual language.
 
-Before presenting a candidate, compare it directly with the supplied master and available neighbour images at full resolution, normal page size and thumbnail. Complete the review record in the Visual Acceptance and Drift-Control Rubric, apply its blocking gates and scoring thresholds, and record the outcome. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
+Before presenting a candidate, compare it directly with the supplied master at full resolution, normal page size and thumbnail. If optional neighbour images were supplied, compare them as additional continuity evidence. Complete the review record in the Visual Acceptance and Drift-Control Rubric, apply its blocking gates and scoring thresholds, and record the outcome. Reject/regenerate any candidate that reads as a different publication. Record the exact reference paths/versions, lock version and whether the images were actually supplied to the generator.
 
 ## Output and inspection
 
-Create one high-resolution PNG, landscape, exactly 16:9, with essential content inside a visible safe inset. Generate one final candidate, not exploratory variations. Check exact brand mark and full title; no internal IDs or Part/sequence metadata on artwork; beginner comprehension; technical accuracy; exact wording, values and units; semantic correctness of all diagram relationships; essential qualifications; clear reading path; legibility; spelling; shared identity; direct master/neighbour comparison; and 16:9 format. Record identity/prompt versions in production metadata, not on artwork. Inspect at full resolution, normal page size and thumbnail; compare with previous/next concepts and the companion reader page. Report wording that needs precise editable typesetting. Keep the candidate outside `assets/` until the author has reviewed and accepted it.
+Create one high-resolution PNG, landscape, exactly 16:9, with essential content inside a visible safe inset. Generate one final candidate, not exploratory variations. Check exact brand mark and full title; no internal IDs or Part/sequence metadata on artwork; beginner comprehension; technical accuracy; exact wording, values and units; semantic correctness of all diagram relationships; essential qualifications; clear reading path; legibility; spelling; shared identity; direct master comparison, plus neighbour comparison when optional images are supplied; and 16:9 format. Record identity/prompt versions in production metadata, not on artwork. Inspect at full resolution, normal page size and thumbnail; compare with the companion reader page and, when supplied, previous/next concept images. Report wording that needs precise editable typesetting. Keep the candidate outside `assets/` until the author has reviewed and accepted it.

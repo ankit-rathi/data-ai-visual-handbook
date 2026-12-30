@@ -2,7 +2,7 @@
 
 **Purpose:** The approved foundational visual corpus for the book-wide visual identity and future image-generation reference selection.  
 **Status:** Seven assets are integrated in the active `assets/` folder. DNAI-002 is the author-selected primary style anchor.  
-**Governing standard:** [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), VISUAL-REFERENCE-LOCK v1.1.
+**Governing standard:** [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), VISUAL-REFERENCE-LOCK v1.2.
 
 ## Canonical reference images
 
@@ -22,7 +22,7 @@ Open each image at full resolution and compare it at normal reading size and thu
 
 - Treat these seven pages as a comparative style corpus, not as seven equally authoritative masters.
 - Use DNAI-002 as the locked primary style anchor; the other six are secondary exemplars.
-- For each future generation, attach the locked primary anchor and the immediate approved previous/next topic images when available.
+- For each future generation, attach the locked primary anchor. Previous/next topic images are optional continuity aids; attach them when they add concrete value or a target brief requires a specific cross-page visual match.
 - Add at most one other image from this set when a specific quality (for example, lettering, organic illustration or whitespace) needs reinforcement.
 - Do not ask the image model to copy a reference page's composition, subject, labels or story.
 - Do not rely on repository URLs or filenames alone: download and attach the actual PNG files to the image-generation session.
@@ -35,7 +35,7 @@ Open each image at full resolution and compare it at normal reading size and thu
 | Primary style anchor | DNAI-002 — Observation and Measurement (locked) |
 | Immutable reference commit | `a2ad8facc687ca5826ad94e05d26596d68bfe69a` |
 | Cross-account supply procedure | [Cross-account Visual Generation Session Kit](../VISUAL_GENERATION_SESSION_KIT.md) |
-| New generation gate | Master-selection gate complete; actual PNG attachment and production release gates remain mandatory |
+| New generation gate | Actual DNAI-002 master PNG and production release gates remain mandatory; neighbouring PNGs are optional |
 
 ## Preservation
 

@@ -1,7 +1,7 @@
 # Visual Production Plan
 
 **Project:** The Visual Handbook of Data & AI  
-**Status:** VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 (visual-reference-lock integration) current (brand-only artwork identity); Whole-Book Readiness Pass 01 complete; controlled image production remains governed by existing batch gates  
+**Status:** VISUAL-IDENTITY v1.1, VISUAL-PROMPT v1.3 and VISUAL-REFERENCE-LOCK v1.2 current (brand-only artwork identity); Whole-Book Readiness Pass 01 complete; controlled image production remains governed by existing batch gates  
 **Applies to:** All concepts and all new or revised visual-note images  
 **Canonical companions:** [Project Bible](PROJECT_BIBLE.md), [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md), [Reusable Visual Note Prompt](templates/VISUAL_NOTE_PROMPT.md)
 
@@ -13,7 +13,7 @@ This plan changes the production sequence, not the book's editorial principles, 
 
 ## Visual-reference lock — cross-account requirement
 
-The canonical reference policy is [VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md), currently VISUAL-REFERENCE-LOCK v1.1. The seven active DNAI-001–007 images form Foundational Reference Set v1.0. DNAI-002 — Observation and Measurement is the author-selected primary master. The master-selection gate is complete; generation still requires the actual master PNG and immediate approved previous/next images to be supplied to the image generator. Follow the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md). For every generation session, use the same primary anchor plus the immediate approved previous/next images where available. Repository access, filenames and URLs do not count as supplying image references.
+The canonical reference policy is [VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md), currently VISUAL-REFERENCE-LOCK v1.2. The seven DNAI-001–007 images form Foundational Reference Set v1.0. DNAI-002 — Observation and Measurement is the author-selected primary master. Every generation requires the actual master PNG as an image input. Previous/next approved images are optional continuity aids, not routine prerequisites; use them when they materially help with a specific cross-page visual requirement. Follow the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md). Repository access, filenames and URLs do not count as supplying the mandatory master image.
 
 ## Two independent readiness tracks
 
@@ -61,7 +61,7 @@ Review each brief beside the previous and next concepts and against related conc
 
 ### Stage 3 — Establish the provisional shared visual identity
 
-Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy. The brand-only identity has been author-approved and released as VISUAL-IDENTITY v1.1 with VISUAL-PROMPT v1.2. It is the current baseline, not a provisional recommendation. Reopen it only through documented change control when evidence justifies a new version.
+Use PROJECT_BIBLE.md as the canonical source for enduring identity rules. The reusable prompt operationalises those rules; it must not become a competing source of visual policy. The brand-only identity has been author-approved and released as VISUAL-IDENTITY v1.1 with VISUAL-PROMPT v1.3. It is the current baseline, not a provisional recommendation. Reopen it only through documented change control when evidence justifies a new version.
 
 The frozen identity must make the following explicit:
 - Page format and safe margins.
@@ -78,7 +78,7 @@ The frozen identity must make the following explicit:
 
 Do not add decorative rules that do not improve clarity or coherence. Preserve the existing principles: simplicity without oversimplification, accuracy before style, no filler, flexible concept-led composition and no quotas for word count or visual elements.
 
-**Versioning:** VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 are the released versions. Record both in production metadata for every candidate; never render them on the artwork. A substantive global change requires a new identity version, matching prompt revision, impact review and author acceptance. A local concept correction does not automatically change the global identity.
+**Versioning:** VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3 are the released versions. Record both in production metadata for every candidate; never render them on the artwork. A substantive global change requires a new identity version, matching prompt revision, impact review and author acceptance. A local concept correction does not automatically change the global identity.
 
 ### Stage 4 — Cross-book readiness audit
 
@@ -139,11 +139,11 @@ The six representative visual demands (simple foundation, comparison, mathematic
 - DNAI-064: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
 - DNAI-038: no image generated; DNAI-037 supplied the process exemplar for this identity comparison.
 
-The author explicitly accepted the brand-only identity decision on 29 December 2026. It is released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.2. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the brand-only identity decision on 29 December 2026. It is released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.3. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Historical evaluation sequence and current use
 
-The provisional candidate sequence above records the earlier identity-assessment method; it is not a pending gate to repeat. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 are already released. Existing evaluation candidates remain unapproved and outside `assets/`; do not promote them without the author's review. Any future candidate must belong to an explicitly authorised batch and use the released versions. This release does not authorise unrestricted book-wide generation.
+The provisional candidate sequence above records the earlier identity-assessment method; it is not a pending gate to repeat. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3 are already released. Existing evaluation candidates remain unapproved and outside `assets/`; do not promote them without the author's review. Any future candidate must belong to an explicitly authorised batch and use the released versions. This release does not authorise unrestricted book-wide generation.
 
 Inspect each candidate at:
 - **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text, technical details and the semantic meaning of every important arrow, sign, direction, axis or relationship.
@@ -156,7 +156,7 @@ Also verify the companion reader page and navigation remain complementary and in
 **Batch gate passes when:** every candidate in the named batch satisfies the Project Bible's quality gates, the batch demonstrates a coherent identity without repetitive composition, corrections are incorporated at the right scope, and the author explicitly accepts the images. This releases only the named batch.
 ### Stage 6 — Freeze and release the production standard
 
-The author approved the brand-only identity decision on 29 December 2026. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
+The author approved the brand-only identity decision on 29 December 2026. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3 have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.
@@ -214,13 +214,13 @@ Preserve all author-approved images and earlier versions. DNAI-054 v02 (operatio
 
 ## Visual acceptance and drift control
 
-The [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) is the operational acceptance authority for every visual candidate. It defines mandatory reference evidence, blocking failures, three-scale inspection, weighted scoring, decision thresholds, drift diagnosis and a reusable review record. No candidate is approved by prompt compliance or numeric score alone; technical accuracy and reference evidence are blocking gates. Author approval remains the final publication decision.
+The [Visual Acceptance and Drift-Control Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) is the operational acceptance authority for every visual candidate. It defines mandatory master evidence, optional neighbour continuity evidence, blocking failures, three-scale inspection, weighted scoring, decision thresholds, drift diagnosis and a reusable review record. No candidate is approved by prompt compliance or numeric score alone; technical accuracy and reference evidence are blocking gates. Author approval remains the final publication decision.
 
 ## Cross-account visual-reference control
 
-[VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md) is the operational authority for image-based style continuity across accounts, chats, models and interfaces. It requires actual PNG references to be supplied to the generator, a locked master image, previous/next approved images where available, candidate comparison and traceable production metadata. A prompt or GitHub URL alone does not satisfy this requirement.
+[VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md) is the operational authority for image-based style continuity across accounts, chats, models and interfaces. It requires the actual locked master image, permits previous/next approved images as optional continuity references, and requires candidate comparison and traceable production metadata. A prompt or GitHub URL alone does not satisfy the mandatory master-image requirement.
 
-DNAI-002 — Observation and Measurement is the author-selected primary master. Its asset path, immutable commit and Git blob SHA-1 are recorded in the reference standard; the Git blob SHA-1 is not a SHA-256 checksum. The master-selection gate is complete. Each generation still requires actual master and available-neighbour PNG attachments. This does not block editorial work or alter existing approvals.
+DNAI-002 — Observation and Measurement is the author-selected primary master. Its asset path, immutable commit and Git blob SHA-1 are recorded in the reference standard; the Git blob SHA-1 is not a SHA-256 checksum. The master-selection gate is complete. Each generation requires the actual master PNG; neighbour PNGs are optional unless a specific unresolved visual-continuity dependency makes one necessary. This does not block editorial work or alter existing approvals.
 
 ## Relationship to the other project documents
 
