@@ -23,7 +23,7 @@ The master is a style reference, not a composition template. Do not copy its sub
 
 ## 2. Master reference register
 
-**Current status: FOUNDATIONAL REFERENCE SET v1.0 ESTABLISHED; PRIMARY MASTER ANCHOR LOCKED BY AUTHOR.** The seven author-supplied images for DNAI-001–007 form the canonical foundational reference corpus. They are approved reference exemplars, not seven interchangeable master authorities. A single primary style anchor must still be selected after side-by-side visual inspection. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
+**Current status: FOUNDATIONAL REFERENCE SET v1.0 ESTABLISHED; PRIMARY MASTER ANCHOR LOCKED BY AUTHOR.** The seven author-supplied images for DNAI-001–007 form the canonical foundational reference corpus. They are approved reference exemplars, not seven interchangeable master authorities. DNAI-002 is the author-selected primary style anchor. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
 
 The author selected DNAI-002 — Observation and Measurement as the primary master because it best represents the original educator's-notebook identity. This author decision is the controlling selection; the remaining six images stay as approved secondary corpus exemplars, not competing master authorities. The selection should favour the image that best expresses the intended educator's-notebook identity across:
 - natural, confident hand-lettering and clear hierarchy;
@@ -39,11 +39,11 @@ Do not choose solely because an image is the newest, most polished, most colourf
 | Field | Locked value |
 |---|---|
 | Reference standard | VISUAL-REFERENCE-LOCK v1.1 |
-| Master concept | PENDING AUTHOR SELECTION |
-| Master asset path | PENDING AUTHOR SELECTION |
-| Immutable Git commit | PENDING |
-| Git blob SHA (SHA-1) | PENDING |
-| Approval / lock date | PENDING |
+| Master concept | DNAI-002 — Observation and Measurement |
+| Master asset path | `assets/observation-and-measurement-v02.png` |
+| Immutable Git commit | `a2ad8facc687ca5826ad94e05d26596d68bfe69a` |
+| Git blob SHA (SHA-1) | `af71f4889f0915c73d85a17c76d7fa67677f65d5` |
+| Approval / lock date | 30 December 2026 |
 
 Once selected, record the exact asset path, concept ID, version, immutable Git commit URL and Git blob SHA. Add a SHA-256 checksum only after calculating it from the actual PNG bytes; never relabel a Git blob SHA as SHA-256. Do not silently replace the master. A master change requires explicit author approval, a new reference-lock version, a short rationale and an impact review of active prompts and in-flight candidates.
 
@@ -157,4 +157,4 @@ This record may be concise. It must distinguish **reference supplied** from **re
 
 ## 9. Current release consequence
 
-The reference-control framework is implemented, but the master register is not yet locked. **The master-selection gate is complete. New image generation may proceed under this standard only when the actual master PNG and available required neighbouring references are supplied to the image model.** This is an intentional reference-evidence gate, not a request to change the existing prompt's teaching rules.
+The reference-control framework and master register are locked. **New image generation may proceed only when the actual master PNG and available required neighbouring references are supplied to the image model.** This is an intentional reference-evidence gate, not a request to change the existing prompt's teaching rules.
