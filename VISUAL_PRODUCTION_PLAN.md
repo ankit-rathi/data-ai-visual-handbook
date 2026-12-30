@@ -139,11 +139,11 @@ The six representative visual demands (simple foundation, comparison, mathematic
 - DNAI-064: existing v01 used as a mathematics example but fails the semantic direction check; required v02 remains open.
 - DNAI-038: no image generated; DNAI-037 supplied the process exemplar for this identity comparison.
 
-The author explicitly accepted the brand-only identity decision on 29 December 2026. It is released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.3. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
+The author explicitly accepted the brand-only identity decision on 29 December 2026. It was released as VISUAL-IDENTITY v1.1, with matching VISUAL-PROMPT v1.2. The first controlled batch is DNAI-009–12 (Part 1 is repository context only; no Part label appears on artwork). This is not blanket approval of generated artwork or unrestricted book-wide scale-up. The DNAI-112 named asset mismatch found in Pass 4 remains documented; its reader page is publication-blocked until a correct visual is supplied.
 
 ### Historical evaluation sequence and current use
 
-The provisional candidate sequence above records the earlier identity-assessment method; it is not a pending gate to repeat. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3 are already released. Existing evaluation candidates remain unapproved and outside `assets/`; do not promote them without the author's review. Any future candidate must belong to an explicitly authorised batch and use the released versions. This release does not authorise unrestricted book-wide generation.
+The provisional candidate sequence above records the earlier identity-assessment method; it is not a pending gate to repeat. As of the original release checkpoint, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 were already released. The current prompt is v1.3. Existing evaluation candidates remain unapproved and outside `assets/`; do not promote them without the author's review. Any future candidate must belong to an explicitly authorised batch and use the released versions. This release does not authorise unrestricted book-wide generation.
 
 Inspect each candidate at:
 - **Full resolution:** factual accuracy, exact wording, spelling, labels, malformed text, technical details and the semantic meaning of every important arrow, sign, direction, axis or relationship.
@@ -156,7 +156,7 @@ Also verify the companion reader page and navigation remain complementary and in
 **Batch gate passes when:** every candidate in the named batch satisfies the Project Bible's quality gates, the batch demonstrates a coherent identity without repetitive composition, corrections are incorporated at the right scope, and the author explicitly accepts the images. This releases only the named batch.
 ### Stage 6 — Freeze and release the production standard
 
-The author approved the brand-only identity decision on 29 December 2026. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.3 have been versioned together. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
+The author approved the brand-only identity decision on 29 December 2026. VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2 were versioned together; the current prompt revision is v1.3. The first controlled batch is DNAI-009–12; its non-image readiness is recorded in [Readiness Pass 5](pilot/READINESS_PASS_5_CONTROLLED_PRODUCTION_BATCH_01.md). Candidate generation and image review remain pending.
 - Update PROJECT_BIBLE.md and templates/VISUAL_NOTE_PROMPT.md with only the changes justified by pilot evidence.
 - Assign the released identity and prompt versions.
 - Re-audit and update all affected topic briefs.
