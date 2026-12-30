@@ -508,3 +508,13 @@ Publication record: `pilot/MANUAL_ASSET_APPROVAL_AND_READER_INTEGRATION_03.md`. 
 - Rubric linked from reference standard, reusable prompt, session kit and production plan.
 - Pass 4 defines review controls; it does not certify existing artwork or release a production batch.
 - Next: **Pass 5 — Automated Repository Integrity Checks**.
+
+
+## 30 December 2026 — Pass 5: Automated Repository Integrity Checks
+
+- Added `scripts/check_repository_integrity.py` using only Python's standard library and `.github/workflows/repository-integrity.yml` for pushes to `main`, pull requests and manual dispatch.
+- Added `REPOSITORY_INTEGRITY_CHECKS.md` as the local run guide and scope/limitation statement; linked it from `README.md` and `VISUAL_PRODUCTION_PLAN.md`.
+- Automated gates cover the 132-topic blueprint inventory and IDs; page frontmatter/blueprint/title agreement; supported page states; published-page approval and image requirements; frontmatter/embed/selected-register agreement; local reader-page links and nearest published-page navigation; active asset naming; PNG readability, minimum dimensions and approximately 16:9 ratio.
+- The validator intentionally does not assess artwork aesthetics, visual-reference fidelity, OCR, teaching accuracy, evidence/source validity, beginner comprehension or print readiness. `VISUAL_ACCEPTANCE_RUBRIC.md` remains the human visual-review authority.
+- Historical archive files are excluded from active-asset naming and publication checks. DNAI-018/112 remain blocked; DNAI-054/064 remain outside published-page selection pending targeted corrections. Existing binaries and author approvals are to remain unchanged.
+- **Next validation:** inspect the first GitHub Actions run on the resulting commit; any failure must be corrected at source and re-run. A passing structural check is not publication sign-off.

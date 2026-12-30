@@ -232,3 +232,8 @@ This plan governs **visual-note evaluation and production only**.
 - Use the [Book-Wide Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) and [Book Page Register](book-pages/README.md) for covers and other non-concept publication pages.
 
 Do not duplicate editorial scheduling or publication-page governance here. Keep this plan focused on image modes, eligibility, visual fidelity, quality gates, versioning and production release.
+
+
+## Automated repository integrity gate
+
+The structural publication-reference checks are defined in [Repository Integrity Checks](REPOSITORY_INTEGRITY_CHECKS.md) and implemented by `scripts/check_repository_integrity.py`. GitHub Actions runs the validator on pushes to `main` and pull requests. It checks topic/page identity, page states, selected-artwork register and embed agreement, local reader links/navigation, active asset naming and selected PNG dimensions/aspect ratio. It does not evaluate visual aesthetics, teaching accuracy, OCR, source validity or print readiness; the [Visual Acceptance Rubric](VISUAL_ACCEPTANCE_RUBRIC.md) remains the human visual-review authority. A passing CI result is not a visual or editorial publication sign-off.

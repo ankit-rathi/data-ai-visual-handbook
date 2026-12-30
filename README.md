@@ -54,6 +54,10 @@ These two pages retain their blocked publication status because the correspondin
 
 The Whole-Book Readiness Pass 02 repository integrity and status reconciliation is complete. The live status source remains the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); historical audit records preserve checkpoint evidence. The folder structure and permanent DNAI concept IDs are retained. Reader-page filenames `pages/NNN_slug.md` remain sequence locators, not identity; broad renaming is deferred. Pass 02 reviewed current status and selected cross-references but did not claim a complete automated local link/anchor/path validation. See [Pass 02 report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md).
 
+## Automated repository integrity
+
+Run [Repository Integrity Checks](REPOSITORY_INTEGRITY_CHECKS.md) locally with `python scripts/check_repository_integrity.py`. The same standard-library validator runs through GitHub Actions on pushes to `main` and pull requests. It checks topic/page identity, selected-artwork references, local reader links, navigation and basic PNG format/dimensions. It does not certify visual quality or teaching accuracy.
+
 ## Current development
 
 As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.

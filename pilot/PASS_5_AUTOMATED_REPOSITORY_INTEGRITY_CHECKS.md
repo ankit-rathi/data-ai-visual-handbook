@@ -1,0 +1,42 @@
+# Pass 5 — Automated Repository Integrity Checks
+
+**Date:** 30 December 2026  
+**Repository:** `ankit-rathi/data-ai-visual-handbook`  
+**Baseline:** `main` at `62c656569c06afa2b0594d6f2c491e47fe633385`  
+**Outcome:** implementation completed; automated run status is recorded after the first GitHub Actions execution.
+
+## Objective
+
+Introduce a lightweight, maintainable structural validator and continuous integration workflow. The automation must detect broken repository relationships and publication references without pretending to judge visual or teaching quality.
+
+## Implemented
+
+- Added `scripts/check_repository_integrity.py`, using only Python's standard library.
+- Added `.github/workflows/repository-integrity.yml`, running on pushes to `main`, pull requests and manual dispatch.
+- Added `REPOSITORY_INTEGRITY_CHECKS.md`, documenting local execution, check coverage, limitations and policy boundaries.
+- Linked the check guide from the project README and production governance.
+- Updated the working context handoff with the new automated gate.
+
+## Validation coverage
+
+The validator checks:
+1. The 132-topic blueprint inventory, canonical filenames, unique IDs and complete ID range.
+2. Reader-page filename/frontmatter identity, unique page-to-topic mapping, blueprint existence/identity and title agreement.
+3. Supported publication states; published-page approval metadata; no artwork selection on placeholders or blocked pages.
+4. Agreement among page frontmatter image, embedded image and selected-artwork register.
+5. Selected image existence and active-folder eligibility; PNG readability, minimum 1280×720 dimensions and approximately 16:9 ratio.
+6. Local links in reader pages and previous/next navigation through available published pages, plus canonical Table of Contents links.
+7. Active asset filename hygiene; archive history is intentionally exempt.
+
+## Explicit exclusions
+
+No automated judgement of illustration aesthetics, master-reference fidelity, text inside images, OCR, teaching correctness, source validity, beginner comprehension, author approval beyond recorded metadata, or print readiness. The Visual Acceptance Rubric remains the human visual-review authority. A green CI run is a structural integrity result only.
+
+## Preservation and known exceptions
+
+No existing PNG, archived version, selected image, topic teaching text, visual brief, author approval or reader-page publication state was intentionally changed. DNAI-018/112 remain blocked with the known swapped v01 files preserved and unselected. DNAI-054/064 remain outside published reader pages pending their targeted corrections.
+
+## Execution record
+
+The implementation is not considered fully validated until the GitHub Actions workflow has run against the committed `main` revision. Record the workflow result, commit SHA and any corrective follow-up below; do not infer a green result from a successful commit.
+
