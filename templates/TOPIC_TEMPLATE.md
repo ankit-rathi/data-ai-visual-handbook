@@ -75,9 +75,18 @@ These are prompts, not five mandatory page sections. Address only what is releva
 - Execution mode: Evaluation pilot / Production
 - Identity baseline: provisional repository commit or released identity version
 - Reusable prompt: repository commit or released prompt version
+- Visual reference lock: `VISUAL-REFERENCE-LOCK v1.0` (or current version)
+- Master reference: exact asset path, version, immutable Git commit URL and SHA-256
+- Master image actually supplied to generator: Yes / No (if No, generation is not compliant)
+- Previous approved image reference: path/version, or unavailable with reason
+- Next approved image reference: path/version, or unavailable with reason
+- Additional visual reference(s), if any: path/version and reason
+- Image model/interface (if known):
 - Generation date:
 - Evaluation candidate filename/location (keep outside `assets/` until author approval):
 - Selected approved image path and version:
+- Direct comparison with master and neighbours: Pass / Revise / Not performed
+- Visual deviations and disposition:
 - Image review / author-approval date:
 
 Keep this section concise. Do not claim a candidate is approved before the author has accepted it and uploaded the correctly named PNG to `assets/`.

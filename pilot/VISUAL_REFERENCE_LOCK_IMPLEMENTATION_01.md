@@ -15,6 +15,7 @@ The existing Project Bible and VISUAL-PROMPT v1.1 described the intended noteboo
 - Updated `templates/VISUAL_NOTE_PROMPT.md` so actual image references are mandatory and generation stops if the master is not locked or cannot be supplied to the generator.
 - Updated `VISUAL_PRODUCTION_PLAN.md` to make reference supply and direct comparison a production gate.
 - Updated `README.md` and `CONTEXT_HANDOFF.md` so another account/chat can discover and follow the same process.
+- Updated `templates/TOPIC_TEMPLATE.md` so every future image-production record can capture the master, neighbour references, actual image supply, model/interface and direct comparison outcome.
 
 ## 3. Important decision deliberately not made
 
