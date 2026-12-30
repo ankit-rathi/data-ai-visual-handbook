@@ -1,5 +1,10 @@
 # Working Context Handoff
 
+## Critical visual-production handover — 30 December 2026
+
+The repository now has a cross-account visual-reference control: read `VISUAL_REFERENCE_STANDARD.md` before any image generation. It requires the actual master PNG and available previous/next approved PNGs to be attached as image inputs in the generation session; a URL, filename, prompt or repository access alone is insufficient. The master image is deliberately **NOT YET LOCKED** pending the author's side-by-side visual selection. DNAI-008 v02 remains approved and preserved, but is not automatically the master. Do not generate new images under this standard until the master is selected and its exact path, immutable commit and SHA-256 are recorded. This is a style-control gate only; editorial work may continue. The standard supplements VISUAL-IDENTITY v1.1 / VISUAL-PROMPT v1.1 and does not change teaching rules or approved assets.
+
+
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  

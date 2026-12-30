@@ -208,7 +208,13 @@ This production-method update does not:
 
 Preserve all author-approved images and earlier versions. DNAI-054 v02 (operational signals versus lineage/dependency context) and DNAI-064 v02 (gradient versus descent direction) are required targeted corrections; DNAI-044 v02 remains optional. The current status of these items is recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md). DNAI-074 and DNAI-084 from the earlier five-topic evaluation set have not yet been generated. These image tasks do not block editorial work or release book-wide production.
 
-## Cross-account visual-reference control\n\n[VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md) is the operational authority for image-based style continuity across accounts, chats, models and interfaces. It requires actual PNG references to be supplied to the generator, a locked master image, previous/next approved images where available, candidate comparison and traceable production metadata. A prompt or GitHub URL alone does not satisfy this requirement.\n\nThe framework is implemented, but the master image is not yet selected. New image generation is blocked until the author confirms the master after visual inspection and its exact asset path, immutable commit and SHA-256 are recorded. This does not block editorial work or alter existing approvals.\n\n## Relationship to the other project documents
+## Cross-account visual-reference control
+
+[VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md) is the operational authority for image-based style continuity across accounts, chats, models and interfaces. It requires actual PNG references to be supplied to the generator, a locked master image, previous/next approved images where available, candidate comparison and traceable production metadata. A prompt or GitHub URL alone does not satisfy this requirement.
+
+The framework is implemented, but the master image is not yet selected. New image generation is blocked until the author confirms the master after visual inspection and its exact asset path, immutable commit and SHA-256 are recorded. This does not block editorial work or alter existing approvals.
+
+## Relationship to the other project documents
 
 This plan governs **visual-note evaluation and production only**.
 

@@ -73,7 +73,8 @@ Each document has one main responsibility. Read only the documents relevant to t
 | [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md) | The canonical Table of Contents, learning sequence, concept boundaries and Part hand-offs |
 | [Project Bible](PROJECT_BIBLE.md) | Enduring teaching principles, shared visual identity and quality standards |
 | [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) | Current editorial progress, next passes, author checkpoints and recurring audits |
-| [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |\n| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) | Locked visual master, cross-account image-reference procedure and visual acceptance gate |
+| [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |
+| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) | Locked visual master, cross-account image-reference procedure and visual acceptance gate |
 | [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) | Requirements for non-concept publication pages and complete-publication integration |
 | [Book Page Register](book-pages/README.md) | Inventory and status of cover, front matter and back matter |
 | [Part-page index](parts/README.md) | Part overview/recap pages and their status |
@@ -96,7 +97,8 @@ topics/       Concept teaching blueprints and visual briefs
 pages/        Published reader pages and clearly marked placeholders
 parts/        Part-level overview and recap pages
 assets/       Selected visual-note images, retained versions and a separate legacy archive
-templates/    Reusable authoring and production templates\nVISUAL_REFERENCE_STANDARD.md  Cross-account visual-reference lock and acceptance controls
+templates/    Reusable authoring and production templates
+VISUAL_REFERENCE_STANDARD.md  Cross-account visual-reference lock and acceptance controls
 book-pages/   Non-concept publication-page register
 pilot/        Historical review, approval, evaluation and decision records
 ```
