@@ -2,7 +2,7 @@
 
 **Project:** The Visual Handbook of Data & AI  
 **Status:** Operational control approved for implementation; master image selection is **PENDING AUTHOR VISUAL CONFIRMATION**.  
-**Version:** VISUAL-REFERENCE-LOCK v1.0  
+**Version:** VISUAL-REFERENCE-LOCK v1.1  
 **Applies to:** Every new or revised concept visual note, regardless of image model, ChatGPT account, chat, operator or generation interface.  
 **Relationship:** Supplements, and does not replace, VISUAL-IDENTITY v1.1 and VISUAL-PROMPT v1.2.
 
@@ -23,7 +23,7 @@ The master is a style reference, not a composition template. Do not copy its sub
 
 ## 2. Master reference register
 
-**Current status: NOT LOCKED.** No existing image is designated as master by this implementation. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
+**Current status: FOUNDATIONAL REFERENCE SET v1.0 ESTABLISHED; PRIMARY MASTER ANCHOR NOT YET LOCKED.** The seven author-supplied images for DNAI-001–007 form the canonical foundational reference corpus. They are approved reference exemplars, not seven interchangeable master authorities. A single primary style anchor must still be selected after side-by-side visual inspection. DNAI-008 v02 remains approved artwork and is preserved, but is not automatically the master.
 
 The author must select the master only after actual side-by-side inspection of candidate approved PNGs. The selection should favour the image that best expresses the intended educator's-notebook identity across:
 - natural, confident hand-lettering and clear hierarchy;
@@ -38,14 +38,31 @@ Do not choose solely because an image is the newest, most polished, most colourf
 
 | Field | Locked value |
 |---|---|
-| Reference standard | VISUAL-REFERENCE-LOCK v1.0 |
+| Reference standard | VISUAL-REFERENCE-LOCK v1.1 |
 | Master concept | PENDING AUTHOR SELECTION |
 | Master asset path | PENDING AUTHOR SELECTION |
 | Immutable Git commit | PENDING |
-| Blob SHA-256 | PENDING |
+| Git blob SHA (SHA-1) | PENDING |
 | Approval / lock date | PENDING |
 
-Once selected, record the exact asset path, concept ID, version, immutable Git commit URL and SHA-256. Do not silently replace the master. A master change requires explicit author approval, a new reference-lock version, a short rationale and an impact review of active prompts and in-flight candidates.
+Once selected, record the exact asset path, concept ID, version, immutable Git commit URL and Git blob SHA. Add a SHA-256 checksum only after calculating it from the actual PNG bytes; never relabel a Git blob SHA as SHA-256. Do not silently replace the master. A master change requires explicit author approval, a new reference-lock version, a short rationale and an impact review of active prompts and in-flight candidates.
+
+
+### Foundational reference set — v1.0
+
+The following seven images are the canonical foundational visual reference set. Their active filenames are descriptive and versioned; the original DNAI-prefixed upload paths are retained only as provenance in [the archive register](assets/archive/README.md). The Git blob SHA is recorded as a content-integrity identifier (Git object SHA-1, not a SHA-256 checksum).
+
+| Concept | Active reference asset | Git blob SHA |
+|---|---|---|
+| DNAI-001 — Reality, Events and Observations | `assets/reality-events-and-observations-v04.png` | `47e2282925c3b2c06036c614e2cd499d7085f342` |
+| DNAI-002 — Observation and Measurement | `assets/observation-and-measurement-v02.png` | `af71f4889f0915c73d85a17c76d7fa67677f65d5` |
+| DNAI-003 — Entities, Attributes and Relationships | `assets/entities-attributes-and-relationships-v03.png` | `a266d130450913705f9fdbaf333f783d4ae2ffea` |
+| DNAI-004 — Data | `assets/data-v02.png` | `b9b79906c56ff3bcee3e5d8e9137f151df773182` |
+| DNAI-005 — Information | `assets/information-v03.png` | `c75dc1fce464932e80740d8361d7c2a9b74eaec9` |
+| DNAI-006 — Context and Meaning | `assets/context-and-meaning-v03.png` | `6ae137a8e3f06cce8e1bf1d36b1a0f3eb3d0035b` |
+| DNAI-007 — Knowledge | `assets/knowledge-v03.png` | `4d2884d8ffa2c1748c5f7c565e1967811a2a9245` |
+
+The seven-image set provides a comparative style corpus for selecting the primary master and for auditing consistency. Do not attach all seven to every generation by default: too many references can create competing signals. Once the primary anchor is locked, supply that same image plus the candidate's immediate approved neighbours; add at most one further exemplar when a specific visual characteristic needs reinforcement. The primary anchor remains a pending author decision until the visual comparison pass is complete.
 
 ## 3. Required reference inputs for each generation
 

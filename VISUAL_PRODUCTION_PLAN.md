@@ -11,6 +11,10 @@ Image generation is a costly production operation. The project should therefore 
 
 This plan changes the production sequence, not the book's editorial principles, learning architecture, topic order, one-concept-per-page model, companion-page model or established hand-drawn visual direction.
 
+## Visual-reference lock — cross-account requirement
+
+The canonical reference policy is [VISUAL_REFERENCE_STANDARD.md](VISUAL_REFERENCE_STANDARD.md), currently VISUAL-REFERENCE-LOCK v1.1. The seven active DNAI-001–007 images form Foundational Reference Set v1.0. A single primary style anchor is still pending author selection; generation remains blocked until that anchor is locked and the actual PNG is supplied to the image generator. For every generation session, use the same primary anchor plus the immediate approved previous/next images where available. Repository access, filenames and URLs do not count as supplying image references.
+
 ## Two independent readiness tracks
 
 A topic can be editorially complete without being released for illustration.

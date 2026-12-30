@@ -17,7 +17,7 @@ Create one finished visual sketch-note page for **The Visual Handbook of Data & 
 
 ## Read before creating
 
-Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md). Before generation, actually attach the locked master PNG and available previous/next approved concept PNGs to the image-generation session. A repository link, filename or text description does not count as supplying an image reference. If the master is not locked or the required images cannot be supplied to the generator, stop; do not generate. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
+Read the latest `PROJECT_BIBLE.md`, `KNOWLEDGE_ARCHITECTURE.md`, complete topic blueprint, immediately previous and next topic blueprints, related topics named in the blueprint, companion reader page if present, and [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), including its Foundational Reference Set v1.0 register. Before generation, actually attach the locked master PNG and available previous/next approved concept PNGs to the image-generation session. A repository link, filename or text description does not count as supplying an image reference. If the master is not locked or the required images cannot be supplied to the generator, stop; do not generate. The topic blueprint is the authority for teaching content. Do not invent, expand, simplify away essential qualifications or introduce material assigned to another topic. Neighbouring drafts help you understand sequence and avoid premature teaching; they are not authority for adding content.
 
 ## Release checks
 
@@ -54,7 +54,7 @@ Create an original hand-drawn educator's-notebook page: warm off-white/cream pap
 
 ## Visual consistency lock — mandatory
 
-Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.0. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
+Follow [VISUAL_REFERENCE_STANDARD.md](../VISUAL_REFERENCE_STANDARD.md), version VISUAL-REFERENCE-LOCK v1.1. The master image is the primary visual authority; previous/next approved images are secondary continuity references.
 
 **The actual PNG reference files must be attached to the image generator in this session.** Do not treat repository access, a URL, filename or written style description as image-reference access. Identify the master and neighbour attachments explicitly. If the master has not been selected and locked, or if it cannot be supplied as an image input, generation is blocked.
 
