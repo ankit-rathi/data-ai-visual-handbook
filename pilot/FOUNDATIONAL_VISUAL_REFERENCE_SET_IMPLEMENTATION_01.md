@@ -1,165 +1,120 @@
-# Foundational Visual Reference Set — Implementation and Sequential Pass Plan
+# The Visual Handbook of Data & AI
 
-**Date:** 30 December 2026  
-**Repository:** `ankit-rathi/data-ai-visual-handbook`  
-**Branch:** `main`  
-**Current state:** Pass 0 and Pass 1 complete; remaining passes are sequenced below.
+**From Data To Decisions**
 
-## Objective
+A first-principles visual journey from data to modern AI.
 
-Make the seven author-supplied foundational images available under canonical filenames, ensure reader pages resolve to the intended images and have consistent navigation, and establish a repeatable visual-consistency system that works across accounts, chats, operators and image-generation interfaces.
+## Read the book
 
-## Pass 0 — Repository discovery and impact audit
+[**Open the complete learning map and Table of Contents**](KNOWLEDGE_ARCHITECTURE.md)
 
-**Status: COMPLETE**
+The learning architecture is the canonical reading sequence for all nine Parts and 132 planned concepts. Permanent `DNAI-NNN` keys identify concepts independently of Part membership, reading order and page number. It defines what belongs in the book, how ideas build on one another and where related concepts differ.
 
-- Inspected the live `main` tree, seven active PNGs, archive, asset register, topic blueprints, reader pages and visual-reference standard.
-- Found seven active PNGs using non-canonical DNAI-prefixed names while reader pages referenced canonical descriptive filenames.
-- Found that DNAI-001–004 uploaded binaries matched the previously selected image versions; DNAI-005–007 were distinct from the registered v02 versions.
-- Identified the need to preserve all prior versions and avoid treating a filename change as a reason to archive an author-approved image.
+Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md). Each published page has consistent previous-page, Table of Contents and next-page navigation. The page-to-page links move through available published reader pages; the full concept sequence remains in the canonical learning map.
 
-**Gate:** Source/target mapping and impact scope documented before mutation.
+### Published reader pages
 
-## Pass 1 — Canonical asset restoration and reader integration
+The following 19 reader pages are published with author-approved artwork.
 
-**Status: COMPLETE**
+1. [Reality, Events and Observations](pages/001_reality-events-and-observations.md)
+2. [Observation and Measurement](pages/002_observation-and-measurement.md)
+3. [Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
+4. [Data](pages/004_data.md)
+5. [Information](pages/005_information.md)
+6. [Context and Meaning](pages/006_context-and-meaning.md)
+7. [Knowledge](pages/007_knowledge.md)
+8. [Data Types, Values and Units](pages/008_data-types-values-and-units.md)
+9. [Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+10. [Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+11. [Metadata](pages/011_metadata.md)
+12. [Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+13. [Bits, Bytes and Binary](pages/013_bits-bytes-and-binary.md)
+14. [Computer Hardware](pages/014_computer-hardware.md)
+15. [Memory and Storage](pages/015_memory-and-storage.md)
+16. [Containers and Serverless Computing](pages/025_containers-and-serverless-computing.md)
+17. [Databases and Database Management Systems](pages/028_databases-and-database-management-systems.md)
+18. [Streaming, Events and Change Data Capture](pages/037_streaming-events-and-change-data-capture.md)
+19. [Data Architecture](pages/044_data-architecture.md)
 
-| Concept | Active canonical file | Result |
-|---|---|---|
-| DNAI-001 | `reality-events-and-observations-v04.png` | Original binary preserved; canonical name |
-| DNAI-002 | `observation-and-measurement-v02.png` | Original binary preserved; canonical name |
-| DNAI-003 | `entities-attributes-and-relationships-v03.png` | Original binary preserved; canonical name |
-| DNAI-004 | `data-v02.png` | Original binary preserved; canonical name |
-| DNAI-005 | `information-v03.png` | New v03 registered; v01/v02 retained |
-| DNAI-006 | `context-and-meaning-v03.png` | New v03 registered; v01/v02 retained |
-| DNAI-007 | `knowledge-v03.png` | New v03 registered; v01/v02 retained |
+### Editorial placeholders
 
-Completed:
-- Moved all seven PNGs by Git tree path only; no image bytes were modified.
-- Removed the seven DNAI-prefixed paths from the active folder.
-- Updated DNAI-005–007 page frontmatter and image embeds to v03.
-- Normalised page 005–007 footer navigation to Previous / Contents / Next.
-- Updated DNAI-005–007 topic blueprints, selected-image register and binary register.
-- Recorded original filenames and Git blob SHAs in `assets/archive/README.md`.
-- Established the seven-image reference corpus and updated the reference standard to v1.1.
+The following two files reserve positions in the reading sequence and remain unpublished. DNAI-016 and DNAI-017 do not yet have selected production artwork.
 
-**Gate:** All seven selected paths exist in active `assets/`; each page frontmatter and image embed must point to the same file; previous/contents/next links must resolve; all prior binaries remain preserved.
+- [Operating Systems and Processes](pages/016_operating-systems-and-processes.md)
+- [Programming Languages](pages/017_programming-languages.md)
 
-## Pass 2 — Visual review and primary master selection
+### Blocked reader pages
 
-**Status: COMPLETE — AUTHOR MASTER SELECTION RECORDED (30 December 2026)**
+These two pages retain their blocked publication status because the corresponding v01 artwork files contain the opposite concept. Both original image files remain preserved and unselected.
 
-**Primary master selected:** DNAI-002 — Observation and Measurement  
-**Canonical asset:** `assets/observation-and-measurement-v02.png`  
-**Immutable asset commit:** `a2ad8facc687ca5826ad94e05d26596d68bfe69a`  
-**Git blob SHA-1:** `af71f4889f0915c73d85a17c76d7fa67677f65d5`
+- [Algorithms](pages/018_algorithms.md)
+- [Human-Centred AI Applications and Interaction](pages/112_human-centred-ai-applications-and-interaction.md)
 
-The author explicitly selected DNAI-002 as the image that best represents the original **educator's-notebook identity**. This is the authoritative primary style anchor for future production. The selection is an author decision; this record does not claim a fresh independent pixel-level comparison of all seven images during this repository update.
+## Repository integrity and current status
 
-The remaining six images in Foundational Reference Set v1.0 remain approved secondary exemplars and may be used selectively to clarify a particular visual characteristic or provide neighbouring-page continuity. They do not have equal authority with the primary master.
+The Whole-Book Readiness Pass 02 repository integrity and status reconciliation is complete. The live status source remains the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); historical audit records preserve checkpoint evidence. The folder structure and permanent DNAI concept IDs are retained. Reader-page filenames `pages/NNN_slug.md` remain sequence locators, not identity; broad renaming is deferred. Pass 02 reviewed current status and selected cross-references but did not claim a complete automated local link/anchor/path validation. See [Pass 02 report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md).
 
-**Locked reference invariants:** warm notebook-paper character; natural educator-like hand lettering and hierarchy; organic pencil/fineliner drawing; restrained colour; meaningful explanatory illustration; relaxed composition and whitespace; approachable teaching-page character rather than corporate infographic/card-grid design. DNAI-002's exact composition, diagram, labels and subject matter must not be copied mechanically.
+## Current development
 
-**Limitations recorded:** no SHA-256 checksum was calculated in this pass; the Git blob SHA-1 above is an integrity identifier, not a SHA-256. No new artwork was generated or visually certified.
+As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.
 
-**Gate: PASSED.** The author-selected master, canonical path, immutable commit and blob SHA are recorded in `VISUAL_REFERENCE_STANDARD.md`. The master-selection blocker is lifted. The separate generation-session evidence gate remains mandatory: actual master PNG and available required neighbouring PNGs must be attached to the image model, not merely linked or described.
+Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 
-## Pass 3 — Cross-account generation kit
+## Visual production reference kit
 
-**Status: PLANNED**
+DNAI-002 — Observation and Measurement is the locked primary visual master. Every new generation session must use the [Cross-account Visual Generation Session Kit](VISUAL_GENERATION_SESSION_KIT.md) to download and attach the actual master PNG and available approved neighbouring images, regardless of account or image model. See the [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) for the governing policy and [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) for the seven approved exemplars.
 
-Create a compact, self-contained session kit that every new account/chat can use without relying on memory:
-- One-page start-here checklist.
-- Exact standard, prompt and topic-blueprint links.
-- Immutable master download link and current neighbour-image links.
-- Attachment manifest identifying which file is the master and which are continuity references.
-- A short session declaration: confirm actual image attachments, reference roles, model/interface and topic.
-- Explicit stop condition when a required image cannot be attached.
+## Identifier migration
 
-**Gate:** A fresh, context-free chat can follow the kit and correctly identify/supply the references without relying on prior conversation history.
+The permanent internal concept key is `DNAI-NNN`; it is not a sequence number and is never displayed on concept artwork under the current brand-only identity. The earlier identifier migration updated repository text while preserving image binaries. Historical embedded labels remain untouched unless a future concept-specific image revision is justified. See `pilot/IDENTIFIER_MIGRATION_01.md` for the historical migration record.
 
-## Pass 4 — Visual acceptance and drift-control rubric
+## Project guide
 
-**Status: PLANNED**
+Each document has one main responsibility. Read only the documents relevant to the work at hand.
 
-Create a repeatable candidate review rubric with separate scores for:
-- Shared identity fidelity.
-- Concept-specific composition and visual storytelling.
-- Typography/lettering and normal-size readability.
-- Paper, palette, line and illustration consistency.
-- Whitespace, density and safe margins.
-- Technical/teaching accuracy.
-- Neighbouring-page continuity.
+| Document | Use it for |
+|---|---|
+| [Knowledge Architecture](KNOWLEDGE_ARCHITECTURE.md) | The canonical Table of Contents, learning sequence, concept boundaries and Part hand-offs |
+| [Project Bible](PROJECT_BIBLE.md) | Enduring teaching principles, shared visual identity and quality standards |
+| [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md) | Current editorial progress, next passes, author checkpoints and recurring audits |
+| [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |
+| [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) / [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) | Cross-account image-reference procedure, seven-image corpus and visual acceptance gate |
+| [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) | Requirements for non-concept publication pages and complete-publication integration |
+| [Book Page Register](book-pages/README.md) | Inventory and status of cover, front matter and back matter |
+| [Part-page index](parts/README.md) | Part overview/recap pages and their status |
+| [Context Handoff](CONTEXT_HANDOFF.md) | Concise operating instructions for continuing repository work |
+| [Reusable templates](templates/) | Topic, visual-note, Part-page and publication-page templates |
 
-Define blocking failures (corporate infographic/card-grid drift, illegible text, incorrect brand/title, missing reference evidence, wrong concept relationships) and review outcomes (Approve, Minor correction, Revise, Reject). Prompt compliance alone must never pass the visual gate.
+## How the learning material fits together
 
-**Gate:** A candidate cannot be accepted without a recorded direct comparison against the locked master and available neighbours.
+- **Topic blueprints** in `topics/` define teaching scope, prerequisites, examples, boundaries and visual intent. They are the editorial source of truth for each concept.
+- **Visual notes** in `assets/` establish the central mental model and its most useful visual relationships.
+- **Reader pages** in `pages/` add explanation, examples, qualifications, limitations and connections without merely repeating the image.
+- **Part pages** in `parts/` orient the reader before a Part and synthesise learning after it.
 
-## Pass 5 — Automated repository integrity checks
+The image and companion text are one learning unit. Keep each as simple as possible, but never remove a relationship, explanation or qualification that a beginner needs for accurate understanding.
 
-**Status: PLANNED**
+## Repository layout
 
-Add a lightweight validator (and CI execution if repository workflow conventions support it) to check:
-- Canonical asset naming and no DNAI-prefixed active topic PNGs.
-- Every published page's frontmatter image path and Markdown image embed resolve to the same existing PNG.
-- Each selected image in the asset register agrees with the topic blueprint and reader page.
-- Previous/contents/next links resolve to existing reader pages or the canonical learning map.
-- PNG dimensions are 16:9 and safe minimum resolution is met.
-- No selected image path points into `archive/` or to an evaluation candidate.
+```text
+topics/       Concept teaching blueprints and visual briefs
+pages/        Published reader pages and clearly marked placeholders
+parts/        Part-level overview and recap pages
+assets/       Selected visual-note images, retained versions and a separate legacy archive
+templates/    Reusable authoring and production templates
+VISUAL_REFERENCE_STANDARD.md  Cross-account visual-reference lock and acceptance controls
+book-pages/   Non-concept publication-page register
+pilot/        Historical review, approval, evaluation and decision records
+```
 
-Automated checks validate repository integrity, not artistic quality. Human visual comparison remains mandatory.
+The `pilot/` directory preserves the evidence and decisions from earlier work. It is an archive, not a second current-status dashboard; use the Roadmap for current progress.
 
-**Gate:** Validator passes on the complete repository and its output is reproducible from a fresh checkout.
+## Working principles
 
-## Pass 6 — Controlled visual calibration pilot
-
-**Status: PLANNED**
-
-- Select a small set of ungenerated concepts with different visual demands.
-- Supply the exact locked master and immediate approved neighbours to the generator.
-- Generate evaluation candidates outside `assets/`.
-- Compare each candidate with the reference set and one another; record drift and failure patterns.
-- Adjust only the prompt operational details or concept brief where appropriate. A global identity change requires a new identity version and author approval.
-
-**Gate:** The pilot demonstrates repeatable style fidelity across more than one concept type and generation session before broad production resumes.
-
-## Pass 7 — Book-wide rollout and recurring audit
-
-**Status: PLANNED**
-
-- Release batches only after editorial, brief and reference-supply gates pass.
-- Maintain a reference manifest and production record for every candidate.
-- Audit each batch for visual drift, repeated compositions, palette/lettering changes and legibility.
-- Re-audit after a model/interface change, master change or material prompt revision.
-- Preserve every approved version and update page/blueprint/register references atomically.
-
-**Gate:** Every released image has traceable reference inputs, visual acceptance evidence and consistent repository links.
-
-## Current blockers and next action
-
-The seven-image corpus is now established, but the single primary style anchor has not yet been chosen. The next action is **Pass 2 — Visual Review and Primary Master Selection**. Do not generate DNAI-008 or later images under the locked-reference workflow until Pass 2 is approved and the master register is complete.
-
-
-## Execution commits and final validation
-
-The integration was committed directly to `main` in these sequential commits:
-
-- Asset path normalisation (seven PNG blobs unchanged): `a2ad8facc687ca5826ad94e05d26596d68bfe69a`
-- Reader image links: `18cc79cc7c0ede022be69ab5a4fb8d573eaf38a3`
-- Topic blueprint image selections: `ec999ba499acd852a4479ff616a518a40062ca6e`
-- Asset register and archive provenance: `bd7cfc98a926df22e5ded91f8a1b4fe33a71d976`
-- Reference standard v1.1 and prompt/production-plan references: `92e86dde37fc6baa388c0928718f1aa42ca3f1bf`
-- Reference-set index and pass plan: `f18775abe02bfffeb744994cc1aee12ffcd13d28`
-- README and handover links: `73e326b530cbd980dc5cca18897e3496a01e5fa4`
-- Reader navigation footer correction: `3551633518601fc1c5415c89d261e8ea76d5883c`
-- Immutable raw-reference links: `e1c7f832632e19d5cffdac3b15149d562fdae525`
-
-Final validation at main head `e1c7f832632e19d5cffdac3b15149d562fdae525` confirmed:
-- Exactly seven active topic PNGs remain in `assets/`; all seven use the canonical `<topic-slug>-vNN.png` convention.
-- No DNAI-prefixed PNG remains active in the root asset folder.
-- All seven active image blob SHAs match the original uploaded PNG blobs exactly.
-- Pages 001–007 have frontmatter image paths and Markdown image embeds that match and resolve to active assets.
-- Pages 001–007 have valid Contents links; page 001 has Next only, pages 002–007 have Previous and Next links, and page 007 points to page 008.
-- DNAI-005–007 topic blueprints, selected-image table and binary register identify v03 as selected; previous approved versions remain preserved.
-- The reference-set index contains seven immutable raw GitHub links pinned to the asset-integration commit.
-- The primary style anchor remains pending author visual selection; no new image generation is released by this integration.
+- Follow first principles and the canonical learning sequence; do not add concepts merely to increase page count.
+- Give each worthwhile concept one clear teaching responsibility and one home.
+- Preserve learning depth while removing repetition, jargon, filler and unnecessary process.
+- Keep visual notes concept-led; do not impose fixed word counts, panel counts or visual density.
+- Approve teaching text and visual direction before image generation.
+- Preserve existing artwork and earlier versions; never overwrite a historical image. New and replacement concept artwork must show only the exact `FROM DATA TO DECISIONS` brand and concept title—no concept ID, Part/series label, sequence number or page number. When a replacement image is uploaded, update the topic blueprint, asset register and reader-page image reference together.
+- Commit repository changes directly to `main`, then verify the resulting commit and links.
