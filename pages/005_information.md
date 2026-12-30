@@ -37,4 +37,4 @@ The same data may help answer different questions. An interpretation can also be
 
 ---
 
-[← Previous reader page: Data](./004_data.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Context and Meaning →](./006_context-and-meaning.md)
+[← Previous](./004_data.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./006_context-and-meaning.md)

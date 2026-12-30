@@ -34,4 +34,4 @@ Without context, we can misread a message, misunderstand a measurement or draw a
 
 ---
 
-[← Previous reader page: Information](./005_information.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Knowledge →](./007_knowledge.md)
+[← Previous](./005_information.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./007_knowledge.md)

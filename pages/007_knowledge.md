@@ -35,4 +35,4 @@ Information can tell us something; knowledge helps us understand how ideas and r
 
 ---
 
-[← Previous reader page: Context and Meaning](./006_context-and-meaning.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Data Types, Values and Units →](./008_data-types-values-and-units.md)
+[← Previous](./006_context-and-meaning.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./008_data-types-values-and-units.md)
