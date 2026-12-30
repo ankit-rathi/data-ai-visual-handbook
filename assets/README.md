@@ -83,11 +83,11 @@ The table records the concept association implied by each descriptive filename. 
 
 | Permanent concept ID | Internal Part classification | Asset filename | Version | Approval / publication status |
 |---|---|---|---:|---|
-| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v01.png` | v01 | Author-approved; retained earlier version; v04 is selected. |
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v03.png` | v03 | Author-approved; retained earlier version; v04 is selected. |
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v04.png` | v04 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
-| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v02.png` | v02 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
 | DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
