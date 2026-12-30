@@ -1,6 +1,6 @@
 # Approved visual notes
 
-This folder contains the selected and retained topic visual-note images. Older files that violate the current filename convention are kept in `archive/` for traceability, not as active production assets. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
+This folder contains the selected and retained topic visual-note images. Superseded or non-conforming files are kept in `archive/` for traceability, not as active production assets. A correctly named topic PNG manually uploaded here is treated as author-approved; no separate approval message is required. The separate cover exploration noted below is a non-topic exception and is not included in the approved concept-image index.
 
 Do not put drafts, experiments or unapproved variants here. Keep candidates outside this folder. Preserve earlier approved versions and use the next version number for a newly approved revision.
 
@@ -18,10 +18,10 @@ The following is the currently selected image for each published page. Earlier v
 
 | Topic | Selected image |
 |---|---|
-| DNAI-001 — Reality, Events and Observations | [reality-events-and-observations-v03.png](reality-events-and-observations-v03.png) |
-| DNAI-002 — Observation and Measurement | [observation-and-measurement-v01.png](observation-and-measurement-v01.png) |
-| DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v02.png](entities-attributes-and-relationships-v02.png) |
-| DNAI-004 — Data | [data-v01.png](data-v01.png) |
+| DNAI-001 — Reality, Events and Observations | [reality-events-and-observations-v04.png](reality-events-and-observations-v04.png) |
+| DNAI-002 — Observation and Measurement | [observation-and-measurement-v02.png](observation-and-measurement-v02.png) |
+| DNAI-003 — Entities, Attributes and Relationships | [entities-attributes-and-relationships-v03.png](entities-attributes-and-relationships-v03.png) |
+| DNAI-004 — Data | [data-v02.png](data-v02.png) |
 | DNAI-005 — Information | [information-v02.png](information-v02.png) |
 | DNAI-006 — Context and Meaning | [context-and-meaning-v02.png](context-and-meaning-v02.png) |
 | DNAI-007 — Knowledge | [knowledge-v02.png](knowledge-v02.png) |
@@ -70,7 +70,7 @@ Every selected visual note is embedded in its reader-facing Markdown page under 
 
 The current production identity is **FROM DATA TO DECISIONS** plus the exact concept title. New and replacement concept images must not display DNAI identifiers, Part/series labels, sequence numbers, page numbers or repository metadata. Existing images remain available until their replacements are uploaded and reviewed; reader pages continue to reference the currently selected valid image rather than a not-yet-uploaded filename. When a replacement is available, update the topic blueprint, selected-artwork table, binary register and both reader-page image references (frontmatter and embed) in one integration change.
 
-Four legacy files whose filenames began with `DNAI-001` through `DNAI-004` are not selected by reader pages and have been moved unchanged to [`archive/README.md`](archive/README.md). They are preserved outside the active asset collection because their filenames do not follow the current convention.
+The four files previously moved to `archive/legacy-prefixed/` were misclassified: the author has confirmed they are the latest approved artwork for DNAI-001–004. Their PNG binaries have been restored unchanged under the next available canonical version names: Reality v04, Observation v02, Entities v03 and Data v02. Earlier unprefixed versions remain preserved. Their original blob SHAs and provenance are recorded in [`archive/README.md`](archive/README.md).
 
 Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJECT_BIBLE.md).
 
@@ -85,11 +85,15 @@ The table records the concept association implied by each descriptive filename. 
 |---|---|---|---:|---|
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v01.png` | v01 | Author-approved; retained earlier version; v03 is selected. |
 | DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
-| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v03.png` | v03 | Author-approved; selected for the published reader page. |
-| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v03.png` | v03 | Author-approved; retained earlier version; v04 is selected. |
+| DNAI-001 | Part 1 · FOUNDATIONS | `reality-events-and-observations-v04.png` | v04 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
+| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-002 | Part 1 · FOUNDATIONS | `observation-and-measurement-v02.png` | v02 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
 | DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
-| DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v02.png` | v02 | Author-approved; selected for the published reader page. |
-| DNAI-004 | Part 1 · FOUNDATIONS | `data-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v02.png` | v02 | Author-approved; retained earlier version; v03 is selected. |
+| DNAI-003 | Part 1 · FOUNDATIONS | `entities-attributes-and-relationships-v03.png` | v03 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
+| DNAI-004 | Part 1 · FOUNDATIONS | `data-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-004 | Part 1 · FOUNDATIONS | `data-v02.png` | v02 | Latest author-approved image restored from the legacy-prefixed location; selected for the published reader page. |
 | DNAI-005 | Part 1 · FOUNDATIONS | `information-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-005 | Part 1 · FOUNDATIONS | `information-v02.png` | v02 | Author-approved; selected for the published reader page. |
 | DNAI-006 | Part 1 · FOUNDATIONS | `context-and-meaning-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |

@@ -3,13 +3,13 @@ topic_id: DNAI-004
 title: "Data"
 page_status: published
 visual_status: author-approved
-image: ../assets/data-v01.png
+image: ../assets/data-v02.png
 blueprint: ../topics/DNAI-004-data.md
 ---
 
 # Data
 
-![Visual note](../assets/data-v01.png)
+![Visual note](../assets/data-v02.png)
 
 **Data are recorded representations of values, observations, events or states.**
 

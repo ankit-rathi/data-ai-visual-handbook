@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 3  
-**Planned image:** assets/entities-attributes-and-relationships-v02.png  
-**Status:** v01 and v02 visual notes are present and author-approved. v02 is the selected image; preserve v01.
+**Planned image:** assets/entities-attributes-and-relationships-v03.png  
+**Status:** v01, v02 and v03 visual notes are present and author-approved. v03 is selected; preserve v01–v02.
 
 ## Purpose
 
@@ -92,16 +92,16 @@ To describe a situation clearly, identify the things involved, the characteristi
 
 ## Image generation
 
-The v02 image has been uploaded and is author-approved. Preserve the author-approved v01 image; do not regenerate unless the author requests a revision.
+The v03 image is the latest author-approved visual note. Preserve v01 and v02; do not regenerate unless the author requests a revision.
 
-- **Filename:** entities-attributes-and-relationships-v02.png
-- **Selected asset:** assets/entities-attributes-and-relationships-v02.png (uploaded and author-approved)
+- **Filename:** entities-attributes-and-relationships-v03.png
+- **Selected asset:** assets/entities-attributes-and-relationships-v03.png (uploaded and author-approved)
 - **Format:** PNG, landscape, exactly 16:9.
 
 
 ## Approved v02 visual composition brief
 
-**Revision status:** The v02 visual brief was approved on 26 December 2026 and its PNG has since been uploaded and author-approved. The v01 image remains preserved.
+**Revision status:** The approved v02 visual brief is retained as historical production evidence. The selected v03 image is the latest author-approved artwork; v01 and v02 remain preserved.
 
 ### The one idea the image must teach
 

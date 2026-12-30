@@ -3,13 +3,13 @@ topic_id: DNAI-002
 title: "Observation and Measurement"
 page_status: published
 visual_status: author-approved
-image: ../assets/observation-and-measurement-v01.png
+image: ../assets/observation-and-measurement-v02.png
 blueprint: ../topics/DNAI-002-observation-and-measurement.md
 ---
 
 # Observation and Measurement
 
-![Visual note](../assets/observation-and-measurement-v01.png)
+![Visual note](../assets/observation-and-measurement-v02.png)
 
 An observation is something we notice about the world. A measurement goes further: it determines the value of a particular attribute using an agreed method and, where relevant, a unit.
 

@@ -3,13 +3,13 @@ topic_id: DNAI-001
 title: "Reality, Events and Observations"
 page_status: published
 visual_status: author-approved
-image: ../assets/reality-events-and-observations-v03.png
+image: ../assets/reality-events-and-observations-v04.png
 blueprint: ../topics/DNAI-001-reality-events-and-observations.md
 ---
 
 # Reality, Events and Observations
 
-![Visual note](../assets/reality-events-and-observations-v03.png)
+![Visual note](../assets/reality-events-and-observations-v04.png)
 
 The world exists whether or not anyone notices it. Things happen in that world, and observers notice some aspects of what is happening. These are three connected ideas, but they are not interchangeable.
 

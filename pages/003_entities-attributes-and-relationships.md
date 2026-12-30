@@ -3,13 +3,13 @@ topic_id: DNAI-003
 title: "Entities, Attributes and Relationships"
 page_status: published
 visual_status: author-approved
-image: ../assets/entities-attributes-and-relationships-v02.png
+image: ../assets/entities-attributes-and-relationships-v03.png
 blueprint: ../topics/DNAI-003-entities-attributes-and-relationships.md
 ---
 
 # Entities, Attributes and Relationships
 
-![Visual note](../assets/entities-attributes-and-relationships-v02.png)
+![Visual note](../assets/entities-attributes-and-relationships-v03.png)
 
 When we describe a situation, three questions help us organise what we know: **What things are we talking about? What characteristics describe them? How are they connected?**
 

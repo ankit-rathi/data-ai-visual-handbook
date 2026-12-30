@@ -2,8 +2,8 @@
 
 **Part:** 1 — Understanding the world and data  
 **Position:** Concept 2  
-**Planned image:** assets/observation-and-measurement-v01.png  
-**Status:** Visual note author-approved by manual upload to `assets/observation-and-measurement-v01.png`.
+**Planned image:** assets/observation-and-measurement-v02.png  
+**Status:** v01 and v02 visual notes are author-approved. v02 is selected; preserve v01.
 
 ## Purpose
 
@@ -87,6 +87,6 @@ An observation is something noticed. A measurement is a value determined for a p
 
 Manual upload of the correctly named PNG to `assets/` is treated as author approval. Do not regenerate an uploaded visual note unless the author requests a revision.
 
-- **Filename:** observation-and-measurement-v01.png
-- **Path:** assets/observation-and-measurement-v01.png
+- **Filename:** observation-and-measurement-v02.png
+- **Path:** assets/observation-and-measurement-v02.png
 - **Format:** PNG, landscape, exactly 16:9.
