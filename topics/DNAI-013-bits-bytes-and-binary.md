@@ -3,8 +3,8 @@
 **Part:** 2 — Understanding computers and software  
 **Position:** Concept 13  
 **Prerequisites:** DNAI-009 — Representation, Formats and Encoding; basic familiarity with numbers  
-**Author-approved image:** [`bits-bytes-and-binary-v01.png`](../assets/bits-bytes-and-binary-v01.png)  
-**Status:** Teaching text, visual brief and visual note author-approved for production. Reader page published.
+**Selected image:** [`bits-bytes-and-binary-v02.png`](../assets/bits-bytes-and-binary-v02.png)  
+**Status:** Teaching text and visual brief remain author-approved. The manually uploaded v02 visual note is author-approved and selected for the published reader page; v01 remains preserved as an earlier approved version.
 
 ## Purpose
 
@@ -105,6 +105,6 @@ A bit is a binary digit; eight bits form a byte. Digital content is represented 
 
 ## Author-approved visual note
 
-The author has confirmed that the manually uploaded visual note is approved for production: [bits-bytes-and-binary-v01.png](../assets/bits-bytes-and-binary-v01.png).
+The author-uploaded assets/bits-bytes-and-binary-v02.png is the latest author-approved production image and is selected for the published reader page. Preserve v01 unchanged as an earlier approved version; any future revision must use the next version number and retain all earlier versions.
 
 The author has approved both the visual note and companion teaching text. The companion page is published at [DNAI-013 — Bits, Bytes and Binary](../pages/013_bits-bytes-and-binary.md).

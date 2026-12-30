@@ -3,7 +3,7 @@ topic_id: DNAI-013
 title: "Bits, Bytes and Binary"
 page_status: published
 visual_status: author-approved
-image: ../assets/bits-bytes-and-binary-v01.png
+image: ../assets/bits-bytes-and-binary-v02.png
 blueprint: ../topics/DNAI-013-bits-bytes-and-binary.md
 ---
 
@@ -11,7 +11,7 @@ blueprint: ../topics/DNAI-013-bits-bytes-and-binary.md
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Bits, Bytes and Binary — author-approved visual note](../assets/bits-bytes-and-binary-v01.png)
+![Bits, Bytes and Binary — author-approved visual note](../assets/bits-bytes-and-binary-v02.png)
 
 A computer works with information represented as patterns of two possible symbols: **0** and **1**. These symbols are the foundation of **binary representation**. The idea is easier to understand when we separate three related terms: bit, byte and binary.
 

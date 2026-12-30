@@ -60,7 +60,7 @@ Run [Repository Integrity Checks](REPOSITORY_INTEGRITY_CHECKS.md) locally with `
 
 ## Current development
 
-As of 29 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 is published; DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded there. See the Roadmap for the authoritative status and next actions.
+As of 30 December 2026, editorial development status is maintained in the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md). DNAI-013 remains published, with v02 now selected as its reader-page artwork; the earlier v01 is preserved. The DNAI-012 v02 upload is an evaluation candidate only and has not replaced the currently selected v01. DNAI-103–110 and the Part 7 overview/recap remain subject to author review as recorded in the Roadmap. See the Roadmap for the authoritative status and next actions.
 
 Book-wide visual production has **not** been released. The targeted DNAI-054 and DNAI-064 image corrections, and the optional DNAI-044 refinement, remain recorded in the [Visual Note RCA and Rework Register](pilot/VISUAL_NOTE_RCA_AND_REWORK_REGISTER_01.md).
 

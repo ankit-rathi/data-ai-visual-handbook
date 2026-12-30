@@ -32,7 +32,7 @@ The following is the currently selected image for each published page. Earlier v
 | DNAI-010 — Structured, Semi-Structured and Unstructured Data | [structured-semi-structured-and-unstructured-data-v02.png](structured-semi-structured-and-unstructured-data-v02.png) |
 | DNAI-011 — Metadata | [metadata-v02.png](metadata-v02.png) |
 | DNAI-012 — Schemas, Semantics and Vocabularies | [schemas-semantics-and-vocabularies-v01.png](schemas-semantics-and-vocabularies-v01.png) |
-| DNAI-013 — Bits, Bytes and Binary | [bits-bytes-and-binary-v01.png](bits-bytes-and-binary-v01.png) |
+| DNAI-013 — Bits, Bytes and Binary | [bits-bytes-and-binary-v02.png](bits-bytes-and-binary-v02.png) |
 | DNAI-014 — Computer Hardware | [computer-hardware-v01.png](computer-hardware-v01.png) |
 | DNAI-015 — Memory and Storage | [memory-and-storage-v01.png](memory-and-storage-v01.png) |
 | DNAI-025 — Containers and Serverless Computing | [containers-and-serverless-computing-v01.png](containers-and-serverless-computing-v01.png) |
@@ -79,6 +79,14 @@ Images should be landscape, 16:9, and consistent with [PROJECT_BIBLE.md](../PROJ
 The separate `data-ai-handbook-cover-v01.png` file is a cover exploration, not one of the concept visual notes listed above. Its approval/production status must be managed separately from topic artwork.
 
 
+## Pending visual evaluation — not selected
+
+The manually uploaded DNAI-012 candidate v02 is **not** an approved production asset and is not referenced by the reader page. It has been moved out of the active asset folder to keep unapproved candidates separate from selected artwork:
+
+- [DNAI-012 — Schemas, Semantics and Vocabularies — evaluation v02](../pilot/DNAI-012-schemas-semantics-and-vocabularies-evaluation-v02.png)
+
+The existing author-approved schemas-semantics-and-vocabularies-v01.png remains selected for publication. Do not replace it until the evaluation image has been reviewed and explicitly approved. The candidate binary is preserved unchanged.
+
 ## Current binary asset register
 
 The table records the concept association implied by each descriptive filename. It keeps the permanent concept ID, internal Part classification, asset filename, version and current disposition separate. Part classification is repository metadata, not an artwork label. For the two integrity exceptions, the actual depicted concept is stated in the status column.
@@ -115,7 +123,8 @@ The table records the concept association implied by each descriptive filename. 
 | DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
 | DNAI-011 | Part 1 · FOUNDATIONS | `metadata-v02.png` | v02 | Latest author-uploaded and approved image; selected for the published reader page. |
 | DNAI-012 | Part 1 · FOUNDATIONS | `schemas-semantics-and-vocabularies-v01.png` | v01 | Author-approved; selected for published reader page. |
-| DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v01.png` | v01 | Author-approved; selected for the published reader page. |
+| DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v01.png` | v01 | Author-approved; retained earlier version; v02 is selected. |
+| DNAI-013 | Part 2 · COMPUTERS & SOFTWARE | `bits-bytes-and-binary-v02.png` | v02 | Latest author-uploaded and approved image; selected for the published reader page. |
 | DNAI-014 | Part 2 · COMPUTERS & SOFTWARE | `computer-hardware-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
 | DNAI-015 | Part 2 · COMPUTERS & SOFTWARE | `memory-and-storage-v01.png` | v01 | Author-approved manual upload; selected for published reader page. |
 | DNAI-018 | Part 2 · COMPUTERS & SOFTWARE | `algorithms-v01.png` | v01 | Integrity exception: actually depicts DNAI-112; preserve unchanged; not valid or selected for DNAI-018. |
