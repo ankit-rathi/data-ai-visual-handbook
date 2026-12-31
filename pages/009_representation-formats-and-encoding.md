@@ -41,6 +41,7 @@ This page introduces the idea without teaching the mechanics of digital encoding
 
 
 
+
 ---
 
-[← Previous: Data Types, Values and Units](./008_data-types-values-and-units.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Structured, Semi-Structured and Unstructured Data →](./010_structured-semi-structured-and-unstructured-data.md)
+[← Previous: data types values and units](./008_data-types-values-and-units.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: structured semi structured and unstructured data →](./010_structured-semi-structured-and-unstructured-data.md)
