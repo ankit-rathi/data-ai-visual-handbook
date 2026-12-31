@@ -12,7 +12,7 @@ The learning architecture is the canonical reading sequence for all nine Parts a
 
 Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md). Each published page has consistent previous-page, Table of Contents and next-page navigation. The page-to-page links move through available published reader pages; the full concept sequence remains in the canonical learning map.
 
-## Part 1 — complete reader sequence
+## Part 1 Reading Sequence
 
 Part 1 is assembled as a self-contained, navigable reading sequence. Read it in this order:
 
