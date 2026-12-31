@@ -6,7 +6,9 @@ The Part 1 recap intentionally reuses `book-pages/part-1-coverage-map-v01.png`; 
 
 Integration evidence: `pilot/PART_1_READER_BUILD_INTEGRATION_CHECKPOINT.md`. Root README is the reader entry point; `book-pages/README.md` is the publication-page register; `KNOWLEDGE_ARCHITECTURE.md` remains the canonical full-book concept architecture.
 
-Next work is a role-separated audit programme. Run one role per pass and stop for author review after each: (1) Information Architect / UX Editor; (2) Data & AI Subject-Matter Expert; (3) Beginner Educator / Instructional Designer; (4) Visual Storytelling Director; (5) Developmental / Copy Editor; (6) Book Production Specialist; (7) QA / Release Editor. Do not conflate the reader-build integration with the separately agreed Pass 09 — Physical and Digital Production Specification.
+**Role Audit 01 — Information Architect / UX Editor: COMPLETE — PASS.** The 16-step sequence and intended navigation passed; report: `pilot/PART_1_ROLE_AUDIT_01_INFORMATION_ARCHITECTURE.md`. Watchpoints: confirm recap reuse works visually; new Part-level narrations remain editorial drafts; decide whether/where a how-to-use page belongs; assess mixed aspect ratios in production.
+
+**Next: Role Audit 02 — Data & AI Subject-Matter Expert.** Audit all twelve concept pages and four Part-level narration pages for factual accuracy, conceptual boundaries, definitions and the Part 1 → Part 2 hand-off. Complete one role at a time and stop for author review. Later roles: Beginner Educator / Instructional Designer; Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. Do not conflate reader-build integration with the separately agreed Pass 09 — Physical and Digital Production Specification.
 
 # Latest continuation checkpoint — 31 December 2026
 
