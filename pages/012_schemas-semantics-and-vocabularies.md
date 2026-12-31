@@ -47,6 +47,7 @@ None of these agreements guarantees that the data is true, complete or high qual
 
 
 
+
 ---
 
-[← Previous: Metadata](./011_metadata.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Part 1 recap →](../book-pages/015-part-1-recap.md)
+[← Previous: metadata](./011_metadata.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Part 1 recap →](../book-pages/015-part-1-recap.md)
