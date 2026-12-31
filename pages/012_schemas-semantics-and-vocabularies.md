@@ -46,6 +46,7 @@ None of these agreements guarantees that the data is true, complete or high qual
 **Remember:** Schemas describe expected structure, semantics concerns meaning, and vocabularies help people use shared terms consistently.
 
 
+
 ---
 
-[← Previous reader page: Metadata](./011_metadata.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Bits, Bytes and Binary →](./013_bits-bytes-and-binary.md)
+[← Previous: Metadata](./011_metadata.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Part 1 recap →](../book-pages/015-part-1-recap.md)
