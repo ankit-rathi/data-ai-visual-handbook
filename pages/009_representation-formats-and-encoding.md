@@ -40,6 +40,7 @@ This page introduces the idea without teaching the mechanics of digital encoding
 **Remember:** The same content can be represented in different ways; shared conventions help us interpret it correctly.
 
 
+
 ---
 
-[← Previous reader page: Data Types, Values and Units](./008_data-types-values-and-units.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Structured, Semi-Structured and Unstructured Data →](./010_structured-semi-structured-and-unstructured-data.md)
+[← Previous: Data Types, Values and Units](./008_data-types-values-and-units.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Structured, Semi-Structured and Unstructured Data →](./010_structured-semi-structured-and-unstructured-data.md)
