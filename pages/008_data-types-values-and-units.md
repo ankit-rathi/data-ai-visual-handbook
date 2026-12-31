@@ -38,6 +38,7 @@ A value can be misread if we do not know what kind of thing it represents. A mea
 
 
 
+
 ---
 
-[← Previous: Knowledge](./007_knowledge.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Data Types, Values and Units →](./008_data-types-values-and-units.md)
+[← Previous: knowledge](./007_knowledge.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: representation formats and encoding →](./009_representation-formats-and-encoding.md)
