@@ -110,6 +110,26 @@ A page can be editorially approved but not production-ready. A design candidate 
 - Are links, references, labels and navigation accurate?
 - Has the author approved the content and final treatment?
 
+## 5A. Part-level visual framing and paired concept spreads
+
+A Part publication may need visual learning aids beyond its concept-note artwork. These are separate page families with distinct teaching jobs:
+
+- **Series map:** locates the current Part within the full canonical series.
+- **Part coverage map:** shows the current Part's learning movements and concept progression.
+- **Part recap visual:** synthesises what the reader has learned; it is not a second contents page.
+- **Next-Part preview:** creates a conceptual hand-off without teaching the next Part prematurely.
+- **Concept spread:** pairs a concept visual with complementary plain-language explanation where the chosen format supports facing pages.
+
+For Part 1, the intended sequence includes a cover, nine-Part map, Part 1 coverage map, twelve concept learning units, Part 1 recap and Part 2 preview. How-to-use orientation explains the visual/narrative relationship. This is content architecture, not fixed pagination or binding.
+
+### Concept narration and visual relationship
+
+When a concept visual is paired with narration, the narration adds value rather than duplicating labels or diagram content. It explains the idea in plain language, interprets the visual where useful, provides examples and qualifications, and preserves the concept boundary. The visual carries the central mental model; prose supplies depth, context and nuance. Both are reviewed together and independently.
+
+### New artwork control
+
+Every non-concept artwork receives a page-specific purpose, content brief, visual brief and acceptance criteria. A cover, series map, Part map, recap visual and next-Part preview are not interchangeable. Existing approved concept art is not regenerated merely to make a set look uniform. A candidate is not selected or published until the author approves it.
+
 ## 6. Identity system: coherent, not uniform
 
 The existing warm-paper, hand-drawn visual identity remains the distinctive identity for concept visual notes and relevant learning pages. It should inform the publication as a whole without forcing every page into a sketch-note composition.
