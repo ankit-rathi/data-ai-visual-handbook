@@ -29,7 +29,7 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 | BM-FRONT-03 | Copyright/publication information | Planned | Legal text, ISBN, edition and publisher details must be verified, never invented. |
 | BM-FRONT-04 | Dedication / epigraph | Planned | Optional; author decision/content required. |
 | BM-FRONT-05 | Preface | Planned | Author voice; scope, motivation, audience and limits. |
-| BM-FRONT-06 | How to use this book | Content draft | Pass 06 orientation copy drafted; Pass 07 visual/layout guidance prepared. Placement and any diagram remain subject to Pass 08 prototype and author review. |
+| BM-FRONT-06 | How to use this book | Content draft | Pass 06 orientation copy drafted; Pass 07 visual/layout guidance prepared. Placement and any diagram remain subject to the Pass 08 recommendation and author review. |
 | BM-FRONT-07 | Book overview / learning journey | Planned | Whole-book orientation aligned to final architecture. |
 | BM-FRONT-08 | Publication table of contents | Planned | Finalise from complete approved page inventory and pagination. |
 | BM-FRONT-09 | Acknowledgements | Planned | Optional; author-provided content. |
@@ -45,7 +45,7 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 
 The twelve DNAI-001–012 concept learning units remain in `pages/` and the canonical topic/asset registers. **Pass 08 recommends** a consistent two-page unit for each concept: plain-language narration on the left and the existing selected 16:9 sketch note on the right. This is a desk-based recommendation awaiting author approval, not a locked layout or production-ready design. The physical page orientation and image legibility at actual print size remain open for Pass 09; no approved image may be cropped or stretched to fit. See [Part 1 Pass 08 — Page Architecture and Two-Page Spread Experiment](../pilot/PART_1_PASS_08_PAGE_ARCHITECTURE_AND_SPREAD_EXPERIMENT.md). The cover remains BM-COVER-01; the existing cover exploration is not approved by virtue of being present.
 
-**Pass 06 draft package:** Twelve concept-facing narrations and the five Part-level explanatory drafts are collected in [Part 1 Pass 06 — Narration and Page Blueprint Drafts](../pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md). These are editorial drafts for author review, not approved reader copy. **Pass 07 visual briefs and teaching audit:** [Part 1 Pass 07 — Artwork and Visual Teaching Audit](../pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md). **Pass 08 page architecture experiment:** [Part 1 Pass 08 — Page Architecture and Two-Page Spread Experiment](../pilot/PART_1_PASS_08_PAGE_ARCHITECTURE_AND_SPREAD_EXPERIMENT.md). The twelve existing published concept pages and their approved images remain unchanged. Fresh pixel-level QA remains open because the PNG image content was not available for direct inspection in Pass 07.
+**Pass 06 draft package:** Twelve concept-facing narrations and the five Part-level explanatory drafts are collected in [Part 1 Pass 06 — Narration and Page Blueprint Drafts](../pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md). These are editorial drafts for author review, not approved reader copy and not replacements for the current `pages/` files. **Pass 07 visual briefs and teaching audit:** [Part 1 Pass 07 — Artwork and Visual Teaching Audit](../pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md). **Pass 08 page architecture experiment:** [Part 1 Pass 08 — Page Architecture and Two-Page Spread Experiment](../pilot/PART_1_PASS_08_PAGE_ARCHITECTURE_AND_SPREAD_EXPERIMENT.md). The twelve existing published concept pages and their approved images remain unchanged. Fresh pixel-level QA remains open because the PNG image content was not available for direct inspection in Pass 07.
 
 ## Main body coverage
 
@@ -73,3 +73,8 @@ The twelve DNAI-001–012 concept learning units remain in `pages/` and the cano
 - Optional elements must be explicitly included or marked omitted with rationale.
 - Final TOC, page numbers, cover/spine specifications and print metadata depend on final format and publisher inputs.
 - Current Part-page status is maintained in [parts/README.md](../parts/README.md). The [Book Development Roadmap](../BOOK_DEVELOPMENT_ROADMAP.md) governs when the remaining Part pages and full publication integration are completed.
+
+
+## Source-of-truth and integration rule
+
+This register owns the inventory and status of non-concept publication surfaces; it is not itself the canonical text of every publication page. The Pass 06 draft package in `pilot/` is historical author-review material. It must not be treated as approved copy or used as a second live content source. Once the author approves a narration batch, integrate the approved copy into the canonical reader-facing page files in `pages/`, preserving selected image references and navigation; update this register only where a non-concept asset's status or dependency changes. For publication surfaces (cover, series map, Part 1 map, how-to-use, recap visual, Part 2 preview), create the corresponding source file under `book-pages/` only when its content/brief is ready for active production. Subfolders should be created only when they contain real maintained files.
