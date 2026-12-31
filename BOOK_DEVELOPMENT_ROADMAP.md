@@ -476,3 +476,13 @@ The audit also recorded prerequisite-classification watchpoints for DNAI-017, DN
 - **Evidence closure verdict:** source-readiness inventory and audit controls consolidated; exact claim-to-source verification of every blueprint and companion-page assertion remains open. This report is not a sentence-level fact-check, legal opinion, technical certification or publication-readiness sign-off.
 - No architecture, approved teaching text, examples, prerequisites, visual briefs, Part pages, artwork, selected assets, author approval or reader-page publication state changed. No image generated, edited or released.
 - **Next:** populate and review a claim-by-claim evidence ledger, prioritising DNAI-123–132 legal/trust claims, DNAI-094–122 fast-changing GenAI/agent/protocol claims, DNAI-061–093 quantitative/empirical claims, then stable technical claims. Obtain author approval for meaning-changing edits and qualified SME/legal review where needed.
+
+
+## Part 1 Publication and POC Programme
+
+This programme is separate from the historical Whole-Book Readiness pass numbering and the earlier editorial pass sequence. It governs the creation and validation of a standalone Part 1 Early Reader Edition, then captures the lessons for Parts 2–9. Complete one pass at a time and stop for author review at each gate. The [Part 1 Publication Charter](PART_1_PUBLICATION_CHARTER.md) is the scope and decision baseline.
+
+**Pass 01 — Part 1 Scope, Identity and Publication Charter: COMPLETE (31 December 2026).** Established the publication identity and reader promise; confirmed the existing DNAI-001–012 scope and sequence; defined primary/secondary audiences and no-prior-technical-knowledge entry assumptions; clarified inclusion/exclusion boundaries; positioned the POC as a complete Part 1 Early Reader Edition; retained the author-approved overview/recap and existing artwork; and separated confirmed decisions from layout/format hypotheses and deferred commercial decisions. The two-page narration-left/visual-right spread and landscape print orientation remain experiments, not global design decisions. No concept sequence, teaching text, visual asset, approval state, reader page or publication status changed; no image generation or print release was authorised. Report/charter: [Part 1 Publication Charter](PART_1_PUBLICATION_CHARTER.md).
+
+**Next: Pass 02 — Exhaustive Content and Repository Audit.** Inspect all 12 in-scope topic blueprints, reader pages, selected images, approval and publication states, Part overview/recap and relevant indexes. Establish a concept-by-concept readiness matrix and prioritised defect register. Preserve approved content and artwork unless a specific evidence-backed defect justifies a proposed correction.
+
