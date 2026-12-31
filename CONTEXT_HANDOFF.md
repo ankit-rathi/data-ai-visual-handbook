@@ -179,6 +179,16 @@ Required revisions: DNAI-054 v02 and DNAI-064 v02. DNAI-044 v02 optional. Preser
 
 The evaluation set DNAI-044/54/64/74/84 was separate from book-wide release. DNAI-044/54/64 v01 exist and are author-approved; DNAI-074/84 were not yet generated at the recorded checkpoint. Recheck live status.
 
+## Part 1 Publication — scope integration before Pass 04 (31 December 2026)
+
+The author clarified that Part 1 must be a complete illustrated learning publication, not merely twelve sketch-note images in sequence. The sixteen-pass programme has been updated; see `pilot/PART_1_PUBLICATION_ASSET_AND_NARRATION_SCOPE_INTEGRATION.md`.
+
+Required sequence: (1) Part 1 cover; (2) nine-Part series map; (3) Part 1 coverage map; (4) twelve concept units, each existing selected sketch note paired with plain-language narration; (5) Part 1 recap visual and narration; (6) Part 2 preview visual and narration; and (7) how-to-use orientation. Narration-left/right-visual is a layout hypothesis to prototype, not a final decision.
+
+Pass 06 develops all twelve facing narrations and supporting opening/closing copy. Pass 07 audits the twelve existing visuals and creates briefs for cover, series map, Part 1 map, recap and Part 2 preview. Pass 08 tests page architecture/spreads. Passes 09–11 specify production, design the complete book and integrate/proof the release candidate. Later passes cover readers, launch, AI-assisted analysis, revision and the nine-Part playbook.
+
+Safeguards: all twelve selected concept images remain protected; existing approved Part 1 overview/recap copy is retained; the cover exploration is not approved automatically; this scope update authorises no new artwork generation or publication. The next pass remains **Part 1 Pass 04 — First-Principles Technical Accuracy Audit** and requires the author's explicit request.
+
 ## 8. Readiness Programme status
 
 - **Pass 0 — Repository and Production Baseline:** complete. Record: `pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md`. Corrected stale teaching-blueprint inventory from 104 to 112; added recurring repository-quality checks.
