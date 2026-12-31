@@ -1,3 +1,21 @@
+# Latest continuation checkpoint — Role Audit 04 complete (31 December 2026)
+
+**Role Audit 04 — Visual Storytelling Director: COMPLETE AS A REPOSITORY-LEVEL AUDIT; IMAGE-LEVEL REVIEW NOT REVIEWABLE.** Full report: `pilot/PART_1_ROLE_AUDIT_04_VISUAL_STORYTELLING_DIRECTOR.md`.
+
+- Reconciled the twelve selected Part 1 concept-note assets, the three unique Part-level artworks and their reader-page references.
+- All twelve concept-note PNGs are 1672 × 941 px (~16:9). The nine-Part series map, Part 1 coverage map and Part 2 preview are each 1536 × 1024 px (3:2). The dimensions are consistent within each image family; this does not establish DPI, print legibility or visual quality.
+- Part 1 recap intentionally reuses the Part 1 coverage-map image. The how-to-use orientation remains text-led. The unapproved cover exploration is outside the fifteen-image reader-sequence scope.
+- DNAI-002 remains the locked primary master at `assets/observation-and-measurement-v02.png`, immutable commit `a2ad8facc687ca5826ad94e05d26596d68bfe69a`, Git blob SHA-1 `af71f4889f0915c73d85a17c76d7fa67677f65d5`.
+- The GitHub connector returned PNG binaries as base64 and metadata, but image rendering failed even for a single image. Therefore no side-by-side master comparison or full-resolution / normal-page / thumbnail inspection was possible. All twelve concept images, all three Part-level images and the master comparison are **NOT REVIEWABLE** for fresh pixel-level QA. No scores or new approval/revision/rejection decisions were assigned.
+- The report records concept-specific visual-storytelling risks, map/preview review criteria, the difference between the 16:9 concept-note family and 3:2 Part-level family, and the requirement to test both at proposed physical page size.
+- Existing author approvals, selected versions, image binaries, paths, reader pages and publication states remain unchanged. No artwork or copy was generated, edited, selected, promoted or released.
+- Report commit: `8f071ac50c52e4b2b023620aa78eefdb5d9ea277`.
+- Roadmap update commit: `dd008230467548212b4ce92f4851e94c50c9e6e9`.
+
+**Next:** Role Audit 05 — Developmental / Copy Editor, if requested. It can proceed on textual sources but must not treat unseen image lettering as verified. To complete the image-level portion of Role Audit 04, supply the fifteen PNGs and DNAI-002 master in a directly viewable form. Pass 09 physical/digital production specification remains separate and must test both aspect-ratio families at the proposed page size.
+
+---
+
 # Latest continuation checkpoint — Role Audit 03 complete (31 December 2026)
 
 **Role Audit 03 — Beginner Educator / Instructional Designer: COMPLETE — PASS WITH LEARNING-DESIGN REFINEMENTS.** Full report: `pilot/PART_1_ROLE_AUDIT_03_BEGINNER_EDUCATOR_INSTRUCTIONAL_DESIGNER.md`.
