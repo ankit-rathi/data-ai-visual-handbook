@@ -533,3 +533,11 @@ This programme is separate from the historical Whole-Book Readiness pass numberi
 
 Report: [Repository Vision Alignment and Source-of-Truth Reconciliation](pilot/REPOSITORY_VISION_ALIGNMENT_AND_SOURCE_OF_TRUTH_RECONCILIATION.md).
 **Next Part 1 action:** Pass 09 — Physical and Digital Production Specification, subject to author request and review of the Pass 08 architecture recommendation.
+
+## Part 1 artwork generation plan — recorded 31 December 2026
+
+The remaining Part-level artwork now has a documented recommended generation order and a reusable cross-account prompt. See [Part 1 Artwork Generation Plan](PART_1_ARTWORK_GENERATION_PLAN.md) and [Reusable Part 1 Artwork Generation Prompt](templates/PART_1_ARTWORK_GENERATION_PROMPT.md).
+
+**Recommended order:** (1) Part 1 coverage map; (2) nine-Part series map; (3) how-to-use orientation visual only if useful; (4) Part 1 recap visual; (5) Part 2 preview visual; (6) Part 1 cover last, after production format and cover requirements are settled. Generate one candidate at a time. The existing twelve selected concept-note artworks are not part of this batch.
+
+The cross-account hand-off is intentionally lightweight: attach the actual DNAI-002 master PNG from its immutable commit, provide the reusable prompt, and let the generating account consult the GitHub brief/content. Additional image references are optional. Keep candidates outside `assets/` until author acceptance. This order is a recommendation, not approval of draft briefs, final dimensions or publication release. Pass 09 remains the next formal publication pass.
