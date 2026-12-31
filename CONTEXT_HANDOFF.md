@@ -8,7 +8,7 @@ The seven-image Foundational Reference Set v1.0 for DNAI-001–007 is establishe
 **Project:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
 **Brand:** From Data To Decisions  
-**Last reconciled:** 29 December 2026 (Whole-Book Readiness Pass 09 completed; author-approved teaching/brief coverage through DNAI-132)  
+**Last reconciled:** 31 December 2026 (Part 1 Publication Pass 02 complete; 132 blueprints, 23 reader pages and all nine Part overview/recap pairs reconciled)  
 **Repository:** https://github.com/ankit-rathi/data-ai-visual-handbook  
 **Working branch:** `main` only
 
@@ -554,3 +554,20 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 - No concept, sequence, teaching text, image, approval state, reader-page status or publication state changed. No image generation, redesign or release was authorised.
 - **Next:** Pass 02 — Exhaustive Content and Repository Audit. Inspect all 12 concept learning units, overview/recap, selected artwork and relevant registers; produce a readiness matrix and evidence-backed defect queue. Preserve approved material unless a specific defect is established.
 
+
+## Part 1 Publication Programme — Pass 02 complete (31 December 2026)
+
+**Current status:** Pass 02 — Exhaustive Content and Repository Audit is complete. Full evidence and the 12-concept matrix: `pilot/PART_1_PASS_02_EXHAUSTIVE_CONTENT_AND_REPOSITORY_AUDIT.md`.
+
+- Live baseline at audit start: commit `b22000255c5a2c357699f38646e24da53cd27223`; recursive tree 352 entries, not truncated.
+- All 12 Part 1 blueprints (DNAI-001–012), 12 published reader pages, 12 selected active PNGs, and the Part 1 overview/recap exist and reconcile.
+- Selected Part 1 image versions: DNAI-001 v04; 002 v02; 003 v03; 004 v02; 005 v03; 006 v03; 007 v03; 008 v03; 009 v02; 010 v02; 011 v02; 012 v01.
+- DNAI-012 v02 remains an evaluation candidate in `pilot/`; v01 remains selected and author-approved. No image was altered, replaced or newly approved.
+- Part 1 sequence and concept boundaries are sound; no concept addition, removal, split, merge or reorder is recommended.
+- Standalone POC blocker: DNAI-012's next link points to DNAI-013 in Part 2 instead of the Part 1 recap. There is no integrated Part-specific contents/navigation route. The Part 1 overview and recap are approved content but need layout/integration.
+- Other open gates: reader orientation/how-to-use and feedback path; claim-to-source verification; full visual/legibility review; navigation/page-furniture consistency; digital/physical proof and beginner testing.
+- Corrected stale global inventory statements in `book-pages/README.md` (132 blueprints, all nine Part pairs approved, 23 reader pages with 19 published / 2 placeholders / 2 blocked) and removed stale Part 7 author-review wording from `README.md`.
+- CI correction preceding the audit is green: workflow run `52871072323` succeeded on `b22000255c5a2c357699f38646e24da53cd27223`.
+- No Part 1 teaching text, artwork, approval state, selected version, concept sequence or page publication state was changed.
+
+**Next:** Pass 03 — Learning Architecture and Concept Sequence Lock. Confirm the Part 1 learning progression and hand-offs as the publication's locked teaching sequence; resolve only genuine dependency/boundary concerns; prepare a concise transition map. Preserve all author-approved content and artwork.
