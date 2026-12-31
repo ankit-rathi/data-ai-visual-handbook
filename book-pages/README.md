@@ -29,7 +29,7 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 | BM-FRONT-03 | Copyright/publication information | Planned | Legal text, ISBN, edition and publisher details must be verified, never invented. |
 | BM-FRONT-04 | Dedication / epigraph | Planned | Optional; author decision/content required. |
 | BM-FRONT-05 | Preface | Planned | Author voice; scope, motivation, audience and limits. |
-| BM-FRONT-06 | How to use this book | Planned | Explain learning sequence and visual-note/companion-page relationship. |
+| BM-FRONT-06 | How to use this book | Content draft | Pass 06 orientation copy drafted; Pass 07 visual/layout guidance prepared. Placement and any diagram remain subject to Pass 08 prototype and author review. |
 | BM-FRONT-07 | Book overview / learning journey | Planned | Whole-book orientation aligned to final architecture. |
 | BM-FRONT-08 | Publication table of contents | Planned | Finalise from complete approved page inventory and pagination. |
 | BM-FRONT-09 | Acknowledgements | Planned | Optional; author-provided content. |
@@ -38,14 +38,14 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 
 | ID | Page / asset family | Current status | Notes |
 |---|---|---|---|
-| BM-FRONT-10 | Nine-Part series map | Content draft | Nine canonical Part titles, short scope descriptions and explanatory caption drafted; visual brief/design and author approval remain open. |
-| BM-PART1-01 | Part 1 coverage map and opening explanation | Content draft (opening explanation); visual layer planned | Four learning movements and twelve-concept scope explained; visual map brief/design and author approval remain open. Existing approved overview copy is preserved. |
-| BM-PART1-02 | Part 1 recap visual and narration | Content draft (supplementary narration); visual layer planned | New synthesis narration drafted alongside the existing approved recap; visual brief/design and author approval remain open. |
-| BM-PART1-03 | Part 2 preview / transition | Content draft | Preview narration drafted; visual brief/design and author approval remain open. It opens the computer-representation question without teaching Part 2. |
+| BM-FRONT-10 | Nine-Part series map | Content draft | Nine canonical Part titles and scope descriptions drafted; Pass 07 visual brief prepared. Design and author approval remain open. |
+| BM-PART1-01 | Part 1 coverage map and opening explanation | Content draft | Four learning movements and twelve-concept scope explained; Pass 07 visual brief prepared. Existing approved overview copy is preserved; design and author approval remain open. |
+| BM-PART1-02 | Part 1 recap visual and narration | Content draft | Supplementary synthesis narration drafted alongside the existing approved recap; Pass 07 visual brief prepared. Design and author approval remain open. |
+| BM-PART1-03 | Part 2 preview / transition | Content draft | Preview narration drafted; Pass 07 visual brief prepared. It opens the computer-representation question without teaching Part 2; design and author approval remain open. |
 
 The twelve DNAI-001–012 concept learning units remain in `pages/` and the canonical topic/asset registers. For the Part 1 POC, each is planned as a paired unit: plain-language narration facing its existing selected sketch note. Narration-left/right-visual is a prototype hypothesis, not a locked layout. The cover remains BM-COVER-01; the existing cover exploration is not approved by virtue of being present.
 
-**Pass 06 draft package:** Twelve concept-facing narrations and the five Part-level explanatory drafts are collected in [Part 1 Pass 06 — Narration and Page Blueprint Drafts](../pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md). These are editorial drafts for author review, not approved reader copy. The twelve existing published concept pages and their approved images remain unchanged.
+**Pass 06 draft package:** Twelve concept-facing narrations and the five Part-level explanatory drafts are collected in [Part 1 Pass 06 — Narration and Page Blueprint Drafts](../pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md). These are editorial drafts for author review, not approved reader copy. **Pass 07 visual briefs and teaching audit:** [Part 1 Pass 07 — Artwork and Visual Teaching Audit](../pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md). The twelve existing published concept pages and their approved images remain unchanged. Fresh pixel-level QA remains open because the PNG image content was not available for direct inspection in Pass 07.
 
 ## Main body coverage
 
