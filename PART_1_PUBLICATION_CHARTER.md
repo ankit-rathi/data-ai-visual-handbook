@@ -128,6 +128,30 @@ The learning product includes:
 
 A glossary, references/further reading, additional exercises, quizzes or other supporting features may be included if they demonstrably improve reader understanding or retrieval. Their inclusion is not automatic; later passes must justify their reader value and production cost.
 
+## 6A. Required visual and narration sequence
+
+Part 1 is planned as a complete visual learning publication with a deliberate opening, teaching body and closing bridge:
+
+1. **Part 1 cover** — title, Part title, FROM DATA TO DECISIONS identity and author credit, supported by a distinctive cover visual.
+2. **Nine-Part series map** — show where Part 1 sits in the complete nine-Part journey, using canonical Part titles and scope.
+3. **Part 1 coverage map** — explain the four learning movements and how the twelve concepts fulfil the Part 1 reader promise.
+4. **Twelve paired concept spreads** — each existing selected sketch note is paired with a facing page of plain-language narration. The working hypothesis is narration on the left and the corresponding sketch note on the right.
+5. **Part 1 recap** — a new visual synthesis with concise narration consolidating the twelve concepts and their relationships.
+6. **Part 2 preview** — a visual and written bridge to the next question: how computers represent, store and process data.
+7. **How-to-use orientation** — explain how to read paired pages, follow the learning journey and use navigation. It may be combined with opening orientation if this improves clarity and economy.
+
+The nine-Part map, Part 1 coverage map, recap and Part 2 preview have distinct purposes. Do not force them into one crowded infographic. Their composition and possible page combinations will be tested during layout prototyping.
+
+### Facing-page narration standard
+
+Each concept narration complements its selected sketch note rather than repeating it. In simple language it introduces the idea, explains the visual's central message, adds useful reasoning and examples, clarifies important distinctions and limitations, explains essential terms locally, and preserves the concept boundary and transition. Use concrete everyday situations where helpful. Do not transcribe image labels, reproduce the blueprint wholesale, introduce unsupported claims or impose a fixed word count. Depth follows conceptual complexity.
+
+The visual note communicates the central mental model; narration deepens and contextualises it. Each should remain understandable on its own, while the pair creates a more complete learning experience.
+
+### Asset protection and approval
+
+The twelve selected concept images remain protected. New cover, series-map, Part 1-map, recap and Part 2-preview artwork require separate briefs and author review. The existing cover exploration is evidence to inspect, not an approved cover. Existing approved Part 1 overview and recap copy remain approved source material; refinements require evidence and author review. Planning artwork does not authorise generation, selection or publication.
+
 ## 7. What Part 1 deliberately does not include
 
 Part 1 should not expand into the subject matter of later Parts. In particular, it does not attempt to teach:
