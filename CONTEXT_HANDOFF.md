@@ -582,7 +582,21 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 
 **Next:** Pass 03 — Learning Architecture and Concept Sequence Lock. Confirm the Part 1 learning progression and hand-offs as the publication's locked teaching sequence; resolve only genuine dependency/boundary concerns; prepare a concise transition map. Preserve all author-approved content and artwork.
 
-## Part 1 Publication Programme — Pass 03 complete (31 December 2026)
+## Part 1 Publication Programme — Pass 04 complete (31 December 2026)
+
+**Current status:** Pass 04 — First-Principles Technical Accuracy Audit is complete. Full audit: `pilot/PART_1_PASS_04_FIRST_PRINCIPLES_TECHNICAL_ACCURACY_AUDIT.md`.
+
+- Reviewed all 12 Part 1 topic blueprints and published reader pages, Part 1 overview and recap, and the locked Part 1 learning architecture.
+- No critical or major factual error identified; no concept order or membership change recommended.
+- Six proposed refinements recorded for author review: T04-01 measurement/observation relationship; T04-02 unit definition; T04-03 encoding versus representation/format; T04-04 DNAI-005/006 context boundary; T04-05 plant-specific framing in DNAI-007 example; T04-06 practical working-definition framing for data/information/knowledge.
+- ISO 8601 date format claim checked against ISO; measurement and unit wording checked against BIPM/JCGM VIM.
+- No blueprint, reader-page text, image, approval state, selected asset or publication state was changed. DNAI-012 v01 remains selected; v02 remains an unapproved evaluation candidate.
+- This was a technical/text audit; full PNG visual teaching and legibility review remains Pass 07.
+- No new artwork generated.
+
+**Next:** Pass 05 — Beginner Comprehension and Teaching-Depth Audit. Carry T04-01–T04-06 as proposed and unapproved refinements. Review all twelve concepts and Part-level framing for beginner clarity, hidden prerequisites, cognitive load and what each facing narration must add beyond the sketch note. Do not silently apply proposed edits.
+
+
 
 **Current status:** Pass 03 — Learning Architecture and Concept Sequence Lock is complete. Full decision record: `pilot/PART_1_PASS_03_LEARNING_ARCHITECTURE_AND_CONCEPT_SEQUENCE_LOCK.md`.
 
