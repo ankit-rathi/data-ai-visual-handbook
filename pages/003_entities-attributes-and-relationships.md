@@ -32,6 +32,7 @@ Before information can be organised consistently, we need to be clear about the 
 
 
 
+
 ---
 
-[← Previous: Observation and Measurement](./002_observation-and-measurement.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Entities, Attributes and Relationships →](./003_entities-attributes-and-relationships.md)
+[← Previous: observation and measurement](./002_observation-and-measurement.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: data →](./004_data.md)
