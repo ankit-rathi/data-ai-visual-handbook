@@ -12,6 +12,29 @@ The learning architecture is the canonical reading sequence for all nine Parts a
 
 Published reader pages combine an author-approved visual note with a supporting explanation. Start with the [published pages](#published-reader-pages) or explore the [Part overviews and recaps](parts/README.md). Each published page has consistent previous-page, Table of Contents and next-page navigation. The page-to-page links move through available published reader pages; the full concept sequence remains in the canonical learning map.
 
+## Part 1 — complete reader sequence
+
+Part 1 is assembled as a self-contained, navigable reading sequence. Read it in this order:
+
+1. [The Nine-Part Journey](book-pages/001-nine-part-series-map.md) — where Part 1 sits in the complete book.
+2. [Part 1 — Understanding the World and Data](book-pages/002-part-1-coverage-map.md) — the four learning movements and twelve-concept scope.
+3. [Reality, Events and Observations](pages/001_reality-events-and-observations.md)
+4. [Observation and Measurement](pages/002_observation-and-measurement.md)
+5. [Entities, Attributes and Relationships](pages/003_entities-attributes-and-relationships.md)
+6. [Data](pages/004_data.md)
+7. [Information](pages/005_information.md)
+8. [Context and Meaning](pages/006_context-and-meaning.md)
+9. [Knowledge](pages/007_knowledge.md)
+10. [Data Types, Values and Units](pages/008_data-types-values-and-units.md)
+11. [Representation, Formats and Encoding](pages/009_representation-formats-and-encoding.md)
+12. [Structured, Semi-Structured and Unstructured Data](pages/010_structured-semi-structured-and-unstructured-data.md)
+13. [Metadata](pages/011_metadata.md)
+14. [Schemas, Semantics and Vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
+15. [Part 1 Recap — From the World to Meaningful Data](book-pages/015-part-1-recap.md) — revisits the Part 1 coverage map as a synthesis aid.
+16. [Part 2 Preview — Understanding Computers and Software](book-pages/016-part-2-preview.md) — closes Part 1 and opens the next question.
+
+The recap deliberately reuses the approved Part 1 coverage-map artwork; it is a new reading purpose, not a duplicate illustration. Every page links to its previous page, this sequence and its next page. The Part 1 publication build is assembled, while editorial approval of the newly drafted front/recap/preview narration and final production proofing remain separate gates.
+
 ### Published reader pages
 
 The following 19 reader pages are published with author-approved artwork. Their selected image versions and retained history are tracked in the [visual asset register](assets/README.md).
