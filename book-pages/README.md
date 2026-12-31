@@ -38,12 +38,14 @@ Governing standard: [Book-Wide Page Production System](../BOOK_PAGE_PRODUCTION_S
 
 | ID | Page / asset family | Current status | Notes |
 |---|---|---|---|
-| BM-FRONT-10 | Nine-Part series map | Planned | New visual overview plus concise explanatory copy; use canonical Part titles and boundaries. |
-| BM-PART1-01 | Part 1 coverage map and opening explanation | Existing Part 1 overview retained; visual layer to be planned | Show the four learning movements and twelve-concept scope; distinct from the nine-Part map. |
-| BM-PART1-02 | Part 1 recap visual and narration | Existing Part 1 recap retained; visual layer to be planned | Synthesis across twelve concepts, not a repeated contents list. |
-| BM-PART1-03 | Part 2 preview / transition | Planned | New visual and concise narration; preview the next question without teaching Part 2. |
+| BM-FRONT-10 | Nine-Part series map | Content draft | Nine canonical Part titles, short scope descriptions and explanatory caption drafted; visual brief/design and author approval remain open. |
+| BM-PART1-01 | Part 1 coverage map and opening explanation | Content draft (opening explanation); visual layer planned | Four learning movements and twelve-concept scope explained; visual map brief/design and author approval remain open. Existing approved overview copy is preserved. |
+| BM-PART1-02 | Part 1 recap visual and narration | Content draft (supplementary narration); visual layer planned | New synthesis narration drafted alongside the existing approved recap; visual brief/design and author approval remain open. |
+| BM-PART1-03 | Part 2 preview / transition | Content draft | Preview narration drafted; visual brief/design and author approval remain open. It opens the computer-representation question without teaching Part 2. |
 
 The twelve DNAI-001–012 concept learning units remain in `pages/` and the canonical topic/asset registers. For the Part 1 POC, each is planned as a paired unit: plain-language narration facing its existing selected sketch note. Narration-left/right-visual is a prototype hypothesis, not a locked layout. The cover remains BM-COVER-01; the existing cover exploration is not approved by virtue of being present.
+
+**Pass 06 draft package:** Twelve concept-facing narrations and the five Part-level explanatory drafts are collected in [Part 1 Pass 06 — Narration and Page Blueprint Drafts](../pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md). These are editorial drafts for author review, not approved reader copy. The twelve existing published concept pages and their approved images remain unchanged.
 
 ## Main body coverage
 
