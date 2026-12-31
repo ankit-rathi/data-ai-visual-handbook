@@ -33,6 +33,7 @@ Without context, we can misread a message, misunderstand a measurement or draw a
 
 
 
+
 ---
 
-[← Previous: Information](./005_information.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Context and Meaning →](./006_context-and-meaning.md)
+[← Previous: information](./005_information.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: knowledge →](./007_knowledge.md)
