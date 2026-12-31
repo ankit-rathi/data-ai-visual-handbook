@@ -571,3 +571,16 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 - No Part 1 teaching text, artwork, approval state, selected version, concept sequence or page publication state was changed.
 
 **Next:** Pass 03 — Learning Architecture and Concept Sequence Lock. Confirm the Part 1 learning progression and hand-offs as the publication's locked teaching sequence; resolve only genuine dependency/boundary concerns; prepare a concise transition map. Preserve all author-approved content and artwork.
+
+## Part 1 Publication Programme — Pass 03 complete (31 December 2026)
+
+**Current status:** Pass 03 — Learning Architecture and Concept Sequence Lock is complete. Full decision record: `pilot/PART_1_PASS_03_LEARNING_ARCHITECTURE_AND_CONCEPT_SEQUENCE_LOCK.md`.
+
+- DNAI-001–012 remain in their existing canonical order. No addition, removal, split, merge, renumbering or reordering is justified.
+- The canonical `KNOWLEDGE_ARCHITECTURE.md` now documents four learning movements: understand the world (001–003); records and meaning (004–007); values and expression (008–009); organisation and shared interpretation (010–012).
+- All 11 concept-to-concept transition bridges and the boundary safeguards are documented.
+- Prerequisite policy distinguishes essential grounding, helpful connections and later signposts. It is editorial guidance, not a claim that every topic has a rigid formal dependency on all prior topics. Essential terms must be explained locally for beginners.
+- Part 1 → Part 2 hand-off is explicit: Part 1 ends with data as selected representations, expressed and organised in forms that people interpret; Part 2 asks how computers represent, store and process those forms.
+- No topic blueprint, reader-page teaching text, example, visual brief, artwork, approval state or page publication state changed. No formal DAG, extra concept or new reader page created.
+- Pass 02 release gates remain open: Part-specific contents/navigation and DNAI-012-to-recap routing; reader orientation/feedback; claim-to-source verification; full visual/legibility review; layout, proof and beginner validation.
+- **Next:** Pass 04 — First-Principles Technical Accuracy Audit. Review all 12 concepts for precise definitions, valid reasoning, correct examples, qualifications and misleading simplifications. Preserve the sequence lock; propose any meaning-changing edits separately for author approval.
