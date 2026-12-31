@@ -280,12 +280,28 @@ def main() -> int:
         if target.parent != ASSETS or not target.is_file():
             audit.fail(f"assets/README.md: selected-artwork row {topic_id} points to missing/non-active asset {filename}")
 
-    # Published-page navigation follows the available published reader pages,
-    # not every concept in the learning architecture.
+    # Published-page navigation follows the available reader sequence. Part 1
+    # deliberately includes book-pages interstitials around the concept pages:
+    # series map -> Part 1 map -> DNAI-001..012 -> recap -> Part 2 preview -> DNAI-013.
     published = sorted(
         [p for p in page_records if p["status"] == "published"],
         key=lambda p: int(p["number"]),
     )
+    part1_navigation = {
+        "DNAI-001": ("002-part-1-coverage-map.md", "002_observation-and-measurement.md"),
+        "DNAI-002": ("001_reality-events-and-observations.md", "003_entities-attributes-and-relationships.md"),
+        "DNAI-003": ("002_observation-and-measurement.md", "004_data.md"),
+        "DNAI-004": ("003_entities-attributes-and-relationships.md", "005_information.md"),
+        "DNAI-005": ("004_data.md", "006_context-and-meaning.md"),
+        "DNAI-006": ("005_information.md", "007_knowledge.md"),
+        "DNAI-007": ("006_context-and-meaning.md", "008_data-types-values-and-units.md"),
+        "DNAI-008": ("007_knowledge.md", "009_representation-formats-and-encoding.md"),
+        "DNAI-009": ("008_data-types-values-and-units.md", "010_structured-semi-structured-and-unstructured-data.md"),
+        "DNAI-010": ("009_representation-formats-and-encoding.md", "011_metadata.md"),
+        "DNAI-011": ("010_structured-semi-structured-and-unstructured-data.md", "012_schemas-semantics-and-vocabularies.md"),
+        "DNAI-012": ("011_metadata.md", "015-part-1-recap.md"),
+        "DNAI-013": ("016-part-2-preview.md", "014_computer-hardware.md"),
+    }
     for index, record in enumerate(published):
         path = record["path"]
         text = str(record["text"])
@@ -298,16 +314,22 @@ def main() -> int:
             audit.fail(f"{rel(path)}: published page has no Table of Contents link")
         else:
             audit.ok()
-        if index > 0:
-            expected = published[index - 1]["path"].name
-            if expected not in local_targets:
-                audit.fail(f"{rel(path)}: previous-page navigation must target {expected}")
+
+        topic_id = str(record["topic_id"])
+        if topic_id in part1_navigation:
+            expected_previous, expected_next = part1_navigation[topic_id]
+        else:
+            expected_previous = published[index - 1]["path"].name if index > 0 else None
+            expected_next = published[index + 1]["path"].name if index < len(published) - 1 else None
+
+        if expected_previous:
+            if expected_previous not in local_targets:
+                audit.fail(f"{rel(path)}: previous-page navigation must target {expected_previous}")
             else:
                 audit.ok()
-        if index < len(published) - 1:
-            expected = published[index + 1]["path"].name
-            if expected not in local_targets:
-                audit.fail(f"{rel(path)}: next-page navigation must target {expected}")
+        if expected_next:
+            if expected_next not in local_targets:
+                audit.fail(f"{rel(path)}: next-page navigation must target {expected_next}")
             else:
                 audit.ok()
 
