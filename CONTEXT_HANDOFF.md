@@ -8,7 +8,9 @@ Integration evidence: `pilot/PART_1_READER_BUILD_INTEGRATION_CHECKPOINT.md`. Roo
 
 **Role Audit 01 — Information Architect / UX Editor: COMPLETE — PASS.** The 16-step sequence and intended navigation passed; report: `pilot/PART_1_ROLE_AUDIT_01_INFORMATION_ARCHITECTURE.md`. Watchpoints: confirm recap reuse works visually; new Part-level narrations remain editorial drafts; decide whether/where a how-to-use page belongs; assess mixed aspect ratios in production.
 
-**Next: Role Audit 02 — Data & AI Subject-Matter Expert.** Audit all twelve concept pages and four Part-level narration pages for factual accuracy, conceptual boundaries, definitions and the Part 1 → Part 2 hand-off. Complete one role at a time and stop for author review. Later roles: Beginner Educator / Instructional Designer; Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. Do not conflate reader-build integration with the separately agreed Pass 09 — Physical and Digital Production Specification.
+**Role Audit 02 — Data & AI Subject-Matter Expert: COMPLETE — PASS WITH TARGETED REFINEMENTS.** No critical/major technical blocker. Report: `pilot/PART_1_ROLE_AUDIT_02_DATA_AI_SUBJECT_MATTER_EXPERT.md`. Proposed issues SME-02-01 to SME-02-08 cover measurement method wording, encoding example, unit definition, plant-specific knowledge qualification, framing working definitions, recap measurement/unit consistency, coverage-map opening precision and Part 2 preview wording. No teaching copy or blueprint was changed; author approval is required before integration.
+
+**Next: Role Audit 03 — Beginner Educator / Instructional Designer.** Assess cognitive load, hidden prerequisites, example progression, reading difficulty, explanation depth and visual-note/narration pairing for complete beginners. Do not silently implement SME proposals. Later roles: Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. Do not conflate reader-build integration with the separately agreed Pass 09 — Physical and Digital Production Specification.
 
 # Latest continuation checkpoint — 31 December 2026
 
