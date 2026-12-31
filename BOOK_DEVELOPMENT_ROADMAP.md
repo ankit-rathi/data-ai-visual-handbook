@@ -26,7 +26,9 @@ Do not let image generation drive the meaning, sequence or scope of the book. Co
 
 The new Part-level narration pages are marked `editorial-draft`; they are not silently promoted to approved reader copy. The existing twelve concept-page copy and selected artwork remain unchanged. See [Part 1 Reader Build Integration Checkpoint](pilot/PART_1_READER_BUILD_INTEGRATION_CHECKPOINT.md).
 
-**Next:** execute the Part 1 role-based audit programme one pass at a time: Information Architect / UX Editor; Data & AI SME; Beginner Educator / Instructional Designer; Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. Each pass must produce its own evidence-based report and stop for author review before the next role begins. The previously agreed Pass 09 — Physical and Digital Production Specification remains a production workstream; do not treat this build integration as completion of that pass.
+**Role Audit 01 — Information Architect / UX Editor: COMPLETE — PASS.** The 16-step sequence, orientation hierarchy, previous/contents/next navigation and Part 1 → Part 2 boundary passed the structural review. The recap's reuse of the coverage map, draft narration status, optional how-to-use page and mixed artwork aspect ratios are carried forward as watchpoints for the relevant roles. Report: [Role Audit 01 — Information Architecture](pilot/PART_1_ROLE_AUDIT_01_INFORMATION_ARCHITECTURE.md).
+
+**Next:** Role Audit 02 — Data & AI Subject-Matter Expert. Review the twelve concept pages and four new Part-level narrations against the canonical blueprints, Part 1 architecture, boundaries and authoritative definitions. Complete this role independently and stop for author review. Subsequent roles: Beginner Educator / Instructional Designer; Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. The previously agreed Pass 09 — Physical and Digital Production Specification remains a production workstream; do not treat this build integration as completion of that pass.
 
 ## 1A. Whole-Book Readiness Programme — 27 passes
 
