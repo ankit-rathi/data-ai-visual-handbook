@@ -75,7 +75,7 @@ These are prompts, not five mandatory page sections. Address only what is releva
 - Execution mode: Evaluation pilot / Production
 - Identity baseline: provisional repository commit or released identity version
 - Reusable prompt: repository commit or released prompt version
-- Visual reference lock: `VISUAL-REFERENCE-LOCK v1.0` (or current version)
+- Visual reference lock: `VISUAL-REFERENCE-LOCK v1.2` (or the current governing version)
 - Master reference: exact asset path, version, immutable Git commit URL and SHA-256
 - Master image actually supplied to generator: Yes / No (if No, generation is not compliant)
 - Previous approved image reference: path/version, or unavailable with reason
