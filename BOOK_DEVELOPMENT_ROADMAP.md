@@ -488,5 +488,27 @@ This programme is separate from the historical Whole-Book Readiness pass numberi
 
 **Pass 03 — Learning Architecture and Concept Sequence Lock: COMPLETE (31 December 2026).** Retained and formally locked DNAI-001–012 in the existing canonical order. Documented the four learning movements, all 11 concept-to-concept transition bridges and boundary safeguards, essential-grounding/helpful-connection/later-signpost prerequisite policy, and the Part 1 → Part 2 hand-off in `KNOWLEDGE_ARCHITECTURE.md`. No concept addition, removal, split, merge, renumbering or reordering was justified. No approved teaching text, artwork, visual brief, approval state or page publication state changed. Report: [Part 1 Pass 03 — Learning Architecture and Concept Sequence Lock](pilot/PART_1_PASS_03_LEARNING_ARCHITECTURE_AND_CONCEPT_SEQUENCE_LOCK.md).
 
-**Next: Pass 04 — First-Principles Technical Accuracy Audit.** Review all 12 Part 1 concepts for precise definitions, valid reasoning, correct examples, appropriate qualifications and misleading simplifications. Preserve the locked order. Record proposed teaching changes separately for author approval; do not silently edit approved text or artwork.
+**Publication scope integration (31 December 2026): COMPLETE.** Before Pass 04, the author clarified the full Part 1 visual/narrative sequence: Part 1 cover; nine-Part series map; Part 1 coverage map; twelve concept spreads pairing existing selected sketch notes with plain-language facing narrations; Part 1 recap visual and narration; and Part 2 preview visual and narration, plus how-to-use orientation. Narration-left/visual-right remains a prototype hypothesis. Existing selected concept artwork and approved overview/recap copy remain protected. The sixteen passes below have been updated. See [Part 1 Publication Asset and Narration Scope Integration](pilot/PART_1_PUBLICATION_ASSET_AND_NARRATION_SCOPE_INTEGRATION.md).
+
+
+
+### Revised sixteen-pass delivery plan
+
+| Pass | Revised scope and deliverable |
+|---|---|
+| **04 — First-Principles Technical Accuracy Audit** | Audit all twelve concepts and claims/examples in existing Part 1 pages; preliminary accuracy scan of overview/recap; issue register and author-review correction proposals. |
+| **05 — Beginner Comprehension and Teaching-Depth Audit** | Audit concepts and Part-level framing for plain-language clarity, hidden prerequisites and depth; define what each narration adds beyond its sketch note. |
+| **06 — Blueprint and Narration Development** | Draft twelve concept narrations; refine overview/recap narration where warranted; draft series-map explanation, how-to-use orientation and Part 2 preview copy. |
+| **07 — Artwork and Visual Teaching Audit** | Review twelve selected concept visuals against their teaching responsibilities and narration; create briefs for cover, nine-Part map, Part 1 map, recap visual and Part 2 preview. Review existing cover exploration as evidence only. |
+| **08 — Page Architecture and Two-Page Spread Experiment** | Prototype narration-left / sketch-note-right spreads with simple, medium and complex concepts; test opening, recap and Part 2 preview as one journey; recommend layout from evidence. |
+| **09 — Physical and Digital Production Specification** | Decide orientation, trim, paper, binding, digital format, resolution, typography, colour, margins and export constraints using prototype and supplier evidence. |
+| **10 — Complete Book Structure and Editorial Design** | Define full Part 1 page order, cover system, maps, concept spreads, recap, Part 2 bridge, page furniture, navigation, contents and page register; finalise briefs. |
+| **11 — Part 1 Editorial Integration and Pre-publication QA** | Integrate approved copy and artwork/layout deliverables; complete only separately authorised artwork production; proof all pages and verify technical output. |
+| **12 — Founding Readers Programme and Feedback System** | Prepare reader recruitment, test protocol and low-friction feedback/consent process; include narration/artwork comprehension. |
+| **13 — POC Distribution and Launch** | Distribute the complete Early Reader Edition only after explicit author release approval and format-specific checks. |
+| **14 — AI-Assisted Feedback and Learning Analysis** | Analyse feedback on comprehension, narration/artwork pairing, navigation, pacing and production; author review remains mandatory. |
+| **15 — Part 1 Revision and Final Release** | Apply accepted changes, re-proof affected spreads/pages, freeze and publish the explicitly approved revision. |
+| **16 — Retrospective and Nine-Part Publishing Playbook** | Capture reusable standards for narration, artwork families, maps, cover, paired spreads, reader feedback and AI-assisted iteration. |
+
+**Next: Pass 04 — First-Principles Technical Accuracy Audit.** Review all 12 Part 1 concepts and the claims/examples in the existing Part 1 overview and recap for precise definitions, valid reasoning, correct examples, appropriate qualifications and misleading simplifications. Record proposed changes for author approval; do not silently edit approved text or artwork.
 
