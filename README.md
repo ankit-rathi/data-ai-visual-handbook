@@ -52,7 +52,7 @@ These two pages retain their blocked publication status because the correspondin
 
 ## Repository integrity and current status
 
-The Whole-Book Readiness Pass 02 repository integrity and status reconciliation is complete. The live status source remains the [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); historical audit records preserve checkpoint evidence. The folder structure and permanent DNAI concept IDs are retained. Reader-page filenames `pages/NNN_slug.md` remain sequence locators, not identity; broad renaming is deferred. Pass 02 reviewed current status and selected cross-references but did not claim a complete automated local link/anchor/path validation. See [Pass 02 report](pilot/WHOLE_BOOK_READINESS_PASS_02_REPOSITORY_INTEGRITY_AND_STATUS_RECONCILIATION.md).
+The repository is governed by a single live [Book Development Roadmap](BOOK_DEVELOPMENT_ROADMAP.md); `pilot/` preserves historical audits and decision evidence, not current status. See [Repository Integrity Checks](REPOSITORY_INTEGRITY_CHECKS.md) for automated checks and their limits.
 
 ## Automated repository integrity
 
@@ -93,10 +93,15 @@ Each document has one main responsibility. Read only the documents relevant to t
 
 ## How the learning material fits together
 
-- **Topic blueprints** in `topics/` define teaching scope, prerequisites, examples, boundaries and visual intent. They are the editorial source of truth for each concept.
-- **Visual notes** in `assets/` establish the central mental model and its most useful visual relationships.
-- **Reader pages** in `pages/` add explanation, examples, qualifications, limitations and connections without merely repeating the image.
-- **Part pages** in `parts/` orient the reader before a Part and synthesise learning after it.
+- **Learning order and concept membership:** `KNOWLEDGE_ARCHITECTURE.md`.
+- **Concept teaching scope and visual intent:** each canonical file in `topics/`.
+- **Published concept-facing copy and page status:** each reader page in `pages/`; selected artwork is referenced there and governed by `assets/README.md`.
+- **Selected artwork and retained versions:** `assets/` plus its register; candidate artwork remains outside this directory until author approval.
+- **Part opening and synthesis copy:** `parts/`.
+- **Non-concept publication-page inventory/status:** `book-pages/README.md`; approved page source files will live in `book-pages/` by page family when produced.
+- **Current progress:** `BOOK_DEVELOPMENT_ROADMAP.md`; **historical evidence:** `pilot/`.
+
+A draft or historical pass report is not the canonical publication source. Once narration or a publication-page draft is explicitly approved and integrated, its current reader-facing copy must be maintained in the appropriate canonical page file. Do not maintain competing approved copies.
 
 The image and companion text are one learning unit. Keep each as simple as possible, but never remove a relationship, explanation or qualification that a beginner needs for accurate understanding.
 
