@@ -32,6 +32,7 @@ Every later step—from measuring and recording to interpreting data—begins wi
 
 
 
+
 ---
 
-[← Previous: Part 1 coverage map](../book-pages/002-part-1-coverage-map.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Reality, Events and Observations →](./001_reality-events-and-observations.md)
+[← Part 1 coverage map](../book-pages/002-part-1-coverage-map.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: observation and measurement →](./002_observation-and-measurement.md)
