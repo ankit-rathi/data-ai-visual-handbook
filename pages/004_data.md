@@ -36,6 +36,7 @@ Recording makes it possible to revisit information after the original event or o
 
 
 
+
 ---
 
-[← Previous](./003_entities-attributes-and-relationships.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./005_information.md)
+[← Previous: Entities, Attributes and Relationships](./003_entities-attributes-and-relationships.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Data →](./004_data.md)
