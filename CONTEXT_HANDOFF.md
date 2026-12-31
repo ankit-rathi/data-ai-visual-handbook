@@ -684,3 +684,13 @@ Report: `pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md`.
 **Next:** Part 1 Publication **Pass 09 — Physical and Digital Production Specification**. Compare practical portrait and landscape formats; preserve the 16:9 image; inspect actual selected artwork at proposed print dimensions and normal reading distance; evaluate paper, opacity, colour reproduction, binding/gutter, portability, digital PDF page dimensions and navigation, and supplier constraints. Record evidence and present the proposed specification for author approval.
 
 **Artwork-generation gate:** No generation in Pass 08 or Pass 09 without explicit author authorisation. At the end of Pass 09, notify the author of the exact proposed artwork batch, approved briefs, actual mandatory DNAI-002 reference image and acceptance criteria. Generation still requires explicit approval.
+
+## Part 1 remaining artwork — generation order and cross-account prompt (31 December 2026)
+
+A concise generation plan and reusable prompt are now stored in the repository:
+- Plan: `PART_1_ARTWORK_GENERATION_PLAN.md`
+- Copy/paste prompt: `templates/PART_1_ARTWORK_GENERATION_PROMPT.md`
+
+Recommended order: (1) Part 1 coverage map; (2) nine-Part series map; (3) how-to-use supporting visual only if useful; (4) Part 1 recap; (5) Part 2 preview; (6) Part 1 cover last after Pass 09 format decisions. Generate one candidate at a time. Existing twelve selected concept artworks are not included.
+
+Cross-account workflow is intentionally simple: attach the actual DNAI-002 master PNG from its immutable commit, use the reusable prompt, and refer the generating account to the relevant Pass 07 visual brief and Pass 06 content draft in GitHub. No routine neighbour-image bundle is required. Keep candidates outside `assets/` until author acceptance. Draft briefs and final production dimensions are not silently promoted to approved status.
