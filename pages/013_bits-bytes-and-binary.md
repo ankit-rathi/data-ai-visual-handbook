@@ -44,6 +44,7 @@ Bits and bytes give us a basic way to describe digital representation and data s
 **Remember:** A bit is one binary digit, eight bits form a byte, and digital content is represented by patterns of bits interpreted using appropriate rules.
 
 
+
 ---
 
-[← Previous reader page: Schemas, Semantics and Vocabularies](./012_schemas-semantics-and-vocabularies.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Computer Hardware →](./014_computer-hardware.md)
+[← Part 1 preview](../book-pages/016-part-2-preview.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Computer Hardware →](./014_computer-hardware.md)
