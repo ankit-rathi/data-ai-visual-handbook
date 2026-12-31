@@ -27,8 +27,9 @@ This sequence serves three distinct orientation needs without conflating them: t
 - The series map and coverage map link forward in sequence.
 - The first page links back to project home; this is the intentional beginning-of-sequence boundary rather than a missing previous reader page.
 - The Part 1 contents anchor is explicitly named `part-1-reading-sequence`.
+- The integrity validator was updated to understand the Part 1 interstitial reader pages and the Part 1 → Part 2 transition, rather than assuming every published reader page must link only to the next numbered concept page. The validator still requires the full-book `KNOWLEDGE_ARCHITECTURE.md` link on every published concept page.
 
-Repository tree validation confirmed that all 22 expected files (four new reader pages, three unique artwork files, twelve concept pages, README, register and checkpoint report) exist. This validates file presence, not every rendered Markdown link or image display in GitHub/mobile/print.
+Repository tree validation confirmed the required reader pages and artwork exist. The first automated run exposed navigation mismatches: some footer links pointed to the current page, and the legacy validator did not recognise the new Part-level interstitials. These were corrected by rebuilding the twelve concept-page footers and extending the validator with an explicit Part 1 sequence map. The final workflow run is still pending at this report revision. File existence is confirmed; rendered Markdown and image display still need browser/mobile/print proofing.
 
 ## 3. Information architecture findings
 
