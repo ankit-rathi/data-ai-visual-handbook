@@ -539,3 +539,18 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 
 
 **Final branch confirmation:** Pass 5 documentation closeout is on `main` at `16929ec9f855225bf4556749eb573b151981ed2e`. The workflow also passed on this final branch revision in run `52774445419` (408 checks, zero warnings/errors). Pass 5 is complete.
+
+
+## Latest Part 1 publication programme checkpoint — Pass 01 (31 December 2026)
+
+**Pass 01 — Part 1 Scope, Identity and Publication Charter** is complete. The authoritative charter is `PART_1_PUBLICATION_CHARTER.md`.
+
+- Confirmed Part 1 — Understanding the World and Data; scope remains DNAI-001–DNAI-012 in the canonical sequence.
+- Defined the reader promise, primary/secondary audiences, no-prior-technical-knowledge starting point, learning outcomes and explicit exclusions.
+- Positioned the first release as a complete Part 1 Early Reader Edition / POC, independently useful while serving as the first volume of the nine-Part journey.
+- Preserved the author-approved Part 1 overview/recap and all existing concept artwork and approval states.
+- The narration-left / visual-note-right spread and landscape physical format are hypotheses to test, not locked design decisions. Existing 16:9 artwork must not be altered to fit an untested format.
+- Digital-first release followed by a small physical prototype is the working sequence; publisher, price, ISBN, trim size, binding, paper and final page count remain undecided.
+- No concept, sequence, teaching text, image, approval state, reader-page status or publication state changed. No image generation, redesign or release was authorised.
+- **Next:** Pass 02 — Exhaustive Content and Repository Audit. Inspect all 12 concept learning units, overview/recap, selected artwork and relevant registers; produce a readiness matrix and evidence-backed defect queue. Preserve approved material unless a specific defect is established.
+
