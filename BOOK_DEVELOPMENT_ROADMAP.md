@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 29 December 2026 (Whole-Book Readiness Pass 09 completed; editorial integration checkpoint passed; detailed audits remain)  
+**Status:** Active editorial and production roadmap — updated 31 December 2026 (Whole-Book Readiness Pass 23 evidence-readiness closure and Part 1 Publication Pass 02 complete)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md). The separate 27-pass Whole-Book Readiness Programme governs the remaining end-to-end work; its current state is summarised below.
