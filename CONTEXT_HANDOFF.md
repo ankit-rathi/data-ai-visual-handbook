@@ -656,3 +656,25 @@ Report: `pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md`.
 **Next:** Part 1 Publication **Pass 08 — Page Architecture and Two-Page Spread Experiment**. Prototype narration-left / sketch-note-right against one-page/hybrid alternatives using DNAI-001 (simple), DNAI-004 (medium) and DNAI-008 (complex). Test artwork scale, narration length, reading comfort, page turns, digital and print use; also test the cover/maps/orientation/recap/Part 2 preview as one reader journey. Keep all layout decisions unlocked pending evidence and author review.
 
 **Artwork-generation gate:** Do not generate new artwork during Pass 08. At the end of Pass 09, explicitly notify the author of the exact proposed artwork batch, approved briefs, mandatory actual DNAI-002 master input and acceptance criteria. Generation still requires the author's explicit authorisation.
+
+
+---
+
+## Latest Part 1 Publication checkpoint — Pass 08 complete (31 December 2026)
+
+**Pass 08 — Page Architecture and Two-Page Spread Experiment** is complete as a desk-based architecture experiment. Full report: `pilot/PART_1_PASS_08_PAGE_ARCHITECTURE_AND_SPREAD_EXPERIMENT.md`.
+
+### Findings and recommendation
+- Tested three architectures using the Pass 06 draft narrations for DNAI-001 (~188 words), DNAI-004 (~216 words) and DNAI-008 (~244 words): (A) fixed facing spread, narration left / visual right; (B) integrated single-page unit; (C) adaptive one-page/two-page hybrid.
+- **Leading recommendation:** a consistent two-page facing spread for all twelve concepts, narration on the left and the existing approved 16:9 sketch note on the right. Vary the internal narration hierarchy/whitespace according to concept complexity, not the number of pages.
+- Rationale: current narration lengths are relatively close; a consistent spread supports simultaneous comparison, preserves a dedicated page for the visual note, and creates a predictable teaching/navigation rhythm.
+- The integrated one-page model risks shrinking the visual or compressing essential narration. The adaptive hybrid introduces inconsistent pacing and has no demonstrated learning benefit from the current three samples.
+- **Not author-approved or locked.** The most important unresolved risk is whether a 16:9 note remains legible at a practical physical page width, especially on portrait trim. Do not crop or stretch approved artwork to solve this.
+- Proposed opening-to-closing order: cover; title/publication information; nine-Part series map; how-to-use orientation; contents/navigation; Part 1 coverage map; twelve concept spreads; Part 1 recap; Part 2 preview; feedback page once its destination is real and tested.
+- Indicative interior-page planning range: 32–36, excluding outer cover and optional extras. This is not a page-count commitment.
+- The work was a desk-based design experiment only. No actual reader test, printed dummy, PDF proof or measured comprehension/legibility result is claimed.
+- No concept artwork, approved reader-page copy, selected asset, page publication state, trim, orientation, binding, paper or print specification was changed. No image generation was authorised.
+
+**Next:** Part 1 Publication **Pass 09 — Physical and Digital Production Specification**. Compare practical portrait and landscape formats; preserve the 16:9 image; inspect actual selected artwork at proposed print dimensions and normal reading distance; evaluate paper, opacity, colour reproduction, binding/gutter, portability, digital PDF page dimensions and navigation, and supplier constraints. Record evidence and present the proposed specification for author approval.
+
+**Artwork-generation gate:** No generation in Pass 08 or Pass 09 without explicit author authorisation. At the end of Pass 09, notify the author of the exact proposed artwork batch, approved briefs, actual mandatory DNAI-002 reference image and acceptance criteria. Generation still requires explicit approval.
