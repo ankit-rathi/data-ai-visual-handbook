@@ -46,6 +46,7 @@ DNAI-009 explains representation and format; DNAI-011 introduces metadata that d
 **Remember:** Different organisation; the same subject can still be described.
 
 
+
 ---
 
-[← Previous reader page: Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Metadata →](./011_metadata.md)
+[← Previous: Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Metadata →](./011_metadata.md)
