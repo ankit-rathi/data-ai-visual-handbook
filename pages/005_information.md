@@ -35,6 +35,7 @@ The same data may help answer different questions. An interpretation can also be
 
 
 
+
 ---
 
-[← Previous](./004_data.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./006_context-and-meaning.md)
+[← Previous: Data](./004_data.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Information →](./005_information.md)
