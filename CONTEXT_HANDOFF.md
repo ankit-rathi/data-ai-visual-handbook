@@ -1,3 +1,9 @@
+# Latest continuation checkpoint — 31 December 2026
+
+**Repository Vision Alignment and Source-of-Truth Reconciliation is complete.** The current folder architecture is retained. The root README now states canonical ownership; `book-pages/README.md` clarifies that it is an inventory, not the source text for every publication page; the Pass 06 narration package remains a historical editorial draft and must be integrated into canonical `pages/` only after explicit author approval; the topic template now cites VISUAL-REFERENCE-LOCK v1.2. The Roadmap is the single live progress source. No artwork or approved reader copy was changed and no image generation was authorised.
+
+**Part 1 artwork generation across accounts:** every account/session must use the same approved target brief and exact target blueprint, the actual DNAI-002 master PNG from immutable commit `a2ad8facc687ca5826ad94e05d26596d68bfe69a`, current `VISUAL-PROMPT v1.3`, `VISUAL-REFERENCE-LOCK v1.2`, and `VISUAL_ACCEPTANCE_RUBRIC.md`. Treat accounts as controlled production capacity, not independent art directions. Generate one concept at a time; compare candidates against the master at full resolution, intended reading size and thumbnail. Keep candidates outside `assets/`; only author-approved, correctly named PNGs enter `assets/`. Use the optional-neighbour policy as written; do not demand all adjacent images. Do not generate the remaining Part-level artwork until the corresponding briefs are author-approved and the publication-production gate is reached. See the repository reconciliation report for the proposed detailed account workflow.
+
 # Working Context Handoff
 
 ## Critical visual-production handover — 30 December 2026
