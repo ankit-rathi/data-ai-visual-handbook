@@ -34,6 +34,7 @@ Observation helps us notice. Measurement gives us a defined way to describe sele
 
 
 
+
 ---
 
-[← Previous](./001_reality-events-and-observations.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./003_entities-attributes-and-relationships.md)
+[← Previous: Reality, Events and Observations](./001_reality-events-and-observations.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Observation and Measurement →](./002_observation-and-measurement.md)
