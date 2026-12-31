@@ -2,7 +2,7 @@
 
 **Book:** The Visual Handbook of Data & AI  
 **Author:** Ankit Rathi  
-**Status:** Active editorial and production roadmap — updated 31 December 2026 (Part 1 Publication Pass 08 complete; repository vision alignment reconciled)  
+**Status:** Active editorial and production roadmap — updated 31 December 2026 (Part 1 reader build assembled; role-based audit sequence next)  
 **Governing sources:** `KNOWLEDGE_ARCHITECTURE.md`, `PROJECT_BIBLE.md`, `VISUAL_PRODUCTION_PLAN.md`
 
 This is the single current source for editorial progress, next actions and recurring audit cadence. Pass records preserve decisions and evidence; they do not replace this live roadmap. Pass 0 established the repository and production baseline; see [Pass 0 — Repository and Production Baseline](pilot/PASS_0_REPOSITORY_AND_PRODUCTION_BASELINE.md). The separate 27-pass Whole-Book Readiness Programme governs the remaining end-to-end work; its current state is summarised below.
@@ -19,6 +19,14 @@ The remaining work is divided into coherent editorial passes. The main productio
 
 Do not let image generation drive the meaning, sequence or scope of the book. Complete and approve the teaching text before treating a visual brief as production-ready.
 
+
+## Latest Part 1 build checkpoint — 31 December 2026
+
+**Reader build assembled.** The root README now contains the complete 16-step Part 1 reading sequence: nine-Part map, Part 1 coverage map, twelve concept pages, recap and Part 2 preview. Four Part-level reader pages have been created under `book-pages/`; all twelve concept-page navigation footers now connect into the same sequence. The recap deliberately reuses the approved Part 1 coverage-map image. The three unique Part-level artworks remain author-approved and byte-preserved.
+
+The new Part-level narration pages are marked `editorial-draft`; they are not silently promoted to approved reader copy. The existing twelve concept-page copy and selected artwork remain unchanged. See [Part 1 Reader Build Integration Checkpoint](pilot/PART_1_READER_BUILD_INTEGRATION_CHECKPOINT.md).
+
+**Next:** execute the Part 1 role-based audit programme one pass at a time: Information Architect / UX Editor; Data & AI SME; Beginner Educator / Instructional Designer; Visual Storytelling Director; Developmental / Copy Editor; Book Production Specialist; QA / Release Editor. Each pass must produce its own evidence-based report and stop for author review before the next role begins. The previously agreed Pass 09 — Physical and Digital Production Specification remains a production workstream; do not treat this build integration as completion of that pass.
 
 ## 1A. Whole-Book Readiness Programme — 27 passes
 
