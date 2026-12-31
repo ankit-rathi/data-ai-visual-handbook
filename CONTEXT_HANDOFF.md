@@ -1,3 +1,22 @@
+# Latest continuation checkpoint — Role Audit 03 complete (31 December 2026)
+
+**Role Audit 03 — Beginner Educator / Instructional Designer: COMPLETE — PASS WITH LEARNING-DESIGN REFINEMENTS.** Full report: `pilot/PART_1_ROLE_AUDIT_03_BEGINNER_EDUCATOR_INSTRUCTIONAL_DESIGNER.md`.
+
+- Reviewed the live twelve published concept pages, Pass 06 narration drafts, four Part-level reader pages, learning architecture, Pass 05 beginner audit and Role Audit 02 SME findings.
+- Overall judgement: Part 1's learning sequence and educational foundation are sound. No concept addition, removal, split, merge, reorder or architecture change is recommended.
+- Highest-priority integration issue: Pass 06 narration drafts often overlap the existing published page explanations. The final layout must use one approved canonical explanation per concept; do not print both in full. Decide whether Pass 06 becomes the canonical facing narration or whether existing page prose remains canonical and Pass 06 only fills identified gaps.
+- Require an editorial check of what each narration contributes beyond its visual note. The intended division is visual mental model plus narration that adds reasoning, example walkthrough, qualification and limits.
+- DNAI-009 encoding remains the largest novice teaching gap; resolve a tangible, non-binary mapping example before calling it beginner-complete. DNAI-008–012 need deliberate local term introduction and pacing.
+- Proposed four optional learning checks, one at each movement boundary, to support retrieval, distinction and application. Proposed a distinct synthesis task for the recap, particularly if it reuses the coverage-map image. These are recommendations only; no exercises or page changes were made.
+- The eight Role Audit 02 SME proposals remain unapproved and unchanged. No reader page, blueprint, narration, example, artwork, image version, approval or publication status changed.
+- The repository connector did not expose PNG pixels, so actual visual hierarchy, legibility and image/text alignment were not assessed. No novice reader test was performed. These limitations are explicit in the report.
+- Report commit: `6168f492f1318eae7f670dc7a54b8b2cea1fb3ac`.
+- Roadmap update commit: `1d5cf47fad848489c81aaae523276746f26e7f9a`.
+
+**Next:** Role Audit 04 — Visual Storytelling Director. Inspect the twelve concept images and three unique Part-level artworks at usable resolution. If image pixels remain unavailable, mark image-level checks NOT REVIEWABLE; do not infer quality from filenames or approval metadata. The separate Pass 09 physical/digital production specification remains a distinct workstream.
+
+---
+
 # Latest continuation checkpoint — Part 1 reader build assembled (31 December 2026)
 
 Part 1 now has a single 16-step reader sequence in the root `README.md`: Nine-Part series map → Part 1 coverage map → DNAI-001–012 concept pages → Part 1 recap → Part 2 preview. New reader-page sources are `book-pages/001-nine-part-series-map.md`, `002-part-1-coverage-map.md`, `015-part-1-recap.md` and `016-part-2-preview.md`. All twelve concept pages have previous / Part 1 contents / next navigation, including the Part 1 opening and closing transitions.
