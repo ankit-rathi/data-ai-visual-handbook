@@ -1,3 +1,13 @@
+# Latest continuation checkpoint — Part 1 reader build assembled (31 December 2026)
+
+Part 1 now has a single 16-step reader sequence in the root `README.md`: Nine-Part series map → Part 1 coverage map → DNAI-001–012 concept pages → Part 1 recap → Part 2 preview. New reader-page sources are `book-pages/001-nine-part-series-map.md`, `002-part-1-coverage-map.md`, `015-part-1-recap.md` and `016-part-2-preview.md`. All twelve concept pages have previous / Part 1 contents / next navigation, including the Part 1 opening and closing transitions.
+
+The Part 1 recap intentionally reuses `book-pages/part-1-coverage-map-v01.png`; do not create another recap image unless a later review finds a genuine pedagogical need. Three unique Part-level images are author-approved and binary-preserved. New Part-level narration pages remain `editorial-draft`; author approval is still required before publication copy is final. Existing concept-page copy and selected artwork were not rewritten.
+
+Integration evidence: `pilot/PART_1_READER_BUILD_INTEGRATION_CHECKPOINT.md`. Root README is the reader entry point; `book-pages/README.md` is the publication-page register; `KNOWLEDGE_ARCHITECTURE.md` remains the canonical full-book concept architecture.
+
+Next work is a role-separated audit programme. Run one role per pass and stop for author review after each: (1) Information Architect / UX Editor; (2) Data & AI Subject-Matter Expert; (3) Beginner Educator / Instructional Designer; (4) Visual Storytelling Director; (5) Developmental / Copy Editor; (6) Book Production Specialist; (7) QA / Release Editor. Do not conflate the reader-build integration with the separately agreed Pass 09 — Physical and Digital Production Specification.
+
 # Latest continuation checkpoint — 31 December 2026
 
 **Repository Vision Alignment and Source-of-Truth Reconciliation is complete.** The current folder architecture is retained. The root README now states canonical ownership; `book-pages/README.md` clarifies that it is an inventory, not the source text for every publication page; the Pass 06 narration package remains a historical editorial draft and must be integrated into canonical `pages/` only after explicit author approval; the topic template now cites VISUAL-REFERENCE-LOCK v1.2. The Roadmap is the single live progress source. No artwork or approved reader copy was changed and no image generation was authorised.
