@@ -129,3 +129,7 @@ The `pilot/` directory preserves the evidence and decisions from earlier work. I
 - Approve teaching text and visual direction before image generation.
 - Preserve existing artwork and earlier versions; never overwrite a historical image. New and replacement concept artwork must show only the exact `FROM DATA TO DECISIONS` brand and concept title—no concept ID, Part/series label, sequence number or page number. When a replacement image is uploaded, update the topic blueprint, asset register and reader-page image reference together.
 - Commit repository changes directly to `main`, then verify the resulting commit and links.
+
+## Part 1 artwork production
+
+The remaining Part 1 publication artwork and recommended cross-account generation order are documented in [Part 1 Artwork Generation Plan](PART_1_ARTWORK_GENERATION_PLAN.md). Use the [reusable Part 1 artwork generation prompt](templates/PART_1_ARTWORK_GENERATION_PROMPT.md) from another account; attach the actual DNAI-002 master PNG as described in the plan.
