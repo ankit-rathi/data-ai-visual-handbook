@@ -47,6 +47,7 @@ DNAI-009 explains representation and format; DNAI-011 introduces metadata that d
 
 
 
+
 ---
 
-[← Previous: Representation, Formats and Encoding](./009_representation-formats-and-encoding.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Metadata →](./011_metadata.md)
+[← Previous: representation formats and encoding](./009_representation-formats-and-encoding.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Part 1 contents](../README.md#part-1-reading-sequence) | [Next: metadata →](./011_metadata.md)
