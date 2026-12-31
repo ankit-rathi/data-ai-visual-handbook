@@ -35,6 +35,66 @@ The book has nine parts. Read them in order. The four mathematical-foundation co
 11. [Metadata](pages/011_metadata.md)
 12. [Schemas, semantics and vocabularies](pages/012_schemas-semantics-and-vocabularies.md)
 
+### Part 1 — Sequence logic and transition contract
+
+Part 1 is locked as a four-movement learning journey. The sequence below is the teaching order for the Part 1 Early Reader Edition; it does not change permanent DNAI identifiers or the wider nine-Part architecture.
+
+| Movement | Concepts | Reader's developing mental model |
+|---|---|---|
+| 1. Understand the world | DNAI-001–003 | The world contains events and things; we observe and measure selected attributes and relationships. |
+| 2. Understand records and meaning | DNAI-004–007 | Selected observations can be recorded as data, interpreted as information in context, and connected with evidence and experience into knowledge. |
+| 3. Understand values and expression | DNAI-008–009 | Values need types and units; representations, formats and encoding conventions express those values in forms that people and systems can interpret. |
+| 4. Understand organisation and shared interpretation | DNAI-010–012 | Data can be organised in different ways, described with metadata, and interpreted more consistently through schemas, semantics and shared vocabularies. |
+
+#### Concept-to-concept transitions
+
+Each transition should be expressed briefly in the preceding concept's closing connection or the following concept's opening. It is a bridge, not a second explanation of either topic.
+
+| From → to | Learning bridge | Boundary to protect |
+|---|---|---|
+| DNAI-001 Reality, Events and Observations → DNAI-002 Observation and Measurement | Noticing an event gives an observation; measurement applies a method to determine or estimate a value for an attribute. | Do not equate every observation with a measurement or imply that measurement captures all of reality. |
+| DNAI-002 Observation and Measurement → DNAI-003 Entities, Attributes and Relationships | Measurements and observations describe attributes of things; to organise those descriptions, identify the things and how they relate. | Measurement methods and units belong to DNAI-002; the model of things, properties and connections belongs to DNAI-003. |
+| DNAI-003 Entities, Attributes and Relationships → DNAI-004 Data | Descriptions of entities, attributes and relationships can be recorded so they can be stored, communicated and used. | A conceptual description of the world is not itself a particular data record or technical schema. |
+| DNAI-004 Data → DNAI-005 Information | A record contains represented values; interpreting those values to address a question gives them informational significance. | Data is not automatically meaningful, informative, accurate or useful merely because it is recorded. |
+| DNAI-005 Information → DNAI-006 Context and Meaning | The same recorded value or message can support different interpretations when the surrounding circumstances or purpose change. | DNAI-005 introduces interpretation for a question; DNAI-006 examines how circumstances shape meaning. Avoid repeating the same definition of information. |
+| DNAI-006 Context and Meaning → DNAI-007 Knowledge | Context helps interpretation; knowledge develops when information is connected with evidence, experience and existing understanding. | Do not present knowledge as certainty, or experience and context as substitutes for evidence. |
+| DNAI-007 Knowledge → DNAI-008 Data Types, Values and Units | To interpret claims and observations responsibly, readers need to understand what kind of value is represented and, for measurements, which unit applies. | DNAI-008 formalises type/value/unit distinctions; it must not redefine knowledge or imply all data values are measurements. |
+| DNAI-008 Data Types, Values and Units → DNAI-009 Representation, Formats and Encoding | A value and its type are not the same as the written or encoded form used to express it. | Keep the value distinct from its representation; do not collapse data types, file formats and character encoding into one idea. |
+| DNAI-009 Representation, Formats and Encoding → DNAI-010 Structured, Semi-Structured and Unstructured Data | After considering how content is expressed, consider how that content is organised. | Representation/format/encoding concern expression; structuredness concerns the organisation of content. A format may support particular structures but is not the same concept. |
+| DNAI-010 Structured, Semi-Structured and Unstructured Data → DNAI-011 Metadata | Organisation tells us how content is arranged; metadata tells us about a resource or data, such as its origin, description or context. | Metadata is not simply another name for structured fields and is not necessarily stored separately from the data. |
+| DNAI-011 Metadata → DNAI-012 Schemas, Semantics and Vocabularies | Descriptions help identify and understand data; schemas set expectations about structure, while semantics and shared vocabularies help establish what terms mean. | Metadata, schema and semantics have related but distinct jobs. Similar field names or valid structure do not prove that two datasets mean the same thing. |
+
+#### Prerequisite policy for Part 1
+
+The numbered order is deliberate, but it is not a claim that every concept has a strict, formal prerequisite on every earlier concept. Use the following distinction when editing explanations:
+
+- **Essential grounding:** a reader must understand the named idea to follow the central explanation. If it has not yet been taught, explain it briefly in place before relying on it.
+- **Helpful connection:** an earlier concept can deepen understanding, but the current page must remain understandable without recalling its full lesson. Use a short reminder or cross-reference rather than reteaching it.
+- **Later signpost:** a later topic may be named to orient the reader, but its mechanism or specialist vocabulary must not be taught ahead of its place.
+
+| Concept | Essential grounding | Helpful connection / editing instruction |
+|---|---|---|
+| DNAI-001 | None; this is the entry point. | Use everyday examples; establish that observations are partial views, not reality itself. |
+| DNAI-002 | DNAI-001's distinction between reality, events and observations. | Briefly explain attribute if needed; do not assume measurement is always numerical or exact. |
+| DNAI-003 | The idea that observations/measurements describe aspects of things (DNAI-001–002). | Reintroduce attribute in plain language; do not require database or object-modelling knowledge. |
+| DNAI-004 | The idea that observations/descriptions can be recorded (DNAI-001–003). | Define record/representation locally; do not assume a computer, database or file. |
+| DNAI-005 | Data as recorded representation (DNAI-004). | Use a simple question to show why interpretation matters; avoid implying that data alone contains a complete answer. |
+| DNAI-006 | Information can be interpreted for a question (DNAI-005). | Use familiar ambiguity and circumstance examples; do not assume specialist linguistics or philosophy. |
+| DNAI-007 | Information and context (DNAI-005–006). | Explain evidence and experience in ordinary language; preserve uncertainty and revisability. |
+| DNAI-008 | The idea of recorded values and measured attributes (DNAI-002–004). | The reader need not master all prior information/knowledge material to understand type, value and unit. |
+| DNAI-009 | Values and units, plus the idea that data is represented (DNAI-004, DNAI-008). | Explain representation, format and encoding with a concrete example; no binary or character-set implementation prerequisite. |
+| DNAI-010 | Content can have different representations/forms (DNAI-009). | Give a plain-language account of organisation; do not assume JSON, XML, databases or programming. |
+| DNAI-011 | Data/resources and the idea of describing something (DNAI-003–004). | Connect to organisation when useful (DNAI-010); do not require catalogues, lineage tools or governance systems. |
+| DNAI-012 | Data can have structure and descriptions (DNAI-010–011). | Reintroduce entity/attribute ideas from DNAI-003 only as needed; explain semantics and vocabulary in ordinary language, without requiring formal data modelling. |
+
+#### Part 1 → Part 2 hand-off
+
+Part 1 ends with a reader who understands that data is a representation of selected aspects of reality; values are expressed in forms; content may be organised; and metadata, schemas and shared meanings help people interpret it. The next natural question is: **how do computers represent, store and process those forms?**
+
+Part 2 answers that question by introducing bits and bytes, hardware, memory, software and the mechanisms that make digital data usable. Do not pull binary, hardware, storage architecture, programming or computer implementation back into Part 1. A short forward reference is sufficient.
+
+**Sequence decision:** retain DNAI-001–012 in the order listed above. No addition, removal, split, merge, renumbering or reordering is justified by the Part 1 audit and transition review. Reopen this lock only when concrete reader evidence or a demonstrated prerequisite gap warrants it, and record an author-approved change.
+
 ### Part 2 — Understanding computers and software
 [Part 2 overview](parts/part-02-overview.md) · [Part 2 recap](parts/part-02-recap.md) *(author-approved)*
 
