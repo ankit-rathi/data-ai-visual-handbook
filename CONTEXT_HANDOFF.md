@@ -582,6 +582,20 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 
 **Next:** Pass 03 — Learning Architecture and Concept Sequence Lock. Confirm the Part 1 learning progression and hand-offs as the publication's locked teaching sequence; resolve only genuine dependency/boundary concerns; prepare a concise transition map. Preserve all author-approved content and artwork.
 
+## Part 1 Publication Programme — Pass 05 complete (31 December 2026)
+
+**Current status:** Pass 05 — Beginner Comprehension and Teaching-Depth Audit is complete. Full concept-by-concept narration responsibility matrix and Part-level framing audit: `pilot/PART_1_PASS_05_BEGINNER_COMPREHENSION_AND_TEACHING_DEPTH_AUDIT.md`.
+
+- Reviewed all twelve live topic blueprints and published reader pages, the approved Part 1 overview and recap, and the locked learning sequence from the perspective of a reader with no prior technical knowledge.
+- Overall result: the sequence and central explanations are broadly beginner-ready; the main improvement opportunity is deliberate complementary facing narration, not wholesale rewriting or indiscriminate expansion.
+- Identified higher terminology and cognitive-load pressure in DNAI-008–012; essential terms should be explained locally rather than made hidden prerequisites.
+- Defined what each of the twelve narrations should add beyond its sketch note, likely novice misunderstandings, and what should remain for later concepts/Parts.
+- Audited the nine-Part series map, Part 1 coverage map, how-to-use orientation, Part 1 recap and Part 2 preview as distinct teaching assets.
+- Recommended retaining varied examples rather than forcing one continuous fictional story; use callbacks only when they improve comprehension.
+- T04-01–T04-06 remain proposals, not approved edits. No approved blueprint, reader-page text, image, asset version, approval state or publication state changed. No image generation or editing occurred.
+- The two-page spread remains a hypothesis for Pass 08 testing; no layout decision was locked.
+- **Next:** Pass 06 — Blueprint and Narration Development. Draft the twelve complementary narrations and separate Part-level explanations using the Pass 05 matrix; present the complete batch for author review before integrating meaning-changing edits.
+
 ## Part 1 Publication Programme — Pass 04 complete (31 December 2026)
 
 **Current status:** Pass 04 — First-Principles Technical Accuracy Audit is complete. Full audit: `pilot/PART_1_PASS_04_FIRST_PRINCIPLES_TECHNICAL_ACCURACY_AUDIT.md`.
