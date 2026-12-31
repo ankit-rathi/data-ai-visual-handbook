@@ -33,6 +33,7 @@ Information can tell us something; knowledge helps us understand how ideas and r
 
 
 
+
 ---
 
-[← Previous](./006_context-and-meaning.md) · [Contents](../KNOWLEDGE_ARCHITECTURE.md) · [Next →](./008_data-types-values-and-units.md)
+[← Previous: Context and Meaning](./006_context-and-meaning.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Knowledge →](./007_knowledge.md)
