@@ -50,6 +50,7 @@ Metadata is also distinct from the content it describes. The photograph remains 
 **Remember:** Metadata helps us understand, find and use data by describing it.
 
 
+
 ---
 
-[← Previous reader page: Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md) | [Next reader page: Schemas, Semantics and Vocabularies →](./012_schemas-semantics-and-vocabularies.md)
+[← Previous: Structured, Semi-Structured and Unstructured Data](./010_structured-semi-structured-and-unstructured-data.md) | [↑ Part 1 contents](../README.md#part-1-reading-sequence) | [Next: Schemas, Semantics and Vocabularies →](./012_schemas-semantics-and-vocabularies.md)
