@@ -582,6 +582,19 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 
 **Next:** Pass 03 — Learning Architecture and Concept Sequence Lock. Confirm the Part 1 learning progression and hand-offs as the publication's locked teaching sequence; resolve only genuine dependency/boundary concerns; prepare a concise transition map. Preserve all author-approved content and artwork.
 
+## Part 1 Publication Programme — Pass 06 complete (31 December 2026)
+
+**Pass 06 — Blueprint and Narration Development is complete; the full draft package is ready for author review.** Main artifact: `pilot/PART_1_PASS_06_NARRATION_AND_PAGE_BLUEPRINT_DRAFTS.md`.
+
+- Drafted twelve complementary concept-facing narrations for DNAI-001–012, grounded in the actual published pages and the Pass 05 narration-responsibility matrix.
+- Drafted five distinct Part-level content assets: nine-Part series map, Part 1 coverage map/opening explanation, how-to-use orientation, Part 1 recap narration and Part 2 preview.
+- Each concept narration has an explicit reader job and transition/boundary. DNAI-008, DNAI-009 and DNAI-012 receive proportionate extra explanation; the DNAI-005/006, 008/009/010 and 011/012 boundaries are preserved.
+- Part-level drafts include content/visual responsibilities and guardrails; the five purposes are not merged into one infographic.
+- T04-01–T04-06 are reflected as proposed refinements in the draft, not author-approved changes.
+- Updated `book-pages/README.md` to record the content-draft status of the relevant Part-level copy and link the draft package. Existing concept pages remain published and unchanged; existing approved Part 1 overview and recap copy remain preserved.
+- No existing topic blueprint, published reader-page text, selected image, image version, approval state or publication state was modified. No artwork was generated, edited, selected or approved. Two-page spread remains a hypothesis.
+- **Next:** Pass 07 — Artwork and Visual Teaching Audit. Review the twelve selected concept images against the locked master and rubric; prepare separate visual briefs for cover, series map, Part 1 map, recap and Part 2 preview. Do not generate or replace artwork without explicit author authorisation.
+
 ## Part 1 Publication Programme — Pass 05 complete (31 December 2026)
 
 **Current status:** Pass 05 — Beginner Comprehension and Teaching-Depth Audit is complete. Full concept-by-concept narration responsibility matrix and Part-level framing audit: `pilot/PART_1_PASS_05_BEGINNER_COMPREHENSION_AND_TEACHING_DEPTH_AUDIT.md`.
