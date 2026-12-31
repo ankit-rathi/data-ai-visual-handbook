@@ -635,3 +635,24 @@ The first GitHub Actions run on `cd565081eb0b620adafd7114254b34a51fe20482` found
 - No topic blueprint, reader-page teaching text, example, visual brief, artwork, approval state or page publication state changed. No formal DAG, extra concept or new reader page created.
 - Pass 02 release gates remain open: Part-specific contents/navigation and DNAI-012-to-recap routing; reader orientation/feedback; claim-to-source verification; full visual/legibility review; layout, proof and beginner validation.
 - **Next:** Pass 04 — First-Principles Technical Accuracy Audit. Review all 12 concepts for precise definitions, valid reasoning, correct examples, qualifications and misleading simplifications. Preserve the sequence lock; propose any meaning-changing edits separately for author approval.
+
+
+---
+
+## Latest Part 1 Publication checkpoint — Pass 07 complete (31 December 2026)
+
+**Pass 07 — Artwork and Visual Teaching Audit** is complete for repository reconciliation, concept teaching-responsibility review, narration-pairing watchpoints and Part-level brief development.
+
+Report: `pilot/PART_1_PASS_07_ARTWORK_AND_VISUAL_TEACHING_AUDIT.md`.
+
+- Reconciled the twelve current selected Part 1 artwork paths against the live asset register and all twelve published reader-page image references. Selected versions remain DNAI-001 v04, DNAI-002 v02, DNAI-003 v03, DNAI-004 v02, DNAI-005 v03, DNAI-006 v03, DNAI-007 v03, DNAI-008 v03, DNAI-009 v02, DNAI-010 v02, DNAI-011 v02 and DNAI-012 v01.
+- Preserved all existing author approvals, selected assets, binaries, reader pages and publication states.
+- Audited the teaching responsibility and narration-complementarity risks for DNAI-001–012 against the locked learning sequence, reader-page copy and Pass 06 draft package.
+- Prepared separate draft visual briefs for the Part 1 cover, nine-Part series map, Part 1 coverage map, Part 1 recap visual and Part 2 preview. Added how-to-use orientation visual/layout guidance.
+- **Critical evidence limitation:** the GitHub repository connector did not expose PNG pixels in a usable visual-inspection channel. The twelve images therefore received no fresh full-resolution, normal-size, thumbnail or DNAI-002 master comparison. No numerical image rubric scores or fresh image-level acceptance decisions were assigned. Under the rubric, pixel-level QA is NOT REVIEWABLE in this pass; existing author approvals remain valid and unchanged.
+- The existing cover exploration remains unapproved and was not visually inspected. The five new visual briefs are drafts, not approved generation prompts.
+- No artwork was generated, edited, replaced, selected, promoted or released. No page layout or print specification was locked.
+
+**Next:** Part 1 Publication **Pass 08 — Page Architecture and Two-Page Spread Experiment**. Prototype narration-left / sketch-note-right against one-page/hybrid alternatives using DNAI-001 (simple), DNAI-004 (medium) and DNAI-008 (complex). Test artwork scale, narration length, reading comfort, page turns, digital and print use; also test the cover/maps/orientation/recap/Part 2 preview as one reader journey. Keep all layout decisions unlocked pending evidence and author review.
+
+**Artwork-generation gate:** Do not generate new artwork during Pass 08. At the end of Pass 09, explicitly notify the author of the exact proposed artwork batch, approved briefs, mandatory actual DNAI-002 master input and acceptance criteria. Generation still requires the author's explicit authorisation.
