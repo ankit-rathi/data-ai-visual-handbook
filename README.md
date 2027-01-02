@@ -109,6 +109,7 @@ Each document has one main responsibility. Read only the documents relevant to t
 | [Visual Production Plan](VISUAL_PRODUCTION_PLAN.md) | Image evaluation, generation, visual quality gates, versioning and production release |
 | [Visual Reference Standard](VISUAL_REFERENCE_STANDARD.md) / [Foundational Reference Set](assets/FOUNDATIONAL_REFERENCE_SET.md) | Cross-account image-reference procedure, seven-image corpus and visual acceptance gate |
 | [Book Page Production System](BOOK_PAGE_PRODUCTION_SYSTEM.md) | Requirements for non-concept publication pages and complete-publication integration |
+| [Companion Narration Standard](COMPANION_NARRATION_STANDARD.md) | Reusable writing, length, beginner-comprehension and artwork-complementarity rules for concept reader pages |
 | [Book Page Register](book-pages/README.md) | Inventory and status of cover, front matter and back matter |
 | [Part-page index](parts/README.md) | Part overview/recap pages and their status |
 | [Context Handoff](CONTEXT_HANDOFF.md) | Concise operating instructions for continuing repository work |
