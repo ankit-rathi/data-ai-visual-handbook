@@ -1,3 +1,21 @@
+## Latest continuation checkpoint — Pass 06 complete; narration word-budget decision pending (2 January 2027)
+
+**Pass 06 — Beginner Comprehension and Teaching-Depth Audit: COMPLETE — PASS WITH AUTHOR DECISION REQUIRED.** Full report: `pilot/PART_1_COMPANION_NARRATION_BEGINNER_AUDIT_06.md`.
+
+- Audited the twelve integrated concept pages and four Part 1 sequence pages against the canonical topic blueprints, learning architecture, narration standard, Pass 04/05 reports and approved Part 1 overview/recap sources.
+- Beginner teaching is sound overall. No critical comprehension blocker or hidden prerequisite defect was found. The four-movement progression and Part 2 hand-off remain sound.
+- The proposed artwork-right / narration-left format needs a tighter copy budget. Current pages often contain an explanation, a repeated “Remember” line and a transition; some of these duplicate the visual's likely job. The Part 1 recap is particularly long.
+- Pass 06 proposes, for author decision: concept pages 100–140 words preferred, 150 normal ceiling, 160 exceptional ceiling; orientation/coverage/preview 80–120 preferred, 130 ceiling; recap 140–180 preferred, 200 ceiling. Count all narration text including headings, bullets, takeaways and transitions; exclude title, artwork, frontmatter and navigation. No minimum.
+- DNAI-008, DNAI-009 and DNAI-012 are intrinsically denser; compress examples and repeated explanations without deleting essential distinctions. Preserve the accepted Pass 05 DNAI-003 event and DNAI-009 character-encoding refinements.
+- **No canonical copy or standard was changed.** All sixteen pages remain `narration_status: author-approved`; standard remains v1.0. Artwork, selected versions, blueprints and publication states are unchanged.
+- PNG pixels were not directly inspectable; specific artwork/text duplication and actual spread balance remain unverified. No learner testing was conducted.
+- Report commit: `89371723316d1039d022b6fc9d213e2e68f40bab`.
+- Roadmap update commit: `c504bca590867a1d347ba11f06dbdcd771b0f129`.
+
+**Author decision required:** accept or revise the word budgets in Pass 06 Section 6 and authorise (or decline) a controlled compression pass. Do not change the approved narration until the author decides.
+
+---
+
 ## Latest continuation checkpoint — Pass 05 refinements accepted and integrated (2 January 2027)
 
 The author explicitly accepted both Pass 05 SME refinements. Both authorised wording changes are now integrated into canonical pages on main:
