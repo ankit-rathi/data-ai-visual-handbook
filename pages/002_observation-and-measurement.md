@@ -5,35 +5,26 @@ page_status: published
 visual_status: author-approved
 image: ../assets/observation-and-measurement-v02.png
 blueprint: ../topics/DNAI-002-observation-and-measurement.md
+narration_status: author-approved
 ---
 
 # Observation and Measurement
 
 ![Visual note](../assets/observation-and-measurement-v02.png)
 
-An observation is something we notice about the world. A measurement goes further: it determines the value of a particular attribute using an agreed method and, where relevant, a unit.
+An observation is something we notice about the world. A measurement goes further: it determines or estimates the value of a particular attribute by using a defined method and, where relevant, a unit.
 
-## Noticing is not the same as measuring
+Imagine a gardener looking at two plants. The gardener may observe that one appears taller than the other. If the gardener uses a ruler and the same method to determine each plant's height, the observation becomes more specific: one plant is 24 cm tall.
 
-A gardener may notice that one plant looks taller than another. That is an observation. If the gardener uses the same method and a ruler to determine each plant's height, that is measurement.
+The difference is not that one observation is useful and the other is not. A gardener can notice that a leaf looks yellow, that soil feels damp or that a plant smells unusual without turning those observations into numbers. These are qualitative observations. A measurement is useful when a defined quantity can help answer the question being asked.
 
-For example:
+A measurement also depends on what attribute is chosen, how it is measured and which unit is used. A number without that information can be misleading. Using a method does not make a result perfect: measurements can still be affected by limitations or error.
 
-- **Observation:** “This plant is taller.”
-- **Measurement:** “This plant is 24 cm tall.”
+**Remember:** Measurement is one way to make an observation more specific and comparable—not a replacement for every kind of observation.
 
-The measurement describes a chosen attribute—height. Its result is meaningful because we know what was measured and the unit used. A number without that context can be misleading.
+**Boundary / bridge:** Measurements and other descriptions refer to things and their characteristics. The next page gives us a way to identify those things and the connections between them.
 
-Not every observation needs to be measured. The colour of a leaf, the sound of rain or the smell of soil can be noticed without being reduced to a number. Qualitative observations are not inferior; they serve different purposes.
-
-## Why it matters
-
-Observation helps us notice. Measurement gives us a defined way to describe selected attributes so results can be compared or checked. The method and unit matter, and measurement is not automatically perfect or free from error.
-
-**Remember:** Measurement is one way to make an observation more specific—not a replacement for every kind of observation.
-
-
-
+---
 
 
 ---
