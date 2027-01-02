@@ -5,36 +5,28 @@ page_status: published
 visual_status: author-approved
 image: ../assets/information-v03.png
 blueprint: ../topics/DNAI-005-information.md
+narration_status: author-approved
 ---
 
 # Information
 
 ![Information — approved visual note](../assets/information-v03.png)
 
-**Information is data interpreted in context to address a question or purpose.**
+A record contains representations of selected details. To make sense of them, we need to interpret what the values mean and consider the question we are trying to answer. **Information is data interpreted in context to address a question or purpose.**
 
-A record contains representations of selected details. To interpret it, we need to understand what its fields mean, when they were recorded and what question we are trying to answer. Information is not simply more data or a prettier presentation; it is meaning drawn from data in relation to a purpose.
+Imagine a transaction record that includes an amount of ₹25,000, a city of Delhi, a time of 10:35 AM and a status of Completed. If we ask, “What transaction was recorded as completed in Delhi?”, we can use those fields to say: “A transaction of ₹25,000 was recorded as completed in Delhi.”
 
-## From a record to an interpretation
+That answer is an interpretation of the record. It does not tell us why the transaction happened, whether it was unusual or what the customer intended. Those claims would need additional information and evidence.
 
-Imagine a transaction record containing an amount of ₹25,000, a city of Delhi, a time of 10:35 AM and a status of Completed.
+The same record may help answer different questions. Which fields matter depends on the purpose, and we must stay within what the record supports. If a field is unclear, its meaning or the circumstances in which it was recorded may need to be checked.
 
-If we ask, “What transaction was recorded as completed in Delhi?”, we can interpret the relevant fields as:
+Context helps us interpret a record; evidence supports or weakens a claim. An interpretation can be useful without being complete or certain.
 
-**A transaction of ₹25,000 was recorded as completed in Delhi.**
+**Remember:** Information is not simply more data; it is meaning drawn from data for a purpose.
 
-The interpretation uses only what the record supports. It does not tell us why the transaction occurred, whether it was unusual or what the customer intended.
+**Boundary / bridge:** The next page looks more closely at context itself: the surrounding circumstances that help us decide what a word, symbol or value means.
 
-## Context and evidence
-
-Context helps us interpret a record: what a field means, when it was recorded and which definitions or comparisons matter. Evidence supports or weakens a claim made from that interpretation.
-
-The same data may help answer different questions. An interpretation can also be incomplete or uncertain when relevant context or evidence is missing.
-
-**Remember:** Context helps us interpret a record; evidence supports or weakens a claim.
-
-
-
+---
 
 
 ---
