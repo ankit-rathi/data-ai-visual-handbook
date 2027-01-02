@@ -13,11 +13,10 @@ narration_status: author-approved
 
 This book follows a journey from understanding the world and the data we create about it to understanding the systems and decisions built around data and AI.
 
-We begin with the world itself: what exists, what happens and what people observe. From there, we explore how computers work with digital information, how data is collected and organised, and how people use it to learn and make decisions.
+We begin with what exists, what happens and what people observe. We then explore digital information, how data is collected and organised, and how people use it to learn and make decisions. Later Parts introduce mathematics and statistics, machine learning, generative AI and systems that can use tools to carry out tasks. The journey also considers responsible design and use, including trust, safety, privacy and human oversight.
 
-Later Parts introduce mathematics and statistics, machine learning, generative AI and systems that can use tools to carry out tasks. The journey also considers how these technologies should be designed and used responsibly, with attention to trust, safety, privacy and human oversight.
+You do not need technical experience to begin. **Part 1 builds the language and mental models that make the later topics easier to understand.** The map is an orientation: the Parts build on one another, but not every topic follows a single straight line.
 
-You do not need technical experience to begin. **Part 1 builds the language and mental models that help make the later topics understandable.** Each Part adds a new layer to the journey; the map is an orientation, not a promise that every topic can be reduced to a single straight line.
 
 ---
 
