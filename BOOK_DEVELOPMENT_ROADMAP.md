@@ -1,3 +1,20 @@
+## Latest Companion Narration Programme checkpoint — Pass 06 compression integrated (2 January 2027)
+
+**Pass 06 — Beginner Comprehension and Teaching-Depth Audit and authorised compression: COMPLETE — PASS.** The author accepted the proposed facing-page word limits and explicitly authorised controlled compression across all sixteen reader-facing Part 1 pages.
+
+Implementation record: `pilot/PART_1_COMPANION_NARRATION_COMPRESSION_06A.md` (commit `196ebd5678dedc5e545756db6575111aa2222afc`).
+
+- Adopted limits: concept pages 100–140 words preferred, 150 normal ceiling, 160 exceptional ceiling; series map, coverage map and Part 2 preview 80–120 preferred, 130 ceiling; Part 1 recap 140–180 preferred, 200 ceiling. No minimum. Count narration text, excluding title, frontmatter, artwork, navigation and alt text.
+- Compressed all twelve canonical concept narrations in `pages/001`–`pages/012` and all four sequence narrations in `book-pages/001`, `002`, `015` and `016`.
+- Removed duplicated takeaways, unnecessary transitions and repeated explanations. Preserved essential definitions, examples, conceptual boundaries and qualifications, including both accepted Pass 05 refinements.
+- Updated `COMPANION_NARRATION_STANDARD.md` to version 1.1 with the adopted two-page rationale and word budgets (commit `417ac5839e8bd0a792b8222b19c28a8cfdc32a42`).
+- Preserved page identities, image embeds/paths, selected artwork versions, navigation and all page/artwork/narration status fields. All sixteen pages remain `narration_status: author-approved`. No artwork or topic blueprint changed.
+- Actual PNG pixel inspection, image/text duplication checks, typesetting at final dimensions and learner testing remain outstanding; compression is not a claim of final spread or artwork-pairing approval.
+
+**Next:** Pass 07 — actual Artwork–Narration Pairing and Visual Teaching Audit. Inspect the twelve selected PNGs at full resolution and realistic display/print scale, compare each against its compressed narration, and test simple/medium/dense representative spreads. Preserve approved artwork unless a separately authorised visual revision is required.
+
+---
+
 ## Latest Companion Narration Programme checkpoint — Pass 06 complete; spread-length policy awaits author decision (2 January 2027)
 
 **Pass 06 — Beginner Comprehension and Teaching-Depth Audit: COMPLETE — PASS WITH AUTHOR DECISION REQUIRED.** Report: [Pass 06 — Beginner Comprehension and Teaching-Depth Audit](pilot/PART_1_COMPANION_NARRATION_BEGINNER_AUDIT_06.md) (commit `89371723316d1039d022b6fc9d213e2e68f40bab`).
