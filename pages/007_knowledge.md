@@ -14,13 +14,13 @@ narration_status: author-approved
 
 **Knowledge** is an organised understanding of something. It develops when we interpret information and connect it with evidence, experience and what we already understand.
 
-Imagine a gardener caring for a particular plant. A note says its soil is dry and its leaves are drooping. The gardener checks the soil, recalls how this plant responded before and considers the recent weather. Together, these clues suggest that it tends to need lightly moist soil, but not waterlogging.
+Imagine a gardener caring for a particular plant. A note says its soil is dry and its leaves are drooping. The gardener checks the soil, recalls how this plant responded before and considers the recent weather. Together, these clues suggest that it needs lightly moist soil, but not waterlogging.
 
 This is a practical understanding, not a rule for every plant. It depends on available evidence and experience; changed conditions or new evidence may require revision.
 
-Knowledge can be explicit, such as an explanation in a guide, or practical, such as know-how gained through experience. Experience can mislead, so confidence alone does not make an idea correct.
+Knowledge can be explicit, such as a guide's explanation, or practical, such as know-how gained through experience. Experience can mislead, so confidence alone does not make an idea correct.
 
-Testing and correction help understanding develop. Knowledge is more than possessing information: it includes understanding how it fits and when it applies.
+Testing and correction help understanding develop. Knowledge includes understanding how information fits and when it applies.
 
 
 ---
