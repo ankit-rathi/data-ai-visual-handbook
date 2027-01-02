@@ -5,6 +5,7 @@ page_status: published
 visual_status: author-approved
 image: ../assets/representation-formats-and-encoding-v02.png
 blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
+narration_status: author-approved
 ---
 
 # Representation, Formats and Encoding
@@ -13,33 +14,25 @@ blueprint: ../topics/DNAI-009-representation-formats-and-encoding.md
 
 ![Representation, Formats and Encoding — approved visual note](../assets/representation-formats-and-encoding-v02.png)
 
-The same information can often be expressed in more than one way. The content we mean, the representation we use, the format that organises it and the encoding rules that map it into a form are related—but they are not the same thing.
+The same content can often be expressed in more than one way. Imagine recording a garden check on 26 December 2026. The date could be written as **26 Dec 2026** or **2026-12-26**. Both can refer to the same calendar date, but they use different conventions. The second follows the year-month-day form used by ISO 8601 for calendar dates.
 
-## One date, different representations
+Three related ideas help us think about this:
 
-Suppose a gardener records a check on **26 December 2026**. The date can be written as **26 Dec 2026** or **2026-12-26**. Both can refer to the same calendar date, but they use different written conventions. The second follows the year-month-day form used by ISO 8601 for calendar dates.
+- **Representation** is the form used to express or depict something, such as words, numbers or symbols.
+- **Format** is the arrangement and conventions that govern how represented content is organised.
+- **Encoding** is a set of rules that maps information or symbols into a particular representation so they can be expressed and interpreted consistently.
 
-A representation is useful only when its conventions are understood. A string such as **03/04/2026** may mean 3 April or March 4, depending on the date convention. The characters alone do not resolve the ambiguity.
+The distinctions are useful, although technical fields sometimes use these terms in overlapping ways. Ask: How is it expressed? What conventions organise it? What mapping rules are used?
 
-## Three connected ideas
-
-- **Representation** is the form used to express or depict something: words, numbers, symbols, marks or other forms.
-- **Format** is the arrangement and conventions that govern how the represented content is organised.
-- **Encoding** is a set of rules that maps information or symbols into a particular representation so it can be expressed and interpreted consistently.
-
-These terms overlap in some technical contexts, and their precise use can vary. For this beginner-level distinction, ask: *How is it expressed?* (representation), *what conventions organise it?* (format), and *what mapping rules are used?* (encoding).
+A date such as **03/04/2026** can be ambiguous: depending on the convention, it may mean 3 April or March 4. The characters alone do not settle the question. People and systems need to share or identify the convention.
 
 A format or encoding does not make the represented content identical to the thing itself. Nor does a file extension alone prove that a file follows a particular format.
 
-## Why it matters
-
-People and systems exchange data using representations and conventions. If the sender and receiver assume different formats, the same content can be misread, rejected or interpreted incorrectly. Shared conventions make exchange more reliable.
-
-This page introduces the idea without teaching the mechanics of digital encoding. DNAI-013 explains how computers use bits and bytes; DNAI-010 examines how data is organised as structured, semi-structured or unstructured.
-
 **Remember:** The same content can be represented in different ways; shared conventions help us interpret it correctly.
 
+**Boundary / bridge:** This page introduces expression, not the internal workings of digital encoding. Part 2 explores bits and bytes; the next page in this Part looks at how data is organised.
 
+---
 
 
 ---
