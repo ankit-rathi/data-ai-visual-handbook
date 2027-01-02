@@ -4,7 +4,7 @@
 **Applies to:** Concept reader pages paired with approved visual notes  
 **Current rollout:** Part 1 — DNAI-001–DNAI-012  
 **Standard status:** Operational editorial standard; author approval remains required for publication copy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Established:** 2 January 2027
 
 ## 1. Purpose
