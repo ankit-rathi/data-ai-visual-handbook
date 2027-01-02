@@ -1,3 +1,21 @@
+# Latest continuation checkpoint — Companion Narration Pass 03 complete (2 January 2027)
+
+**Pass 03 — Representative Narration Prototypes: COMPLETE — AUTHOR REVIEW REQUIRED.** Two contrasting concepts were prototyped: DNAI-001 (foundational/simple) and DNAI-008 (denser distinctions). Report and full copy: `pilot/PART_1_COMPANION_NARRATION_PROTOTYPES_03.md`.
+
+- Compared current published page copy, canonical topic blueprints, historical Pass 06 narration drafts and `COMPANION_NARRATION_STANDARD.md`.
+- DNAI-001 prototype uses the garden/rain scene to explain reality, event and observation; preserves partial-observation and differing-perspective qualifications; does not teach measurement/data.
+- DNAI-008 prototype uses the plant-height example to distinguish type, value and unit; explains 24 cm = 0.24 m, non-measurement values, and numeric 24 vs text "24"; does not teach encoding, formats or schemas.
+- The two examples support flexible length: shorter for DNAI-001, longer for DNAI-008. No fixed word-count quota.
+- No change to Editorial Standard v1.0 is justified.
+- Visual limitation: repository connection provided image paths and asset metadata but not PNG pixels. Prototypes follow blueprint visual intent only; direct image inspection and artwork alignment remain required in Pass 07.
+- No existing reader pages, topic blueprints, historical drafts, artwork, approvals or publication statuses changed. Both prototypes are draft, not author-approved or integrated.
+
+**Next:** Pass 04 — Part 1 Companion Narration Development (DNAI-001–DNAI-012). First incorporate author feedback on the two prototypes. Then compare each current page with its canonical blueprint and historical Pass 06 draft; selectively refine, do not mechanically replace stronger existing copy. Present one proposed narration per concept for author review. Keep canonical reader pages untouched until explicit approval and later alignment/integration gates.
+
+Pass 01 report: `pilot/PART_1_COMPANION_NARRATION_SCOPE_AUDIT_01.md`. Pass 02 standard/report: `COMPANION_NARRATION_STANDARD.md` and `pilot/PART_1_COMPANION_NARRATION_STANDARD_02.md`. Progress: `BOOK_DEVELOPMENT_ROADMAP.md`.
+
+---
+
 # Latest continuation checkpoint — Companion Narration Pass 02 complete (2 January 2027)
 
 **Part 1 Companion Narration Improvement Programme — Pass 02 COMPLETE.** The reusable editorial standard is `COMPANION_NARRATION_STANDARD.md` (version 1.0). It is linked from the root README and referenced by PROJECT_BIBLE.md. Pass record: `pilot/PART_1_COMPANION_NARRATION_STANDARD_02.md`; Pass 01 scope audit: `pilot/PART_1_COMPANION_NARRATION_SCOPE_AUDIT_01.md`.
