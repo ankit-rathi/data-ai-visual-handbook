@@ -11,17 +11,14 @@ narration_status: author-approved
 
 ![Part 1 recap — revisiting the Part 1 coverage map](./part-1-coverage-map-v01.png)
 
-Look back at the journey through this Part. We began with a world that exists whether or not anyone observes it. Events happen in that world, and people notice selected aspects of them. Sometimes we measure an attribute using a defined method and unit. To describe a situation, we identify the things that matter, their characteristics and their relationships.
+Part 1 began with a world that exists whether or not anyone observes it. Events happen, people notice selected aspects, and measurements use methods and units to describe particular attributes. We learned to distinguish the things in a situation, their characteristics and their relationships.
 
-We then saw why selected details may be recorded as data. A record lets us revisit and share those details, but it is only a representation of what happened. The record is not the transaction or situation itself, and it does not reveal everything about the people or circumstances involved. When we interpret a record to answer a question, we create information. The interpretation must stay within what the record supports. Context helps us understand what a value or expression means, while knowledge develops as we connect information with evidence, experience and what we already understand.
+We then explored how selected details are recorded as data. A record represents part of a situation, not the whole event. Interpreting data in context to answer a question gives us information; connecting information with evidence, experience and prior understanding helps knowledge develop.
 
-We also learned to look carefully at how values are expressed and organised. Type, value and unit answer different questions. Representation, format and encoding describe related aspects of expression. Structured, semi-structured and unstructured data describe different ways of organising content.
+We also separated type, value and unit, and explored representation, format and encoding. We saw how data may be structured, semi-structured or unstructured, and how metadata describes a resource. Schemas set expectations for structure, semantics concerns meaning, and vocabularies provide shared terms.
 
-Finally, metadata describes a resource; schemas describe expected structure; semantics concerns meaning; and vocabularies provide shared terms.
+Keep asking: **What is represented? What has been selected? What does it mean in context? What does the evidence support?** A record can be incomplete, an interpretation uncertain, metadata mistaken and a well-structured record incorrect.
 
-Carry these cautions forward: a record is not the whole world; a plausible interpretation is not proof; metadata can be wrong; and a well-structured record can still contain incorrect or unclear information.
-
-The habit to keep is simple: **ask what is being represented, what has been selected, what it means in context, and what the available evidence really supports.**
 
 ---
 
