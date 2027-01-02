@@ -132,3 +132,13 @@ This was a textual beginner-comprehension and teaching-depth audit. The selected
 
 Until those decisions are made, `COMPANION_NARRATION_STANDARD.md` remains v1.0 and all sixteen canonical pages remain unchanged and `narration_status: author-approved`.
 
+
+
+## Author decision and controlled compression — 2 January 2027
+
+The author explicitly accepted the proposed word budgets and authorised controlled compression across all sixteen pages. The decision is implemented; the earlier “author decision required” conclusion above is superseded by this section.
+
+- Adopted the concept, sequence-page and recap ranges/ceilings documented in Section 3 of `COMPANION_NARRATION_STANDARD.md` version 1.1.
+- Compressed all twelve concept pages and four sequence pages. Full implementation record and final word-count matrix: `pilot/PART_1_COMPANION_NARRATION_COMPRESSION_06A.md`.
+- All sixteen narrations remain `narration_status: author-approved`; no image, blueprint, page identity, selected artwork version or publication state changed.
+- Pass 06 is closed as **PASS — controlled compression integrated**. Actual PNG pixel inspection, artwork–narration pairing and reader/print testing remain separate open gates.
