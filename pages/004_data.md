@@ -12,21 +12,15 @@ narration_status: author-approved
 
 ![Visual note](../assets/data-v02.png)
 
-Data are recorded representations of values, observations, events or states. Recording allows selected details to be kept, checked, shared and revisited after the original moment has passed.
+**Data are recorded representations of values, observations, events or states.** Recording lets selected details be kept, checked, shared and revisited after the original moment has passed.
 
-A record might preserve a value such as 32°C, an observation such as “Sky is cloudy”, an event such as “Purchase made”, or a state such as “Status = Completed”. These are different kinds of things, but each can be represented in a record.
+A record might contain a value such as 32°C, an observation such as “Sky is cloudy”, an event such as “Purchase made” or a state such as “Completed”.
 
-Imagine a transaction record containing an identifier, customer reference, amount, currency, city, time and status. The record preserves selected details about a transaction. It is not the transaction itself, and it does not reveal everything about the people or circumstances involved.
+Imagine a transaction record with an identifier, amount, currency, city, time and status. It preserves selected details about the transaction, but it is not the transaction itself and cannot reveal everything about the people or circumstances involved.
 
-Data do not have to be raw, meaningless or unstructured. A record may already be labelled, organised, checked or transformed. The important point is that it represents something. The choices made when recording determine which aspects are preserved and which are left out.
+Data need not be raw, meaningless or unstructured. A record may already be labelled, organised, checked or transformed. What matters here is that it represents something. The choices made when recording determine which aspects are preserved and which are left out.
 
-This is why a record should never be mistaken for the whole situation. It can be useful and carefully prepared while still being incomplete.
-
-**Remember:** Data are what we record about the world—not the world itself.
-
-**Boundary / bridge:** A record contains represented details. The next page asks what we can understand from those details when we interpret them for a particular question.
-
----
+A useful record can still be incomplete: it tells us about the world, not the whole world.
 
 
 ---
