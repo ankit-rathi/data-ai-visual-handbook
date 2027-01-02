@@ -5,34 +5,28 @@ page_status: published
 visual_status: author-approved
 image: ../assets/knowledge-v03.png
 blueprint: ../topics/DNAI-007-knowledge.md
+narration_status: author-approved
 ---
 
 # Knowledge
 
 ![Knowledge — approved visual note](../assets/knowledge-v03.png)
 
-Knowledge is an organised understanding of something, built by interpreting information and relating it to evidence, experience and what is already understood. It is more than simply possessing or collecting facts.
+Knowledge is an organised understanding of something. It develops when we interpret information and relate it to evidence, experience and what we already understand. It is more than simply collecting facts or possessing information.
 
-## From information to understanding
+Imagine a gardener learning how to care for a particular plant. A note says that the soil is dry and the leaves are drooping. The gardener checks the soil, recalls how this plant has responded before and considers the recent weather. By connecting these things, the gardener develops a practical understanding: this plant tends to need soil kept lightly moist, but not waterlogged.
 
-Imagine a gardener learning how to care for a plant:
+That understanding is useful, but it is not a universal rule for every plant. It is based on the evidence and experience available for this plant. If the conditions change or new evidence appears, the gardener may need to revise the explanation.
 
-1. A note says that the soil is dry and the leaves are drooping. This is information about the current situation.
-2. The gardener checks the soil, recalls how this plant has responded before and considers recent weather. These are relevant evidence and experience to connect with the information.
-3. The gardener develops a practical understanding: this plant tends to need soil kept lightly moist, but not waterlogged.
+Knowledge can be explicit, such as an explanation in a guide, or practical, such as know-how developed through experience. These forms can overlap. Experience can also be limited or misleading, so confidence alone does not prove that an idea is correct.
 
-The gardener has not discovered a universal rule for every plant. The understanding is specific to this plant and remains open to checking. New evidence or changed conditions may require revision.
-
-Knowledge can include explicit understanding, such as something explained in a guide, and practical know-how developed through experience. These forms can overlap. Experience can also be limited or misleading, so confidence alone is not proof.
-
-## Why it matters
-
-Information can tell us something; knowledge helps us understand how ideas and relationships fit together and when that understanding may apply. Learning, reflection, practice, testing and correction all help knowledge develop.
+Learning, reflection, practice, testing and correction all help understanding develop.
 
 **Remember:** Knowledge is not just having information; it is understanding how it fits and when it applies.
 
+**Boundary / bridge:** With this first progression complete, we now turn to the values that data can contain and the ways those values are expressed.
 
-
+---
 
 
 ---
