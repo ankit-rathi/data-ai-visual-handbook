@@ -1,14 +1,14 @@
 # Pass 04 — Part 1 Companion Narration Development
 
 **Date:** 2 January 2027  
-**Status:** Complete — full sixteen-page narration batch proposed for author review  
+**Status:** Complete — author-approved narration integrated into all sixteen canonical reader pages  
 **Scope:** 12 concept reader pages + 4 Part 1 sequence reader pages  
-**Canonical integration:** Not performed; explicit author approval required  
+**Canonical integration:** Completed after explicit author approval; integrated into the existing `pages/` and `book-pages/` Markdown files  
 **Branch:** `main`
 
 ## 1. Outcome
 
-This pass develops one complete proposed narration for each of the sixteen reader-facing pages in the Part 1 reading journey. It uses the operational editorial standard, the locked learning architecture, the twelve topic blueprints, the existing reader-page copy, the historical Pass 06 draft package and the author-approved Part 1 overview/recap source documents.
+This pass developed one complete narration for each of the sixteen reader-facing pages in the Part 1 reading journey. It uses the operational editorial standard, the locked learning architecture, the twelve topic blueprints, the existing reader-page copy, the historical Pass 06 draft package and the author-approved Part 1 overview/recap source documents.
 
 The two representative prototypes are retained as the starting copy:
 - **DNAI-001 — Reality, Events and Observations:** the author-approved garden/rain explanation.
@@ -382,27 +382,27 @@ The author-approved overview and recap remain unchanged. They are not additional
 - Examples are internally consistent: the plant height is 24 cm; 24 cm equals 0.24 m; the transaction interpretation does not infer intent or fraud; illustrative garden metadata is not presented as real-world evidence.
 - The four sequence pages have distinct orientation, coverage, synthesis and transition roles.
 - No new technical prerequisites, technology catalogues or implementation mechanics have been introduced.
-- No concept or Part-level copy has been integrated into canonical pages.
+- All sixteen approved narrations have now been integrated into their existing canonical reader pages. Each page records `narration_status: author-approved`.
 
 ### Limitations carried forward
 
 **Artwork pixels were not available for direct inspection through the repository interface.** The proposed text has been compared with the approved image paths, the existing reader-page wording, the topic blueprints and the documented visual teaching responsibilities. This is not a pixel-level artwork–narration alignment approval. Pass 07 must inspect the actual PNGs and confirm that each narration complements rather than duplicates, contradicts or silently repairs its selected artwork.
 
-The copy is therefore **proposed for author review**, not yet fully artwork-aligned, author-approved or integrated.
+The copy is now **author-approved and integrated**. Artwork–narration alignment is still not pixel-level approved; that is a separate visual validation gate for Pass 07.
 
-## 7. Author review request
+## 7. Author approval and canonical integration
 
-Please review the sixteen proposed narrations as one connected reading journey. The most important questions are:
+The author reviewed the complete Pass 04 report and explicitly authorised integration. The approved narration was inserted into all sixteen existing canonical reader pages: the twelve concept pages in `pages/` and the four sequence pages in `book-pages/`.
 
-1. Does each page explain its concept clearly without relying on technical background?
-2. Are the boundaries between neighbouring concepts clear, especially 005/006/007, 008/009/010 and 011/012?
-3. Do the four sequence pages feel distinct rather than repetitive?
-4. Is any explanation too long, too short, unnatural or missing an important qualification?
-5. Are the approved DNAI-001 and DNAI-008 prototype directions preserved?
+- The existing frontmatter, page titles, selected artwork embeds, table-of-contents links and previous/next navigation were preserved.
+- Each page now carries `narration_status: author-approved`.
+- Existing `page_status`, `visual_status`, `artwork_status`, artwork paths, selected image versions and topic blueprints were not changed.
+- The approved Part overview and recap source documents were not duplicated or modified.
+- No separate narration directory or duplicate reader pages were created.
 
-You may approve the complete batch or identify individual page IDs and passages for revision. No canonical reader page will be changed until the full set has explicit author approval and the later artwork-alignment/integration gates are satisfied.
+This approval applies to the narration text. It does not certify artwork–narration alignment, print readiness or the page's overall publication status.
 
 ## 8. Next pass
 
-**Pass 05 — Subject-Matter Expert Audit.** Audit the complete sixteen-page proposed batch against the twelve canonical topic blueprints, locked learning architecture and the author-approved Part 1 source documents. Check definitions, technical precision, example validity, conceptual boundaries, unsupported implications and the Part 1 → Part 2 hand-off. Record any required corrections as proposals; do not integrate copy or change approved blueprints.
+**Pass 05 — Subject-Matter Expert Audit.** Audit the complete sixteen-page integrated, author-approved narration against the twelve canonical topic blueprints, locked learning architecture and the author-approved Part 1 source documents. Check definitions, technical precision, example validity, conceptual boundaries, unsupported implications and the Part 1 → Part 2 hand-off. Record any required corrections as proposals. Do not silently alter approved copy or blueprints; present substantive corrections for author decision.
 
