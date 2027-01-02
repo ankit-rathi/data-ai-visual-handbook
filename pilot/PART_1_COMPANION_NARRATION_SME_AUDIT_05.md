@@ -3,18 +3,18 @@
 **Programme:** Part 1 Companion Narration Improvement Programme  
 **Date:** 2 January 2027  
 **Scope:** Sixteen integrated, author-approved Part 1 reader-facing narrations  
-**Result:** **PASS WITH TWO TARGETED REFINEMENTS — AUTHOR DECISION REQUIRED**
+**Result:** **PASS — BOTH TARGETED REFINEMENTS ACCEPTED AND INTEGRATED (2 January 2027)**
 
 ## 1. Executive judgement
 
 The sixteen narrations are technically sound at the intended beginner level and remain aligned with the locked Part 1 learning journey. No critical or major factual error was identified. The definitions, examples, qualifications and transitions generally preserve the distinctions established in the twelve canonical blueprints and the Part 1 architecture.
 
-Two refinements are worth presenting to the author:
+Two targeted refinements were identified, accepted by the author and integrated into the canonical reader pages:
 
 1. **DNAI-003 — Entities, Attributes and Relationships:** the narration names organisations and abstract concepts as possible entities, but omits events. The canonical blueprint explicitly includes events as things that can be treated as entities in suitable contexts. This is a small completeness gap, not a false statement.
 2. **DNAI-009 — Representation, Formats and Encoding:** the narration defines encoding but provides no concrete, non-binary illustration of what an encoding rule does. The blueprint explicitly suggests a tiny example such as the word “Maple” represented as character codes, while reserving binary and character-encoding mechanics for Part 2. The current explanation is conceptually acceptable, but this omission leaves the densest three-way distinction less tangible for a beginner.
 
-Neither refinement justifies reopening the architecture or rewriting the batch. The author-approved copy has not been changed. The two proposals are recorded for author decision.
+Neither refinement required reopening the architecture or rewriting the batch. The author explicitly accepted both proposals. Only the two authorised sentences were changed; all other approved copy and source material were preserved.
 
 ## 2. Audit basis and method
 
@@ -115,8 +115,22 @@ No technical correction is required in these four pages.
 
 ## 8. Exit decision and next pass
 
-**Pass 05 is complete: PASS WITH TWO TARGETED REFINEMENTS — AUTHOR DECISION REQUIRED.**
+**Pass 05 is complete: PASS — BOTH TARGETED REFINEMENTS ACCEPTED AND INTEGRATED.**
 
-The integrated narration batch is suitable to proceed through the editorial programme without wholesale rewrite. The author should decide whether to accept SME-05-01 and SME-05-02 before any copy change is made.
+The author accepted SME-05-01 and SME-05-02. The event example was added to DNAI-003, and the concise character-encoding example was added to DNAI-009. Both changes were integrated into the canonical pages on main; the narration approval statuses and all unrelated copy, artwork, selected versions, blueprints and publication states were preserved.
 
-**Recommended next:** Pass 06 — Beginner Comprehension and Teaching-Depth Audit. Review the same sixteen integrated pages as a novice-facing learning unit: terminology load, explanation depth, cognitive progression, visual/narration complementarity (textual only until PNGs are viewable), and retrieval/application opportunities. Carry the two SME proposals as unresolved author decisions; do not silently implement them.
+**Recommended next:** Pass 06 — Beginner Comprehension and Teaching-Depth Audit. Review the same sixteen integrated pages as a novice-facing learning unit: terminology load, explanation depth, cognitive progression, visual/narration complementarity (textual only until PNGs are viewable), and retrieval/application opportunities.
+
+
+## 9. Author decisions and canonical integration — 2 January 2027
+
+The author explicitly accepted both proposed refinements. They have now been applied to the canonical reader pages:
+
+- **SME-05-01 — DNAI-003:** the sentence now includes “an event” among the examples of non-physical entities.
+- **SME-05-02 — DNAI-009:** one concise sentence now explains that character encoding assigns agreed codes to characters, using “Maple” as an example. It does not introduce binary, bytes, ASCII/Unicode specifics or character-set mechanics.
+
+Both page updates were committed directly to main:
+- DNAI-003: 5f8453c50a82c5fd39d8f2e4f097a7880035e501.
+- DNAI-009: fd7d96df6ab3fe676c46771315efde187f859e06.
+
+The two edits are limited to the authorised wording. Both pages retain narration_status: author-approved; their artwork embeds, selected versions, page statuses, navigation and all other narration remain unchanged. The remaining fourteen narrations and all four sequence pages were not modified. The audit findings remain valid, with the two proposals now resolved and integrated.
