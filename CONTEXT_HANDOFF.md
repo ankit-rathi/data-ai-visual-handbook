@@ -1,3 +1,17 @@
+## Latest continuation checkpoint — Pass 05 refinements accepted and integrated (2 January 2027)
+
+The author explicitly accepted both Pass 05 SME refinements. Both authorised wording changes are now integrated into canonical pages on main:
+- DNAI-003: added “an event” to the examples of what may be treated as an entity. Commit `5f8453c50a82c5fd39d8f2e4f097a7880035e501`.
+- DNAI-009: added a concise character-encoding example using “Maple” and agreed character codes; no binary, byte or character-set mechanics. Commit `fd7d96df6ab3fe676c46771315efde187f859e06`.
+
+Both pages retain `narration_status: author-approved`. Only the accepted wording changed. Artwork embeds, selected versions, other narration, blueprints, page/publication states and navigation remain untouched. The Pass 05 report now records acceptance and integration (commit `0618fc688dbc11bc62390243e96810974fbe825d`). Roadmap checkpoint commit: `f99b4383cc68843f11e7f1b81fe01ecdd338f2b2`.
+
+**Pass 05 status: COMPLETE — PASS. No unresolved SME decisions remain.**
+
+**Next:** Pass 06 — Beginner Comprehension and Teaching-Depth Audit. Review all sixteen integrated Part 1 narrations as a novice-facing unit: terminology load, explanation depth, cognitive progression, visual/narration complementarity (textual until PNG pixels are directly inspectable), and retrieval/application opportunities. Preserve author-approved copy unless a specific proposed change is presented and authorised.
+
+---
+
 # Latest continuation checkpoint — Companion Narration Pass 05 complete (2 January 2027)
 
 **Pass 05 — Subject-Matter Expert Audit: COMPLETE — PASS WITH TWO TARGETED REFINEMENTS; AUTHOR DECISION REQUIRED.** Full report: `pilot/PART_1_COMPANION_NARRATION_SME_AUDIT_05.md`.
