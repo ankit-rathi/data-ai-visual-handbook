@@ -71,6 +71,8 @@ Do not cram every blueprint detail into the image. Do not remove a qualification
 
 A useful first test is whether a beginner can identify the page's central idea within a few seconds. This is a test of hierarchy and comprehension, not a demand for superficial simplification.
 
+The operational writing rules for companion reader-page explanations—including length guidance, narration responsibilities, artwork complementarity, editing checks and approval workflow—are maintained in the [Companion Narration Editorial Standard](COMPANION_NARRATION_STANDARD.md). That standard operationalises this Bible; it does not override the canonical learning architecture or topic blueprints.
+
 ## Look and feel
 - Original hand-drawn educator's notebook.
 - Warm paper, pencil and fineliner strokes, hand lettering and restrained colour.
