@@ -12,21 +12,15 @@ narration_status: author-approved
 
 ![Knowledge — approved visual note](../assets/knowledge-v03.png)
 
-Knowledge is an organised understanding of something. It develops when we interpret information and relate it to evidence, experience and what we already understand. It is more than simply collecting facts or possessing information.
+**Knowledge** is an organised understanding of something. It develops when we interpret information and relate it to evidence, experience and what we already understand.
 
-Imagine a gardener learning how to care for a particular plant. A note says that the soil is dry and the leaves are drooping. The gardener checks the soil, recalls how this plant has responded before and considers the recent weather. By connecting these things, the gardener develops a practical understanding: this plant tends to need soil kept lightly moist, but not waterlogged.
+Imagine a gardener caring for a particular plant. A note says its soil is dry and its leaves are drooping. The gardener checks the soil, recalls how this plant has responded before and considers the recent weather. Together, these clues suggest that the plant tends to need lightly moist soil, but not waterlogging.
 
-That understanding is useful, but it is not a universal rule for every plant. It is based on the evidence and experience available for this plant. If the conditions change or new evidence appears, the gardener may need to revise the explanation.
+This is a practical understanding, not a rule for every plant. It depends on the available evidence and experience; changed conditions or new evidence may require the gardener to revise it.
 
-Knowledge can be explicit, such as an explanation in a guide, or practical, such as know-how developed through experience. These forms can overlap. Experience can also be limited or misleading, so confidence alone does not prove that an idea is correct.
+Knowledge can be explicit, such as an explanation in a guide, or practical, such as know-how developed through experience. Experience can be limited or misleading, so confidence alone does not make an idea correct.
 
-Learning, reflection, practice, testing and correction all help understanding develop.
-
-**Remember:** Knowledge is not just having information; it is understanding how it fits and when it applies.
-
-**Boundary / bridge:** With this first progression complete, we now turn to the values that data can contain and the ways those values are expressed.
-
----
+Learning, testing and correction help understanding develop. Knowledge is more than possessing information: it includes understanding how it fits and when it applies.
 
 
 ---
