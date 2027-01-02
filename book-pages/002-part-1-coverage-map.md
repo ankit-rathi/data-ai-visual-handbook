@@ -11,7 +11,7 @@ narration_status: author-approved
 
 ![Part 1 coverage map](./part-1-coverage-map-v01.png)
 
-Before working with data, we need to understand what it represents. Data does not begin as rows in a table or numbers on a screen. It begins in a world where things exist, events happen and people notice particular aspects of what is happening.
+Before working with data, we need to understand what it represents. Data does not begin as rows in a table or numbers on a screen. It begins in a world where things exist, events happen and people notice particular aspects.
 
 Part 1 builds this understanding in four movements. We explore the world, observation and description; then how selected details become data, information and knowledge. Next, we examine the kinds of values data can contain and how they are expressed. Finally, we consider how data is organised, described and given shared meaning.
 
