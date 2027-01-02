@@ -12,17 +12,13 @@ narration_status: author-approved
 
 ![Visual note](../assets/reality-events-and-observations-v04.png)
 
-Imagine two people standing in the same garden while it rains. One notices raindrops on a leaf. The other hears the rain hitting the roof. They are experiencing the same situation, but each is paying attention to a different part of it.
+Two people stand in the same garden while it rains. One notices drops on a leaf; the other hears rain on the roof. They experience the same situation but notice different parts of it.
 
-This helps us separate three connected ideas. **Reality** is the world as it exists, whether or not anyone notices it. An **event** is something that happens or changes in that world. An **observation** is an aspect of a thing, condition or event that someone notices.
+**Reality** is the world as it exists, whether anyone notices it or not. An **event** is something that happens or changes. An **observation** is an aspect of a thing, condition or event that someone notices.
 
-An observation gives us a view of reality, not the whole of it. What we notice depends partly on where we are, what we pay attention to and what we are able to sense. We may also overlook something or misunderstand what we notice. Two people can therefore make different observations of the same situation without the underlying world being different.
+An observation gives us a view of reality, not the whole of it. What we notice depends on where we are, what we pay attention to and what we can sense. We may also overlook or misunderstand something. Different observations therefore do not necessarily mean that people are experiencing different underlying realities.
 
-Why begin here? Because any description of the world is selective. Before asking what someone has noticed, we should remember that the situation itself is larger than any one person's view of it.
-
-**Remember:** Reality is what exists; events happen within it; observations are the parts someone notices.
-
-**Optional transition:** Next, we look at how noticing something differs from measuring it.
+This distinction matters because every description is selective. Before treating an observation as a complete account, ask what may have gone unnoticed.
 
 
 ---
