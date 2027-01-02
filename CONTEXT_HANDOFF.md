@@ -1,3 +1,20 @@
+## Latest Companion Narration Programme checkpoint — Pass 07 pairing audit (3 January 2027)
+
+**Pass 07 — Artwork–Narration Pairing and Visual Teaching Audit: TEXTUAL AUDIT COMPLETE; VISUAL ACCEPTANCE NOT REVIEWABLE.** The twelve selected image paths, reader-page embeds, approved topic blueprints, compressed narration, Project Bible, Visual Reference Standard v1.2 and Visual Acceptance Rubric were reviewed. The twelve PNG binaries could not be rendered for pixel-level inspection in the current review environment. The rubric requires actual visual access to the candidate and locked DNAI-002 master and explicitly requires NOT REVIEWABLE when either cannot be inspected. No image scores or pixel-level claims have been invented.
+
+Audit record: `pilot/PART_1_ARTWORK_NARRATION_PAIRING_AUDIT_07.md` (commit `af76275c4b30449725bd4ed73e71799aedc7cbb0`).
+
+- Selected asset versions and paths were cross-checked against `assets/README.md` and all twelve canonical reader pages.
+- All twelve topic blueprints and current narrations were compared at the intended-teaching-contract level. The report records the visual teaching job, narration contribution and exact pixel checks required for each pair.
+- Key sequence checks documented: DNAI-004→005 shared transaction, DNAI-005→006 interpretation/context, DNAI-006→007 information/knowledge, DNAI-008→009 type/value/unit versus representation/format/encoding, DNAI-009→010 representation versus organisation, DNAI-010→011 organisation versus metadata, and DNAI-011→012 metadata versus shared structure/meaning.
+- DNAI-001, DNAI-004 and DNAI-008 remain the recommended simple/medium/dense representative spread tests, but no spread legibility or visual pairing result is claimed.
+- No canonical page, narration, blueprint, selected artwork version, image binary, approval state or publication state was changed.
+- All Pass 06 author approvals remain intact.
+
+**Blocking next action:** make the twelve selected PNGs available as actual image attachments in the conversation (DNAI-002 v02 is both selected artwork and the locked style master). Then perform full-resolution, normal-size, thumbnail and paired-spread inspection. Until then, Pass 07 is not a visual PASS or FAIL; it is NOT REVIEWABLE for image-level acceptance.
+
+---
+
 ## Latest Companion Narration Programme checkpoint — Pass 06 compression integrated (2 January 2027)
 
 **Pass 06 — Beginner Comprehension and Teaching-Depth Audit and authorised compression: COMPLETE — PASS.** The author accepted the proposed facing-page word limits and explicitly authorised controlled compression across all sixteen reader-facing Part 1 pages.
