@@ -16,13 +16,13 @@ narration_status: author-approved
 
 Data about the same subject can be organised in different ways. Imagine recording details about a Maple plant.
 
-A **structured** record might place Plant, Height, Unit and Condition in consistent table fields. A **semi-structured** record might use labels or keys to identify values without following one rigid table. An **unstructured** record might describe the plant in a free-form note or show it in a photograph.
+A **structured** record might place Plant, Height, Unit and Condition in consistent table fields. A **semi-structured** record might use labels or keys without following one rigid table. An **unstructured** record might describe the plant in a free-form note or show it in a photograph.
 
-The difference is how explicitly the organisation is defined. Structured data has predictable fields; semi-structured data contains clues such as labels or tags; unstructured data does not follow a predefined model of fields and records in the same way.
+The difference is how explicitly the organisation is defined. Structured data has predictable fields; semi-structured data has clues such as labels or tags; unstructured data does not follow a predefined model of fields and records in the same way.
 
-Unstructured does not mean meaningless or impossible to analyse. A photograph or paragraph can be understood by people or processed by software. These categories are broad, and a resource can combine their characteristics.
+Unstructured does not mean meaningless or impossible to analyse. A photograph or paragraph can be understood by people or processed by software. These broad categories can overlap.
 
-Structure can make details easier to find, combine or analyse, but it does not guarantee quality: an orderly table can still contain incorrect values.
+Structure can make details easier to find or analyse, but it does not guarantee quality: an orderly table can still contain incorrect values.
 
 
 ---
