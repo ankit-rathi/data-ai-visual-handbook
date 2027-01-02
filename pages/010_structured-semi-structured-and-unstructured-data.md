@@ -22,7 +22,7 @@ The difference is how explicitly the organisation is defined. Structured data ha
 
 Unstructured does not mean meaningless or impossible to analyse. A photograph or paragraph can be understood by people or processed by software. These broad categories can overlap.
 
-Structure can make details easier to find or analyse, but it does not guarantee quality: an orderly table can still contain incorrect values.
+Structure can make details easier to find or analyse, but it does not guarantee quality: an orderly table can contain incorrect values.
 
 
 ---
