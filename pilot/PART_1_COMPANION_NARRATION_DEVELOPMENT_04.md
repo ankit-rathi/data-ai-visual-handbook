@@ -42,21 +42,21 @@ The text below is the complete proposed companion explanation for each existing 
 
 ## DNAI-001 — Reality, Events and Observations
 
-**Reader job:** Establish that the world exists beyond any one person's account; distinguish what exists, what happens and what someone notices.
+**Reader job:** Help the reader distinguish the world that exists, what happens in it and what an observer notices—without implying that observation creates reality or is complete.
 
-Imagine standing in a garden while it is raining. The garden is there whether anyone is watching or not. Rain is falling, leaves are moving and water is collecting on the path. These things belong to what is happening in the world.
+Imagine two people standing in the same garden while it rains. One notices raindrops on a leaf. The other hears the rain hitting the roof. They are experiencing the same situation, but each is paying attention to a different part of it.
 
-Now imagine two people in the same garden. One notices raindrops on a leaf. The other hears rain hitting the roof. They are in the same situation, but they notice different things.
+This helps us separate three connected ideas. **Reality** is the world as it exists, whether or not anyone notices it. An **event** is something that happens or changes in that world. An **observation** is an aspect of a thing, condition or event that someone notices.
 
-This is the difference between **reality**, an **event** and an **observation**. Reality is the world as it exists. An event is something that happens or changes in that world. An observation is an aspect of the world or an event that someone notices.
+An observation gives us a view of reality, not the whole of it. What we notice depends partly on where we are, what we pay attention to and what we are able to sense. We may also overlook something or misunderstand what we notice. Two people can therefore make different observations of the same situation without the underlying world being different.
 
-An observation gives us a view of reality, not the whole of it. Our position, attention and senses affect what we notice. We can also overlook something or misunderstand what we see. Different observations do not necessarily mean that the underlying world is different.
+Why begin here? Because any description of the world is selective. Before asking what someone has noticed, we should remember that the situation itself is larger than any one person's view of it.
 
-This distinction matters because every description begins with selection. Before we measure or record anything, we should remember that what we notice is only part of a much larger situation.
+**Remember:** Reality is what exists; events happen within it; observations are the parts someone notices.
 
-**Remember:** The world is bigger than what any one of us observes.
+**Optional transition:** Next, we look at how noticing something differs from measuring it.
 
-**Boundary / bridge:** The next page explores how noticing differs from measuring. Not every observation needs to become a number.
+**Editorial note:** This is the author-approved Pass 03 prototype copy, retained as the starting narration for this page.
 
 ---
 
@@ -180,25 +180,27 @@ Learning, reflection, practice, testing and correction all help understanding de
 
 ## DNAI-008 — Data Types, Values and Units
 
-**Reader job:** Secure the distinction between type, value and unit, then extend beyond physical measurements.
+**Reader job:** Make type, value and unit distinct through one measured example, then show why not all values are measurements.
 
-Consider the statement: **A plant is 24 centimetres tall.** It looks like one piece of information, but three different questions are being answered.
+Consider a plant that is **24 centimetres tall**. The measurement contains three parts that answer different questions.
 
-- **Type:** What kind of value are we dealing with? Here, it is a number.
-- **Value:** Which particular value? Here, it is 24.
-- **Unit:** In what unit is the measured length expressed? Here, it is centimetres.
+- **Type — Number:** What kind of value is it?
+- **Value — 24:** Which particular value was recorded?
+- **Unit — centimetres (cm):** In what unit is the measured length expressed?
 
-The unit matters because a number on its own may not tell us what has been measured. Twenty-four centimetres and twenty-four metres are very different lengths. But 24 centimetres and 0.24 metres describe the same length in different units.
+The type tells us what kind of value we are dealing with. The value is the particular content. The unit gives a shared reference for expressing a measured quantity. A unit is important because a number alone may not tell us what has been measured.
 
-A unit is an agreed reference quantity used to express and compare measurements of the same kind. It gives people a shared scale for describing length, mass, time or another measurable quantity.
+For example, **24 cm** and **0.24 m** express the same length in different units. But **24 cm** and **24 m** do not describe the same length. Changing the unit changes how the quantity is expressed, not the length itself.
 
-Not every value is a physical measurement. “Maple” is text. A calendar date identifies a day. “True” and “False” can express yes-or-no-style values. A number may also be a count or an identifier rather than a measured quantity with a physical unit.
+Not every value is a physical measurement. “Maple” is text, and “true” is a Boolean value. A date identifies a calendar day. A number may also be a count, score or identifier rather than a measured quantity. These values do not need units such as centimetres or kilograms.
 
-Even values that look alike may be different kinds of thing. Numeric **24** and the text **“24”** look similar on a page, but one is a number and the other is text. Different technologies may classify values in different ways, so these examples are useful broad categories, not a universal type system.
+Values can look alike but still be different kinds of thing. Numeric **24** and text **“24”** may appear identical on a page, but one is a number and the other is text. Different technologies may classify values in different ways, so these examples are common categories, not a universal type system.
 
 **Remember:** Type tells us what kind; value tells us which one; unit tells us how a measured quantity is expressed.
 
-**Boundary / bridge:** Knowing the kind of value is not the same as knowing how it is written or represented. That is the next distinction.
+**Optional transition:** Next, we look at how values and other content are represented and expressed.
+
+**Editorial note:** This is the author-approved Pass 03 prototype copy, retained as the starting narration for this page.
 
 ---
 
