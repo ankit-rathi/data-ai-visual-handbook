@@ -5,37 +5,28 @@ page_status: published
 visual_status: author-approved
 image: ../assets/data-v02.png
 blueprint: ../topics/DNAI-004-data.md
+narration_status: author-approved
 ---
 
 # Data
 
 ![Visual note](../assets/data-v02.png)
 
-**Data are recorded representations of values, observations, events or states.**
+Data are recorded representations of values, observations, events or states. Recording allows selected details to be kept, checked, shared and revisited after the original moment has passed.
 
-The world is constantly changing, and memory or immediate perception alone is not enough to preserve what we may need later. Data allow selected aspects of the world to be recorded, checked, shared and revisited.
+A record might preserve a value such as 32°C, an observation such as “Sky is cloudy”, an event such as “Purchase made”, or a state such as “Status = Completed”. These are different kinds of things, but each can be represented in a record.
 
-## What data can represent
+Imagine a transaction record containing an identifier, customer reference, amount, currency, city, time and status. The record preserves selected details about a transaction. It is not the transaction itself, and it does not reveal everything about the people or circumstances involved.
 
-Data can represent many kinds of things:
+Data do not have to be raw, meaningless or unstructured. A record may already be labelled, organised, checked or transformed. The important point is that it represents something. The choices made when recording determine which aspects are preserved and which are left out.
 
-- A value: **32°C**
-- An observation: **Sky is cloudy**
-- An event: **Purchase made**
-- A state: **Status = Completed**
-
-A transaction record, for example, may contain an identifier, customer reference, amount, currency, city, time and status. It represents selected details of a transaction; it is not the transaction itself and does not reveal everything about the people or circumstances involved.
-
-Data do not have to be raw, meaningless or unstructured. They may already be labelled, organised, validated or transformed. What matters here is that they are recorded representations of something.
-
-## Why it matters
-
-Recording makes it possible to revisit information after the original event or observation has passed. But a record is always selective: it preserves some aspects and leaves others out. It should not be mistaken for the whole reality it represents.
+This is why a record should never be mistaken for the whole situation. It can be useful and carefully prepared while still being incomplete.
 
 **Remember:** Data are what we record about the world—not the world itself.
 
+**Boundary / bridge:** A record contains represented details. The next page asks what we can understand from those details when we interpret them for a particular question.
 
-
+---
 
 
 ---
