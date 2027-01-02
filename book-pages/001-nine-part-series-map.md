@@ -4,17 +4,20 @@ page_type: part-1-reader-page
 page_status: editorial-draft
 artwork_status: author-approved
 image: ./nine-part-series-map-v01.png
+narration_status: author-approved
 ---
 
 # The Nine-Part Journey
 
 ![Nine-Part series map](./nine-part-series-map-v01.png)
 
-This book is a journey from understanding data to understanding the systems and decisions built around it. We begin with the world itself: what exists, what happens and what people observe. From there, we learn how computers work with digital information, how data is stored and organised, and how people use it to learn and make decisions.
+This book follows a journey from understanding the world and the data we create about it to understanding the systems and decisions built around data and AI.
 
-Later Parts explore machine learning, generative AI and systems that can use tools and carry out tasks. The journey also asks how these technologies can be used responsibly—with attention to trust, safety, privacy and human oversight.
+We begin with the world itself: what exists, what happens and what people observe. From there, we explore how computers work with digital information, how data is collected and organised, and how people use it to learn and make decisions.
 
-You are here at the beginning. **Part 1 builds the language and mental models needed for the Parts that follow.** You do not need technical experience to start.
+Later Parts introduce mathematics and statistics, machine learning, generative AI and systems that can use tools to carry out tasks. The journey also considers how these technologies should be designed and used responsibly, with attention to trust, safety, privacy and human oversight.
+
+You do not need technical experience to begin. **Part 1 builds the language and mental models that help make the later topics understandable.** Each Part adds a new layer to the journey; the map is an orientation, not a promise that every topic can be reduced to a single straight line.
 
 ---
 
