@@ -1,3 +1,21 @@
+# Latest continuation checkpoint — Companion Narration Pass 05 complete (2 January 2027)
+
+**Pass 05 — Subject-Matter Expert Audit: COMPLETE — PASS WITH TWO TARGETED REFINEMENTS; AUTHOR DECISION REQUIRED.** Full report: `pilot/PART_1_COMPANION_NARRATION_SME_AUDIT_05.md`.
+
+- Audited all sixteen integrated, author-approved Part 1 narrations (twelve concepts and four sequence pages) against all twelve topic blueprints, `KNOWLEDGE_ARCHITECTURE.md`, `COMPANION_NARRATION_STANDARD.md`, the approved Part 1 overview/recap sources and sequence-page purposes.
+- No critical or major factual error, concept-boundary collapse, sequence defect or Part 2 hand-off issue was identified.
+- Two targeted proposals remain for author decision:
+  - **SME-05-01 — DNAI-003:** add “an event” to the examples of what may be treated as an entity in an appropriate description. The blueprint explicitly includes events; the current narration lists organisations and abstract concepts but omits events.
+  - **SME-05-02 — DNAI-009:** add one concise, non-binary example of character encoding (for example, agreed character codes representing “Maple”). The current definition is acceptable, but the concept lacks a concrete example; do not introduce binary, bytes or character-set mechanics, which belong in Part 2.
+- No canonical narration, topic blueprint, architecture, artwork, selected image version, approval or publication state was changed. All sixteen narration statuses remain author-approved.
+- The audit was textual. PNG pixels were not available for direct inspection, so artwork–narration alignment, lettering and legibility remain unverified. No fresh external-source verification was claimed.
+- **Report commit:** `e317850fdc8085e2b4dc6bd8880154ff78cff2cc`.
+- **Roadmap commit:** `924a5196a812768974728a31b9219461c2deb6fa`.
+
+**Next:** Pass 06 — Beginner Comprehension and Teaching-Depth Audit. Assess novice terminology load, explanation depth, cognitive progression, narration complementarity and retrieval/application opportunities. Carry SME-05-01 and SME-05-02 as unresolved author decisions; do not silently apply them.
+
+---
+
 ## Latest companion narration checkpoint — Prototype direction approved; scope expanded (2 January 2027)
 
 The author reviewed Pass 03 and said **“Narration looks good to me.”** Treat DNAI-001 and DNAI-008 prototype direction and proposed copy as accepted starting text for Pass 04. Do not integrate them into reader pages until the complete set has been reviewed and the integration gate is reached.
