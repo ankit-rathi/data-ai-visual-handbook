@@ -1,3 +1,23 @@
+# Latest continuation checkpoint — Companion Narration Pass 02 complete (2 January 2027)
+
+**Part 1 Companion Narration Improvement Programme — Pass 02 COMPLETE.** The reusable editorial standard is `COMPANION_NARRATION_STANDARD.md` (version 1.0). It is linked from the root README and referenced by PROJECT_BIBLE.md. Pass record: `pilot/PART_1_COMPANION_NARRATION_STANDARD_02.md`; Pass 01 scope audit: `pilot/PART_1_COMPANION_NARRATION_SCOPE_AUDIT_01.md`.
+
+- Governing principle: the artwork makes the concept visible; the narration makes it understandable.
+- Audience: intelligent beginner with no assumed technical/professional background; plain, adult-friendly, precise English.
+- Length: approximately 120–200 words is a planning range only, not a quota; 80–250 may be appropriate where warranted. Accuracy and completeness outrank length.
+- Six adaptable teaching responsibilities: orient, explain, make concrete, establish significance, qualify and connect. They are not mandatory headings.
+- The standard distinguishes visual-first, narration-first and intentionally shared content; narration must deepen the visual, not mechanically describe every visible label or arrow.
+- Canonical authority remains the learning architecture for sequence/boundaries and topic blueprints for concept meaning/scope. Meaning-changing edits require author review.
+- Existing reader-page Markdown remains canonical. No parallel narration folder/files; no reader page, narration, artwork or publication state changed in Pass 02.
+- The historical Part 1 Pass 06 narration package remains draft evidence; it does not automatically replace current published reader-page copy. Final pages must have one canonical explanation per concept, not two full narrations.
+- The standard does not decide print layout, trim or the two-page spread experiment.
+
+**Next:** Pass 03 — Representative Narration Prototypes. Choose two contrasting concepts from DNAI-001–012. Compare current published copy, historical Pass 06 draft and topic blueprint; inspect selected PNGs if directly viewable; develop and evaluate prototypes against the standard. Do not integrate or mark them author-approved without explicit author acceptance.
+
+Pass 01 report: `pilot/PART_1_COMPANION_NARRATION_SCOPE_AUDIT_01.md`. Pass 02 report: `pilot/PART_1_COMPANION_NARRATION_STANDARD_02.md`. Current progress and sequence: `BOOK_DEVELOPMENT_ROADMAP.md`.
+
+---
+
 # Latest continuation checkpoint — Role Audit 04 complete (31 December 2026)
 
 **Role Audit 04 — Visual Storytelling Director: COMPLETE AS A REPOSITORY-LEVEL AUDIT; IMAGE-LEVEL REVIEW NOT REVIEWABLE.** Full report: `pilot/PART_1_ROLE_AUDIT_04_VISUAL_STORYTELLING_DIRECTOR.md`.
