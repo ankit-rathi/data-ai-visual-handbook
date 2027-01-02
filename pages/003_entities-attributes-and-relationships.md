@@ -18,7 +18,7 @@ An **entity** is a distinct thing or concept we want to recognise or describe. A
 
 Consider a small library. A reader, a book and the library are entities. A reader has a name; a book has a title; a library has a location. A reader borrows a book, and a book belongs to a library. The attributes describe individual entities; the relationships connect them.
 
-These roles depend on the question and the level of detail. An entity does not have to be a physical object: an organisation or an abstract concept can also be treated as an entity when it matters to the description. An attribute does not necessarily identify an entity uniquely, and relationships are not always permanent or one-to-one.
+These roles depend on the question and the level of detail. An entity does not have to be a physical object: an organisation, an event or an abstract concept can also be treated as an entity when it matters to the description. An attribute does not necessarily identify an entity uniquely, and relationships are not always permanent or one-to-one.
 
 This way of thinking helps us describe a situation without mixing up the things involved, the properties we notice and the connections between them. It will later support more formal ways of organising data, but we do not need to design a database to understand the distinction.
 
