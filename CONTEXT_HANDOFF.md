@@ -819,3 +819,18 @@ Cross-account workflow is intentionally simple: attach the actual DNAI-002 maste
 - Actual PNG pixels were not available through the repository interface; Pass 07 still needs direct visual inspection before artwork–narration alignment can be approved.
 
 **Next:** Pass 05 — Subject-Matter Expert Audit of the complete sixteen-page proposed narration batch. Check technical precision, definitions, examples, conceptual boundaries, unsupported implications and the Part 1 → Part 2 hand-off. Record required corrections without integrating copy or changing approved blueprints.
+
+
+## Latest Companion Narration Programme checkpoint — author approval and integration complete (2 January 2027)
+
+The author reviewed the complete Pass 04 report, confirmed it looked good and explicitly authorised integration. The approved narration is now integrated into all sixteen canonical Part 1 reader pages:
+- Twelve concept pages: `pages/001` through `pages/012`.
+- Four sequence pages: `book-pages/001`, `002`, `015` and `016`.
+
+Each of the sixteen pages now carries `narration_status: author-approved`. The existing page titles, frontmatter identities, selected artwork embeds and paths, table-of-contents links and navigation footers were preserved. Existing `page_status`, `visual_status`, `artwork_status`, topic blueprints, artwork and selected versions were not changed. The approved `parts/part-01-overview.md` and `parts/part-01-recap.md` remain source documents and were not duplicated or modified. No narration directory was created.
+
+**Pass 04 report:** `pilot/PART_1_COMPANION_NARRATION_DEVELOPMENT_04.md` now records the author approval and completed integration.
+
+**Important remaining gate:** narration approval does not equal artwork–narration alignment approval. Actual PNG pixel inspection was not available through the repository interface; Pass 07 still requires direct visual inspection. The existing sequence-page publication states remain editorial-draft.
+
+**Next:** Pass 05 — Subject-Matter Expert Audit of the sixteen integrated narrations against the canonical topic blueprints, learning architecture and approved Part 1 source documents. Record proposed corrections for author decision; do not silently alter approved narration or blueprints.
