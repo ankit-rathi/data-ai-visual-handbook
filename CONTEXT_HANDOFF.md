@@ -1,3 +1,21 @@
+## Latest companion narration checkpoint — Prototype direction approved; scope expanded (2 January 2027)
+
+The author reviewed Pass 03 and said **“Narration looks good to me.”** Treat DNAI-001 and DNAI-008 prototype direction and proposed copy as accepted starting text for Pass 04. Do not integrate them into reader pages until the complete set has been reviewed and the integration gate is reached.
+
+**Pass 04 scope is now 16 reader-facing Markdown pages:**
+- 12 concept pages: `pages/001_reality-events-and-observations.md` through `pages/012_schemas-semantics-and-vocabularies.md`.
+- 4 related Part 1 sequence pages: `book-pages/001-nine-part-series-map.md`, `book-pages/002-part-1-coverage-map.md`, `book-pages/015-part-1-recap.md`, and `book-pages/016-part-2-preview.md`.
+
+Also use the author-approved `parts/part-01-overview.md` and `parts/part-01-recap.md` as editorial source inputs. They are not additional reader pages to duplicate. Compare the approved overview/recap source with the designed reader-facing coverage-map/recap copy; preserve distinct page purposes and resolve overlaps. Do not create a new narration directory or duplicate Markdown pages. Final copy belongs in each existing canonical reader page only after approval.
+
+The 120–200-word range is a non-binding planning range for concept narrations, not a requirement for maps, recaps, overviews or transitions. Keep the four sequence pages purpose-led and proportionate. The approved DNAI-001 and DNAI-008 prototypes are the starting drafts, not permission to skip full-set review.
+
+Pass 03 report and author decision: `pilot/PART_1_COMPANION_NARRATION_PROTOTYPES_03.md`. Governing writing rules: `COMPANION_NARRATION_STANDARD.md`. Current programme and next steps: `BOOK_DEVELOPMENT_ROADMAP.md`.
+
+No canonical reader page or artwork has been modified in response to this feedback. Pass 07 still requires actual artwork pixel inspection; repository paths/metadata alone are insufficient to certify visual alignment.
+
+---
+
 # Latest continuation checkpoint — Companion Narration Pass 03 complete (2 January 2027)
 
 **Pass 03 — Representative Narration Prototypes: COMPLETE — AUTHOR REVIEW REQUIRED.** Two contrasting concepts were prototyped: DNAI-001 (foundational/simple) and DNAI-008 (denser distinctions). Report and full copy: `pilot/PART_1_COMPANION_NARRATION_PROTOTYPES_03.md`.
