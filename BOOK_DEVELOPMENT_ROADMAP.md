@@ -1,3 +1,19 @@
+## Latest Companion Narration Programme checkpoint — Pass 06 complete; spread-length policy awaits author decision (2 January 2027)
+
+**Pass 06 — Beginner Comprehension and Teaching-Depth Audit: COMPLETE — PASS WITH AUTHOR DECISION REQUIRED.** Report: [Pass 06 — Beginner Comprehension and Teaching-Depth Audit](pilot/PART_1_COMPANION_NARRATION_BEGINNER_AUDIT_06.md) (commit `89371723316d1039d022b6fc9d213e2e68f40bab`).
+
+- Audited all twelve integrated concept narrations and four Part 1 sequence narrations against the twelve blueprints, learning architecture, narration standard, Pass 04/05 records and approved Part 1 source documents.
+- Overall teaching is sound for an intelligent beginner. No critical comprehension blocker or hidden prerequisite defect was identified.
+- The current copy is often too long and repetitive for the proposed facing-page format (artwork right, narration left). Several pages use a full explanation, a repeated “Remember” line and a transition; the Part 1 recap is disproportionately long.
+- Proposed budgets for author decision: concept narration 100–140 words preferred, 150 normal ceiling, 160 exceptional ceiling; orientation/coverage/preview 80–120 preferred, 130 ceiling; Part recap 140–180 preferred, 200 ceiling. Count all narration text, including headings, bullets, takeaway and transitions; exclude title, artwork, frontmatter and navigation. No minimum.
+- Dense concepts DNAI-008, DNAI-009 and DNAI-012 need careful compression, not removal of essential distinctions. Preserve Pass 05's accepted DNAI-003 and DNAI-009 refinements.
+- No canonical page, standard, blueprint, artwork, selected image version or approval/publication state changed. PNG pixel-level comparison and learner testing remain outstanding.
+- **Author decision required:** accept/revise the proposed word budgets and, if accepted, authorise a controlled compression pass. Until then, standard v1.0 and all sixteen author-approved narration pages remain unchanged.
+
+**Next:** Author decision on Pass 06 Section 6 word budgets and Section 9 compression authorisation. Do not start editing approved copy before that decision.
+
+---
+
 ## Latest Companion Narration Programme checkpoint — Pass 05 refinements accepted and integrated (2 January 2027)
 
 **Pass 05 — Subject-Matter Expert Audit: COMPLETE — PASS.** The author accepted both targeted refinements, and both are now integrated into the canonical reader pages on main:
