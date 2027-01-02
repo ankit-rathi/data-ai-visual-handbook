@@ -68,6 +68,31 @@ The revised narration text was checked against the adopted ceilings. The densest
 
 The repository connector did not expose PNG pixels for direct visual comparison. Consequently, this pass cannot claim that each narration has been pixel-verified against every label or visual detail, nor can it claim measured reader comprehension or final spread legibility. Those remain separate artwork and prototype/reader-test gates.
 
+## Final narration word-count check
+
+The canonical reader-page narration was counted after integration, excluding the page title, frontmatter, artwork and navigation. Counts use the same simple whitespace/token convention for every page; Markdown formatting does not add words.
+
+| Page | Words |
+|---|---:|
+| DNAI-001 | 143 |
+| DNAI-002 | 143 |
+| DNAI-003 | 150 |
+| DNAI-004 | 150 |
+| DNAI-005 | 149 |
+| DNAI-006 | 147 |
+| DNAI-007 | 144 |
+| DNAI-008 | 149 |
+| DNAI-009 | 152 |
+| DNAI-010 | 150 |
+| DNAI-011 | 155 |
+| DNAI-012 | 143 |
+| Nine-Part map | 129 |
+| Part 1 coverage map | 127 |
+| Part 1 recap | 164 |
+| Part 2 preview | 105 |
+
+All sixteen pages are within their adopted ceilings. DNAI-009 (152 words) retains the representation/format/encoding distinctions, character-encoding illustration and date-convention caution. DNAI-011 (155 words) retains the metadata definition, example, ways metadata is stored and its reliability qualification. Their modest use of the exceptional ceiling is justified by those distinct teaching needs; neither is treated as a target to expand toward.
+
 ## Result
 
 **PASS — controlled compression integrated across all sixteen pages.** The revised copy is more proportionate to a facing-page format while retaining the concept boundaries and qualifications established in the SME audit. The standard is now version 1.1.
