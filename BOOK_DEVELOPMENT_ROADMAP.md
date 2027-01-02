@@ -1,3 +1,15 @@
+## Latest Companion Narration Programme checkpoint — Pass 05 refinements accepted and integrated (2 January 2027)
+
+**Pass 05 — Subject-Matter Expert Audit: COMPLETE — PASS.** The author accepted both targeted refinements, and both are now integrated into the canonical reader pages on main:
+- **DNAI-003:** included an event among examples of what may be treated as an entity in an appropriate description. Commit: `5f8453c50a82c5fd39d8f2e4f097a7880035e501`.
+- **DNAI-009:** added a concise character-encoding example using “Maple” and agreed character codes, without binary/byte mechanics. Commit: `fd7d96df6ab3fe676c46771315efde187f859e06`.
+
+Both pages retain `narration_status: author-approved`. Only the two authorised sentences changed; all other copy, artwork, selected versions, blueprints, page states and navigation were preserved. The updated audit report records the decisions and integration: `pilot/PART_1_COMPANION_NARRATION_SME_AUDIT_05.md` (commit `0618fc688dbc11bc62390243e96810974fbe825d`).
+
+**Next:** Pass 06 — Beginner Comprehension and Teaching-Depth Audit. Assess the sixteen integrated narrations for novice terminology load, explanation depth, cognitive progression, narration complementarity and retrieval/application opportunities. No unresolved Pass 05 SME decisions remain.
+
+---
+
 # Book Development Roadmap
 
 **Book:** The Visual Handbook of Data & AI  
