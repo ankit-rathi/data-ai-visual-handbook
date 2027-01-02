@@ -35,13 +35,21 @@ The voice should resemble a thoughtful educator explaining an idea clearly—not
 
 ## 3. Length: enough, not uniform
 
-There is no fixed word count, paragraph count or page-length quota.
+The artwork and narration are designed as a two-page learning unit: artwork on the right, companion narration on the left. The visual should carry the central mental model, primary example and visible relationships. The narration should add the explanation a beginner cannot safely infer: why a relationship matters, how to interpret it and which qualifications prevent misunderstanding.
 
-Use **approximately 120–200 words as a planning range** for a typical concept narration, not as an acceptance rule. Around 80–250 words may be appropriate where the concept's complexity, example or necessary qualification warrants it. These ranges are diagnostic only: a shorter page must still teach enough, and a longer page must justify every additional sentence.
+For the current Part 1 rollout, use these editorial limits:
 
-Do not pad a simple idea to reach a target. Do not remove an essential explanation merely to meet one. If a narration is substantially outside the planning range, review whether it is genuinely necessary, whether it repeats the artwork or neighbouring pages, and whether the page's teaching responsibility is correctly scoped.
+| Page type | Preferred range | Normal ceiling | Exceptional ceiling |
+|---|---:|---:|---:|
+| Concept pages (DNAI-001–012) | 100–140 words | 150 words | 160 words |
+| Series map, coverage map and Part 2 preview | 80–120 words | 130 words | 130 words |
+| Part recap | 140–180 words | 200 words | 200 words |
 
-Word count never overrides conceptual completeness, accuracy, readability or visual complementarity.
+There is **no minimum**. A clear 75–90-word narration is preferable to padding a simple concept. The exceptional 160-word concept ceiling requires a documented teaching reason and editorial review; it is not a target.
+
+Count all narration prose, including headings, bullets, takeaways and transitions. Exclude page title, frontmatter, artwork, navigation and image alt text.
+
+Do not remove an essential distinction, example or qualification merely to meet a limit. If a page exceeds its ceiling, first remove repetition, artwork transcription, redundant takeaways and unnecessary transitions. Then reconsider whether each example earns its space. Word count never overrides accuracy, comprehension or visual complementarity.
 
 ## 4. The narration's teaching responsibilities
 
