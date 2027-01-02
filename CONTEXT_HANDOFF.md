@@ -801,3 +801,21 @@ A concise generation plan and reusable prompt are now stored in the repository:
 Recommended order: (1) Part 1 coverage map; (2) nine-Part series map; (3) how-to-use supporting visual only if useful; (4) Part 1 recap; (5) Part 2 preview; (6) Part 1 cover last after Pass 09 format decisions. Generate one candidate at a time. Existing twelve selected concept artworks are not included.
 
 Cross-account workflow is intentionally simple: attach the actual DNAI-002 master PNG from its immutable commit, use the reusable prompt, and refer the generating account to the relevant Pass 07 visual brief and Pass 06 content draft in GitHub. No routine neighbour-image bundle is required. Keep candidates outside `assets/` until author acceptance. Draft briefs and final production dimensions are not silently promoted to approved status.
+
+
+---
+
+## Latest Companion Narration Programme checkpoint — Pass 04 complete (2 January 2027)
+
+**Pass 04 — Part 1 Companion Narration Development** is complete. Full proposed copy for author review: `pilot/PART_1_COMPANION_NARRATION_DEVELOPMENT_04.md`.
+
+- Prepared one complete proposed narration for all sixteen reader-facing Part 1 pages: DNAI-001–012 and the four sequence pages (Nine-Part Journey, Part 1 Coverage Map, Part 1 Recap and Part 2 Preview).
+- Retained the author-approved DNAI-001 and DNAI-008 prototype direction; refined the other ten concept narrations selectively from the current reader copy, blueprints and historical Pass 06 drafts.
+- Used the twelve canonical topic blueprints, current reader pages, locked learning architecture, companion narration standard, historical Pass 06 package and author-approved `parts/part-01-overview.md` / `parts/part-01-recap.md` as source material.
+- Kept the four sequence pages distinct. The approved Part overview and recap are source documents, not extra reader-facing pages or duplicate copy.
+- Preserved concept boundaries, the four learning movements, examples and qualifications. No wholesale rewrite or new concept was introduced.
+- The sixteen-page batch is **proposed for author review**, not yet author-approved or integrated.
+- No canonical `pages/` or `book-pages/` reader page, topic blueprint, artwork, selected image version, approval state or publication state was changed.
+- Actual PNG pixels were not available through the repository interface; Pass 07 still needs direct visual inspection before artwork–narration alignment can be approved.
+
+**Next:** Pass 05 — Subject-Matter Expert Audit of the complete sixteen-page proposed narration batch. Check technical precision, definitions, examples, conceptual boundaries, unsupported implications and the Part 1 → Part 2 hand-off. Record required corrections without integrating copy or changing approved blueprints.
