@@ -175,3 +175,37 @@ The prototypes are presented for author review. They are not yet approved copy.
 **Next:** Pass 04 — Part 1 Companion Narration Development (DNAI-001–DNAI-012).
 
 After the author reviews these prototypes, use the accepted direction to develop/refine the complete twelve-concept narration set. Reuse the two prototypes as the starting copy for DNAI-001 and DNAI-008, incorporating any author feedback. Compare the existing reader-page copy and historical Pass 06 drafts for the remaining ten concepts; do not blindly replace stronger existing explanations. Present the full set for review before integration. The actual selected artwork must be made available for the later Pass 07 alignment audit.
+
+
+---
+
+## Author decision and expanded Part 1 scope — 2 January 2027
+
+The author has reviewed the two representative prototypes and stated: **“Narration looks good to me.”** This is recorded as approval of the prototype direction and proposed narration copy for DNAI-001 and DNAI-008 as the starting text for the full Part 1 set. The two narrations are approved as editorial content for the next development pass; they are not yet integrated into the canonical published reader pages. Integration remains subject to the full-set review, artwork-alignment audit and explicit page-integration gate.
+
+The author also requested that narration cover the other related Part 1 reader pages, not only the twelve concept pages.
+
+### Confirmed expanded scope for Pass 04
+
+The reader-facing Part 1 sequence contains **16 Markdown reader pages**:
+
+**Twelve concept pages in `pages/`:**
+- `pages/001_reality-events-and-observations.md` through `pages/012_schemas-semantics-and-vocabularies.md`.
+
+**Four Part 1 sequence pages in `book-pages/`:**
+- `book-pages/001-nine-part-series-map.md` — whole-book orientation used at the start of the Part 1 reader journey.
+- `book-pages/002-part-1-coverage-map.md` — Part 1 scope and four-movement orientation.
+- `book-pages/015-part-1-recap.md` — synthesis of the Part 1 learning journey.
+- `book-pages/016-part-2-preview.md` — transition from Part 1 into Part 2.
+
+The author-approved source documents `parts/part-01-overview.md` and `parts/part-01-recap.md` are additional editorial inputs for the overview and recap. They are **not extra reader pages to duplicate**. Pass 04 must compare these source documents with the corresponding reader-facing `book-pages/` copy, preserve their approved substance and resolve overlap deliberately. Do not create duplicate pages or a second narration repository.
+
+### Editorial treatment
+
+- Concept pages retain the established companion-narration approach.
+- The series map, coverage map, recap and preview each have a different reader job; their copy should be refined for that purpose, not forced into the concept-page template or word range.
+- A page may need only a concise orientation, caption-like explanation or transition rather than a full concept narration.
+- Existing artwork, paths, page IDs, navigation, publication states and approved source documents remain protected until their respective approval gates.
+- All sixteen reader-facing Markdown pages are the expanded Part 1 narration-development scope. The final approved text remains in each page's existing canonical location.
+
+**Next:** Pass 04 — Part 1 Companion Narration Development (12 concept pages + 4 Part 1 sequence pages). Reuse the approved DNAI-001 and DNAI-008 prototypes; develop/refine the other ten concept narrations; and review/refine the four related Part 1 sequence pages using the approved `parts/` source documents. Present the complete sixteen-page content set for author review before changing any canonical reader page.
