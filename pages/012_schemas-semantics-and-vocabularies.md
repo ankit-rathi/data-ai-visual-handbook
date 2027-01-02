@@ -3,7 +3,7 @@ topic_id: DNAI-012
 title: "Schemas, Semantics and Vocabularies"
 page_status: published
 visual_status: author-approved
-image: ../assets/schemas-semantics-and-vocabularies-v01.png
+image: ../assets/schemas-semantics-and-vocabularies-v02.png
 blueprint: ../topics/DNAI-012-schemas-semantics-and-vocabularies.md
 narration_status: author-approved
 ---
@@ -12,7 +12,7 @@ narration_status: author-approved
 
 [↑ Table of Contents](../KNOWLEDGE_ARCHITECTURE.md)
 
-![Schemas, Semantics and Vocabularies — approved visual note](../assets/schemas-semantics-and-vocabularies-v01.png)
+![Schemas, Semantics and Vocabularies — approved visual note](../assets/schemas-semantics-and-vocabularies-v02.png)
 
 When two teams exchange plant-care records, matching files or familiar field names are not enough. They need to understand the expected structure of the records, what the fields mean and which terms they use.
 
