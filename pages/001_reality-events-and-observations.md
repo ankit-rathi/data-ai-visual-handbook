@@ -5,32 +5,24 @@ page_status: published
 visual_status: author-approved
 image: ../assets/reality-events-and-observations-v04.png
 blueprint: ../topics/DNAI-001-reality-events-and-observations.md
+narration_status: author-approved
 ---
 
 # Reality, Events and Observations
 
 ![Visual note](../assets/reality-events-and-observations-v04.png)
 
-The world exists whether or not anyone notices it. Things happen in that world, and observers notice some aspects of what is happening. These are three connected ideas, but they are not interchangeable.
+Imagine two people standing in the same garden while it rains. One notices raindrops on a leaf. The other hears the rain hitting the roof. They are experiencing the same situation, but each is paying attention to a different part of it.
 
-## Reality, events and observations
+This helps us separate three connected ideas. **Reality** is the world as it exists, whether or not anyone notices it. An **event** is something that happens or changes in that world. An **observation** is an aspect of a thing, condition or event that someone notices.
 
-- **Reality** is the world as it exists: things, conditions, processes and relationships.
-- **An event** is something that happens or changes in the world.
-- **An observation** is an aspect of the world or an event that someone notices.
+An observation gives us a view of reality, not the whole of it. What we notice depends partly on where we are, what we pay attention to and what we are able to sense. We may also overlook something or misunderstand what we notice. Two people can therefore make different observations of the same situation without the underlying world being different.
 
-Imagine a garden during rainfall. The garden and its surroundings are part of reality. Rain falling is an event. One person may see the raindrops; another may hear the rain or notice water collecting on the path. They attend to different aspects of the same situation.
+Why begin here? Because any description of the world is selective. Before asking what someone has noticed, we should remember that the situation itself is larger than any one person's view of it.
 
-An observation is not the whole of reality. What someone notices depends on their point of view and attention, and an observation may be incomplete or mistaken. Different observations do not necessarily mean that the underlying world is different.
+**Remember:** Reality is what exists; events happen within it; observations are the parts someone notices.
 
-## Why this distinction matters
-
-Every later step—from measuring and recording to interpreting data—begins with a world that exists beyond our descriptions of it. We should not confuse what happened with what someone noticed about it.
-
-**Remember:** The world is bigger than what any one of us observes.
-
-
-
+**Optional transition:** Next, we look at how noticing something differs from measuring it.
 
 
 ---
