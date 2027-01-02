@@ -22,6 +22,8 @@ Three related ideas help us think about this:
 - **Format** is the arrangement and conventions that govern how represented content is organised.
 - **Encoding** is a set of rules that maps information or symbols into a particular representation so they can be expressed and interpreted consistently.
 
+For example, a character encoding assigns agreed codes to characters, so the word **Maple** can be represented using a sequence of character codes rather than only the letters drawn on the page.
+
 The distinctions are useful, although technical fields sometimes use these terms in overlapping ways. Ask: How is it expressed? What conventions organise it? What mapping rules are used?
 
 A date such as **03/04/2026** can be ambiguous: depending on the convention, it may mean 3 April or March 4. The characters alone do not settle the question. People and systems need to share or identify the convention.
